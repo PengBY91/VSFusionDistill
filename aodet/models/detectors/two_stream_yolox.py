@@ -75,7 +75,18 @@ class TwoStreamYOLOX(BaseDetector):
                  feat_weight=..., student_feat_channels=[...],
                  teacher_feat_channels=[...],
                  reach=dict(k=..., theta=...) or None,
-                 reach_routes=('sonar_uncoupled',)).
+                 reach_routes=('sonar_uncoupled',),
+                 branch_kd=True,
+                 xp=dict(weight=..., teacher_branch='camera',
+                         student_branches=('sonar_uncoupled',),
+                         level=0, col_margin_px=8.0, row_margin_px=None,
+                         topk=4, only_without_sonar_gt=False) or None).
+            ``branch_kd=False`` turns the grid-to-grid routes off (an
+            xp-only run).  ``xp`` enables the pi-window cross-modal
+            objectness KD (``pi_window_mil_loss``): the teacher's camera
+            objectness at each pi-paired camera box pulls up the student's
+            sonar objectness in the paired bearing window; the dataset must
+            run with ``with_xp_pairs=True``.
             ``teacher_checkpoint`` is required; ``teacher_input='clear'``
             raises when the batch has no clear view (review 2026-11-01).
     """
@@ -231,10 +242,11 @@ class TwoStreamYOLOX(BaseDetector):
 
         if self.teacher is not None and self.training:
             losses.update(self._kd_losses(batch_inputs, outs, son_feats,
-                                          cam_valid))
+                                          cam_valid, batch_data_samples))
         return losses
 
-    def _kd_losses(self, batch_inputs, outs, son_feats, cam_valid) -> dict:
+    def _kd_losses(self, batch_inputs, outs, son_feats, cam_valid,
+                   batch_data_samples=None) -> dict:
         """Online frozen-teacher distillation losses (§4.4(4): online first).
 
         Every returned key contains "loss": mmengine's parse_losses only
@@ -278,8 +290,15 @@ class TwoStreamYOLOX(BaseDetector):
             theta = float(rcfg.get("theta", 0.3))
             reach = [torch.sigmoid(k * (o.sigmoid() - theta))
                      for o in t_out["sonar_uncoupled"][2]]
-        kd = branch_kd_losses(outs, t_out, cfg=cfg, valid=valid, reach=reach)
-        losses = {f"kd/loss_{k}": v for k, v in kd.items()}
+        losses = {}
+        if cfg.get("branch_kd", True):
+            kd = branch_kd_losses(outs, t_out, cfg=cfg, valid=valid,
+                                  reach=reach)
+            losses.update({f"kd/loss_{k}": v for k, v in kd.items()})
+        if cfg.get("xp"):
+            losses.update(self._xp_losses(
+                cfg["xp"], outs, t_out, batch_inputs, t_in,
+                _unpack(batch_data_samples, "sonar")))
 
         fw = float(cfg.get("feat_weight", 0.0))
         if fw > 0 and self.kd_adapters is not None \
@@ -292,6 +311,53 @@ class TwoStreamYOLOX(BaseDetector):
                 fg = [f * r for f, r in zip(fg, reach)]
             losses["kd/loss_sonar_feat"] = fw * feature_kd_loss(
                 son_feats, t_feats["sonar_fused"], self.kd_adapters, fg=fg)
+        return losses
+
+    @staticmethod
+    def _xp_losses(xcfg: dict, outs: dict, t_out: dict, batch_inputs,
+                   t_in, son_samples) -> dict:
+        """pi-window cross-modal objectness KD (camera teacher -> sonar)."""
+        from aodet.models.losses.cross_plane_mil import (
+            pi_window_mil_loss, teacher_box_objectness)
+        t_branch = xcfg.get("teacher_branch", "camera")
+        if t_branch not in t_out:
+            raise RuntimeError(
+                f"xp KD needs teacher branch {t_branch!r}; teacher has "
+                f"{list(t_out)}")
+        if not son_samples or "xp_sonar_boxes" not in son_samples[0]:
+            raise RuntimeError(
+                "xp KD needs pi pairs in the sonar samples: build the "
+                "train dataset with with_xp_pairs=True")
+        t_obj = t_out[t_branch][2]
+        cam_hw = tuple(t_in.shape[-2:])
+        son_hw = tuple(batch_inputs["sonar"].shape[-2:])
+        sonar_boxes, teacher_p, skip = [], [], []
+        only_unl = bool(xcfg.get("only_without_sonar_gt", False))
+        for i, ds in enumerate(son_samples):
+            cb = ds.metainfo["xp_camera_boxes"]
+            sonar_boxes.append(ds.metainfo["xp_sonar_boxes"])
+            teacher_p.append([teacher_box_objectness(t_obj, i, b, cam_hw)
+                              for b in cb.tolist()])
+            skip.append(only_unl and len(ds.gt_instances) > 0)
+        w = float(xcfg.get("weight", 1.0))
+        losses = {}
+        branches = tuple(xcfg.get("student_branches", ("sonar_uncoupled",)))
+        matched = False
+        for b in branches:
+            if b not in outs:
+                continue
+            matched = True
+            loss, n = pi_window_mil_loss(
+                outs[b][2], son_hw, sonar_boxes, teacher_p,
+                level=int(xcfg.get("level", 0)),
+                col_margin_px=float(xcfg.get("col_margin_px", 8.0)),
+                row_margin_px=xcfg.get("row_margin_px"),
+                topk=int(xcfg.get("topk", 4)), skip=skip)
+            losses[f"kd/loss_xp_{b}"] = w * loss
+            losses[f"kd/xp_pairs_{b}"] = n      # logged, not summed
+        if not matched:
+            raise RuntimeError(
+                f"xp KD: no student branch of {branches} in {list(outs)}")
         return losses
 
     def predict(self, batch_inputs: Dict[str, torch.Tensor],

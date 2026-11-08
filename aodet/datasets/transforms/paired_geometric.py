@@ -51,6 +51,14 @@ class AOLoadPaired(BaseTransform):
         return results
 
 
+# auxiliary per-side box lists (xywh) that ride along with the GT boxes:
+# ignore regions and the pi correspondences of the cross-modal KD.  They
+# follow every geometric transform but are never dropped, so the two xp
+# lists stay index-aligned.
+SONAR_EXTRA_BOXES = ("boxes_sonar_ignore", "xp_sonar_boxes")
+CAMERA_EXTRA_BOXES = ("xp_camera_boxes",)
+
+
 def _scale_boxes_xywh(boxes: list, fx: float, fy: float) -> list:
     return [[b[0] * fx, b[1] * fy, b[2] * fx, b[3] * fy] for b in boxes]
 
@@ -72,7 +80,7 @@ class AOPairedResize(BaseTransform):
     def _resize_side(self, img: Optional[np.ndarray], size: tuple,
                      boxes: list) -> tuple:
         if img is None or size is None:
-            return img, boxes
+            return img, boxes, None
         h0, w0 = img.shape[:2]
         if self.keep_ratio:
             scale = min(size[0] / w0, size[1] / h0)
@@ -81,17 +89,22 @@ class AOPairedResize(BaseTransform):
             new = (int(size[0]), int(size[1]))
         img = cv2.resize(img, new, interpolation=cv2.INTER_LINEAR)
         fx, fy = new[0] / w0, new[1] / h0
-        return img, _scale_boxes_xywh(boxes, fx, fy)
+        return img, _scale_boxes_xywh(boxes, fx, fy), (fx, fy)
 
     def transform(self, results: dict) -> dict:
-        img, boxes = self._resize_side(
-            results.get("img_camera"), self.camera_size,
-            results.get("boxes_camera") or [])
-        results["img_camera"], results["boxes_camera"] = img, boxes
-        img, boxes = self._resize_side(
-            results.get("img_sonar"), self.sonar_size,
-            results.get("boxes_sonar") or [])
-        results["img_sonar"], results["boxes_sonar"] = img, boxes
+        for side, size, extra in (("camera", self.camera_size,
+                                   CAMERA_EXTRA_BOXES),
+                                  ("sonar", self.sonar_size,
+                                   SONAR_EXTRA_BOXES)):
+            img, boxes, f = self._resize_side(
+                results.get(f"img_{side}"), size,
+                results.get(f"boxes_{side}") or [])
+            results[f"img_{side}"], results[f"boxes_{side}"] = img, boxes
+            if f is None:
+                continue
+            for key in extra:
+                if key in results:
+                    results[key] = _scale_boxes_xywh(results[key], *f)
         return results
 
 
@@ -119,17 +132,19 @@ class AOPairedSyncFlip(BaseTransform):
         if np.random.rand() > self.prob:
             return results
 
-        for img_key, boxes_key in (("img_camera", "boxes_camera"),
-                                   ("img_sonar", "boxes_sonar")):
-            img = results.get(img_key)
+        for side, extra in (("camera", CAMERA_EXTRA_BOXES),
+                            ("sonar", SONAR_EXTRA_BOXES)):
+            img = results.get(f"img_{side}")
             if img is None:
                 continue
             h, w = img.shape[:2]
-            results[img_key] = img[:, ::-1, :].copy()
-            results[boxes_key] = [
-                [w - b[0] - b[2], b[1], b[2], b[3]]
-                for b in (results.get(boxes_key) or [])
-            ]
+            results[f"img_{side}"] = img[:, ::-1, :].copy()
+            for boxes_key in (f"boxes_{side}",) + extra:
+                if boxes_key == f"boxes_{side}" or boxes_key in results:
+                    results[boxes_key] = [
+                        [w - b[0] - b[2], b[1], b[2], b[3]]
+                        for b in (results.get(boxes_key) or [])
+                    ]
         results["flip_applied"] = True
         return results
 
@@ -217,6 +232,17 @@ class AOSonarScaleJitter(BaseTransform):
                 kept_boxes.append([b[0], y1, b[2], y2 - y1])
                 if i < len(labels):
                     kept_labels.append(labels[i])
+        # auxiliary lists: same row map, clipped to the canvas, never
+        # dropped (keeps the xp lists index-aligned with the camera side)
+        for key in SONAR_EXTRA_BOXES:
+            if key not in results:
+                continue
+            moved = []
+            for b in results[key]:
+                y1 = min(max(b[1] * fy + shift, 0.0), float(h))
+                y2 = min(max((b[1] + b[3]) * fy + shift, 0.0), float(h))
+                moved.append([b[0], y1, b[2], y2 - y1])
+            results[key] = moved
         results["img_sonar"] = out
         results["boxes_sonar"] = kept_boxes
         if labels:

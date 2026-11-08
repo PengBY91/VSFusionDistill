@@ -60,6 +60,18 @@ class PairedSonarCameraDataset(BaseDataset):
             acceptable -- frames left without sonar boxes become
             negative samples, so this trades label noise for occasional
             false negatives.
+        sonar_ignore_sources: annotation ``source`` values (not in
+            ``sonar_gt_sources``) whose boxes become *ignore regions* for
+            the sonar heads (``boxes_sonar_ignore``; packed into
+            ``ignored_instances``).  Default () keeps the old behaviour
+            (such frames are plain negatives).  Consumed by
+            ``AOYOLOXHead``; mmdet's YOLOXHead ignores them for the
+            objectness loss.
+        with_xp_pairs: also emit the pi correspondences of every paired
+            (camera, sonar) annotation, regardless of source, as aligned
+            ``xp_camera_boxes`` / ``xp_sonar_boxes`` (xywh) -- the
+            per-frame bearing windows of the pi-window cross-modal
+            objectness KD (``pi_window_mil_loss``).
         recordings / exclude_recordings: optional whitelist / blacklist
             of frame_meta ``recording`` values, applied after the split
             filter.  Used by the recording-level leave-one-out protocol
@@ -74,6 +86,8 @@ class PairedSonarCameraDataset(BaseDataset):
                  deg_level: Optional[str] = None,
                  sonar_zero_centred: bool = True,
                  sonar_gt_sources: Sequence[str] = ("blob", "projected"),
+                 sonar_ignore_sources: Sequence[str] = (),
+                 with_xp_pairs: bool = False,
                  recordings: Optional[Sequence[str]] = None,
                  exclude_recordings: Optional[Sequence[str]] = None,
                  pipeline: Optional[list] = None,
@@ -83,6 +97,10 @@ class PairedSonarCameraDataset(BaseDataset):
         self.fixed_deg_level = deg_level
         self.sonar_zero_centred = sonar_zero_centred
         self.sonar_gt_sources = tuple(sonar_gt_sources)
+        self.sonar_ignore_sources = tuple(
+            src for src in sonar_ignore_sources
+            if src not in self.sonar_gt_sources)
+        self.with_xp_pairs = bool(with_xp_pairs)
         self.recordings = (None if recordings is None
                            else {str(r) for r in recordings})
         self.exclude_recordings = {str(r) for r in exclude_recordings or ()}
@@ -114,6 +132,26 @@ class PairedSonarCameraDataset(BaseDataset):
             # annotations without a source tag (hand labels) always pass
             son_anns = [a for a in sample["sonar_annotations"]
                         if a.get("source", "blob") in self.sonar_gt_sources]
+            extra = {}
+            if self.sonar_ignore_sources:
+                extra["boxes_sonar_ignore"] = [
+                    a["bbox"] for a in sample["sonar_annotations"]
+                    if a.get("source", "blob") in self.sonar_ignore_sources]
+            if self.with_xp_pairs:
+                cam_by_id = {int(a["id"]): a
+                             for a in sample["camera_annotations"]}
+                son_by_id = {int(a["id"]): a
+                             for a in sample["sonar_annotations"]}
+                xc, xs = [], []
+                for p in sample.get("pairs", []):
+                    ca = cam_by_id.get(int(p["camera_ann_id"]))
+                    sa = son_by_id.get(int(p["sonar_ann_id"]))
+                    if ca is None or sa is None:
+                        continue
+                    xc.append(list(ca["bbox"]))
+                    xs.append(list(sa["bbox"]))
+                extra["xp_camera_boxes"] = xc
+                extra["xp_sonar_boxes"] = xs
             data_list.append(dict(
                 sample_id=sample["sample_id"],
                 fp_camera=os.path.join(root, sample["camera_file"])
@@ -130,7 +168,11 @@ class PairedSonarCameraDataset(BaseDataset):
                               son_anns],
                 deg_level=level,
                 deg_seed=int(sample["meta"].get("deg_seed", 0)),
+                # AOPairedSyncFlip reads this per sample; it used to live
+                # only on the dataset object, so flips could never fire
+                sonar_zero_centred=self.sonar_zero_centred,
                 meta=dict(sample["meta"]),
+                **extra,
             ))
         return data_list
 

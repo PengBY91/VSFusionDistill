@@ -124,6 +124,11 @@ class FrozenTeacher(nn.Module):
             cam_feats = model.camera_neck(model.camera_backbone(camera))
             if model.camera_head is not None:
                 out["camera"] = model.camera_head(cam_feats)
+        if model.uncoupled_sonar_head is None and \
+                model.fused_sonar_head is None:
+            # camera-only teacher (Bcam / E13-cam): its sonar stream is
+            # built but never trained or read
+            return (out, feats) if return_feats else out
         son_feats = model.sonar_neck(model.sonar_backbone(sonar))
         feats["sonar_raw"] = son_feats
         if model.uncoupled_sonar_head is not None:

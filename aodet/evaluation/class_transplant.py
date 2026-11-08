@@ -17,8 +17,12 @@ after class-agnostic NMS), so differences isolate the class assignment:
   ``s * p_cam(c)``, p_cam = per-class max camera score normalised over
   classes;
 * ``oracle``       -- every box relabelled with the sonar frame's GT
-  class: the ceiling of any class transplant (equals the class-agnostic
-  AP of the same boxes when each frame has one target).
+  class: the ceiling of any class transplant.  It is still class-aware
+  COCO AP (mean over categories), so it does NOT equal the pooled
+  class-agnostic AP of the same boxes when categories are imbalanced and
+  per-class detection rates differ (doc/logs/2026-11-08-baseline-
+  bottleneck-code-audit.md §2.4); ``class_agnostic`` is reported
+  separately.
 
 Frames whose paired camera frame has no detection keep sonar's own label
 in the camera variants (counted as ``n_fallback``); camera information is

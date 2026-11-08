@@ -156,8 +156,34 @@ class AOPackPairedInputs(BaseTransform):
             gt.bboxes = torch.zeros((0, 4), dtype=torch.float32)
         gt.labels = torch.from_numpy(labels.astype(np.int64))
         ds.gt_instances = gt
+        if name == "sonar":
+            self._pack_sonar_extras(results, ds)
         tensor = np.ascontiguousarray(img.transpose(2, 0, 1))
         return tensor, ds
+
+    @staticmethod
+    def _xyxy(boxes) -> torch.Tensor:
+        b = np.asarray(boxes or [], dtype=np.float32).reshape(-1, 4)
+        b = b.copy()
+        b[:, 2:] = b[:, :2] + b[:, 2:]
+        return torch.from_numpy(b)
+
+    def _pack_sonar_extras(self, results: dict, ds: DetDataSample) -> None:
+        """Ignore regions and pi pairs (only when the dataset emits them,
+        so the default packing is unchanged)."""
+        if "boxes_sonar_ignore" in results:
+            ign = InstanceData()
+            ign.bboxes = self._xyxy(results["boxes_sonar_ignore"])
+            ign.labels = torch.zeros((len(ign.bboxes),), dtype=torch.int64)
+            ds.ignored_instances = ign
+        if "xp_sonar_boxes" in results:
+            # xyxy in the packed (post-augmentation) pixel frames: sonar
+            # boxes on the sonar input, camera boxes on the camera input
+            # the teacher sees (the clear copy shares the geometry)
+            ds.set_metainfo(dict(
+                xp_sonar_boxes=self._xyxy(results["xp_sonar_boxes"]),
+                xp_camera_boxes=self._xyxy(
+                    results.get("xp_camera_boxes", []))))
 
     def transform(self, results: dict) -> dict:
         packed = dict(

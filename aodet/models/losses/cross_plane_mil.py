@@ -48,7 +48,7 @@ from torch import Tensor
 
 from aodet.geometry.m0 import M0Mapping, azimuth_window, window_fov_overlap
 
-__all__ = ["CrossPlaneMILLoss"]
+__all__ = ["CrossPlaneMILLoss", "pi_window_mil_loss", "teacher_box_objectness"]
 
 
 class CrossPlaneMILLoss(torch.nn.Module):
@@ -168,3 +168,106 @@ class CrossPlaneMILLoss(torch.nn.Module):
         if n_used == 0:
             return probs.sum() * 0.0, probs.new_tensor(0.0)
         return torch.stack(losses).mean(), probs.new_tensor(float(n_used))
+
+
+# ---------------------------------------------------------------------------
+# pi-window variant (UXO): per-frame bearing windows from the calibrated
+# correspondence instead of a dataset-level M0.
+# ---------------------------------------------------------------------------
+
+def _centres(n: int, stride: float, device) -> Tensor:
+    # mmdet MlvlPointGenerator with offset 0 (YOLOX): cell j sits at j*stride
+    return torch.arange(n, device=device, dtype=torch.float32) * stride
+
+
+def _cells_in(lo: float, hi: float, centres: Tensor) -> Tensor:
+    idx = torch.nonzero((centres >= lo) & (centres <= hi)).flatten()
+    if idx.numel() == 0:
+        # window narrower than one cell: take the nearest cell
+        mid = 0.5 * (lo + hi)
+        idx = (centres - mid).abs().argmin().view(1)
+    return idx
+
+
+def teacher_box_objectness(teacher_obj_logits: Sequence[Tensor], i: int,
+                           box: Sequence[float],
+                           img_hw: Tuple[int, int]) -> float:
+    """Teacher confidence that a target sits in camera box ``box`` (xyxy,
+    camera input pixels): max sigmoid objectness over the cells whose
+    centre lies inside the box, over all levels."""
+    x1, y1, x2, y2 = (float(v) for v in box)
+    best = 0.0
+    for lv in teacher_obj_logits:
+        _, _, h, w = lv.shape
+        sx, sy = img_hw[1] / w, img_hw[0] / h
+        cols = _cells_in(x1, x2, _centres(w, sx, lv.device))
+        rows = _cells_in(y1, y2, _centres(h, sy, lv.device))
+        p = lv[i, 0][rows][:, cols].sigmoid().max()
+        best = max(best, float(p))
+    return best
+
+
+def pi_window_mil_loss(
+    student_obj_logits: Sequence[Tensor],
+    sonar_img_hw: Tuple[int, int],
+    sonar_boxes: Sequence[Tensor],
+    teacher_p: Sequence[Sequence[float]],
+    level: int = 0,
+    col_margin_px: float = 8.0,
+    row_margin_px: Optional[float] = None,
+    topk: int = 4,
+    skip: Optional[Sequence[bool]] = None,
+) -> Tuple[Tensor, Tensor]:
+    """Positive-only MIL objectness transfer through pi (camera -> sonar).
+
+    For every pi pair of image i, the sonar window is the paired sonar
+    box's column span widened by ``col_margin_px`` and, when
+    ``row_margin_px`` is given, its row span widened likewise (None = the
+    whole range axis: the monocular-camera reading of F2 张力 4).  The
+    student's soft max (mean of the top-k sigmoid objectness cells in the
+    window) is pulled up with weight p_T, the teacher camera head's
+    objectness at the paired camera box::
+
+        L = mean_pairs  -p_T * log(p_soft)
+
+    Only positive evidence is transferred (same principle as
+    ``CrossPlaneMILLoss``): a confident echo is never pulled down.
+
+    Args:
+        student_obj_logits: per-level B x 1 x H x W sonar objectness logits.
+        sonar_img_hw: (H, W) of the sonar input the boxes live in.
+        sonar_boxes: per image, K x 4 xyxy paired sonar boxes.
+        teacher_p: per image, K teacher probabilities (aligned).
+        skip: per image, True to skip (e.g. frames with sonar GT).
+
+    Returns:
+        (loss, n_used); a zero that keeps the graph when nothing is used.
+    """
+    logits = student_obj_logits[level]
+    probs = logits.sigmoid()
+    _, _, h, w = probs.shape
+    sx, sy = sonar_img_hw[1] / w, sonar_img_hw[0] / h
+    col_c = _centres(w, sx, probs.device)
+    row_c = _centres(h, sy, probs.device)
+    terms: List[Tensor] = []
+    for i, (boxes, ps) in enumerate(zip(sonar_boxes, teacher_p)):
+        if skip is not None and skip[i]:
+            continue
+        for b, p_t in zip(boxes.tolist(), ps):
+            if p_t <= 0:
+                continue
+            x1, y1, x2, y2 = b
+            cols = _cells_in(x1 - col_margin_px, x2 + col_margin_px, col_c)
+            if row_margin_px is None:
+                strip = probs[i, 0][:, cols]
+            else:
+                rows = _cells_in(y1 - row_margin_px, y2 + row_margin_px,
+                                 row_c)
+                strip = probs[i, 0][rows][:, cols]
+            strip = strip.flatten()
+            k = min(int(topk), strip.numel())
+            p_soft = strip.topk(k).values.mean().clamp(1e-6, 1 - 1e-6)
+            terms.append(-float(p_t) * torch.log(p_soft))
+    if not terms:
+        return probs.sum() * 0.0, probs.new_tensor(0.0)
+    return torch.stack(terms).mean(), probs.new_tensor(float(len(terms)))
