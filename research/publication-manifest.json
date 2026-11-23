@@ -2206,18 +2206,18 @@
     {
       "source": "experiment/evaluation.md",
       "published": "research/experiment/evaluation.md",
-      "source_sha256": "23d050fd446f4e2c16004085a505c04b97bc59832ff3c1773a0e2f4396bc1abe",
-      "transformation": "publication banner and/or local-link rewrite; historical content retained",
-      "published_sha256": "e5e05313e49f7c7a52ee88f2b01e8f1bc8d019faf2a1ed81558f7a226b04dede",
+      "source_sha256": "befeb5f52f05a6a97751799b54ea655621b78630f0bd60f85e59b41de27ec5bf",
+      "transformation": "publication summary and local-link rewrite; historical publication content retained",
+      "published_sha256": "45c270fb7e69e9d75511d409b8a62bde35c3a96db733c65594fc27db8872a01b",
       "previous_published_sha256": "d95ef8f3dcc3dd73fc4d349512adaf23e47fc78cc53d6230a1219091f601a750",
       "supplement": "2026-11-20 research progress; historical entries retained"
     },
     {
       "source": "experiment/results.md",
       "published": "research/experiment/results.md",
-      "source_sha256": "d02af5f9cbd0feac85cc28dec88e361380ca10a797391ce5c4719bab07a6be28",
-      "transformation": "publication banner and/or local-link rewrite; historical content retained",
-      "published_sha256": "53af80d5cf6df2dbf1fa35c0be29dbf36d58e1584e8aac4d121f5b7867bdc78f",
+      "source_sha256": "782b0bb66afa414ceb68d3698de4f7da9f92b5be88224487a264197ac6c27625",
+      "transformation": "publication summary and local-link rewrite; historical publication content retained",
+      "published_sha256": "9059458704d8f4cfd6778ed02c1ffc2b9d2711582efce7e1d0464da215c4598e",
       "previous_published_sha256": "1a4bafee4d65313b2eb8992acf6834e263922d987fbe2fc6332baa4fbaac5443",
       "supplement": "2026-11-20 research progress; historical entries retained"
     },
@@ -2324,9 +2324,9 @@
     {
       "source": "paper/baseline.md",
       "published": "research/paper/baseline.md",
-      "source_sha256": "f0bb72e48bdf983c715d72d8981166196c931a45e1e586b2992a0f7c78cf1656",
-      "transformation": "publication banner and/or local-link rewrite; historical content retained",
-      "published_sha256": "338b7021626af82244e9a5cffeaf4c68fbf4283e8c3a81184680eed5621e7d10",
+      "source_sha256": "635861811ffcf607a94c87f878ace4baa3e09cede5e3d0e1e7d31adc82a47e36",
+      "transformation": "publication summary and local-link rewrite; historical publication content retained",
+      "published_sha256": "7bf64965891c1f9e5980aa3127919016003e21948a6498fb961b0f683d2175a3",
       "previous_published_sha256": "6c1a09d258fac4ea7aa07ec3cb72de8c74a777eaca24f6a636bc307df7bba276",
       "supplement": "2026-11-20 research progress; historical entries retained"
     },
@@ -9856,6 +9856,55 @@
       "source_sha256": "8a1e1965a343373711b38494040a3194544525df5cec6c826ecf4e68991caa49",
       "transformation": "copy",
       "published_sha256": "8a1e1965a343373711b38494040a3194544525df5cec6c826ecf4e68991caa49"
+    },
+    {
+      "source": "runs/camera_scale_4787/s/train/monitor_val_actual_raw_epoch050/metrics.json",
+      "published": "research/runs/camera_scale_4787/s/train/monitor_val_actual_raw_epoch050/metrics.json",
+      "source_sha256": "c014591ef02c9ae8e00baa48bd94c3574df02bb99c362eaa2b7ad71592f26cbe",
+      "transformation": "copy",
+      "published_sha256": "c014591ef02c9ae8e00baa48bd94c3574df02bb99c362eaa2b7ad71592f26cbe"
+    },
+    {
+      "source": "runs/camera_scale_4787/test608/s/metrics.json",
+      "published": "research/runs/camera_scale_4787/test608/s/metrics.json",
+      "source_sha256": "a95600aedbef95149a91799c2123a0ad5bf2746c82b964641aa9414d3cd7a844",
+      "transformation": "copy",
+      "published_sha256": "a95600aedbef95149a91799c2123a0ad5bf2746c82b964641aa9414d3cd7a844"
+    },
+    {
+      "source": "runs/camera_scale_4787/l/train/monitor_val_actual_raw_epoch050/metrics.json",
+      "published": "research/runs/camera_scale_4787/l/train/monitor_val_actual_raw_epoch050/metrics.json",
+      "source_sha256": "4aec486771264cd0354438df7a7408b66913e3f9ece75fd786bdfe9d3ccb335e",
+      "transformation": "copy",
+      "published_sha256": "4aec486771264cd0354438df7a7408b66913e3f9ece75fd786bdfe9d3ccb335e"
+    },
+    {
+      "source": "runs/camera_scale_4787/test608/l/metrics.json",
+      "published": "research/runs/camera_scale_4787/test608/l/metrics.json",
+      "source_sha256": "5025a6126b13f5089aa212d93efd4bfd05ca4aaf66b538bf51022ba1124740e4",
+      "transformation": "copy",
+      "published_sha256": "5025a6126b13f5089aa212d93efd4bfd05ca4aaf66b538bf51022ba1124740e4"
+    },
+    {
+      "source": "runs/sonar_s_baseline_4787/test608/metrics.json",
+      "published": "research/runs/sonar_s_baseline_4787/test608/metrics.json",
+      "source_sha256": "11bc6c8c83a036035cfcdc47aababfb50a9080cdf34b17c721f17d056410d88f",
+      "transformation": "copy",
+      "published_sha256": "11bc6c8c83a036035cfcdc47aababfb50a9080cdf34b17c721f17d056410d88f"
+    },
+    {
+      "source": "runs/camera_scale_4787/test608/freeze.json",
+      "published": "research/runs/camera_scale_4787/test608/freeze.json",
+      "source_sha256": "46ea5ab7b018ade4ef9fdcf745337f8150eb10dc26ae6b52d8867ffc40552785",
+      "transformation": "copy",
+      "published_sha256": "46ea5ab7b018ade4ef9fdcf745337f8150eb10dc26ae6b52d8867ffc40552785"
+    },
+    {
+      "source": "runs/sonar_s_baseline_4787/test608/freeze.json",
+      "published": "research/runs/sonar_s_baseline_4787/test608/freeze.json",
+      "source_sha256": "9f4d602c0462f88eb2aaf7845074f617408458a37a4425b003d2606d02fcefc8",
+      "transformation": "copy",
+      "published_sha256": "9f4d602c0462f88eb2aaf7845074f617408458a37a4425b003d2606d02fcefc8"
     }
   ],
   "omitted_link_count": 460,
@@ -9863,5 +9912,5 @@
   "scope": "publication only; no training, inference, or original test access",
   "additional_scope": "historical baseline results and frozen dataset metadata requested by user; no full image upload",
   "readme_policy": "Original repository README.md and README.zh-CN.md preserved; new research indexes are separate.",
-  "supplement_date": "2026-11-20"
+  "supplement_date": "2026-11-23"
 }

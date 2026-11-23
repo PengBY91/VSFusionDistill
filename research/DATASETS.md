@@ -10,7 +10,9 @@
 | 4081对 | scene camera-M / sonar-S after_pilot | 2472 / 894 / 715 | 37录音、31保守来源组；[协议](DataSet/scene_stratified_mortar_recovered_candidate/protocol.json)、[录音表](DataSet/scene_stratified_mortar_recovered_candidate/recordings.csv)、[完整manifest](DataSet/scene_stratified_mortar_recovered_candidate/manifest.json.gz) |
 | 5,229 对历史版 | weak_coverage_camera_m_teacher 阶段快照 | 4138 / 573 / 518 | 42录音、35保守来源组；[协议](DataSet/paired_weak_scene_coverage_pan_split/protocol.json)、[录音表](DataSet/paired_weak_scene_coverage_pan_split/recordings.csv)、[完整manifest](DataSet/paired_weak_scene_coverage_pan_split/manifest.json.gz) |
 
-当前 Val445 的炸弹、迫击炮、燃烧弹分别为 30 / 132 / 283 对，Test608 为 120 / 146 / 342 对。炸弹录音 175506 由 Val 移至 Test，174711 由 Test 移至 Val，Train 和其他类别的集合角色沿用 4,787 版。两条炸弹录音和部分 Train 共用 GoPro 母片，燃烧弹测试录音也与部分 Train 同源。Test608 有开发使用史，覆盖常规左右扫拍。当前发布包含划分摘要、成员文件哈希和指标 JSON。
+当前 Val445 的炸弹、迫击炮、燃烧弹分别为 30 / 132 / 283 对，Test608 为 120 / 146 / 342 对。炸弹录音 175506 由 Val 移至 Test，174711 由 Test 移至 Val，Train 和其他类别的集合角色沿用 4,787 版。11 月 23 日，按 UXO 发布的相机对应表回溯 GoPro 母片。冻结划分在录音 ID 层面互斥，但 Val445 的 4 条录音和 Test608 的 4 条录音均与 Train 共母片。Test608 涉及三份共同母片，分别为炸弹 GX020010（120 对）、迫击炮 GX010012（146 对）、燃烧弹 GX010014（342 对）。Test608 覆盖常规左右扫拍且有开发使用史。共母片对指标的影响尚未量化，现有结果用于同协议下的基线对照。
+
+另有按 GoPro 母片隔离的草案，Train / Val / Test 分别为 3,764 / 1,165 / 794 对，对应 29 / 9 / 7 条录音。互斥检查已通过，Val 缺燃烧弹。草案尚未训练或评价，现有基线继续使用原冻结划分。
 
 ## 训练与评测使用的标签元数据
 

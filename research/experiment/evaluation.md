@@ -2,7 +2,9 @@
 
 当前纯相机 S/M/L 和纯声呐 S 采用本版划分。主权重固定第 50 轮 actual raw，EMA 单列。使用 COCOeval，score 0.01、NMS 0.65、maxDets=100，报告 pooled mAP@[.5:.95]、AP50、AP75、mAR@1/100 和逐类 AP/AR@100。有逐录音指标时与 pooled 指标分别留存。
 
-相机 M 训练时监测 Val535，固定权重的 Val445 / Test608 由存档预测按样本 ID 重组并复算。相机 S/L 和纯声呐 S 在 Val445 上每 10 轮监测。中途读数单列，末轮完成才进入基线汇总。论文值采用各自评价协议。 [划分与使用史](../DATASETS.md) · [证据](../runs/baseline-progress-2026-11-20.json)
+相机 M 训练时监测 Val535，固定权重的 Val445 / Test608 由存档预测按样本 ID 重组并复算。相机 S/L 和纯声呐 S 在 Val445 上每 10 轮监测。中途读数单列，末轮完成才进入基线汇总。论文值采用各自评价协议。
+
+相机 S/L 和纯声呐 S 的 Test608 均在固定第 50 轮 actual raw 后补测。先复跑 Val445 核验与存档指标一致，再在冻结的 Test608 清单上运行。相机 M 复用同一测试清单的存档复算。11 月 23 日的母片审计确认 Val445 和 Test608 各 4 条录音均与 Train 共母片。Test608 有开发使用史。母片隔离草案尚无模型结果。[划分与使用史](../DATASETS.md) · [相机测试冻结](../runs/camera_scale_4787/test608/freeze.json) · [声呐测试冻结](../runs/sonar_s_baseline_4787/test608/freeze.json)
 
 ## 2026-11-14 camera-M已迁移5090正式训练，本地尝试已停止
 

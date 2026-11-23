@@ -2,17 +2,22 @@
 
 **基线入口：[模型结果汇总](BASELINES.md) · [对应数据集与划分](DATASETS.md) · [指标 CSV](baselines.csv)。**
 
-更新日期 2026-11-20。当前使用 **4,787 Train / Val445 / Test608**。模型结果与训练进度分列，历史记录保留原数据版本。
+更新日期 2026-11-23。四个 baseline 均已完成，沿用冻结的 **4,787 Train / Val445 / Test608**。
 
-## 当前进展
+## 当前基线
 
-| 模型 | 状态 | 结果 |
-|---|---|---|
-| 纯相机 YOLOX-M | 第 50 轮 actual raw，当前可用基线 | Val445 mAP **96.57%**；Test608 mAP **95.46%** |
-| 纯声呐 YOLOX-S | 完成 50 轮、29,950 步 | Val445 mAP **33.57%**；mAR@100 **48.17%** |
-| 纯相机 YOLOX-S / L | 训练中 | 中途验证与进度见[实验登记](experiment/results.md) |
+| 模型 | Val445 mAP@[.5:.95] | Test608 mAP@[.5:.95] | 用途 |
+|---|---:|---:|---|
+| 纯相机 YOLOX-S | 96.22% | 93.57% | 相机规模对照 |
+| 纯相机 YOLOX-M | 96.57% | 95.46% | 当前可用教师 |
+| 纯相机 YOLOX-L | 96.53% | 95.02% | 相机规模对照 |
+| 纯声呐 YOLOX-S | 33.57% | 79.05% | 无 KD 基线 |
 
-相机 M 的 Val445 / Test608 来自存档预测按样本 ID 重组后的复算。Test608 有开发使用史，炸弹录音曾用于 Val，且炸弹和燃烧弹测试录音与部分 Train 共 GoPro 母片。蒸馏暂缓。 [数据口径](DATASETS.md) · [已完成指标及论文参考](paper/baseline.md) · [原始指标与进度来源](runs/baseline-progress-2026-11-20.json)
+各模型固定第 50 轮 actual raw。Test608 有开发使用史，Val445 和 Test608 的录音均与 Train 共 GoPro 母片。[完整指标](BASELINES.md) · [数据与测评边界](DATASETS.md) · [测试权重与流程](experiment/evaluation.md)
+
+## 蒸馏进度
+
+以固定声光配对和纯声呐 YOLOX-S 为对照，拟比较类别响应、目标区域特征和类别原型关系。教师暂用冻结的相机 YOLOX-M，学生部署时只输入声呐。目前完成候选筛选和对照设计，尚无蒸馏训练或测评结果。[候选与对照](experiment/distillation-plan.md)
 
 ## 历史阶段的工作（2026-11-14 快照）
 

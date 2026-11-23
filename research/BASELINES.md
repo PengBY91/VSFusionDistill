@@ -2,13 +2,18 @@
 
 ## 当前 4,787 Train / Val445 / Test608（2026-11-20）
 
-单位为 %，全部为第 50 轮 actual raw。相机 M 的 Val445 和 Test608 由存档预测重组复算。相机 S/L 的中途读数记在[实验登记](experiment/results.md)。
+单位为 %，mAP 为 pooled COCO AP@[.5:.95]。各模型采用 seed 0 和第 50 轮 actual raw。相机 S/L 使用 OpenMMLab COCO 初始化，M 使用转换后的 YOLOX 作者 COCO 权重。相机 M 的 Val445 / Test608 由存档预测重组复算。相机 S/L 和纯声呐 S 的 Test608 来自末轮权重补测。
 
 | 模型 | 评价集 | mAP | AP50 | AP75 | mAR@1 | mAR@100 | 结果 |
 |---|---|---:|---:|---:|---:|---:|---|
+| 纯相机 YOLOX-S | Val445 | 96.22 | 100.00 | 100.00 | 97.19 | 97.19 | [JSON](runs/camera_scale_4787/s/train/monitor_val_actual_raw_epoch050/metrics.json) |
+| 纯相机 YOLOX-S | Test608 | 93.57 | 100.00 | 100.00 | 95.58 | 95.58 | [JSON](runs/camera_scale_4787/test608/s/metrics.json) |
 | 纯相机 YOLOX-M | Val445 | 96.57 | 100.00 | 100.00 | 97.40 | 97.40 | [JSON](runs/cmhd50_camera_grenade_paired_4787/bomb-val-test-swap/val-metrics.json) |
 | 纯相机 YOLOX-M | Test608 | 95.46 | 100.00 | 100.00 | 96.93 | 96.93 | [JSON](runs/cmhd50_camera_grenade_paired_4787/bomb-val-test-swap/test-metrics.json) |
+| 纯相机 YOLOX-L | Val445 | 96.53 | 100.00 | 100.00 | 97.47 | 97.47 | [JSON](runs/camera_scale_4787/l/train/monitor_val_actual_raw_epoch050/metrics.json) |
+| 纯相机 YOLOX-L | Test608 | 95.02 | 100.00 | 100.00 | 96.77 | 96.77 | [JSON](runs/camera_scale_4787/test608/l/metrics.json) |
 | 纯声呐 YOLOX-S | Val445 | 33.57 | 60.53 | 33.02 | 48.14 | 48.17 | [JSON](runs/sonar_s_baseline_4787/val445-epoch50-actual-raw-metrics.json) |
+| 纯声呐 YOLOX-S | Test608 | 79.05 | 99.65 | 96.74 | 82.29 | 82.29 | [JSON](runs/sonar_s_baseline_4787/test608/metrics.json) |
 
 [逐类与论文对比](paper/baseline.md) · [数据版本](DATASETS.md) · [指标 CSV](baselines.csv)
 
