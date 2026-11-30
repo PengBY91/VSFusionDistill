@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "arm": "normalized-gt-cmhd-grid",
+  "start_epoch": 0,
+  "end_epoch": 20,
+  "planned_updates": 4500,
+  "schedule_updates": 11250,
+  "manifest_sha256": "67b4334bc5ebc71e3d07b200102d6ba868e1ced7fbd84d19938be11da30cf2f8",
+  "plan_sha256": "98b738922e722b9feb2a933b0c2f2274402ef0940d7d8af37b541449b7d15e73",
+  "dataset_sha256": "11c51198662901ea62af9b35cb1284c2b860d57e84f9d83414ed5f6c4ff9e4a9",
+  "test_content_read": false,
+  "reference_checkpoint_sha256": "113d826fd791b90657a47a0ffbc4270252a8b77e3553e17d82f1be3680cfd6a3",
+  "teacher_sha256": "7efd8da51b35ec051c618e6c68b077fc77334896f279bc6ae0791a5dbd1a9c46",
+  "completed_epoch": 20,
+  "bbox_weight": 5.0,
+  "updates": 4500,
+  "global_updates": 4500,
+  "checkpoint_sha256": "3428d563cbd6d19b92240ad845381d9c386c5c7c3818fb610b1d2fcb07676eae",
+  "raw_tensor_sha256": "1b1840dc526962fd241fd16332324727f90d7b39fa17b22d5e17b5b37a6e66f3",
+  "first_lr": 0.00125,
+  "last_lr": 0.0008398234609299326
+}

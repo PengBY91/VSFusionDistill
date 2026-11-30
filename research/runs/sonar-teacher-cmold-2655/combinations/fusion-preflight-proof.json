@@ -1,0 +1,7 @@
+{
+  "status": "preflight_passed",
+  "images": 256,
+  "train_candidates": 2305,
+  "positives": 2302,
+  "loss": 0.009980384213395352
+}

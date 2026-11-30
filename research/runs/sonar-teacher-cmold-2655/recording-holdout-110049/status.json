@@ -1,0 +1,21 @@
+{
+  "status": "completed",
+  "started_utc": "2026-11-30T02:12:56.415575+00:00",
+  "phase": "completed",
+  "jobs": {
+    "seed-0/c-flip": "scored",
+    "seed-0/c-obj-flip": "scored",
+    "seed-0/a-flip": "scored",
+    "seed-1/c-flip": "scored",
+    "seed-1/c-obj-flip": "scored",
+    "seed-1/a-flip": "scored"
+  },
+  "updated_utc": "2026-11-30T06:07:29.094480+00:00",
+  "ledgers": {
+    "camera": "9e64fc7dbe2267065f0476237aab6052180d9de86c8bacab396509ad1c063b7c",
+    "sonar": "519c4f985331bb20ea5816f6b4089b46612940b9513c5d8a5c8f4ad49b164002",
+    "holdout": "4d397e68a89a8a7a605105d07a34e9d10eaf0040af2703ef657842ccf36d550a"
+  },
+  "camera_teacher_raw_sha256": "5225be08f4bc024fb0de269705404759d9cd115f4535b02915b97d1b39a2eaff",
+  "ended_utc": "2026-11-30T06:07:29.094463+00:00"
+}

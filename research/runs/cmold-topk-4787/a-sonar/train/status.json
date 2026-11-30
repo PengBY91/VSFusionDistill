@@ -1,0 +1,30 @@
+{
+  "status": "completed",
+  "stage": "train",
+  "name": "sonar_s_baseline_4787",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "run_sha256": "3e16eb1a87ec06ae6ab09f797777177f9c64ab810d08ef29e9213c318d89a304",
+  "epochs": 50,
+  "counts": {
+    "train": 4787,
+    "val": 445
+  },
+  "total_updates": 29950,
+  "training_started_at": "2026-11-27T18:09:33.510296+00:00",
+  "checkpoint_sha256": "10d414543fcefd958d0f31109a6b98d5701355459288008e5d3d636cf5fa99d1",
+  "val_pooled": {
+    "mAP": 0.4277825759358945,
+    "AP50": 0.7035904067364671,
+    "AP75": 0.4391818920129427,
+    "APsmall": 0.41485148514851483,
+    "APmedium": 0.33558156541797574,
+    "APlarge": 0.6623095882211251,
+    "AR1": 0.5613379376806938,
+    "AR10": 0.5623480386907949,
+    "AR100": 0.5623480386907949,
+    "ARsmall": 0.42000000000000004,
+    "ARmedium": 0.4595246197650137,
+    "ARlarge": 0.7055555555555555
+  },
+  "completed_at": "2026-11-27T19:40:01.539863+00:00"
+}

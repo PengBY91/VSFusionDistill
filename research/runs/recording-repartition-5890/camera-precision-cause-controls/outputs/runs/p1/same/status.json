@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "panel": "p1",
+  "arm": "same",
+  "parent_sha256": "3d08eaac606023e9d662f79c17ca593c8216d66dfe6bdb2c4187925c83c6c0ea",
+  "freeze_sha256": "bbe938bb1bbecf40596b3d596468797835ff0fecda3b5f1fddddfedcc28ed993",
+  "test_content_read": false,
+  "lr": 0.000125,
+  "gpu": "NVIDIA GeForce RTX 5090 D v2",
+  "seed": 0,
+  "index_order_sha256": "edc5c2fd403bf14170efe815efe55b5ddbb07aa2cfe20319d8f04d3a9c39c5e2",
+  "last_step": 192,
+  "last_loss": 0.2687646746635437,
+  "updates": 192,
+  "raw_sha256": "3d93972a95ce536857df104e887b20366fad49125e45038eec384790faa20b65"
+}

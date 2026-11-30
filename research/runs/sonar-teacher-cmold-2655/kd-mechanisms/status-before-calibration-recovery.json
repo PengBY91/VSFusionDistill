@@ -1,0 +1,20 @@
+{
+  "status": "completed_with_failures",
+  "started_utc": "2026-11-29T19:12:52.135119+00:00",
+  "calibration": "failed",
+  "jobs": {
+    "seed-0/c-obj-flip": "completed",
+    "seed-0/c-cls-flip": "completed",
+    "seed-0/sonar-m-rank-flip": "completed",
+    "seed-0/sonar-m-calibrated-rank-flip": "blocked_by_calibration",
+    "seed-1/c-obj-flip": "completed",
+    "seed-1/c-cls-flip": "completed",
+    "seed-1/sonar-m-rank-flip": "completed",
+    "seed-1/sonar-m-calibrated-rank-flip": "blocked_by_calibration"
+  },
+  "errors": {
+    "calibration": "head fitting exit 1"
+  },
+  "updated_utc": "2026-11-29T22:04:09.646580+00:00",
+  "ended_utc": "2026-11-29T22:04:09.646565+00:00"
+}

@@ -1,0 +1,1564 @@
+{
+  "source_mapping_sha256": "44991a4eef8e9044b84c714bb28600d5bcac6316ab329fa3985a2b685ffc6da3",
+  "records": {
+    "2023-09-20_175000": {
+      "category": "100lbs_aircraft_bomb",
+      "archived_unselected": 627,
+      "mapped_and_files_present": 627,
+      "redecoded": 3,
+      "accepted": 1
+    },
+    "2023-09-20_175506": {
+      "category": "100lbs_aircraft_bomb",
+      "archived_unselected": 614,
+      "mapped_and_files_present": 614,
+      "redecoded": 3,
+      "accepted": 1
+    },
+    "2023-09-20_175905": {
+      "category": "100lbs_aircraft_bomb",
+      "archived_unselected": 550,
+      "mapped_and_files_present": 550,
+      "redecoded": 3,
+      "accepted": 1
+    },
+    "2023-09-20_180506": {
+      "category": "100lbs_aircraft_bomb",
+      "archived_unselected": 568,
+      "mapped_and_files_present": 568,
+      "redecoded": 3,
+      "accepted": 1
+    },
+    "2023-09-20_180722": {
+      "category": "100lbs_aircraft_bomb",
+      "archived_unselected": 582,
+      "mapped_and_files_present": 582,
+      "redecoded": 3,
+      "accepted": 1
+    },
+    "2023-09-20_181139": {
+      "category": "100lbs_aircraft_bomb",
+      "archived_unselected": 614,
+      "mapped_and_files_present": 614,
+      "redecoded": 3,
+      "accepted": 1
+    },
+    "2023-09-21_103140": {
+      "category": "mortar_shell",
+      "archived_unselected": 586,
+      "mapped_and_files_present": 586,
+      "redecoded": 3,
+      "accepted": 1
+    },
+    "2023-09-21_103728": {
+      "category": "mortar_shell",
+      "archived_unselected": 497,
+      "mapped_and_files_present": 497,
+      "redecoded": 3,
+      "accepted": 1
+    },
+    "2023-09-21_103927": {
+      "category": "mortar_shell",
+      "archived_unselected": 604,
+      "mapped_and_files_present": 604,
+      "redecoded": 3,
+      "accepted": 1
+    },
+    "2023-09-21_104749": {
+      "category": "mortar_shell",
+      "archived_unselected": 607,
+      "mapped_and_files_present": 607,
+      "redecoded": 3,
+      "accepted": 1
+    },
+    "2023-09-21_105017": {
+      "category": "mortar_shell",
+      "archived_unselected": 530,
+      "mapped_and_files_present": 530,
+      "redecoded": 3,
+      "accepted": 1
+    },
+    "2023-09-21_105230": {
+      "category": "mortar_shell",
+      "archived_unselected": 633,
+      "mapped_and_files_present": 633,
+      "redecoded": 3,
+      "accepted": 1
+    },
+    "2023-09-21_105856": {
+      "category": "mortar_shell",
+      "archived_unselected": 186,
+      "mapped_and_files_present": 186,
+      "redecoded": 3,
+      "accepted": 0
+    },
+    "2023-09-21_110049": {
+      "category": "mortar_shell",
+      "archived_unselected": 155,
+      "mapped_and_files_present": 155,
+      "redecoded": 3,
+      "accepted": 1
+    },
+    "2023-09-21_121539": {
+      "category": "incindiary_grenade",
+      "archived_unselected": 665,
+      "mapped_and_files_present": 665,
+      "redecoded": 3,
+      "accepted": 1
+    },
+    "2023-09-21_122608": {
+      "category": "incindiary_grenade",
+      "archived_unselected": 613,
+      "mapped_and_files_present": 613,
+      "redecoded": 6,
+      "accepted": 1
+    },
+    "2023-09-21_122855": {
+      "category": "incindiary_grenade",
+      "archived_unselected": 668,
+      "mapped_and_files_present": 668,
+      "redecoded": 4,
+      "accepted": 1
+    },
+    "2023-09-21_123500": {
+      "category": "incindiary_grenade",
+      "archived_unselected": 555,
+      "mapped_and_files_present": 555,
+      "redecoded": 3,
+      "accepted": 1
+    },
+    "2023-09-21_123841": {
+      "category": "incindiary_grenade",
+      "archived_unselected": 643,
+      "mapped_and_files_present": 643,
+      "redecoded": 4,
+      "accepted": 1
+    },
+    "2023-09-21_124039": {
+      "category": "incindiary_grenade",
+      "archived_unselected": 687,
+      "mapped_and_files_present": 687,
+      "redecoded": 3,
+      "accepted": 1
+    },
+    "2023-09-21_124915": {
+      "category": "incindiary_grenade",
+      "archived_unselected": 61,
+      "mapped_and_files_present": 61,
+      "redecoded": 3,
+      "accepted": 1
+    }
+  },
+  "exclusion_counts": {
+    "sample_rejected": 48
+  },
+  "examples": [
+    {
+      "sample": "2023-09-20_175000_0335",
+      "recording": "2023-09-20_175000",
+      "aris_frame": 335,
+      "aris_time_us": 1695232313725941,
+      "sd_index": 414,
+      "published_clip": "gopro/clips_sd/20230920_GX020010_05.mp4",
+      "camera_reference_mae": 1.868,
+      "aris_export_exact": true,
+      "aris_source_sha256": "f78dd4f9deb1864699c6e1fe5eeb18d7ea59811a08124e950bbc2a1ef92407ef",
+      "camera_native_label_sha256": "b28b460a0a81f5ca76fd8b70f6c1959b0e5b7cbd0fc88e2f231635531f0cd1f3",
+      "camera_published_box": {
+        "class": "100lbs_aircraft_bomb",
+        "x_min": 243,
+        "y_min": 62,
+        "x_max": 331,
+        "y_max": 296
+      },
+      "passed": true,
+      "camera_sha256": "515ace4ea627180851128c6bf0dce566161e3dadb109bb225da01e96eac35c8f",
+      "sonar_sha256": "758b0972e4111eb984cda3adf00c1759d41b03f6b673008c1cd4a725e80ce1eb"
+    },
+    {
+      "sample": "2023-09-20_175000_0585",
+      "recording": "2023-09-20_175000",
+      "aris_frame": 585,
+      "aris_time_us": 1695232331325925,
+      "sd_index": 941,
+      "published_clip": "gopro/clips_sd/20230920_GX020010_05.mp4",
+      "camera_reference_mae": 19.1191,
+      "aris_export_exact": true,
+      "aris_source_sha256": "0a2f26cdeb047dc76bf2335c821e9a36908a77c47a5bd20f397d9f293191f83b",
+      "camera_native_label_sha256": "f379b4fce03d060d231204e22957581633e1ebf005d9b3924087002674c52653",
+      "camera_published_box": {
+        "class": "100lbs_aircraft_bomb",
+        "x_min": 249,
+        "y_min": -3,
+        "x_max": 361,
+        "y_max": 253
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-20_175000_0821",
+      "recording": "2023-09-20_175000",
+      "aris_frame": 821,
+      "aris_time_us": 1695232347800235,
+      "sd_index": 1435,
+      "published_clip": "gopro/clips_sd/20230920_GX020010_05.mp4",
+      "camera_reference_mae": 26.61479,
+      "aris_export_exact": true,
+      "aris_source_sha256": "539bddc45e8260a796a145845faf97f7163775fb7728916d467da6cf76d03758",
+      "camera_native_label_sha256": "4582ed57e703254d41ad4326281c586c6e6557124554f4665526f4b4a6b25082",
+      "camera_published_box": {
+        "class": "100lbs_aircraft_bomb",
+        "x_min": 243,
+        "y_min": 186,
+        "x_max": 360,
+        "y_max": 352
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-20_175506_0281",
+      "recording": "2023-09-20_175506",
+      "aris_frame": 281,
+      "aris_time_us": 1695232617703303,
+      "sd_index": 300,
+      "published_clip": "gopro/clips_sd/20230920_GX020010_06.mp4",
+      "camera_reference_mae": 1.59582,
+      "aris_export_exact": true,
+      "aris_source_sha256": "6e5fd0f457a276a1025f7e7cc9bc1bb8f51814d42ece800b184809ea34174128",
+      "camera_native_label_sha256": "44a289677007f38b4c59e0ca85d89ea2c76c7015ef0c5f1dc29aa80cdf35e20b",
+      "camera_published_box": {
+        "class": "100lbs_aircraft_bomb",
+        "x_min": 231,
+        "y_min": 133,
+        "x_max": 447,
+        "y_max": 253
+      },
+      "passed": true,
+      "camera_sha256": "a8bc757a84e57945f6a4ed12e72f8ecd6b0879be78d029e0fd5c48b8f950d83e",
+      "sonar_sha256": "8548f6c60b9c873bd229b5629bc7af7195886ef22d7584764bdfeceedb6ae124"
+    },
+    {
+      "sample": "2023-09-20_175506_0532",
+      "recording": "2023-09-20_175506",
+      "aris_frame": 532,
+      "aris_time_us": 1695232635429701,
+      "sd_index": 831,
+      "published_clip": "gopro/clips_sd/20230920_GX020010_06.mp4",
+      "camera_reference_mae": 12.90149,
+      "aris_export_exact": true,
+      "aris_source_sha256": "bae3c73cb0f190bfab76c73e667b8b700370f6ab7fc593bf96434f12fa1e0e98",
+      "camera_native_label_sha256": "9923ab3f80fc5eabc9f7242f369b92c7375d7e251d62919cf9ee47ffe1d7dafa",
+      "camera_published_box": {
+        "class": "100lbs_aircraft_bomb",
+        "x_min": 196,
+        "y_min": 149,
+        "x_max": 451,
+        "y_max": 251
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-20_175506_0769",
+      "recording": "2023-09-20_175506",
+      "aris_frame": 769,
+      "aris_time_us": 1695232652367036,
+      "sd_index": 1339,
+      "published_clip": "gopro/clips_sd/20230920_GX020010_06.mp4",
+      "camera_reference_mae": 21.32103,
+      "aris_export_exact": true,
+      "aris_source_sha256": "9a741196600101db73441a8241363ee0d5174c96a2a66b3624b736a8c2048b32",
+      "camera_native_label_sha256": "fc77d2cea29df168b7ed4463bbf402c69a8844f0826014d335c7cc6a008f5e1a",
+      "camera_published_box": {
+        "class": "100lbs_aircraft_bomb",
+        "x_min": 221,
+        "y_min": 131,
+        "x_max": 408,
+        "y_max": 275
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-20_175905_0303",
+      "recording": "2023-09-20_175905",
+      "aris_frame": 303,
+      "aris_time_us": 1695232857915417,
+      "sd_index": 307,
+      "published_clip": "gopro/clips_sd/20230920_GX030010_02.mp4",
+      "camera_reference_mae": 1.63306,
+      "aris_export_exact": true,
+      "aris_source_sha256": "498809e997a52a355d6973b5ed0b71c9381c9cceca8af0a539915ec53027ed2b",
+      "camera_native_label_sha256": "0990c850899356342a2f7eafb5fe4ba9eac26a1e5a624adaa8a31d38daac7303",
+      "camera_published_box": {
+        "class": "100lbs_aircraft_bomb",
+        "x_min": 233,
+        "y_min": 134,
+        "x_max": 431,
+        "y_max": 251
+      },
+      "passed": true,
+      "camera_sha256": "18c6b016e075414c1e6b819354a0fc34211b0510d37bafd1085cede1a87864b6",
+      "sonar_sha256": "5785ef27f84cac32b0eddf5e8db969229bcc97637b293bea5663953501c4c39c"
+    },
+    {
+      "sample": "2023-09-20_175905_0548",
+      "recording": "2023-09-20_175905",
+      "aris_frame": 548,
+      "aris_time_us": 1695232875047999,
+      "sd_index": 820,
+      "published_clip": "gopro/clips_sd/20230920_GX030010_02.mp4",
+      "camera_reference_mae": 12.27944,
+      "aris_export_exact": true,
+      "aris_source_sha256": "6b1f12231f7dc1e7468a390d898dde6d4eaa8c67b5aea9e44f894a5e5333e89f",
+      "camera_native_label_sha256": "f984149cb62298e5dd4542b9ef7078183b504d2a74fce294c8f0124b7bfabded",
+      "camera_published_box": {
+        "class": "100lbs_aircraft_bomb",
+        "x_min": 205,
+        "y_min": 152,
+        "x_max": 432,
+        "y_max": 247
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-20_175905_0770",
+      "recording": "2023-09-20_175905",
+      "aris_frame": 770,
+      "aris_time_us": 1695232890715930,
+      "sd_index": 1290,
+      "published_clip": "gopro/clips_sd/20230920_GX030010_02.mp4",
+      "camera_reference_mae": 17.86838,
+      "aris_export_exact": true,
+      "aris_source_sha256": "4ea94e2f70fae359ad9beb4e71f6402107e61e8807e564a11b0bde50761b67b4",
+      "camera_native_label_sha256": "4c20f623bb58f39dc6feb99ba0553dc19dde6ef72f38f1b771b7d782072f6e80",
+      "camera_published_box": {
+        "class": "100lbs_aircraft_bomb",
+        "x_min": 219,
+        "y_min": 130,
+        "x_max": 394,
+        "y_max": 267
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-20_180506_0255",
+      "recording": "2023-09-20_180506",
+      "aris_frame": 255,
+      "aris_time_us": 1695233215751268,
+      "sd_index": 296,
+      "published_clip": "gopro/clips_sd/20230920_GX030010_03.mp4",
+      "camera_reference_mae": 1.5935,
+      "aris_export_exact": true,
+      "aris_source_sha256": "9eff4d520e88b3178a107af853444cb10901b9bff5fadae141eac9804451d1e6",
+      "camera_native_label_sha256": "084fb2c0dc2e8585ca69ca49b7043b9c746d9ec8f857f22419a7ed4139458c92",
+      "camera_published_box": {
+        "class": "100lbs_aircraft_bomb",
+        "x_min": 238,
+        "y_min": 128,
+        "x_max": 424,
+        "y_max": 257
+      },
+      "passed": true,
+      "camera_sha256": "ed4bf71c1bba4ffead9d1141393d2ef3c692cefaddd91fdee03ae574d061aee1",
+      "sonar_sha256": "0c8077b2dc417b9373707037f01bc4a847b2e68909d2b5b6ae66c646c74e8e6e"
+    },
+    {
+      "sample": "2023-09-20_180506_0509",
+      "recording": "2023-09-20_180506",
+      "aris_frame": 509,
+      "aris_time_us": 1695233233492920,
+      "sd_index": 828,
+      "published_clip": "gopro/clips_sd/20230920_GX030010_03.mp4",
+      "camera_reference_mae": 12.83815,
+      "aris_export_exact": true,
+      "aris_source_sha256": "85c3c8a60690397e7b909aad4577bda6c249f1513bbfc786c04c6cbc1e17d367",
+      "camera_native_label_sha256": "63407b7bf5c785ba2513d5361a9993507ba76fda1c1e77e82ab8177a68a7efb1",
+      "camera_published_box": {
+        "class": "100lbs_aircraft_bomb",
+        "x_min": 199,
+        "y_min": 156,
+        "x_max": 427,
+        "y_max": 243
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-20_180506_0753",
+      "recording": "2023-09-20_180506",
+      "aris_frame": 753,
+      "aris_time_us": 1695233250418314,
+      "sd_index": 1335,
+      "published_clip": "gopro/clips_sd/20230920_GX030010_03.mp4",
+      "camera_reference_mae": 18.93712,
+      "aris_export_exact": true,
+      "aris_source_sha256": "2e814e482cf8a33e48d8c66ffc9cc14f2a26c3d36a459d733fae77aeebcb8565",
+      "camera_native_label_sha256": "e6a781d0b353898629cee37f6a4d193af8ebe148ef12ce3fc234505b547d574a",
+      "camera_published_box": {
+        "class": "100lbs_aircraft_bomb",
+        "x_min": 233,
+        "y_min": 129,
+        "x_max": 410,
+        "y_max": 268
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-20_180722_0287",
+      "recording": "2023-09-20_180722",
+      "aris_frame": 287,
+      "aris_time_us": 1695233354192452,
+      "sd_index": 327,
+      "published_clip": "gopro/clips_sd/20230920_GX030010_04.mp4",
+      "camera_reference_mae": 1.69742,
+      "aris_export_exact": true,
+      "aris_source_sha256": "a4d3980e98b197de0087ba3d121ace1a3354832f8309d19c02a36670a68aecd9",
+      "camera_native_label_sha256": "59174b315c04930d222ce538f786167e4a2a28aca7b47014fa1512a191f5f520",
+      "camera_published_box": {
+        "class": "100lbs_aircraft_bomb",
+        "x_min": 238,
+        "y_min": 132,
+        "x_max": 432,
+        "y_max": 254
+      },
+      "passed": true,
+      "camera_sha256": "c56a330e912da153689ebcbfedf8942799dcc1734150cd564de42b2c890e6a78",
+      "sonar_sha256": "497daafc781674c257f305a917d4dc114e56736aaf3d409244feb300aa78769e"
+    },
+    {
+      "sample": "2023-09-20_180722_0539",
+      "recording": "2023-09-20_180722",
+      "aris_frame": 539,
+      "aris_time_us": 1695233371718186,
+      "sd_index": 852,
+      "published_clip": "gopro/clips_sd/20230920_GX030010_04.mp4",
+      "camera_reference_mae": 12.9036,
+      "aris_export_exact": true,
+      "aris_source_sha256": "acce92b2a2d3e210e5914064c65bcf04cd87d12942cd0d28966c1f07bf54dfa7",
+      "camera_native_label_sha256": "7c22fe378192803e615c22883f9f5df94de316ff0fe98b91996f5d76425e9e0b",
+      "camera_published_box": {
+        "class": "100lbs_aircraft_bomb",
+        "x_min": 204,
+        "y_min": 152,
+        "x_max": 434,
+        "y_max": 247
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-20_180722_0780",
+      "recording": "2023-09-20_180722",
+      "aris_frame": 780,
+      "aris_time_us": 1695233389195177,
+      "sd_index": 1376,
+      "published_clip": "gopro/clips_sd/20230920_GX030010_04.mp4",
+      "camera_reference_mae": 20.5874,
+      "aris_export_exact": true,
+      "aris_source_sha256": "7212ac2d03b4f65881bc16059e226544baf20c597490b3960742b157c1f336ad",
+      "camera_native_label_sha256": "cf355f7f0b17486a5b838cdbf1451957545c55b0c8e5996327a033e13d552e3d",
+      "camera_published_box": {
+        "class": "100lbs_aircraft_bomb",
+        "x_min": 243,
+        "y_min": 127,
+        "x_max": 409,
+        "y_max": 276
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-20_181139_0302",
+      "recording": "2023-09-20_181139",
+      "aris_frame": 302,
+      "aris_time_us": 1695233611913344,
+      "sd_index": 307,
+      "published_clip": "gopro/clips_sd/20230920_GX030010_05.mp4",
+      "camera_reference_mae": 1.79429,
+      "aris_export_exact": true,
+      "aris_source_sha256": "a3d70c0b9024da9c1de4040fd2c9570df97a3fd4bc692294afd1597234caaa34",
+      "camera_native_label_sha256": "18df326e4f3ded807d4ca3752ea4d48fabfb347650304dbace520cf26e1557e1",
+      "camera_published_box": {
+        "class": "100lbs_aircraft_bomb",
+        "x_min": 252,
+        "y_min": 93,
+        "x_max": 357,
+        "y_max": 291
+      },
+      "passed": true,
+      "camera_sha256": "747fada7ee9035216bd035dfc3cc0a98e416a553375b4fb11b1bce05d88b30a5",
+      "sonar_sha256": "587afb4cd0baed16982784f24f3f2d7013f728980368e270c54a65ddacc5906a"
+    },
+    {
+      "sample": "2023-09-20_181139_0569",
+      "recording": "2023-09-20_181139",
+      "aris_frame": 569,
+      "aris_time_us": 1695233630589918,
+      "sd_index": 866,
+      "published_clip": "gopro/clips_sd/20230920_GX030010_05.mp4",
+      "camera_reference_mae": 16.77535,
+      "aris_export_exact": true,
+      "aris_source_sha256": "771d68e37c1bd20d934a282ad55b697d42c0e5b928dfba8c0c2941b7e5a9dd6d",
+      "camera_native_label_sha256": "d0194ed1e9152d211ede18efe8f4d6ec061ad548434d52e3edf36da2c8b5d9f3",
+      "camera_published_box": {
+        "class": "100lbs_aircraft_bomb",
+        "x_min": 263,
+        "y_min": 39,
+        "x_max": 377,
+        "y_max": 247
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-20_181139_0796",
+      "recording": "2023-09-20_181139",
+      "aris_frame": 796,
+      "aris_time_us": 1695233646847186,
+      "sd_index": 1354,
+      "published_clip": "gopro/clips_sd/20230920_GX030010_05.mp4",
+      "camera_reference_mae": 20.35345,
+      "aris_export_exact": true,
+      "aris_source_sha256": "8a1d73415e00a81084bf4312fd334337189b2ada173828907015dfc926f25760",
+      "camera_native_label_sha256": "b149b8ff8938d10f6b72b69bcb326c30f9ccb27bee4c9d78d2418fed29571e45",
+      "camera_published_box": {
+        "class": "100lbs_aircraft_bomb",
+        "x_min": 251,
+        "y_min": 167,
+        "x_max": 383,
+        "y_max": 317
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_103140_0309",
+      "recording": "2023-09-21_103140",
+      "aris_frame": 309,
+      "aris_time_us": 1695292322270057,
+      "sd_index": 464,
+      "published_clip": "gopro/clips_sd/20230921_GX020012_02.mp4",
+      "camera_reference_mae": 1.74854,
+      "aris_export_exact": true,
+      "aris_source_sha256": "51151ddedab9e13dd1c70b47cab76278c36b646f0a361632e8a3fbf56b17327b",
+      "camera_native_label_sha256": "191b286e57c77f43dd49ea447bf17f2fa1833df1f6ed7f1461dae93a5f6b96ca",
+      "camera_published_box": {
+        "class": "mortar_shell",
+        "x_min": 305,
+        "y_min": 109,
+        "x_max": 381,
+        "y_max": 298
+      },
+      "passed": true,
+      "camera_sha256": "e99a69f32b4790631c3b42ddc49d645774d540bfe0178e257b66cd17d60fcf77",
+      "sonar_sha256": "e67fb272df454ba1fd104286cc0ad10b3662299376348eb247076467fcd9c04c"
+    },
+    {
+      "sample": "2023-09-21_103140_0505",
+      "recording": "2023-09-21_103140",
+      "aris_frame": 505,
+      "aris_time_us": 1695292335413932,
+      "sd_index": 858,
+      "published_clip": "gopro/clips_sd/20230921_GX020012_02.mp4",
+      "camera_reference_mae": 10.91466,
+      "aris_export_exact": true,
+      "aris_source_sha256": "3ed623b08c267b50d08a1a70789bd5551c5c779b38d0157ee53cde5d61d30fd7",
+      "camera_native_label_sha256": "399de802cdedf4eba855e21eb83aa555a6082c30a37ddea0090e321623c47094",
+      "camera_published_box": {
+        "class": "mortar_shell",
+        "x_min": 298,
+        "y_min": 128,
+        "x_max": 370,
+        "y_max": 306
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_103140_0700",
+      "recording": "2023-09-21_103140",
+      "aris_frame": 700,
+      "aris_time_us": 1695292348603010,
+      "sd_index": 1253,
+      "published_clip": "gopro/clips_sd/20230921_GX020012_02.mp4",
+      "camera_reference_mae": 17.27553,
+      "aris_export_exact": true,
+      "aris_source_sha256": "275f859144ad6c0aeb4a4d015c83485bc4f71fb7651b7e529825ad97e22ed3c9",
+      "camera_native_label_sha256": "30c778f22b8ff4fcbadf29cb4cdafcd378589034c27ef69bc91f291963daf728",
+      "camera_published_box": {
+        "class": "mortar_shell",
+        "x_min": 279,
+        "y_min": 185,
+        "x_max": 379,
+        "y_max": 288
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_103728_0195",
+      "recording": "2023-09-21_103728",
+      "aris_frame": 195,
+      "aris_time_us": 1695292662953670,
+      "sd_index": 232,
+      "published_clip": "gopro/clips_sd/20230921_GX020012_04.mp4",
+      "camera_reference_mae": 1.46456,
+      "aris_export_exact": true,
+      "aris_source_sha256": "567377b25b7ec8150d8934987ef4e8618c989d4be54b74fe8d64000b716d254c",
+      "camera_native_label_sha256": "3709a959fc97d595231b999c15f86201ae4316928cc78c72235cde91bb032d14",
+      "camera_published_box": {
+        "class": "mortar_shell",
+        "x_min": 248,
+        "y_min": 190,
+        "x_max": 384,
+        "y_max": 289
+      },
+      "passed": true,
+      "camera_sha256": "c8fa243c5656c4d987e0390d1e8453358f67d1443fdb5a8d13a6986ad433b503",
+      "sonar_sha256": "246f3ad350c3735e4807f4bceb9fd008bfe2e9b9a7140378c2c2bec0f2d72582"
+    },
+    {
+      "sample": "2023-09-21_103728_0482",
+      "recording": "2023-09-21_103728",
+      "aris_frame": 482,
+      "aris_time_us": 1695292682953570,
+      "sd_index": 832,
+      "published_clip": "gopro/clips_sd/20230921_GX020012_04.mp4",
+      "camera_reference_mae": 11.0677,
+      "aris_export_exact": true,
+      "aris_source_sha256": "885782c8c3676c32db7a2113646c9114b19bfd13c428bb8cb1142e1679749439",
+      "camera_native_label_sha256": "ac4829cefa252496bb7a45f2e1005aa088e304177a4d9e4209b9651aaacc4dd2",
+      "camera_published_box": {
+        "class": "mortar_shell",
+        "x_min": 199,
+        "y_min": 222,
+        "x_max": 377,
+        "y_max": 271
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_103728_0687",
+      "recording": "2023-09-21_103728",
+      "aris_frame": 687,
+      "aris_time_us": 1695292697286799,
+      "sd_index": 1261,
+      "published_clip": "gopro/clips_sd/20230921_GX020012_04.mp4",
+      "camera_reference_mae": 17.51177,
+      "aris_export_exact": true,
+      "aris_source_sha256": "b1686772cadb672584e3704b844076d717b790b0cac246e69bc6558f2033d8a9",
+      "camera_native_label_sha256": "754561982a383a53cf9983e49b331105ba32accbf51e3afeaebedb5d0acd5fb7",
+      "camera_published_box": {
+        "class": "mortar_shell",
+        "x_min": 254,
+        "y_min": 180,
+        "x_max": 366,
+        "y_max": 286
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_103927_0197",
+      "recording": "2023-09-21_103927",
+      "aris_frame": 197,
+      "aris_time_us": 1695292781903367,
+      "sd_index": 261,
+      "published_clip": "gopro/clips_sd/20230921_GX020012_05.mp4",
+      "camera_reference_mae": 1.44722,
+      "aris_export_exact": true,
+      "aris_source_sha256": "a6b11adb40ef57edc55f32de3670ffbecffcf6bbcde748246c94ac836c721ff7",
+      "camera_native_label_sha256": "fe99f3eac4a1e1a2ebc3ff8d8112b5bb546b5ef8f90f4e0b74f87f2d852028f0",
+      "camera_published_box": {
+        "class": "mortar_shell",
+        "x_min": 233,
+        "y_min": 183,
+        "x_max": 368,
+        "y_max": 291
+      },
+      "passed": true,
+      "camera_sha256": "05786f130a23a7620de5b23a78d9c0b7a2568c78d76797b3487cf9cb64f527ad",
+      "sonar_sha256": "cc6dc1a5f592c81e983d297d1b71c32802ad36a59273272eb4c07581ae61d3dd"
+    },
+    {
+      "sample": "2023-09-21_103927_0489",
+      "recording": "2023-09-21_103927",
+      "aris_frame": 489,
+      "aris_time_us": 1695292801964504,
+      "sd_index": 862,
+      "published_clip": "gopro/clips_sd/20230921_GX020012_05.mp4",
+      "camera_reference_mae": 11.91377,
+      "aris_export_exact": true,
+      "aris_source_sha256": "28bd6a03b11107b95f0f4ea2cc1c7165aecd8834b394a8fa641161c897db2d55",
+      "camera_native_label_sha256": "1c84a024f44a98e0ec1d93afc1f86bd50c8d30bb66749928966f82239e926f80",
+      "camera_published_box": {
+        "class": "mortar_shell",
+        "x_min": 215,
+        "y_min": 215,
+        "x_max": 392,
+        "y_max": 272
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_103927_0728",
+      "recording": "2023-09-21_103927",
+      "aris_frame": 728,
+      "aris_time_us": 1695292818164570,
+      "sd_index": 1347,
+      "published_clip": "gopro/clips_sd/20230921_GX020012_05.mp4",
+      "camera_reference_mae": 17.53777,
+      "aris_export_exact": true,
+      "aris_source_sha256": "0e82dceb8b970fe571582f2e698a533b6c12e2c92a5a8e0fb5e9323fce687288",
+      "camera_native_label_sha256": "864779853499df6d646e8682a653f965fbace9a821bbd47097169b97a8dad9ea",
+      "camera_published_box": {
+        "class": "mortar_shell",
+        "x_min": 248,
+        "y_min": 176,
+        "x_max": 354,
+        "y_max": 291
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_104749_0291",
+      "recording": "2023-09-21_104749",
+      "aris_frame": 291,
+      "aris_time_us": 1695293290102799,
+      "sd_index": 452,
+      "published_clip": "gopro/clips_sd/20230921_GX020012_06.mp4",
+      "camera_reference_mae": 1.41559,
+      "aris_export_exact": true,
+      "aris_source_sha256": "dbafa282092b22f1c863a0a50636fbf44dd98ae78add49a4479f743d411ad182",
+      "camera_native_label_sha256": "5bedd4767d084c23b1cebac468e3a78ec458a460b4eef568df9a6561348ff46a",
+      "camera_published_box": {
+        "class": "mortar_shell",
+        "x_min": 230,
+        "y_min": 204,
+        "x_max": 390,
+        "y_max": 291
+      },
+      "passed": true,
+      "camera_sha256": "3391fefa11d964c355ba16bb7c15668c9e1f3821e2a6a2dbbe16291f9db6b93a",
+      "sonar_sha256": "30b850b3c11010f2c403bec74d01e4d56c3f23f7e61a736755930e76bed3575c"
+    },
+    {
+      "sample": "2023-09-21_104749_0493",
+      "recording": "2023-09-21_104749",
+      "aris_frame": 493,
+      "aris_time_us": 1695293303702528,
+      "sd_index": 860,
+      "published_clip": "gopro/clips_sd/20230921_GX020012_06.mp4",
+      "camera_reference_mae": 10.22167,
+      "aris_export_exact": true,
+      "aris_source_sha256": "1dab81dd6b050c2856cae096bc5ceef9ae3d6938bf366bb1c34597875defd250",
+      "camera_native_label_sha256": "42be9d61a3a167fbe62a94895fd8bc144d67c172ba7be15daec7cf400783c406",
+      "camera_published_box": {
+        "class": "mortar_shell",
+        "x_min": 218,
+        "y_min": 223,
+        "x_max": 397,
+        "y_max": 274
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_104749_0695",
+      "recording": "2023-09-21_104749",
+      "aris_frame": 695,
+      "aris_time_us": 1695293317302218,
+      "sd_index": 1267,
+      "published_clip": "gopro/clips_sd/20230921_GX020012_06.mp4",
+      "camera_reference_mae": 15.82487,
+      "aris_export_exact": true,
+      "aris_source_sha256": "d1c55d909378839dab9694e38e8ca6f7a95252bd72f9d0f1348428446132a713",
+      "camera_native_label_sha256": "6125c7e25a7ff3b4de0603354c28a0fd18fb56a4b329712dc599f97cb6d56b49",
+      "camera_published_box": {
+        "class": "mortar_shell",
+        "x_min": 251,
+        "y_min": 184,
+        "x_max": 377,
+        "y_max": 286
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_105017_0225",
+      "recording": "2023-09-21_105017",
+      "aris_frame": 225,
+      "aris_time_us": 1695293434107581,
+      "sd_index": 304,
+      "published_clip": "gopro/clips_sd/20230921_GX020012_07.mp4",
+      "camera_reference_mae": 1.55497,
+      "aris_export_exact": true,
+      "aris_source_sha256": "336795f97183536d7b4364a7f4c7950dcfcf52eef0fc26d544ba248a6515ec72",
+      "camera_native_label_sha256": "1ae895be4c534e023b5e94b4c3a814b75566f055176fa962a7f0a768a5407de8",
+      "camera_published_box": {
+        "class": "mortar_shell",
+        "x_min": 299,
+        "y_min": 115,
+        "x_max": 385,
+        "y_max": 266
+      },
+      "passed": true,
+      "camera_sha256": "72e4c04ad0f00ed84c793e55f3592170dce98c965271f3c229d31c8139b5a725",
+      "sonar_sha256": "a26a4a86a5eac56a42a9f17593631aecb36225cecefc831425926a5aac74dea3"
+    },
+    {
+      "sample": "2023-09-21_105017_0460",
+      "recording": "2023-09-21_105017",
+      "aris_frame": 460,
+      "aris_time_us": 1695293450507244,
+      "sd_index": 796,
+      "published_clip": "gopro/clips_sd/20230921_GX020012_07.mp4",
+      "camera_reference_mae": 13.77027,
+      "aris_export_exact": true,
+      "aris_source_sha256": "2cc6dbf7b60d289324225fb3a9b7124de885a6da419c26ccc6b21446a8a16b2b",
+      "camera_native_label_sha256": "b4a163bb0f10a6c623fefb86275b1f46f133d6a1c1fcad42b31cc3d8a1c9a2a9",
+      "camera_published_box": {
+        "class": "mortar_shell",
+        "x_min": 307,
+        "y_min": 80,
+        "x_max": 382,
+        "y_max": 242
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_105017_0636",
+      "recording": "2023-09-21_105017",
+      "aris_frame": 636,
+      "aris_time_us": 1695293462973958,
+      "sd_index": 1169,
+      "published_clip": "gopro/clips_sd/20230921_GX020012_07.mp4",
+      "camera_reference_mae": 15.10029,
+      "aris_export_exact": true,
+      "aris_source_sha256": "db64ea21a870cfa779b80ad69f9c8843cfc969699240861a766a23ac77ccb78d",
+      "camera_native_label_sha256": "d694db13828725954ef1bc40ceab91f9ec4d885d25b2e4b3157d35644ee5a8e8",
+      "camera_published_box": {
+        "class": "mortar_shell",
+        "x_min": 282,
+        "y_min": 137,
+        "x_max": 385,
+        "y_max": 243
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_105230_0185",
+      "recording": "2023-09-21_105230",
+      "aris_frame": 185,
+      "aris_time_us": 1695293563877169,
+      "sd_index": 234,
+      "published_clip": "gopro/clips_sd/20230921_GX020012_09.mp4",
+      "camera_reference_mae": 1.59513,
+      "aris_export_exact": true,
+      "aris_source_sha256": "f92e11e12fa8ec960f851f07dcd67f9b291f6cf71e7e64822eaaaa563ca661e6",
+      "camera_native_label_sha256": "aeecdaff30aba803988c06d594cd7d26827c0eeaaddb17369228ecc4d101ec18",
+      "camera_published_box": {
+        "class": "mortar_shell",
+        "x_min": 291,
+        "y_min": 142,
+        "x_max": 387,
+        "y_max": 288
+      },
+      "passed": true,
+      "camera_sha256": "e784335e4d4577b5a35a38ebee5decdb818c938ab9676103d9952f8a45aca553",
+      "sonar_sha256": "39417586affa18ae81a2ed10f04b71a357e6eb468dc4c69e1bdf0a6fa058fa46"
+    },
+    {
+      "sample": "2023-09-21_105230_0510",
+      "recording": "2023-09-21_105230",
+      "aris_frame": 510,
+      "aris_time_us": 1695293586010711,
+      "sd_index": 898,
+      "published_clip": "gopro/clips_sd/20230921_GX020012_09.mp4",
+      "camera_reference_mae": 11.62037,
+      "aris_export_exact": true,
+      "aris_source_sha256": "a7058bc43c46632d579654c8d22bae4b51bf92f05ba5b0b4834ac270cca9f87c",
+      "camera_native_label_sha256": "dd49a9611d949b43add5749e876e425c77b1d78765f3e13e65b093c2fe64b6f2",
+      "camera_published_box": {
+        "class": "mortar_shell",
+        "x_min": 306,
+        "y_min": 182,
+        "x_max": 369,
+        "y_max": 327
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_105230_0729",
+      "recording": "2023-09-21_105230",
+      "aris_frame": 729,
+      "aris_time_us": 1695293600943661,
+      "sd_index": 1345,
+      "published_clip": "gopro/clips_sd/20230921_GX020012_09.mp4",
+      "camera_reference_mae": 17.80966,
+      "aris_export_exact": true,
+      "aris_source_sha256": "8d6152703f3f2275eb5c643c4416e5631803b6521a9cdf88a1840107a79be524",
+      "camera_native_label_sha256": "176993e9bce3d06c7a7db9b857e66dce1521814d54f01e440910a241e10f8fb4",
+      "camera_published_box": {
+        "class": "mortar_shell",
+        "x_min": 277,
+        "y_min": 185,
+        "x_max": 397,
+        "y_max": 251
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_105856_0181",
+      "recording": "2023-09-21_105856",
+      "aris_frame": 181,
+      "aris_time_us": 1695293949377648,
+      "sd_index": 61,
+      "published_clip": "gopro/clips_sd/20230921_GX020012_10.mp4",
+      "camera_reference_mae": 2.01433,
+      "aris_export_exact": true,
+      "aris_source_sha256": "c70bbab0061de07aeabf0bd7ce7fdeeaf394cf97800efc07b23210618adc3568",
+      "camera_native_label_sha256": "758ae4fa67267a182dbbae45d191da1333e83bae1afbab8960925f6591463012",
+      "camera_published_box": {
+        "class": "mortar_shell",
+        "x_min": 330,
+        "y_min": 188,
+        "x_max": 521,
+        "y_max": 265
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_105856_0243",
+      "recording": "2023-09-21_105856",
+      "aris_frame": 243,
+      "aris_time_us": 1695293953510533,
+      "sd_index": 185,
+      "published_clip": "gopro/clips_sd/20230921_GX020012_10.mp4",
+      "camera_reference_mae": 11.28317,
+      "aris_export_exact": true,
+      "aris_source_sha256": "c54d2ed3f354f76a4ab7e245c876d280c246fc7b46643a6bc34ac5e87fc6e691",
+      "camera_native_label_sha256": "119f053ceefd6f9d449eac8200e13da65454f2a7a9d37d8a7a7c9b5701560e4b",
+      "camera_published_box": {
+        "class": "mortar_shell",
+        "x_min": 374,
+        "y_min": 159,
+        "x_max": 640,
+        "y_max": 258
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_105856_0312",
+      "recording": "2023-09-21_105856",
+      "aris_frame": 312,
+      "aris_time_us": 1695293958110520,
+      "sd_index": 323,
+      "published_clip": "gopro/clips_sd/20230921_GX020012_10.mp4",
+      "camera_reference_mae": 15.49883,
+      "aris_export_exact": true,
+      "aris_source_sha256": "babba6db3cb39778d2af01ec4c0490be96ade56c5284d932042e54ca38fb5526",
+      "camera_native_label_sha256": "ec4c87331d760ecee017a7009d5467c5050fe44cac793df6c8cf5346c340b4bb",
+      "camera_published_box": {
+        "class": "mortar_shell",
+        "x_min": 442,
+        "y_min": 137,
+        "x_max": 640,
+        "y_max": 242
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_110049_0083",
+      "recording": "2023-09-21_110049",
+      "aris_frame": 83,
+      "aris_time_us": 1695294055885353,
+      "sd_index": 49,
+      "published_clip": "gopro/clips_sd/20230921_GX030012_01.mp4",
+      "camera_reference_mae": 1.70076,
+      "aris_export_exact": true,
+      "aris_source_sha256": "90ebf490479cb3c15b4117c013e8ac3ebe18ba4235d10d22523ba46f401ca867",
+      "camera_native_label_sha256": "cc08120d66cfb52841052ceda79af3ee7b039ea995a3f2480189db69ddb6bff4",
+      "camera_published_box": {
+        "class": "mortar_shell",
+        "x_min": 292,
+        "y_min": 117,
+        "x_max": 343,
+        "y_max": 298
+      },
+      "passed": true,
+      "camera_sha256": "0853d05315d967e386f56791129356b7976721e92f80f4082b72e7dd0a6aee69",
+      "sonar_sha256": "c95c5c591f508ef3eb18f0759dc0809a67a6fe53608859fa116ba2a073dd7cc6"
+    },
+    {
+      "sample": "2023-09-21_110049_0135",
+      "recording": "2023-09-21_110049",
+      "aris_frame": 135,
+      "aris_time_us": 1695294059418442,
+      "sd_index": 155,
+      "published_clip": "gopro/clips_sd/20230921_GX030012_01.mp4",
+      "camera_reference_mae": 8.91167,
+      "aris_export_exact": true,
+      "aris_source_sha256": "1f84936ac3cba810777ce88cd797c93d780909e4cad53abc0073796c3f756932",
+      "camera_native_label_sha256": "e3fab193d360c7d22d6fad7011037fbb83f3ecb2cbae66e0acfe302706b71413",
+      "camera_published_box": {
+        "class": "mortar_shell",
+        "x_min": 284,
+        "y_min": 156,
+        "x_max": 344,
+        "y_max": 360
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_110049_0187",
+      "recording": "2023-09-21_110049",
+      "aris_frame": 187,
+      "aris_time_us": 1695294062988977,
+      "sd_index": 262,
+      "published_clip": "gopro/clips_sd/20230921_GX030012_01.mp4",
+      "camera_reference_mae": 12.11424,
+      "aris_export_exact": true,
+      "aris_source_sha256": "8b4e7ff5d054184df4047fcfefc76c7c65c52d831a0b0537d00c35f525718d37",
+      "camera_native_label_sha256": "d601b8c96f35e2bc37cf6f8e0be9cbdd83bbd506893f504ceea57f054892e0c7",
+      "camera_published_box": {
+        "class": "mortar_shell",
+        "x_min": 284,
+        "y_min": 205,
+        "x_max": 343,
+        "y_max": 360
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_121539_0221",
+      "recording": "2023-09-21_121539",
+      "aris_frame": 221,
+      "aris_time_us": 1695298555474190,
+      "sd_index": 314,
+      "published_clip": "gopro/clips_sd/20230921_GX010014_05.mp4",
+      "camera_reference_mae": 1.77724,
+      "aris_export_exact": true,
+      "aris_source_sha256": "be3797590c12c675d08b21e8e73f8d2294a721c95f3146440bc26f8344633586",
+      "camera_native_label_sha256": "02fb2d18decd1ad828626678136cdc04c42cde3bad8761cfc98fdfbf372fb454",
+      "camera_published_box": {
+        "class": "incindiary_grenade",
+        "x_min": 311,
+        "y_min": 146,
+        "x_max": 397,
+        "y_max": 282
+      },
+      "passed": true,
+      "camera_sha256": "cbf31a92c64f5e6983c5b9fcd80cf297f9bfce0a5b084788fb1c7a9e0e4fbdc2",
+      "sonar_sha256": "89d22a9498d8ec2a8516608d3454ce907e3a4cec8e3f4ccd832f690f57fa0bff"
+    },
+    {
+      "sample": "2023-09-21_121539_0497",
+      "recording": "2023-09-21_121539",
+      "aris_frame": 497,
+      "aris_time_us": 1695298574740444,
+      "sd_index": 892,
+      "published_clip": "gopro/clips_sd/20230921_GX010014_05.mp4",
+      "camera_reference_mae": 15.15322,
+      "aris_export_exact": true,
+      "aris_source_sha256": "b096c55cd5adf3f8bb9421c24b08ea3b4a24ef30aea968b273c09de89b812d50",
+      "camera_native_label_sha256": "74b493a8a6b69d34ee73b861b110523282c91878917780f462d4dcb9f1ad3a3a",
+      "camera_published_box": {
+        "class": "incindiary_grenade",
+        "x_min": 341,
+        "y_min": 176,
+        "x_max": 400,
+        "y_max": 355
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_121539_0730",
+      "recording": "2023-09-21_121539",
+      "aris_frame": 730,
+      "aris_time_us": 1695298591141236,
+      "sd_index": 1383,
+      "published_clip": "gopro/clips_sd/20230921_GX010014_05.mp4",
+      "camera_reference_mae": 25.06723,
+      "aris_export_exact": true,
+      "aris_source_sha256": "c944fbd23ee0575954dbf502cf6f7418db351ff2475ea9fd3a230cbf99182b4b",
+      "camera_native_label_sha256": "6a081d8637aa9323e3592824607a82cc1f3584b0041dec079d3621433d6aa936",
+      "camera_published_box": {
+        "class": "incindiary_grenade",
+        "x_min": 315,
+        "y_min": 186,
+        "x_max": 415,
+        "y_max": 292
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_122608_0200",
+      "recording": "2023-09-21_122608",
+      "aris_frame": 200,
+      "aris_time_us": 1695299182728227,
+      "sd_index": 274,
+      "published_clip": "gopro/clips_sd/20230921_GX020014_02.mp4",
+      "camera_reference_mae": 1.46025,
+      "aris_export_exact": true,
+      "aris_source_sha256": "10813b2bdfee2045fa303f673c709e3e5edf2be3c155e4d88ee24593081d2a65",
+      "camera_native_label_sha256": "ca273a9196586560cd852230df4e341aa0f4dee8817f89991ee5721a07161580",
+      "camera_published_box": {
+        "class": "incindiary_grenade",
+        "x_min": 276,
+        "y_min": 170,
+        "x_max": 391,
+        "y_max": 273
+      },
+      "passed": true,
+      "camera_sha256": "00ae9ffb51259c456bf5e30217bc9ac215ad667914b28a7b5089b8f787c37728",
+      "sonar_sha256": "63765f0200d5c584c94202bfcab502b140e59c9ed3f9958b9c9bad6dac2ac78e"
+    },
+    {
+      "sample": "2023-09-21_122608_0436",
+      "recording": "2023-09-21_122608",
+      "aris_frame": 436,
+      "aris_time_us": 1695299198593843,
+      "sd_index": 750,
+      "published_clip": "gopro/clips_sd/20230921_GX020014_02.mp4",
+      "camera_reference_mae": 10.43478,
+      "aris_export_exact": true,
+      "aris_source_sha256": "186b40cf911861526d96178984d37cbf568038f24e49dde496e7b5113396f1e1",
+      "camera_native_label_sha256": "a9b277f88bfce098b31ab359b8e32c9d3c64954da77b937f7d6439f9bc248b4e",
+      "camera_published_box": {
+        "class": "incindiary_grenade",
+        "x_min": 249,
+        "y_min": 215,
+        "x_max": 404,
+        "y_max": 282
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_122608_0668",
+      "recording": "2023-09-21_122608",
+      "aris_frame": 668,
+      "aris_time_us": 1695299214527422,
+      "sd_index": 1227,
+      "published_clip": "gopro/clips_sd/20230921_GX020014_02.mp4",
+      "camera_reference_mae": 16.29025,
+      "aris_export_exact": true,
+      "aris_source_sha256": "2e7281ba42eb1a28298217498ccba74ff7104c1f9f533aaf45e23461b8cff61e",
+      "camera_native_label_sha256": "1e91c104bd76bd6c67016e28d3d996def874fd32b1068510c48151c7766f2376",
+      "camera_published_box": {
+        "class": "incindiary_grenade",
+        "x_min": 261,
+        "y_min": 183,
+        "x_max": 392,
+        "y_max": 295
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_122608_0276",
+      "recording": "2023-09-21_122608",
+      "aris_frame": 276,
+      "aris_time_us": 1695299187861680,
+      "sd_index": 428,
+      "published_clip": "gopro/clips_sd/20230921_GX020014_02.mp4",
+      "camera_reference_mae": 4.74096,
+      "aris_export_exact": true,
+      "aris_source_sha256": "fd0bbaa99a77c276af1046e92c7627c8954a52190bdf864d0ccb291285bc5dd4",
+      "camera_native_label_sha256": "048d522468080163cdfb573e432c6374afd4e7c20e9ead8f33f73a0408967944",
+      "camera_published_box": {
+        "class": "incindiary_grenade",
+        "x_min": 263,
+        "y_min": 185,
+        "x_max": 394,
+        "y_max": 281
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_122608_0360",
+      "recording": "2023-09-21_122608",
+      "aris_frame": 360,
+      "aris_time_us": 1695299193527521,
+      "sd_index": 598,
+      "published_clip": "gopro/clips_sd/20230921_GX020014_02.mp4",
+      "camera_reference_mae": 7.2582,
+      "aris_export_exact": true,
+      "aris_source_sha256": "df394f606136f0c8f8eacbfc91d568ebc83a1bd1941684a1cdc804a3ab5a1990",
+      "camera_native_label_sha256": "0b36b60024026f90de272b9e77940618e7cd3a97c0eddd82cee6e0b069f13221",
+      "camera_published_box": {
+        "class": "incindiary_grenade",
+        "x_min": 252,
+        "y_min": 202,
+        "x_max": 401,
+        "y_max": 283
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_122608_0507",
+      "recording": "2023-09-21_122608",
+      "aris_frame": 507,
+      "aris_time_us": 1695299203461659,
+      "sd_index": 896,
+      "published_clip": "gopro/clips_sd/20230921_GX020014_02.mp4",
+      "camera_reference_mae": 12.12347,
+      "aris_export_exact": true,
+      "aris_source_sha256": "d8b37639c34116a6001d758157abbdf23729dfa36b2f5e6045a5ade09784404e",
+      "camera_native_label_sha256": "65cdb98ad0a35c409fbef940f9cc5ba6859410b3be3dabcc6c17f832dfb805bd",
+      "camera_published_box": {
+        "class": "incindiary_grenade",
+        "x_min": 246,
+        "y_min": 211,
+        "x_max": 403,
+        "y_max": 289
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_122855_0255",
+      "recording": "2023-09-21_122855",
+      "aris_frame": 255,
+      "aris_time_us": 1695299353333921,
+      "sd_index": 340,
+      "published_clip": "gopro/clips_sd/20230921_GX020014_03.mp4",
+      "camera_reference_mae": 1.52931,
+      "aris_export_exact": true,
+      "aris_source_sha256": "ad9115603fa1c13a6ef0b3575ca7de5febb12bd9b700b181084f9fee805180e6",
+      "camera_native_label_sha256": "a3d10b0710565038eab462e16db76e59340bf68b4fc6261a12c34a25038eb543",
+      "camera_published_box": {
+        "class": "incindiary_grenade",
+        "x_min": 268,
+        "y_min": 170,
+        "x_max": 385,
+        "y_max": 275
+      },
+      "passed": true,
+      "camera_sha256": "24316bb7e3f812d15d18891cc8a2ae754fce4186a36b34fb21a53252b686986e",
+      "sonar_sha256": "c6ef40524fe3d861e28b00aef0b8f08269b6d1bf0f22b9ee5adb403ea907a30e"
+    },
+    {
+      "sample": "2023-09-21_122855_0517",
+      "recording": "2023-09-21_122855",
+      "aris_frame": 517,
+      "aris_time_us": 1695299370796333,
+      "sd_index": 864,
+      "published_clip": "gopro/clips_sd/20230921_GX020014_03.mp4",
+      "camera_reference_mae": 10.99659,
+      "aris_export_exact": true,
+      "aris_source_sha256": "760f2a35a8a644f9ef6e25ab21bea10a0ef02a31cb0de34d374de311a38a81ac",
+      "camera_native_label_sha256": "085df0aa760980360d1b1de910cd1482c3d4f18c6f6574dcd960c2312e67666d",
+      "camera_published_box": {
+        "class": "incindiary_grenade",
+        "x_min": 236,
+        "y_min": 218,
+        "x_max": 393,
+        "y_max": 284
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_122855_0744",
+      "recording": "2023-09-21_122855",
+      "aris_frame": 744,
+      "aris_time_us": 1695299386129836,
+      "sd_index": 1323,
+      "published_clip": "gopro/clips_sd/20230921_GX020014_03.mp4",
+      "camera_reference_mae": 16.97039,
+      "aris_export_exact": true,
+      "aris_source_sha256": "026512bc848e1599562ab714286d61d391c4d1ef335730548cf0ebbe68dafbbf",
+      "camera_native_label_sha256": "6ea8d6f85cc0ea77824efc154cc539c712699db8613bfe166f82f0d2f50c7b6e",
+      "camera_published_box": {
+        "class": "incindiary_grenade",
+        "x_min": 254,
+        "y_min": 181,
+        "x_max": 381,
+        "y_max": 294
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_122855_0676",
+      "recording": "2023-09-21_122855",
+      "aris_frame": 676,
+      "aris_time_us": 1695299381530091,
+      "sd_index": 1185,
+      "published_clip": "gopro/clips_sd/20230921_GX020014_03.mp4",
+      "camera_reference_mae": 15.16141,
+      "aris_export_exact": true,
+      "aris_source_sha256": "37bd0a50a9ac7f61d2e81a138add254cd7c22e077caafba7d128337a7db3b83a",
+      "camera_native_label_sha256": "ea3a9d54a816de109b4eb128e999fe335d7c4de9722b65169b1d8064b8256b7d",
+      "camera_published_box": {
+        "class": "incindiary_grenade",
+        "x_min": 262,
+        "y_min": 189,
+        "x_max": 402,
+        "y_max": 297
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_123500_0209",
+      "recording": "2023-09-21_123500",
+      "aris_frame": 209,
+      "aris_time_us": 1695299715257823,
+      "sd_index": 280,
+      "published_clip": "gopro/clips_sd/20230921_GX020014_05.mp4",
+      "camera_reference_mae": 1.45304,
+      "aris_export_exact": true,
+      "aris_source_sha256": "448747871375eb4bbaf14ab35cbcffef6bf70fdccd950f56c5e80d925e7c053c",
+      "camera_native_label_sha256": "5f9fd21f3362d98037e4dc45eeb270d61a4fdd1ff997a4a1b3988444cf9f349c",
+      "camera_published_box": {
+        "class": "incindiary_grenade",
+        "x_min": 266,
+        "y_min": 183,
+        "x_max": 395,
+        "y_max": 280
+      },
+      "passed": true,
+      "camera_sha256": "0e0cbcf1b830aa9aab84082b6f6a49f92fae891bf7c36e8e00bb0a607c3d78a3",
+      "sonar_sha256": "9bb8549a31bd5b313aea92d8b6950420f455d357905e75fa03747fce950858bc"
+    },
+    {
+      "sample": "2023-09-21_123500_0455",
+      "recording": "2023-09-21_123500",
+      "aris_frame": 455,
+      "aris_time_us": 1695299731790679,
+      "sd_index": 775,
+      "published_clip": "gopro/clips_sd/20230921_GX020014_05.mp4",
+      "camera_reference_mae": 11.36126,
+      "aris_export_exact": true,
+      "aris_source_sha256": "e7ebbe7d4e7514b698c18e0eb25f2b02b80b1b66313ef201d7d447e85b649c1f",
+      "camera_native_label_sha256": "ac6b38757c9d6813251ae22b93a0c57fcd6c753547d6ef3929b5f878213b0b11",
+      "camera_published_box": {
+        "class": "incindiary_grenade",
+        "x_min": 246,
+        "y_min": 211,
+        "x_max": 403,
+        "y_max": 290
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_123500_0690",
+      "recording": "2023-09-21_123500",
+      "aris_frame": 690,
+      "aris_time_us": 1695299747658062,
+      "sd_index": 1251,
+      "published_clip": "gopro/clips_sd/20230921_GX020014_05.mp4",
+      "camera_reference_mae": 18.83977,
+      "aris_export_exact": true,
+      "aris_source_sha256": "38b1fbadc9758db8ce96bbad050b658d513092b2667ada24aedc5dbaefa5a7a2",
+      "camera_native_label_sha256": "bc3ba70db2712a7bd4645b0797b9aa1ac9db29698155605ad310653e76f16ed6",
+      "camera_published_box": {
+        "class": "incindiary_grenade",
+        "x_min": 282,
+        "y_min": 174,
+        "x_max": 394,
+        "y_max": 299
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_123841_0210",
+      "recording": "2023-09-21_123841",
+      "aris_frame": 210,
+      "aris_time_us": 1695299936720845,
+      "sd_index": 278,
+      "published_clip": "gopro/clips_sd/20230921_GX020014_04.mp4",
+      "camera_reference_mae": 6.48317,
+      "aris_export_exact": true,
+      "aris_source_sha256": "b18e2fd6e74b9a551290b37a5ba930e7f6f4d3b6bc46b1acfd09d4047a23e99e",
+      "camera_native_label_sha256": "9b1e1eea0024d88ba0b1219bac15c4066cdaf2cb86a2588632d3f1191ed67cc3",
+      "camera_published_box": {
+        "class": "incindiary_grenade",
+        "x_min": 273,
+        "y_min": 182,
+        "x_max": 402,
+        "y_max": 279
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_123841_0459",
+      "recording": "2023-09-21_123841",
+      "aris_frame": 459,
+      "aris_time_us": 1695299953587564,
+      "sd_index": 783,
+      "published_clip": "gopro/clips_sd/20230921_GX020014_04.mp4",
+      "camera_reference_mae": 12.8098,
+      "aris_export_exact": true,
+      "aris_source_sha256": "2b3ef762fd4e3b91484fe7033816a4b10e1abfa30d589b982b58a99b097772d9",
+      "camera_native_label_sha256": "b8cf9e446f3910b9c9db314ef18d5c6463df50535a8ec16f455e30d018804374",
+      "camera_published_box": {
+        "class": "incindiary_grenade",
+        "x_min": 242,
+        "y_min": 211,
+        "x_max": 398,
+        "y_max": 289
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_123841_0709",
+      "recording": "2023-09-21_123841",
+      "aris_frame": 709,
+      "aris_time_us": 1695299970653618,
+      "sd_index": 1295,
+      "published_clip": "gopro/clips_sd/20230921_GX020014_04.mp4",
+      "camera_reference_mae": 17.78567,
+      "aris_export_exact": true,
+      "aris_source_sha256": "47c0f247d04fc6fd0c8d5158b2e540cb26858ed1d42d42112050359429a6ed2f",
+      "camera_native_label_sha256": "49beba2fe757fa4e1c1971e68aa5a0c73b69f022eb78ef11050bcb14bc12df1c",
+      "camera_published_box": {
+        "class": "incindiary_grenade",
+        "x_min": 302,
+        "y_min": 175,
+        "x_max": 405,
+        "y_max": 303
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_123841_0085",
+      "recording": "2023-09-21_123841",
+      "aris_frame": 85,
+      "aris_time_us": 1695299927808240,
+      "sd_index": 10,
+      "published_clip": "gopro/clips_sd/20230921_GX020014_04.mp4",
+      "camera_reference_mae": 1.46417,
+      "aris_export_exact": true,
+      "aris_source_sha256": "a9243baa28c2e6a3db2f5045f3cf80c6d19f75855b89818612eff963263a2084",
+      "camera_native_label_sha256": "d1fbe83187fab62856f0ff0ea5c4ac382dcb1477437e3033638218cc68ec4554",
+      "camera_published_box": {
+        "class": "incindiary_grenade",
+        "x_min": 283,
+        "y_min": 158,
+        "x_max": 385,
+        "y_max": 267
+      },
+      "passed": true,
+      "camera_sha256": "67046409b87cfd13a686de34b1c89f101bac4b09bf79f90320eaa5e0ae5c54fe",
+      "sonar_sha256": "fead0375c102d48e4d46f22943df550bd932e952ff211a051151ef0cdb5e045d",
+      "sonar_existing_review_box_xywh": [
+        24,
+        240,
+        48,
+        123
+      ]
+    },
+    {
+      "sample": "2023-09-21_124039_0194",
+      "recording": "2023-09-21_124039",
+      "aris_frame": 194,
+      "aris_time_us": 1695300053597369,
+      "sd_index": 288,
+      "published_clip": "gopro/clips_sd/20230921_GX030014_01.mp4",
+      "camera_reference_mae": 1.72345,
+      "aris_export_exact": true,
+      "aris_source_sha256": "1dba721babbb3f182e1ca1542345f1275d76583c76826befc83752097ae478d3",
+      "camera_native_label_sha256": "3c686836cadc428fd99d0fd5605904728e166d73971841aa717d59aab11451ee",
+      "camera_published_box": {
+        "class": "incindiary_grenade",
+        "x_min": 304,
+        "y_min": 171,
+        "x_max": 426,
+        "y_max": 273
+      },
+      "passed": true,
+      "camera_sha256": "2b5a9e2ff8142b4dc26dcb653205c3d3ce0b7bec0d632200069122f7b42730b3",
+      "sonar_sha256": "d6ccd4623c4298b4d72779cafe91fccca19c018e74ef4a24c38c5973122bef79"
+    },
+    {
+      "sample": "2023-09-21_124039_0457",
+      "recording": "2023-09-21_124039",
+      "aris_frame": 457,
+      "aris_time_us": 1695300071397065,
+      "sd_index": 822,
+      "published_clip": "gopro/clips_sd/20230921_GX030014_01.mp4",
+      "camera_reference_mae": 11.58982,
+      "aris_export_exact": true,
+      "aris_source_sha256": "b3dfee2bae74998a441c78f408e7d72c8563c5b3387c5286d9891ecb909c17e0",
+      "camera_native_label_sha256": "7c9fd31f4bbd77bcb2822b5251436886648939b55b93441ea5bab758513910fb",
+      "camera_published_box": {
+        "class": "incindiary_grenade",
+        "x_min": 241,
+        "y_min": 217,
+        "x_max": 398,
+        "y_max": 283
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_124039_0721",
+      "recording": "2023-09-21_124039",
+      "aris_frame": 721,
+      "aris_time_us": 1695300089329703,
+      "sd_index": 1359,
+      "published_clip": "gopro/clips_sd/20230921_GX030014_01.mp4",
+      "camera_reference_mae": 20.39941,
+      "aris_export_exact": true,
+      "aris_source_sha256": "30375c2acd2671f206ff56c5e8ade6912eb8c5dc07c458b30b4b0eb2f26fdecc",
+      "camera_native_label_sha256": "ae8919e77171b6eec10643700cc804fd227b267da56716a995930e2d7dca5b75",
+      "camera_published_box": {
+        "class": "incindiary_grenade",
+        "x_min": 269,
+        "y_min": 176,
+        "x_max": 385,
+        "y_max": 295
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_124915_0180",
+      "recording": "2023-09-21_124915",
+      "aris_frame": 180,
+      "aris_time_us": 1695300568368993,
+      "sd_index": 240,
+      "published_clip": "gopro/clips_sd/20230921_GX020014_09.mp4",
+      "camera_reference_mae": 1.5485,
+      "aris_export_exact": true,
+      "aris_source_sha256": "3ab6c5dd9f0a05766947310484286e21b9d64146274d71ee838d362e04434126",
+      "camera_native_label_sha256": "0d8650973491dfd51581c82fcaf611f02ce50963fe83d0a28c5813f0ae607515",
+      "camera_published_box": {
+        "class": "incindiary_grenade",
+        "x_min": 298,
+        "y_min": 200,
+        "x_max": 374,
+        "y_max": 360
+      },
+      "passed": true,
+      "camera_sha256": "fac5be82de5ce9c3e093b60d5b34cbc7c42001b25f6d7b35323e1ab4cdb833f0",
+      "sonar_sha256": "ab193adbf9d0ee72c40bb820d2e7dc0eccc989d45743aae66448aa3f8ef09827"
+    },
+    {
+      "sample": "2023-09-21_124915_0200",
+      "recording": "2023-09-21_124915",
+      "aris_frame": 200,
+      "aris_time_us": 1695300569768981,
+      "sd_index": 282,
+      "published_clip": "gopro/clips_sd/20230921_GX020014_09.mp4",
+      "camera_reference_mae": 4.51719,
+      "aris_export_exact": true,
+      "aris_source_sha256": "21d0e965ace8bed36263f668f119ef298d19cc7d4743c43a16e4a40d612847d3",
+      "camera_native_label_sha256": "7bd5b5232eda1210e8aef2a1a28bee2015037d59e7d41744f27d788472df60e6",
+      "camera_published_box": {
+        "class": "incindiary_grenade",
+        "x_min": 298,
+        "y_min": 225,
+        "x_max": 374,
+        "y_max": 360
+      },
+      "passed": false
+    },
+    {
+      "sample": "2023-09-21_124915_0220",
+      "recording": "2023-09-21_124915",
+      "aris_frame": 220,
+      "aris_time_us": 1695300571102439,
+      "sd_index": 322,
+      "published_clip": "gopro/clips_sd/20230921_GX020014_09.mp4",
+      "camera_reference_mae": 5.59986,
+      "aris_export_exact": true,
+      "aris_source_sha256": "c323bcc3974d64221e41f457e915652a69b93a2a5be3229685e2d5a780edaf65",
+      "camera_native_label_sha256": "6a871bf2258b469ef7e0827e4ac6ce42530997aa01eab71b906fbead5b1bb94e",
+      "camera_published_box": {
+        "class": "incindiary_grenade",
+        "x_min": 300,
+        "y_min": 246,
+        "x_max": 373,
+        "y_max": 360
+      },
+      "passed": false
+    }
+  ],
+  "test_content_read": false
+}

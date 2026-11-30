@@ -1,0 +1,44 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5090 D v2",
+  "input_sha256": {
+    "files-sha256.json": "b7d6ad31b7933f00af82759d07cff928b3615682a9bc328a0ee60970b2304881",
+    "camera-test-coco.json": "72e5774a341cfbfecd0085c9bedb4732b29df3388e3f0f59231986c5b4aeee17",
+    "camera-test-dataset.json": "f5e53a47bff9abc652bc81118983ab7f86b3574093526814b5e63946a9f25862"
+  },
+  "evaluator_sha256": "9596e0188989e2a5033c8ee5c1465c931240eecbcc4237e4e27d5a70624800c9",
+  "runner_sha256": "90ef2b862dfc7d4f326c049a20de8cdadbd4821ccd36c9ef69d805f821f5b758",
+  "arms": [
+    {
+      "id": "dense-seed0",
+      "run": "frame-spacing-dense",
+      "weight_sha256": "6b3654b6178dbea9bb51c8f40822a68c5b95c7de3c6d43efc3da962f92fb0a22",
+      "seed": 0,
+      "config_sha256": "fe52b6681031f8256e732b53198cc5812e72dfd381507efab4dfe14ad6dc9570",
+      "manifest_sha256": "59d1cf75580d32621242621d07494e6e8e2f4dc6fe453570d006ac4f10a829fd"
+    },
+    {
+      "id": "fewer-seed0",
+      "run": "recording-coverage-fewer-verified",
+      "weight_sha256": "c324d1e53aa14e1b3d1750880472488eb93792cf0642fd7d7779e7127ad84085",
+      "seed": 0,
+      "config_sha256": "7da76ddf09988c25505744d540728ad55863b606ccfcc28ff901c638f3b04e42",
+      "manifest_sha256": "6bec56610aa6fc296e8355763b24f5e562f9995a38588370e63f5fd6600f565a"
+    },
+    {
+      "id": "sparse-seed1",
+      "run": "camera-sampling-sparse-seed1",
+      "weight_sha256": "5df2824eac45bd26f563d0e7349f751d438702ff4cfcd4771829fe19bef9207b",
+      "seed": 1,
+      "config_sha256": "df460d3be3934f01576b393c73255131d41ee477e1a5096d8637e9bfcc8cd79c",
+      "manifest_sha256": "75ff5e825ba0323d745f58fa1ce74fab2eea08d383c9504987fa19620963afb6"
+    },
+    {
+      "id": "dense-seed1",
+      "run": "camera-sampling-dense-seed1",
+      "weight_sha256": "d3c11f78a21ed5100c0e9e02cb81a7ab87d1050b669c8ce55170bd941a3eb514",
+      "seed": 1,
+      "config_sha256": "413bc5cb2b9edbdd7e94a10b29e6adcccd6bcad2ee13058a6fd6a4f8dcb7a72d",
+      "manifest_sha256": "59d1cf75580d32621242621d07494e6e8e2f4dc6fe453570d006ac4f10a829fd"
+    }
+  ]
+}

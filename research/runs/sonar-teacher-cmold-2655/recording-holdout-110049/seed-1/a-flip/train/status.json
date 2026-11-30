@@ -1,0 +1,42 @@
+{
+  "status": "completed",
+  "name": "a-flip",
+  "gpu": "NVIDIA GeForce RTX 5090 D v2",
+  "counts": {
+    "train": 2601,
+    "val": 885
+  },
+  "steps_per_epoch": 326,
+  "total_updates": 16300,
+  "dataset_sha256": "519c4f985331bb20ea5816f6b4089b46612940b9513c5d8a5c8f4ad49b164002",
+  "source_freeze_sha256": "c4f852cab24ab54ae34f4672154d4d1a6e1f396606824eff6481426ff48ae727",
+  "checkpoint_sha256": "30e4fe57f87e568277646fe16a122216cca8cba999fb62174a7b3f969951cc8a",
+  "camera_config_sha256": "76345a5f60f367d82c9a6c044686e119e0baf7979bc52bd055e7a1359386aed1",
+  "torch": "2.7.1+cu128",
+  "cuda": "12.8",
+  "precision": "FP32",
+  "seed": 1,
+  "batch": 8,
+  "epochs": 50,
+  "c_reference_run_sha256": "95f67840af964c6fb27537653ba0460f3fd7ef8bdfdf5331f1319d6f732f0b30",
+  "run_sha256": "6afc225fa23d3cde74225cb4229d94fac4c923d1443c4a531b2bd38628e3243c",
+  "updates": 16300,
+  "completed_epochs": 50,
+  "started_at": "2026-11-30T05:02:49.455329+00:00",
+  "current_epoch": 50,
+  "raw_sha256": "1204aeba4f6d8d46b169ead1676d7a9ea0bd0c6807b4feb3583c31b2a9f98ea2",
+  "val_pooled": {
+    "mAP": 0.6081121133860797,
+    "AP50": 0.9332195214529596,
+    "AP75": 0.666702202279974,
+    "APsmall": -1.0,
+    "APmedium": 0.45848452880340196,
+    "APlarge": 0.6764811186305394,
+    "AR1": 0.6805110060463727,
+    "AR10": 0.683247324454333,
+    "AR100": 0.683247324454333,
+    "ARsmall": -1.0,
+    "ARmedium": 0.5340185498562062,
+    "ARlarge": 0.7413454983269225
+  }
+}

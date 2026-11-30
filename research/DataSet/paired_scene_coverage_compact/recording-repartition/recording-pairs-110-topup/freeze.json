@@ -1,0 +1,226 @@
+{
+  "parent": "DataSet/paired_scene_coverage_compact/recording-repartition",
+  "parent_input_sha256": {
+    "freeze.json": "82753b117cbc0b32f34f95d8696467005188fa0b4ddd159fb9c11afd43568599",
+    "verification.json": "218750aa990633411c7ff34002469a28c88ec069e8ecdbcdb97cdb43e5acc07b",
+    "recordings.json": "540bbe56825ee704768b8bf368ffce1148c11520c7a26bcfb8872d17f52d015f",
+    "train.txt": "54809d3db6de00d11acb50a3e52425e0791472df147c3f30c7c5e11c109728f0",
+    "camera_train_coco.json": "ebac8fb41a626325df5c6d54bc91293bd85ce9e61e17ced96ed19d5c58b42531",
+    "sonar_train_coco.json": "e2070930dfcbbe562c78d1eb2826722941a67b9221a74df7f9f38d5ddab92380",
+    "val.txt": "789a186c5b88b70346855a6023a57fed0d7fb8d60d67875f234402c51385e38a",
+    "camera_val_coco.json": "7cb122fcb5a76ba2b6ee3b75bff356874080e4f067bda3b43834eab8f3f597c9",
+    "sonar_val_coco.json": "f95518bac67cc72a453a0d38f14083c5b8f19e37263ef595e59489db4330778e",
+    "test.txt": "0162e71eb4375d69dac28e46e3dd86e48be9a2b2046acdebbed1b03aeb0ac968",
+    "camera_test_coco.json": "eeb1736f9b26c5d88fe94d8501b0d5eaba91b3b8496ee6f35944d5a9671dbe1c",
+    "sonar_test_coco.json": "20a21b05684e9fccc117a627ed9d43ea964650cb4caad4901d370a7ab14420b2"
+  },
+  "retained_from_manifest_sha256": "7e5e56ee7673a094d9ffd6199192a6a79cb6ae564fac8a6bc612fd4dc1051b69",
+  "prior_members_retained": {
+    "train": 3027,
+    "val": 859,
+    "test": 901
+  },
+  "maximum_pairs_per_recording": 110,
+  "roles": {
+    "train": {
+      "pairs": 3380,
+      "recordings": 32,
+      "scenes": {
+        "100lbs_aircraft_bomb|standard|L_to_R": [
+          "2023-09-20_175000",
+          "2023-09-20_175506",
+          "2023-09-20_175703",
+          "2023-09-20_175905",
+          "2023-09-20_180126",
+          "2023-09-20_180506",
+          "2023-09-20_180722",
+          "2023-09-20_181139"
+        ],
+        "100lbs_aircraft_bomb|standard|flyby": [
+          "2023-09-20_182317"
+        ],
+        "mortar_shell|standard|L_to_R": [
+          "2023-09-21_102909",
+          "2023-09-21_103140",
+          "2023-09-21_103407",
+          "2023-09-21_103728",
+          "2023-09-21_103927",
+          "2023-09-21_104749",
+          "2023-09-21_105017",
+          "2023-09-21_105230"
+        ],
+        "mortar_shell|standard|flyby": [
+          "2023-09-21_105856",
+          "2023-09-21_110049"
+        ],
+        "incindiary_grenade|standard|L_to_R": [
+          "2023-09-21_121539",
+          "2023-09-21_122337",
+          "2023-09-21_122608",
+          "2023-09-21_122855",
+          "2023-09-21_123500",
+          "2023-09-21_123841",
+          "2023-09-21_124039",
+          "2023-09-21_124241",
+          "2023-09-21_124440"
+        ],
+        "incindiary_grenade|standard|flyby": [
+          "2023-09-21_124735",
+          "2023-09-21_124915"
+        ],
+        "100lbs_aircraft_bomb|floor|ellipse": [
+          "2023-09-21_160551"
+        ],
+        "100lbs_aircraft_bomb|floor|flyby": [
+          "2023-09-21_161916"
+        ]
+      },
+      "new_pairs": 487,
+      "classes": {
+        "100lbs_aircraft_bomb": 1210,
+        "mortar_shell": 985,
+        "incindiary_grenade": 1185
+      }
+    },
+    "val": {
+      "pairs": 1210,
+      "recordings": 11,
+      "scenes": {
+        "100lbs_aircraft_bomb|standard|L_to_R": [
+          "2023-09-20_171105",
+          "2023-09-20_172513",
+          "2023-09-20_172851"
+        ],
+        "mortar_shell|standard|L_to_R": [
+          "2023-09-21_101416",
+          "2023-09-21_101622"
+        ],
+        "incindiary_grenade|standard|L_to_R": [
+          "2023-09-21_120653",
+          "2023-09-21_120912",
+          "2023-09-21_121124",
+          "2023-09-21_121327"
+        ],
+        "100lbs_aircraft_bomb|floor|ellipse": [
+          "2023-09-21_155609",
+          "2023-09-21_160146"
+        ]
+      },
+      "new_pairs": 399,
+      "classes": {
+        "100lbs_aircraft_bomb": 550,
+        "mortar_shell": 220,
+        "incindiary_grenade": 440
+      }
+    },
+    "test": {
+      "pairs": 1278,
+      "recordings": 13,
+      "scenes": {
+        "100lbs_aircraft_bomb|standard|L_to_R": [
+          "2023-09-20_173615",
+          "2023-09-20_174200",
+          "2023-09-20_174439",
+          "2023-09-20_174711"
+        ],
+        "mortar_shell|standard|L_to_R": [
+          "2023-09-21_101840",
+          "2023-09-21_102106",
+          "2023-09-21_102500",
+          "2023-09-21_102700"
+        ],
+        "incindiary_grenade|standard|flyby": [
+          "2023-09-21_125048",
+          "2023-09-21_125236"
+        ],
+        "incindiary_grenade|standard|L_to_R": [
+          "2023-09-21_125545",
+          "2023-09-21_125924"
+        ],
+        "100lbs_aircraft_bomb|floor|flyby": [
+          "2023-09-21_162055"
+        ]
+      },
+      "new_pairs": 537,
+      "classes": {
+        "100lbs_aircraft_bomb": 486,
+        "mortar_shell": 440,
+        "incindiary_grenade": 352
+      }
+    }
+  },
+  "builder_sha256": "ee3347d0a602a404530755ea3a10a4e3c2e137c67327ff1322493759876173e5",
+  "manifest_sha256": {
+    "camera_test_coco.json": "3ce979f77cdd7fe9608de479df9c4fd06833ad2ea371d2f9dbdcf7eaed183def",
+    "camera_train_coco.json": "244d9253abfcff943778ddc2970cf74f67065712c76dd8908e2aeb744f367f86",
+    "camera_val_coco.json": "6a057cf4df3be76e97ee675093b7a56824c1d34b368d38dab9c7f97ac199ffc9",
+    "pairs.jsonl": "29c2a33720e59b4d1e3b3eb22d3e10787edb3dfec09f2a6f7057ada9f47f7977",
+    "recordings.csv": "2fbd56d76392e26423827c8c9090789c87ac7f551519b4d881fbbdef4cb08d1e",
+    "recordings.json": "6452f961478dfb58e4023d3ca6f7e5baed7240d0f023990ec962063a1a382c23",
+    "review/candidates.json": "971f5612cb8e98f88753a0b31abb62cd5058b071549d882c2d36aad01987f00e",
+    "review/independent-camera-decodes.json": "5928462b55a25d5102fbc20cba7bc16a4dd2bb17c28303cb1b28232f6aa38edb",
+    "review/review-decisions.json": "d9bebc5aaf632d24ce4755c0e39065f38e57664c50170a2b1449fb6ad161b458",
+    "review/sheets/1-102106-1.jpg": "2ac122ac724f703c23e6d8813b47b0334994e6cfc7fedf693d5feb24003be4b8",
+    "review/sheets/1-102106-2.jpg": "ade55f239b63ab076e3a7616b410dff3e6bfa6a14e2f64df2dc61d0f2054e72a",
+    "review/sheets/1-102106-3.jpg": "1e6f6d15ea385c13c69214807117931c0896e37cb6bc69ac3ac027c6398e859c",
+    "review/sheets/1-102700-1.jpg": "f7585c15a8dc2a5b84c3b19ca366a671da292ceceb6c355bfc2ee42205430660",
+    "review/sheets/1-102700-2.jpg": "4163f1d3c77a8ae1222ea5489fc6be20e890433a8a3d5367037207d2bdce5ba8",
+    "review/sheets/1-102700-3.jpg": "1eb045f857f02b8a05f6c10a6ae4c6006f97eead83b36cbc668f2de36663b5e9",
+    "review/sheets/1-102909-1.jpg": "cd9a923cabede20a4e84ac9959484777fe97ebc973131f74e125dc2930135884",
+    "review/sheets/1-102909-2.jpg": "deee26e158640d9ed5916fa186984fe294401ec9f030236d5c5f2ca79d4927f9",
+    "review/sheets/1-102909-3.jpg": "14d82f1fd0ad5ec79ced9362232b18bd8a5cfd19c672197e5c7c563ca31751ce",
+    "review/sheets/1-103407-1.jpg": "896f2fd0fe2f081ee65167a13c720f51a6e514f811fbd1da125fc3f19ea4d1fe",
+    "review/sheets/1-103407-2.jpg": "ce642043fd41dc91ab3afb3a41574efe5050afdbc0bdb96601ddb0e50d34b621",
+    "review/sheets/1-103407-3.jpg": "2af49719100c1c77046a62f2be304f0b7832652e7e40459886cab06cef8ffac7",
+    "review/sheets/1-105856-1.jpg": "67478d0f39341bc4f8f2930e87f0cdaa41722b790459ea12c55250c70da04bc3",
+    "review/sheets/1-110049-1.jpg": "c98f22b4e8f7baf9ef982bf39e6dc0673e81356da23174c2e6de9df1ee3c44d6",
+    "review/sheets/1-120653-1.jpg": "441cb6066310973880e82cf0a10e07221a93b6dada4f85f64d556a4e726924c0",
+    "review/sheets/1-120912-1.jpg": "3caa1e0b9b63e41682205bebb13f1573924c23aeba91a3aebcee4624ade4d12e",
+    "review/sheets/1-120912-2.jpg": "68a30d4e2a6a90ca9c084c53279ba40e10f919f47f8499ec18d3dceb59592621",
+    "review/sheets/1-122337-1.jpg": "abac0725d69d482722c2c6bd15c76f8b4ecc93f96734d2034daa537c9bb98b35",
+    "review/sheets/1-122337-2.jpg": "af15a72395bbcfe6a00cd369d7afd99b8d4bca6cd4f876a8b2195a41d325e4ba",
+    "review/sheets/1-122337-3.jpg": "4465c77a3c38a23b383db1f937085c99f21a10e770b7c5461e3d1b09514b2272",
+    "review/sheets/1-124039-1.jpg": "9a4c6f6b4274d8da276db659b2d170eb972c720ea454d29257eeada783f723e1",
+    "review/sheets/1-124735-1.jpg": "f83a6359f0b1f08e6b036e5d489db2aeafe19c68d979972abfd86d0cfc161fe6",
+    "review/sheets/1-124915-1.jpg": "b84b46134653a52bb62f5be29e6228ae06e7ce687b41a0914ead8e8840207cd8",
+    "review/sheets/1-125236-1.jpg": "4707ce66a397ccb242a95c92909d238a831940fa1c89fba386b419e322f94d4b",
+    "review/sheets/1-125545-1.jpg": "69ddb847320efeee03a232a65866890c533f2cb3d6086d5e2cbe32816ba02a13",
+    "review/sheets/1-125545-2.jpg": "442d354b1344dc37da1360bdab38f6547d3b54236e7130c03fa254b0d170fda3",
+    "review/sheets/1-125545-3.jpg": "bab3a7836cdabb2f8128f291c18e82f409e580b0a0f049dd26d3758c6a89cbda",
+    "review/sheets/1-155609-1.jpg": "b8c7e1ed989967ad75e518fbc87bc68036683fe9d99afc5e141882e01df353ed",
+    "review/sheets/1-155609-2.jpg": "966e311b58045f972a0df5e53c20e9ca406bc44ded2e5d4e105d4d732992c0da",
+    "review/sheets/1-160146-1.jpg": "6ebcb1ded111f00d32097513702bc246aad5866045522a4eefc6f915877eb0a6",
+    "review/sheets/1-160146-2.jpg": "a6f2ec2f031129b33592bd2746b4665f55ab2d22b48f6ee54b101ee0ac14bfc0",
+    "review/sheets/1-162055-1.jpg": "674ff6609d55cae4e8c7126578f2de2b0469ee41786082e074b8e9234e646fca",
+    "review/sheets/1-172513-1.jpg": "a2869267e2f818e06c9a5b9f325d92ebf4d4d74aeef23ca5b4bbc0ed69d6a77a",
+    "review/sheets/1-172513-2.jpg": "332f1474b11716c9226b8a676a77d30558290866264f2d26cf17bda7946ef99d",
+    "review/sheets/1-172513-3.jpg": "d18f1886de57c0b46bc6ba48bfb80677aafa2dccaba17fc0fc4bf92ba0c9d4ea",
+    "review/sheets/1-172851-1.jpg": "1544436dbba783332ef0278cdb38e3073dcf6ebef3a473c24abe4775dc88cbab",
+    "review/sheets/1-172851-2.jpg": "18b298ce5de074b2a6ff523fcc3543ffeabbf646229234faae4fa5c45cd8c68f",
+    "review/sheets/1-172851-3.jpg": "f0f874e14802978ee0a82aaa10c58edf508592511b37d9b354de3a5ead25863a",
+    "review/sheets/1-173615-1.jpg": "516fd59d916d53e09be781c4bd2200c8951e965fb55ecc0c7ae3aa63deef92b0",
+    "review/sheets/1-173615-2.jpg": "4637c48dd1f1a821771943b9119fd6572bbb20285cb2388255369bd7daae4ca2",
+    "review/sheets/1-173615-3.jpg": "72e474a763220d62ea4ba1989b5e713093b622b4cedb533e1f2f05a0a7e348e9",
+    "review/sheets/1-174711-1.jpg": "873fb6e44770d6dea87308121abf6ab191121fbc78c87c7f36afdd272d5c448d",
+    "review/sheets/1-174711-2.jpg": "f7c05140967e8589cd9fa5ba180289592eb8ac016830293003184130294be07c",
+    "review/sheets/1-175703-1.jpg": "e57628b56772136742416babedbca8d003c65696e3b4bed039b18f227b8ef4e3",
+    "review/sheets/1-175703-2.jpg": "1be5f88e5e512d02d31af6c82e6dbcdc031066604f2edd148cebb171a76d3e5f",
+    "review/sheets/1-175703-3.jpg": "fb497c0ece139265352e6c25e314bfde1c2f38d188dab5803845e7ec180de700",
+    "review/sheets/2-102106-1.jpg": "32632ad4cab066a6872cfe6002fd715fafbfa50786b31224bbcfa4dc69081f99",
+    "review/sheets/2-102700-1.jpg": "c853ff2ce28108451ffd23a8455a735734059b8be9e660c89af1f7d470e4a7be",
+    "review/sheets/2-103407-1.jpg": "6c859a5df17381a8a906c9216f91e1626eeefa662d49752e25a4d554071bb71b",
+    "review/sheets/2-120653-1.jpg": "e9c0b3bc3ec837cf003f21a94994f1b2905b93c507e828d408daf8c951531187",
+    "review/sheets/2-155609-1.jpg": "279a5cbb79e5de184fa19f72d64b4a3f627dd566342eb93bd3acb085dee76e40",
+    "review/sheets/2-160146-1.jpg": "4bd08777820a3ce297f564d2f6aa17b8affde286e70bcedb2371993a1ce262b0",
+    "review/sheets/2-180126-1.jpg": "ef661b2193a888ffa3f049acdb878e86d3ccabb01f67dc15045f2f90ca4872d3",
+    "review/topup-110-counts.csv": "9d30f29878979fa21a8066f11621b2c6c9ed461b0b4f95ec1bedddf96e58d6b8",
+    "review/topup-110-decisions.json": "cafbaff894583049674452cde64d88c91d9fb26f1ee17ac469af63fd5f73d43c",
+    "review/topup-110-extensions.json": "2ff696fa59a556950a524401de52f5da5803f36d0ec2f5e4e1cb62265c56d6ac",
+    "sonar_test_coco.json": "e3dd63d70b9071c44c62601f8e2273317c71b8a57c214e0714a384397dade3c1",
+    "sonar_train_coco.json": "caf59450ff5e96c75690090b1a16fb95b138b52606925aecb22fe68c1d50e343",
+    "sonar_val_coco.json": "f5758b0a8b2e39643ae02115d4097a296a420b661ad2e4e8fd1ff5fe16817e8c",
+    "test.txt": "20f9e112a66f95395d2f493b90e158d3e89afd06131dab52d7a10d6920d6dcff",
+    "train.txt": "da900df8b4dcf510e323b08501ae8f24e2329c11444ee14ed219c41f02603acf",
+    "val.txt": "2a285d712d47a355b6d16d0e8b3f7ef24739a5366e77a1b1b8a818336f21ae6d"
+  }
+}

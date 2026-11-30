@@ -1,0 +1,21 @@
+{
+  "status": "completed",
+  "group": "b",
+  "gpu": "NVIDIA GeForce RTX 5090 D v2",
+  "torch": "2.7.1+cu128",
+  "cuda": "12.8",
+  "seed": 0,
+  "epochs": 10,
+  "dataloader_workers": 0,
+  "dataset_sha256": "11c51198662901ea62af9b35cb1284c2b860d57e84f9d83414ed5f6c4ff9e4a9",
+  "source_freeze_sha256": "82753b117cbc0b32f34f95d8696467005188fa0b4ddd159fb9c11afd43568599",
+  "manifest_sha256": "9499ac4eb1ec7c72fcf9e29105079b675cee0c416fcf17c1fd70ff098d839132",
+  "test_content_read": false,
+  "teacher_sha256": "51cffed4fd85670567ed5dd2fbd9ad4c8aa15ce72488b24b6f28216b1d986462",
+  "completed_epochs": 10,
+  "raw_sha256": "007fa7e1a0157112a43f050ec9a1ab9fe08af3b6b6f295531dc3325e88df565c",
+  "checkpoint_sha256": "e61cbcd9d50b83bbf75b5a3c7ab8e14f8ab379e200a0b9b9484b501d666f34a4",
+  "updates": 4840,
+  "first_lr": 0.00125,
+  "last_lr": 0.0011366400842084514
+}

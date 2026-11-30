@@ -1,0 +1,50 @@
+{
+  "dense-seed0": {
+    "status": "completed",
+    "source": "frozen Test973",
+    "raw_sha256": "6b3654b6178dbea9bb51c8f40822a68c5b95c7de3c6d43efc3da962f92fb0a22",
+    "dataset_sha256": "f5e53a47bff9abc652bc81118983ab7f86b3574093526814b5e63946a9f25862",
+    "coco_sha256": "72e5774a341cfbfecd0085c9bedb4732b29df3388e3f0f59231986c5b4aeee17",
+    "processed_once": 973,
+    "metrics_sha256": "6cf003e079c051f89b40ccbe0a60d531d5661151e3d2982a1af008b117406b94",
+    "predictions_sha256": "75ab5f32edc15fb9b5d06b840412891afa3739286acb880548b3bee85cbdd613",
+    "torch": "2.7.1+cu128",
+    "cuda": "12.8"
+  },
+  "fewer-seed0": {
+    "status": "completed",
+    "source": "frozen Test973",
+    "raw_sha256": "c324d1e53aa14e1b3d1750880472488eb93792cf0642fd7d7779e7127ad84085",
+    "dataset_sha256": "f5e53a47bff9abc652bc81118983ab7f86b3574093526814b5e63946a9f25862",
+    "coco_sha256": "72e5774a341cfbfecd0085c9bedb4732b29df3388e3f0f59231986c5b4aeee17",
+    "processed_once": 973,
+    "metrics_sha256": "dc923eddfac2ee296a0a9bc2499353510911695d86b6e057c313e0086afe0ac1",
+    "predictions_sha256": "58853d6fd900fcfb7b42753572f3f64a841926ad27b842fd6a06dfb358423529",
+    "torch": "2.7.1+cu128",
+    "cuda": "12.8"
+  },
+  "sparse-seed1": {
+    "status": "completed",
+    "source": "frozen Test973",
+    "raw_sha256": "5df2824eac45bd26f563d0e7349f751d438702ff4cfcd4771829fe19bef9207b",
+    "dataset_sha256": "f5e53a47bff9abc652bc81118983ab7f86b3574093526814b5e63946a9f25862",
+    "coco_sha256": "72e5774a341cfbfecd0085c9bedb4732b29df3388e3f0f59231986c5b4aeee17",
+    "processed_once": 973,
+    "metrics_sha256": "24fa098702824f963e15b722efc3877f3154384d2dd1ac549532ca92c74aceb1",
+    "predictions_sha256": "9ed7b95bda3589471f319d0274a1566395a48f428a3a8717e1bea66383f39435",
+    "torch": "2.7.1+cu128",
+    "cuda": "12.8"
+  },
+  "dense-seed1": {
+    "status": "completed",
+    "source": "frozen Test973",
+    "raw_sha256": "d3c11f78a21ed5100c0e9e02cb81a7ab87d1050b669c8ce55170bd941a3eb514",
+    "dataset_sha256": "f5e53a47bff9abc652bc81118983ab7f86b3574093526814b5e63946a9f25862",
+    "coco_sha256": "72e5774a341cfbfecd0085c9bedb4732b29df3388e3f0f59231986c5b4aeee17",
+    "processed_once": 973,
+    "metrics_sha256": "971f3a4ac4f36eec991876760ceed1b8454355e1cd28b7fa7017a0c8584379f3",
+    "predictions_sha256": "9b8f2f0b817f03dbfc2995fe28320e54284c6a305231e41635f5b69c71614a3e",
+    "torch": "2.7.1+cu128",
+    "cuda": "12.8"
+  }
+}

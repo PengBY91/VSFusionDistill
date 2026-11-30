@@ -1,0 +1,14 @@
+{
+  "status": "failed",
+  "stage": "train",
+  "name": "sonar_s_baseline_4787",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "run_sha256": "ffcdb350f6aea5009b9dcef82589fa72cd7a836294377ed90eba91b4546fd7a2",
+  "epochs": 50,
+  "counts": {
+    "train": 4787,
+    "val": 445
+  },
+  "total_updates": 29950,
+  "error": "AssertionError()"
+}

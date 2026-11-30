@@ -1,0 +1,4498 @@
+{
+  "observed_queue": {
+    "status": "running",
+    "phase": "seed1",
+    "fusion_teacher": "completed"
+  },
+  "source_files_sha256": {
+    "sonar-teacher-cmold-2655/tools/baselines": {
+      "camera_baseline_runtime.py": "b9657268efd40b24ee8c2f9eb34ba85b91de5d210222027ba734813bdfc6689f",
+      "prepare_scene_baselines.py": "cac307bceaae7be7ff68e59854c240267df6e94c44981e857d0ebb9ece9f7a72",
+      "rank_kd_runtime.py": "68183b5d5b318de34a715028b603fffb7c85a1dd78b4a95936f55475b0ceda6f",
+      "recording_repartition_runtime.py": "d95b047d43d535c41e6a4c823d25a6754dc0e5dc624650f02d92f085c00a00de",
+      "run_camera_teacher_6_2_2.py": "3eee6bca39ade25d3b66f2d0b0de8028ddfc7adb531b3d43e03042810c7807fb",
+      "run_compact_sonar_s_student.py": "362116d1de14f3df7d9dc44f19b8b8541b103a488dc0e6248613be022b68ed4b",
+      "run_rank_kd_4787.py": "4e1b6e20dface2687c016e9308f1e81462a3f72d9b526ae94cf3c2cd3d999b50",
+      "run_scene_baseline.py": "1eaeecd471f7bb475cd99aa871f021e14a12de83197ced9f9bfe882001973db3",
+      "run_sonar_teacher_cmold_2655.py": "38af1e7e632703aa4d737969b342a77bd21e34ecb38e8d3662eaa784acaf10a6",
+      "scene_baseline_runtime.py": "62b58b45d16421de5f8f86bcf0485508f8c333911cdf9a21202ff50f2400a715",
+      "scene_stratified_camera_runtime.py": "86b6d23b7372641bed5e78c9fd4a1820cee46c7038a85068dcc9931e3efdbb77",
+      "weak_coverage_sonar_runtime.py": "f7063a4738e1acbc1f5b3bb5043d65c5961b03b049bfbaaedd097dc74425eff4"
+    },
+    "sonar-students-2655/tools/baselines": {
+      "run_sonar_teacher_cmold_2655.py": "48a896f51b3ddc82c3acf1a3f9507523c9df448a5241dafeb2f9403760d0ce79",
+      "sonar_response_kd_runtime.py": "c0276cceb3cef6da7311e308d86cb432e9ff7653b1628353d55fc28c35ab45ac"
+    },
+    "sonar-2655-combinations/scripts": {
+      "evaluate_sonar_2655_pair_fusion.py": "a695311b10594920618969d38b8daa10d6f808f0f649a151452edbdeccea1463",
+      "evaluate_sonar_test885.py": "c8f032ed19a8674b12c2970ecbbd95f9edfe143e3a666ba83096abd23bebdb28",
+      "run_sonar_2655_combinations_queue.py": "c9a3bc91de62008e136ed062714a3e2cabc109e3c315083aba177055c806badb",
+      "run_sonar_teacher_cmold_2655.py": "45a951d0a34dbef67486e49b6af43ab122e1e5effca841ee572aa8c7d76cb5a8",
+      "sonar_2655_combinations_runtime.py": "8995bdfd552c967103bfffdc52be136a19e6ab9495e7036ae526ff181e074ccb",
+      "train_sonar_2655_fusion_teacher.py": "5c2ea95f4f09ac5260f575d2f62ef6b990fbe67b46e31bc3db4c39718ffee9ac"
+    },
+    "repo": {
+      "aodet/models/detectors/two_stream_yolox.py": "90bb7e0a77d5d804198015742acb60973fe8a659ec92d0c1371e62741efa6ae9",
+      "aodet/models/data_preprocessors/paired_preprocessor.py": "d3c2852fc4eeba131f1d1c824f1b7d157be246c886abc96e61ed194424dd0a84",
+      "aodet/datasets/transforms/paired_geometric.py": "727f76f2e931fb5a6f88e9898ad724406560bfb8de222fdf9a0d265e360b6d90",
+      "aodet/datasets/transforms/pack_paired.py": "bcd759d3c1489d94eed2559de9d3edb8df7947ed94d388f5196ceb224caab606",
+      "configs/repro_cmold/teachers/t_camera_s_yoloxs.py": "0dea6542580751c8ecb18e3457ddab4270484971747a7983585c0b9e49dd0ae3",
+      "configs/repro_cmold/r0_baseline_yoloxs.py": "b700cb2368063b0284d5bed91b4e5d653fe5d75626a8bfebca8c4687380704b8"
+    }
+  },
+  "deployment_receipts_match": {
+    "sonar-teacher-cmold-2655/tools/baselines": {
+      "run_sonar_teacher_cmold_2655.py": true,
+      "run_camera_teacher_6_2_2.py": true,
+      "run_compact_sonar_s_student.py": true,
+      "run_rank_kd_4787.py": true,
+      "rank_kd_runtime.py": true,
+      "run_scene_baseline.py": true,
+      "scene_baseline_runtime.py": true,
+      "scene_stratified_camera_runtime.py": true,
+      "weak_coverage_sonar_runtime.py": true,
+      "camera_baseline_runtime.py": true,
+      "prepare_scene_baselines.py": true,
+      "recording_repartition_runtime.py": true
+    },
+    "sonar-students-2655/tools/baselines": {
+      "run_sonar_teacher_cmold_2655.py": true,
+      "sonar_response_kd_runtime.py": true
+    },
+    "sonar-2655-combinations/scripts": {
+      "run_sonar_teacher_cmold_2655.py": true,
+      "sonar_2655_combinations_runtime.py": true,
+      "evaluate_sonar_test885.py": true,
+      "train_sonar_2655_fusion_teacher.py": false,
+      "run_sonar_2655_combinations_queue.py": true,
+      "evaluate_sonar_2655_pair_fusion.py": true
+    }
+  },
+  "preflight_revision": {
+    "files": "scripts/train_sonar_2655_fusion_teacher.py",
+    "initial_sha256": "4ca7b2d05d26e8bcc4adde9d0f4038ed5437545d52cb296188f5b8d77bd73ea0",
+    "current_sha256": "5c2ea95f4f09ac5260f575d2f62ef6b990fbe67b46e31bc3db4c39718ffee9ac",
+    "archived_remote": "deployment-history/initial/",
+    "reason": "One batch did not supply both IoU target classes; use fixed 256-sample train smoke."
+  },
+  "camera_config_sha256": "53801bbfc245c57bac095006ba888b4d6b2ead9119ae0c2e3c4c0e114dfb2566",
+  "branches": {
+    "sonar-teacher-cmold-2655/t": {
+      "status": {
+        "status": "completed",
+        "name": "sonar-m-teacher-2655",
+        "seed": 0,
+        "completed_epochs": 50,
+        "updates": 16600,
+        "dataset_sha256": "cc9703fefe1cfb3093a9461081324a18684afef2c2b512169a2751870b37b8e7",
+        "source_freeze_sha256": "a5c24647cffc5679ca00970dacd088b1adc254083c95ca84cadd97a30b439476",
+        "raw_sha256": "b0716e1d9a577f40c16d7bc65d474ebbafdfcb4009fc1cb27e33feb0c084197c",
+        "camera_config_sha256": "53801bbfc245c57bac095006ba888b4d6b2ead9119ae0c2e3c4c0e114dfb2566",
+        "checkpoint_sha256": "d7916d18f7c768777a851e3bdc71657698db7ae2f398f3ffbd4ddf52a4fdde4a",
+        "teacher_sha256": null,
+        "fusion_sha256": null,
+        "acoustic_teacher_sha256": null,
+        "camera_data_sha256": null,
+        "torch": "2.7.1+cu128",
+        "cuda": "12.8"
+      },
+      "preflight": {},
+      "summary": {
+        "010": {
+          "mAP": 59.74283,
+          "AP50": 95.61615,
+          "AP75": 68.61092,
+          "AR1": 68.75952
+        },
+        "020": {
+          "mAP": 59.37852,
+          "AP50": 93.43175,
+          "AP75": 68.68975,
+          "AR1": 67.67421
+        },
+        "030": {
+          "mAP": 58.35891,
+          "AP50": 91.57931,
+          "AP75": 67.16137,
+          "AR1": 66.78013
+        },
+        "040": {
+          "mAP": 59.20063,
+          "AP50": 93.48281,
+          "AP75": 67.72718,
+          "AR1": 68.00166
+        },
+        "050": {
+          "mAP": 59.11809,
+          "AP50": 93.2943,
+          "AP75": 66.97827,
+          "AR1": 67.80476
+        }
+      },
+      "diagnostics": {},
+      "cfg_hash": {
+        "model": "c0a0724b37a3ff025eacb99e68e7ea37d220a2c618122b2012ce294dbf0de888",
+        "optim_wrapper": "2978695e59179b224becf676f326ad85a7563568bbb0fdcc716006ad206df937",
+        "train_cfg": "59b8f7a989100677865a0d34f11dff837058dbf3a3111d7b67a1f9bf72678f6e",
+        "randomness": "f1164bc6b77f2ae580839d5fe1b3e7b741e09e82e64513a6847ae5bfbbebf4fb",
+        "train_pipeline": "11ad3e6d45ab6f88f82dd2f0ec901aa677c004072112cacc64d0f0956ef56d8e",
+        "train_dataloader": "3a00ad7a678a76bc0f7b3eb06b9ce44da6c2dc5ea3bd8fd0bdf37aaa67a24c34",
+        "val_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "test_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "param_scheduler": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "default_hooks": "b6ba2b596d3f14b8d104285d06bb4ba3bd6da7ba38ec1decb26739e26adbf228",
+        "custom_hooks": "65cc0694729f65a05533b1d665f20e90a8763a057ee4871c77549adb8d4af116"
+      },
+      "implementation": {
+        "camera_baseline_runtime.py": "b9657268efd40b24ee8c2f9eb34ba85b91de5d210222027ba734813bdfc6689f",
+        "prepare_scene_baselines.py": "cac307bceaae7be7ff68e59854c240267df6e94c44981e857d0ebb9ece9f7a72",
+        "rank_kd_runtime.py": "68183b5d5b318de34a715028b603fffb7c85a1dd78b4a95936f55475b0ceda6f",
+        "recording_repartition_runtime.py": "d95b047d43d535c41e6a4c823d25a6754dc0e5dc624650f02d92f085c00a00de",
+        "run_camera_teacher_6_2_2.py": "3eee6bca39ade25d3b66f2d0b0de8028ddfc7adb531b3d43e03042810c7807fb",
+        "run_compact_sonar_s_student.py": "362116d1de14f3df7d9dc44f19b8b8541b103a488dc0e6248613be022b68ed4b",
+        "run_rank_kd_4787.py": "4e1b6e20dface2687c016e9308f1e81462a3f72d9b526ae94cf3c2cd3d999b50",
+        "run_scene_baseline.py": "1eaeecd471f7bb475cd99aa871f021e14a12de83197ced9f9bfe882001973db3",
+        "run_sonar_teacher_cmold_2655.py": "38af1e7e632703aa4d737969b342a77bd21e34ecb38e8d3662eaa784acaf10a6",
+        "scene_baseline_runtime.py": "62b58b45d16421de5f8f86bcf0485508f8c333911cdf9a21202ff50f2400a715",
+        "scene_stratified_camera_runtime.py": "86b6d23b7372641bed5e78c9fd4a1820cee46c7038a85068dcc9931e3efdbb77",
+        "weak_coverage_sonar_runtime.py": "f7063a4738e1acbc1f5b3bb5043d65c5961b03b049bfbaaedd097dc74425eff4"
+      },
+      "checked_options": {
+        "data": "frozen 6:2:2 acoustic Train2655 Val885",
+        "initialization": "COCO-M backbone/neck, random acoustic head",
+        "augmentation": false,
+        "geometry": "native sonar PNG, keep_ratio fixed640, right/bottom pad114, BGR0-255",
+        "annotation": "assistant reviewed visible sonar echo boxes, not projected or expert GT",
+        "distillation": false,
+        "development_history": "old val/test used to define coverage; not untouched blind evaluation",
+        "primary_weights": "epoch50 actual raw"
+      },
+      "logged_scalars": {
+        "1": {
+          "loss": [
+            16,
+            8.38760377,
+            3.76744791,
+            35.56236281
+          ]
+        },
+        "10": {
+          "loss": [
+            16,
+            1.49688994,
+            1.44093693,
+            1.53988316
+          ]
+        },
+        "50": {
+          "loss": [
+            16,
+            0.21445867,
+            0.20234846,
+            0.22607635
+          ]
+        }
+      }
+    },
+    "sonar-teacher-cmold-2655/c": {
+      "status": {
+        "status": "completed",
+        "name": "camera-sonar-cmold-2655",
+        "seed": 0,
+        "completed_epochs": 50,
+        "updates": 16600,
+        "dataset_sha256": "cc9703fefe1cfb3093a9461081324a18684afef2c2b512169a2751870b37b8e7",
+        "source_freeze_sha256": "a5c24647cffc5679ca00970dacd088b1adc254083c95ca84cadd97a30b439476",
+        "raw_sha256": "33acb899e3248f8727a4644bc0f8cd1c6a281d2347821a7c59184c534639c5b7",
+        "camera_config_sha256": "53801bbfc245c57bac095006ba888b4d6b2ead9119ae0c2e3c4c0e114dfb2566",
+        "checkpoint_sha256": "0c2d7b854ad73c99f69d2ba5bf3d29b60a4570e37fdbc6304186c175f1027f16",
+        "teacher_sha256": "4754fc17f04537f3238a56f3132d1668261639e7617bc680eaedd04dbde88bdd",
+        "fusion_sha256": null,
+        "acoustic_teacher_sha256": null,
+        "camera_data_sha256": "f1363952156afda42097aa592ca5330a5d8f7d6ae561e9acc5a18e967635f0a6",
+        "torch": "2.7.1+cu128",
+        "cuda": "12.8"
+      },
+      "preflight": {
+        "cmold": {
+          "candidate_counts_with_shift": [
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9
+          ],
+          "checked_zero_matches": true,
+          "initial_batch": {
+            "kd/loss_obj": 0.0,
+            "kd/loss_cls": 0.0,
+            "kd/mean_pairs": 0.0,
+            "kd/active_fraction": 0.0,
+            "kd/teacher_candidates": 9.0,
+            "kd/student_candidates": 0.0
+          },
+          "gradient_norms_with_shift": {
+            "obj": 0.6676072739064693,
+            "cls": 2.4382660761475563
+          }
+        }
+      },
+      "summary": {
+        "010": {
+          "mAP": 39.81927,
+          "AP50": 65.28962,
+          "AP75": 45.44676,
+          "AR1": 53.40106
+        },
+        "020": {
+          "mAP": 50.13859,
+          "AP50": 81.55031,
+          "AP75": 57.71873,
+          "AR1": 60.75106
+        },
+        "030": {
+          "mAP": 52.09001,
+          "AP50": 88.45159,
+          "AP75": 55.13141,
+          "AR1": 60.10754
+        },
+        "040": {
+          "mAP": 55.15296,
+          "AP50": 89.03875,
+          "AP75": 62.95413,
+          "AR1": 61.77019
+        },
+        "050": {
+          "mAP": 54.69712,
+          "AP50": 89.72143,
+          "AP75": 61.66031,
+          "AR1": 61.53812
+        }
+      },
+      "diagnostics": {
+        "000": {
+          "hits": {
+            "camera": 32,
+            "sonar": 0,
+            "both": 0
+          },
+          "count": 32
+        },
+        "010": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "020": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "030": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "040": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "050": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        }
+      },
+      "cfg_hash": {
+        "model": "55b5f591d1afbc12fca5d796136612d91778eb64c89cb2412b4dfbf7fd8e6205",
+        "optim_wrapper": "2978695e59179b224becf676f326ad85a7563568bbb0fdcc716006ad206df937",
+        "train_cfg": "59b8f7a989100677865a0d34f11dff837058dbf3a3111d7b67a1f9bf72678f6e",
+        "randomness": "f1164bc6b77f2ae580839d5fe1b3e7b741e09e82e64513a6847ae5bfbbebf4fb",
+        "train_pipeline": "11ad3e6d45ab6f88f82dd2f0ec901aa677c004072112cacc64d0f0956ef56d8e",
+        "train_dataloader": "210af89a7502cda57b6e5c5e48cc5c15d6e583a7b573eef69bb153f0353d6d38",
+        "val_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "test_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "param_scheduler": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "default_hooks": "b6ba2b596d3f14b8d104285d06bb4ba3bd6da7ba38ec1decb26739e26adbf228",
+        "custom_hooks": "d06318c2bb5c4f61e593eaf93b0ba208c56da5e7076fa51c9ec84ed55b1d3ba0"
+      },
+      "implementation": {
+        "camera_baseline_runtime.py": "b9657268efd40b24ee8c2f9eb34ba85b91de5d210222027ba734813bdfc6689f",
+        "prepare_scene_baselines.py": "cac307bceaae7be7ff68e59854c240267df6e94c44981e857d0ebb9ece9f7a72",
+        "rank_kd_runtime.py": "68183b5d5b318de34a715028b603fffb7c85a1dd78b4a95936f55475b0ceda6f",
+        "recording_repartition_runtime.py": "d95b047d43d535c41e6a4c823d25a6754dc0e5dc624650f02d92f085c00a00de",
+        "run_camera_teacher_6_2_2.py": "3eee6bca39ade25d3b66f2d0b0de8028ddfc7adb531b3d43e03042810c7807fb",
+        "run_compact_sonar_s_student.py": "362116d1de14f3df7d9dc44f19b8b8541b103a488dc0e6248613be022b68ed4b",
+        "run_rank_kd_4787.py": "4e1b6e20dface2687c016e9308f1e81462a3f72d9b526ae94cf3c2cd3d999b50",
+        "run_scene_baseline.py": "1eaeecd471f7bb475cd99aa871f021e14a12de83197ced9f9bfe882001973db3",
+        "run_sonar_teacher_cmold_2655.py": "38af1e7e632703aa4d737969b342a77bd21e34ecb38e8d3662eaa784acaf10a6",
+        "scene_baseline_runtime.py": "62b58b45d16421de5f8f86bcf0485508f8c333911cdf9a21202ff50f2400a715",
+        "scene_stratified_camera_runtime.py": "86b6d23b7372641bed5e78c9fd4a1820cee46c7038a85068dcc9931e3efdbb77",
+        "weak_coverage_sonar_runtime.py": "f7063a4738e1acbc1f5b3bb5043d65c5961b03b049bfbaaedd097dc74425eff4"
+      },
+      "checked_options": {
+        "data": "frozen 6:2:2 acoustic Train2655 Val885",
+        "initialization": "fresh COCO-S backbone/neck; random 3-class head; no UXO resume",
+        "augmentation": false,
+        "geometry": "native sonar PNG, keep_ratio fixed640, right/bottom pad114, BGR0-255",
+        "annotation": "assistant reviewed visible sonar echo boxes, not projected or expert GT",
+        "distillation": "CMOLD variable K, threshold 0.10, T=2, weights 0.5/0.5",
+        "development_history": "old val/test used to define coverage; not untouched blind evaluation",
+        "primary_weights": "epoch50 actual raw"
+      },
+      "logged_scalars": {
+        "1": {
+          "loss": [
+            16,
+            9.48024788,
+            4.98828701,
+            35.22699847
+          ],
+          "kd/loss_obj": [
+            16,
+            0.14483388,
+            0.08813562,
+            0.23762559
+          ],
+          "kd/loss_cls": [
+            16,
+            0.64902859,
+            0.39266722,
+            1.13495819
+          ],
+          "kd/mean_pairs": [
+            16,
+            8.296875,
+            6.625,
+            9.0
+          ],
+          "kd/active_fraction": [
+            16,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "kd/teacher_candidates": [
+            16,
+            9.0078125,
+            9.0,
+            9.125
+          ],
+          "kd/student_candidates": [
+            16,
+            10.125,
+            7.125,
+            13.375
+          ]
+        },
+        "10": {
+          "loss": [
+            16,
+            1.65835051,
+            1.5743868,
+            1.76261376
+          ],
+          "kd/loss_obj": [
+            16,
+            0.01276481,
+            0.01114162,
+            0.01428293
+          ],
+          "kd/loss_cls": [
+            16,
+            0.01550205,
+            0.00226679,
+            0.04362316
+          ],
+          "kd/mean_pairs": [
+            16,
+            8.953125,
+            8.75,
+            9.125
+          ],
+          "kd/active_fraction": [
+            16,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "kd/teacher_candidates": [
+            16,
+            9.0078125,
+            9.0,
+            9.125
+          ],
+          "kd/student_candidates": [
+            16,
+            9.6328125,
+            9.0,
+            10.625
+          ]
+        },
+        "50": {
+          "loss": [
+            16,
+            0.28053903,
+            0.26839409,
+            0.29661291
+          ],
+          "kd/loss_obj": [
+            16,
+            0.00029286,
+            0.00019927,
+            0.00046124
+          ],
+          "kd/loss_cls": [
+            16,
+            0.00160745,
+            0.00134582,
+            0.00190384
+          ],
+          "kd/mean_pairs": [
+            16,
+            9.0,
+            9.0,
+            9.0
+          ],
+          "kd/active_fraction": [
+            16,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "kd/teacher_candidates": [
+            16,
+            9.0078125,
+            9.0,
+            9.125
+          ],
+          "kd/student_candidates": [
+            16,
+            9.0234375,
+            9.0,
+            9.125
+          ]
+        }
+      }
+    },
+    "sonar-students-2655/a": {
+      "status": {
+        "status": "completed",
+        "name": "sonar-only-student-2655",
+        "seed": 0,
+        "completed_epochs": 50,
+        "updates": 16600,
+        "dataset_sha256": "cc9703fefe1cfb3093a9461081324a18684afef2c2b512169a2751870b37b8e7",
+        "source_freeze_sha256": "a5c24647cffc5679ca00970dacd088b1adc254083c95ca84cadd97a30b439476",
+        "raw_sha256": "09318369a96d2f29cdf760c88dd46b1ea0b5a3ddc2e638d45a11d6d1db8b54ad",
+        "camera_config_sha256": "53801bbfc245c57bac095006ba888b4d6b2ead9119ae0c2e3c4c0e114dfb2566",
+        "checkpoint_sha256": "fc18fec556291bdd37b5579235bbb2671c3eedb1233f1a55991620a9028da121",
+        "teacher_sha256": null,
+        "fusion_sha256": null,
+        "acoustic_teacher_sha256": null,
+        "camera_data_sha256": null,
+        "torch": "2.7.1+cu128",
+        "cuda": "12.8"
+      },
+      "preflight": {
+        "first_epoch_sampler_sha256": "c132ea3561f4e59d73dba9a3c145b78a88720f32dac5ca96c5bd34dfd6cc5808",
+        "full_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.8572309613227844,
+          "uncoupled_sonar/loss_bbox": 4.80816650390625,
+          "uncoupled_sonar/loss_obj": 89.30631256103516
+        },
+        "full_kd_losses": {},
+        "tail_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.8931674957275391,
+          "uncoupled_sonar/loss_bbox": 4.828469276428223,
+          "uncoupled_sonar/loss_obj": 89.5279769897461
+        },
+        "tail_kd_losses": {}
+      },
+      "summary": {
+        "010": {
+          "mAP": 55.84614,
+          "AP50": 93.46336,
+          "AP75": 65.69699,
+          "AR1": 62.79822
+        },
+        "020": {
+          "mAP": 59.00231,
+          "AP50": 95.52976,
+          "AP75": 70.88332,
+          "AR1": 66.14593
+        },
+        "030": {
+          "mAP": 55.22033,
+          "AP50": 92.33866,
+          "AP75": 63.32781,
+          "AR1": 63.03931
+        },
+        "040": {
+          "mAP": 59.17223,
+          "AP50": 94.18509,
+          "AP75": 69.91904,
+          "AR1": 66.12126
+        },
+        "050": {
+          "mAP": 58.88408,
+          "AP50": 94.29636,
+          "AP75": 68.72648,
+          "AR1": 66.03448
+        }
+      },
+      "diagnostics": {},
+      "cfg_hash": {
+        "model": "55b5f591d1afbc12fca5d796136612d91778eb64c89cb2412b4dfbf7fd8e6205",
+        "optim_wrapper": "2978695e59179b224becf676f326ad85a7563568bbb0fdcc716006ad206df937",
+        "train_cfg": "59b8f7a989100677865a0d34f11dff837058dbf3a3111d7b67a1f9bf72678f6e",
+        "randomness": "f1164bc6b77f2ae580839d5fe1b3e7b741e09e82e64513a6847ae5bfbbebf4fb",
+        "train_pipeline": "11ad3e6d45ab6f88f82dd2f0ec901aa677c004072112cacc64d0f0956ef56d8e",
+        "train_dataloader": "3a00ad7a678a76bc0f7b3eb06b9ce44da6c2dc5ea3bd8fd0bdf37aaa67a24c34",
+        "val_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "test_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "param_scheduler": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "default_hooks": "b6ba2b596d3f14b8d104285d06bb4ba3bd6da7ba38ec1decb26739e26adbf228",
+        "custom_hooks": "65cc0694729f65a05533b1d665f20e90a8763a057ee4871c77549adb8d4af116"
+      },
+      "implementation": {
+        "run_sonar_teacher_cmold_2655.py": "48a896f51b3ddc82c3acf1a3f9507523c9df448a5241dafeb2f9403760d0ce79",
+        "sonar_response_kd_runtime.py": "c0276cceb3cef6da7311e308d86cb432e9ff7653b1628353d55fc28c35ab45ac"
+      },
+      "checked_options": {
+        "data": "frozen 6:2:2 acoustic Train2655 Val885",
+        "initialization": "fresh COCO-S backbone/neck; random 3-class head; no UXO resume",
+        "augmentation": false,
+        "geometry": "native sonar PNG, keep_ratio fixed640, right/bottom pad114, BGR0-255",
+        "annotation": "assistant reviewed visible sonar echo boxes, not projected or expert GT",
+        "distillation": false,
+        "development_history": "old val/test used to define coverage; not untouched blind evaluation",
+        "primary_weights": "epoch50 actual raw"
+      },
+      "logged_scalars": {
+        "1": {
+          "loss": [
+            16,
+            8.69175732,
+            4.25477011,
+            34.60238099
+          ]
+        },
+        "10": {
+          "loss": [
+            16,
+            1.58834602,
+            1.47270284,
+            1.66340616
+          ]
+        },
+        "50": {
+          "loss": [
+            16,
+            0.25090945,
+            0.23748647,
+            0.27007586
+          ]
+        }
+      }
+    },
+    "sonar-students-2655/b": {
+      "status": {
+        "status": "completed",
+        "name": "sonar-yolox-kd-2655",
+        "seed": 0,
+        "completed_epochs": 50,
+        "updates": 16600,
+        "dataset_sha256": "cc9703fefe1cfb3093a9461081324a18684afef2c2b512169a2751870b37b8e7",
+        "source_freeze_sha256": "a5c24647cffc5679ca00970dacd088b1adc254083c95ca84cadd97a30b439476",
+        "raw_sha256": "78bf154afb7c071fd56cf05201c3acdcf8ed3555f098c6451ba0f498e33914af",
+        "camera_config_sha256": "53801bbfc245c57bac095006ba888b4d6b2ead9119ae0c2e3c4c0e114dfb2566",
+        "checkpoint_sha256": "5587c334e89dfa552c7f8783b0e4ce21cdbc64afbb25d8c640d5e65354b8ca12",
+        "teacher_sha256": "b0716e1d9a577f40c16d7bc65d474ebbafdfcb4009fc1cb27e33feb0c084197c",
+        "fusion_sha256": null,
+        "acoustic_teacher_sha256": null,
+        "camera_data_sha256": null,
+        "torch": "2.7.1+cu128",
+        "cuda": "12.8"
+      },
+      "preflight": {
+        "first_epoch_sampler_sha256": "c132ea3561f4e59d73dba9a3c145b78a88720f32dac5ca96c5bd34dfd6cc5808",
+        "full_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.8572309613227844,
+          "uncoupled_sonar/loss_bbox": 4.80816650390625,
+          "uncoupled_sonar/loss_obj": 89.30631256103516
+        },
+        "full_kd_losses": {
+          "kd/loss_bbox": 0.6761237978935242,
+          "kd/loss_obj": 0.019195489585399628,
+          "kd/loss_cls": 0.0951775535941124
+        },
+        "tail_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.8931674957275391,
+          "uncoupled_sonar/loss_bbox": 4.828469276428223,
+          "uncoupled_sonar/loss_obj": 89.5279769897461
+        },
+        "tail_kd_losses": {
+          "kd/loss_bbox": 0.6896702647209167,
+          "kd/loss_obj": 0.01705600880086422,
+          "kd/loss_cls": 0.09697645902633667
+        }
+      },
+      "summary": {
+        "010": {
+          "mAP": 58.30386,
+          "AP50": 93.55928,
+          "AP75": 67.41806,
+          "AR1": 66.66893
+        },
+        "020": {
+          "mAP": 61.97621,
+          "AP50": 97.40395,
+          "AP75": 73.07006,
+          "AR1": 67.68579
+        },
+        "030": {
+          "mAP": 61.46792,
+          "AP50": 97.84088,
+          "AP75": 70.11728,
+          "AR1": 67.5831
+        },
+        "040": {
+          "mAP": 60.44115,
+          "AP50": 97.47839,
+          "AP75": 68.77055,
+          "AR1": 67.27645
+        },
+        "050": {
+          "mAP": 60.80412,
+          "AP50": 97.4129,
+          "AP75": 67.80896,
+          "AR1": 67.73807
+        }
+      },
+      "diagnostics": {},
+      "cfg_hash": {
+        "model": "55b5f591d1afbc12fca5d796136612d91778eb64c89cb2412b4dfbf7fd8e6205",
+        "optim_wrapper": "2978695e59179b224becf676f326ad85a7563568bbb0fdcc716006ad206df937",
+        "train_cfg": "59b8f7a989100677865a0d34f11dff837058dbf3a3111d7b67a1f9bf72678f6e",
+        "randomness": "f1164bc6b77f2ae580839d5fe1b3e7b741e09e82e64513a6847ae5bfbbebf4fb",
+        "train_pipeline": "11ad3e6d45ab6f88f82dd2f0ec901aa677c004072112cacc64d0f0956ef56d8e",
+        "train_dataloader": "3a00ad7a678a76bc0f7b3eb06b9ce44da6c2dc5ea3bd8fd0bdf37aaa67a24c34",
+        "val_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "test_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "param_scheduler": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "default_hooks": "b6ba2b596d3f14b8d104285d06bb4ba3bd6da7ba38ec1decb26739e26adbf228",
+        "custom_hooks": "65cc0694729f65a05533b1d665f20e90a8763a057ee4871c77549adb8d4af116"
+      },
+      "implementation": {
+        "run_sonar_teacher_cmold_2655.py": "48a896f51b3ddc82c3acf1a3f9507523c9df448a5241dafeb2f9403760d0ce79",
+        "sonar_response_kd_runtime.py": "c0276cceb3cef6da7311e308d86cb432e9ff7653b1628353d55fc28c35ab45ac"
+      },
+      "checked_options": {
+        "data": "frozen 6:2:2 acoustic Train2655 Val885",
+        "initialization": "fresh COCO-S backbone/neck; random 3-class head; no UXO resume",
+        "augmentation": false,
+        "geometry": "native sonar PNG, keep_ratio fixed640, right/bottom pad114, BGR0-255",
+        "annotation": "assistant reviewed visible sonar echo boxes, not projected or expert GT",
+        "distillation": "same-grid MSE bbox, BCE objectness, class-axis KL, each weight 0.5",
+        "development_history": "old val/test used to define coverage; not untouched blind evaluation",
+        "primary_weights": "epoch50 actual raw"
+      },
+      "logged_scalars": {
+        "1": {
+          "loss": [
+            16,
+            8.46454767,
+            4.02474239,
+            34.27716813
+          ],
+          "kd/loss_bbox": [
+            16,
+            0.16475961,
+            0.03755348,
+            0.62655873
+          ],
+          "kd/loss_obj": [
+            16,
+            0.00525553,
+            0.00337022,
+            0.01240958
+          ],
+          "kd/loss_cls": [
+            16,
+            0.05572266,
+            0.03815871,
+            0.09464768
+          ]
+        },
+        "10": {
+          "loss": [
+            16,
+            1.55891058,
+            1.511274,
+            1.62090402
+          ],
+          "kd/loss_bbox": [
+            16,
+            0.01284819,
+            0.01256549,
+            0.01325829
+          ],
+          "kd/loss_obj": [
+            16,
+            0.00317986,
+            0.00299077,
+            0.00351806
+          ],
+          "kd/loss_cls": [
+            16,
+            0.01361908,
+            0.01317899,
+            0.0139701
+          ]
+        },
+        "50": {
+          "loss": [
+            16,
+            0.26792031,
+            0.25647096,
+            0.28555123
+          ],
+          "kd/loss_bbox": [
+            16,
+            0.00745632,
+            0.00726277,
+            0.00762215
+          ],
+          "kd/loss_obj": [
+            16,
+            0.00484857,
+            0.00456827,
+            0.00523486
+          ],
+          "kd/loss_cls": [
+            16,
+            0.00909187,
+            0.00885441,
+            0.0093374
+          ]
+        }
+      }
+    },
+    "sonar-2655-combinations/seed-0/a-flip": {
+      "status": {
+        "status": "completed",
+        "name": "a-flip",
+        "seed": 0,
+        "completed_epochs": 50,
+        "updates": 16600,
+        "dataset_sha256": "cc9703fefe1cfb3093a9461081324a18684afef2c2b512169a2751870b37b8e7",
+        "source_freeze_sha256": "a5c24647cffc5679ca00970dacd088b1adc254083c95ca84cadd97a30b439476",
+        "raw_sha256": "b9d2eaa124f917f7a4c37a8f19b31f4d459882f8724931f608cd10e7eefaca83",
+        "camera_config_sha256": "53801bbfc245c57bac095006ba888b4d6b2ead9119ae0c2e3c4c0e114dfb2566",
+        "checkpoint_sha256": "5f06b562115f3c1f0080e0b86b8b97d4554682fb01b3b2cec8cb0497b1fafe66",
+        "teacher_sha256": null,
+        "fusion_sha256": null,
+        "acoustic_teacher_sha256": null,
+        "camera_data_sha256": null,
+        "torch": "2.7.1+cu128",
+        "cuda": "12.8"
+      },
+      "preflight": {
+        "first_epoch_sampler_sha256": "c132ea3561f4e59d73dba9a3c145b78a88720f32dac5ca96c5bd34dfd6cc5808",
+        "full_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.6413171291351318,
+          "uncoupled_sonar/loss_bbox": 4.892720699310303,
+          "uncoupled_sonar/loss_obj": 89.4037094116211
+        },
+        "full_kd_losses": {},
+        "tail_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.8695139288902283,
+          "uncoupled_sonar/loss_bbox": 4.836275577545166,
+          "uncoupled_sonar/loss_obj": 89.62932586669922
+        },
+        "tail_kd_losses": {}
+      },
+      "summary": {
+        "010": {
+          "mAP": 63.15955,
+          "AP50": 96.23743,
+          "AP75": 76.15439,
+          "AR1": 68.64374
+        },
+        "020": {
+          "mAP": 65.85313,
+          "AP50": 96.95469,
+          "AP75": 79.025,
+          "AR1": 71.10364
+        },
+        "030": {
+          "mAP": 66.92572,
+          "AP50": 98.37757,
+          "AP75": 77.44502,
+          "AR1": 71.23467
+        },
+        "040": {
+          "mAP": 65.80237,
+          "AP50": 97.89278,
+          "AP75": 75.0129,
+          "AR1": 70.68112
+        },
+        "050": {
+          "mAP": 65.11963,
+          "AP50": 97.85005,
+          "AP75": 73.51902,
+          "AR1": 70.00633
+        }
+      },
+      "diagnostics": {},
+      "cfg_hash": {
+        "model": "55b5f591d1afbc12fca5d796136612d91778eb64c89cb2412b4dfbf7fd8e6205",
+        "optim_wrapper": "2978695e59179b224becf676f326ad85a7563568bbb0fdcc716006ad206df937",
+        "train_cfg": "59b8f7a989100677865a0d34f11dff837058dbf3a3111d7b67a1f9bf72678f6e",
+        "randomness": "f1164bc6b77f2ae580839d5fe1b3e7b741e09e82e64513a6847ae5bfbbebf4fb",
+        "train_pipeline": "11ad3e6d45ab6f88f82dd2f0ec901aa677c004072112cacc64d0f0956ef56d8e",
+        "train_dataloader": "3a00ad7a678a76bc0f7b3eb06b9ce44da6c2dc5ea3bd8fd0bdf37aaa67a24c34",
+        "val_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "test_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "param_scheduler": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "default_hooks": "b6ba2b596d3f14b8d104285d06bb4ba3bd6da7ba38ec1decb26739e26adbf228",
+        "custom_hooks": "65cc0694729f65a05533b1d665f20e90a8763a057ee4871c77549adb8d4af116"
+      },
+      "implementation": {
+        "evaluate_sonar_2655_pair_fusion.py": "a695311b10594920618969d38b8daa10d6f808f0f649a151452edbdeccea1463",
+        "evaluate_sonar_test885.py": "c8f032ed19a8674b12c2970ecbbd95f9edfe143e3a666ba83096abd23bebdb28",
+        "run_sonar_2655_combinations_queue.py": "c9a3bc91de62008e136ed062714a3e2cabc109e3c315083aba177055c806badb",
+        "run_sonar_teacher_cmold_2655.py": "45a951d0a34dbef67486e49b6af43ab122e1e5effca841ee572aa8c7d76cb5a8",
+        "sonar_2655_combinations_runtime.py": "8995bdfd552c967103bfffdc52be136a19e6ab9495e7036ae526ff181e074ccb",
+        "train_sonar_2655_fusion_teacher.py": "4ca7b2d05d26e8bcc4adde9d0f4038ed5437545d52cb296188f5b8d77bd73ea0"
+      },
+      "checked_options": {
+        "data": "frozen 6:2:2 acoustic Train2655 Val885",
+        "initialization": "fresh COCO-S backbone/neck; random 3-class head; no UXO resume",
+        "augmentation": false,
+        "geometry": "native sonar PNG, keep_ratio fixed640, right/bottom pad114, BGR0-255",
+        "annotation": "assistant reviewed visible sonar echo boxes, not projected or expert GT",
+        "distillation": false,
+        "development_history": "old val/test used to define coverage; not untouched blind evaluation",
+        "primary_weights": "epoch50 actual raw",
+        "sonar_mirror": true,
+        "camera_multiview": false,
+        "fusion_teacher": false
+      },
+      "logged_scalars": {
+        "1": {
+          "loss": [
+            16,
+            8.60516873,
+            4.45861498,
+            33.76679687
+          ]
+        },
+        "10": {
+          "loss": [
+            16,
+            1.71328848,
+            1.66144797,
+            1.76452447
+          ]
+        },
+        "50": {
+          "loss": [
+            16,
+            0.45727108,
+            0.43491651,
+            0.48637711
+          ]
+        }
+      }
+    },
+    "sonar-2655-combinations/seed-0/b-flip": {
+      "status": {
+        "status": "completed",
+        "name": "b-flip",
+        "seed": 0,
+        "completed_epochs": 50,
+        "updates": 16600,
+        "dataset_sha256": "cc9703fefe1cfb3093a9461081324a18684afef2c2b512169a2751870b37b8e7",
+        "source_freeze_sha256": "a5c24647cffc5679ca00970dacd088b1adc254083c95ca84cadd97a30b439476",
+        "raw_sha256": "4d74a951cacf29ae76cb7bd2f1c77a22aaa824bef5272721d98fda06a3a88d68",
+        "camera_config_sha256": "53801bbfc245c57bac095006ba888b4d6b2ead9119ae0c2e3c4c0e114dfb2566",
+        "checkpoint_sha256": "422248865e34c23e6328cb146587d846c105f043d535dd3a3aa3d295a95dbc44",
+        "teacher_sha256": "b0716e1d9a577f40c16d7bc65d474ebbafdfcb4009fc1cb27e33feb0c084197c",
+        "fusion_sha256": null,
+        "acoustic_teacher_sha256": null,
+        "camera_data_sha256": null,
+        "torch": "2.7.1+cu128",
+        "cuda": "12.8"
+      },
+      "preflight": {
+        "first_epoch_sampler_sha256": "c132ea3561f4e59d73dba9a3c145b78a88720f32dac5ca96c5bd34dfd6cc5808",
+        "full_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.6413171291351318,
+          "uncoupled_sonar/loss_bbox": 4.892720699310303,
+          "uncoupled_sonar/loss_obj": 89.4037094116211
+        },
+        "full_kd_losses": {
+          "kd/loss_bbox": 0.6713545322418213,
+          "kd/loss_obj": 0.018196173012256622,
+          "kd/loss_cls": 0.09392890334129333
+        },
+        "tail_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.8695139288902283,
+          "uncoupled_sonar/loss_bbox": 4.836275577545166,
+          "uncoupled_sonar/loss_obj": 89.62932586669922
+        },
+        "tail_kd_losses": {
+          "kd/loss_bbox": 0.6852895617485046,
+          "kd/loss_obj": 0.01688021793961525,
+          "kd/loss_cls": 0.09557025879621506
+        }
+      },
+      "summary": {
+        "010": {
+          "mAP": 57.6098,
+          "AP50": 94.43495,
+          "AP75": 66.72804,
+          "AR1": 64.17231
+        },
+        "020": {
+          "mAP": 65.24112,
+          "AP50": 98.20198,
+          "AP75": 78.0638,
+          "AR1": 70.06536
+        },
+        "030": {
+          "mAP": 65.58621,
+          "AP50": 98.21829,
+          "AP75": 75.65342,
+          "AR1": 70.71058
+        },
+        "040": {
+          "mAP": 65.09609,
+          "AP50": 98.0979,
+          "AP75": 72.05977,
+          "AR1": 70.32343
+        },
+        "050": {
+          "mAP": 64.07442,
+          "AP50": 98.14988,
+          "AP75": 70.97652,
+          "AR1": 69.90941
+        }
+      },
+      "diagnostics": {},
+      "cfg_hash": {
+        "model": "55b5f591d1afbc12fca5d796136612d91778eb64c89cb2412b4dfbf7fd8e6205",
+        "optim_wrapper": "2978695e59179b224becf676f326ad85a7563568bbb0fdcc716006ad206df937",
+        "train_cfg": "59b8f7a989100677865a0d34f11dff837058dbf3a3111d7b67a1f9bf72678f6e",
+        "randomness": "f1164bc6b77f2ae580839d5fe1b3e7b741e09e82e64513a6847ae5bfbbebf4fb",
+        "train_pipeline": "11ad3e6d45ab6f88f82dd2f0ec901aa677c004072112cacc64d0f0956ef56d8e",
+        "train_dataloader": "3a00ad7a678a76bc0f7b3eb06b9ce44da6c2dc5ea3bd8fd0bdf37aaa67a24c34",
+        "val_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "test_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "param_scheduler": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "default_hooks": "b6ba2b596d3f14b8d104285d06bb4ba3bd6da7ba38ec1decb26739e26adbf228",
+        "custom_hooks": "65cc0694729f65a05533b1d665f20e90a8763a057ee4871c77549adb8d4af116"
+      },
+      "implementation": {
+        "evaluate_sonar_2655_pair_fusion.py": "a695311b10594920618969d38b8daa10d6f808f0f649a151452edbdeccea1463",
+        "evaluate_sonar_test885.py": "c8f032ed19a8674b12c2970ecbbd95f9edfe143e3a666ba83096abd23bebdb28",
+        "run_sonar_2655_combinations_queue.py": "c9a3bc91de62008e136ed062714a3e2cabc109e3c315083aba177055c806badb",
+        "run_sonar_teacher_cmold_2655.py": "45a951d0a34dbef67486e49b6af43ab122e1e5effca841ee572aa8c7d76cb5a8",
+        "sonar_2655_combinations_runtime.py": "8995bdfd552c967103bfffdc52be136a19e6ab9495e7036ae526ff181e074ccb",
+        "train_sonar_2655_fusion_teacher.py": "5c2ea95f4f09ac5260f575d2f62ef6b990fbe67b46e31bc3db4c39718ffee9ac"
+      },
+      "checked_options": {
+        "data": "frozen 6:2:2 acoustic Train2655 Val885",
+        "initialization": "fresh COCO-S backbone/neck; random 3-class head; no UXO resume",
+        "augmentation": false,
+        "geometry": "native sonar PNG, keep_ratio fixed640, right/bottom pad114, BGR0-255",
+        "annotation": "assistant reviewed visible sonar echo boxes, not projected or expert GT",
+        "distillation": "same-grid MSE bbox, BCE objectness, class-axis KL, each weight 0.5",
+        "development_history": "old val/test used to define coverage; not untouched blind evaluation",
+        "primary_weights": "epoch50 actual raw",
+        "sonar_mirror": true,
+        "camera_multiview": false,
+        "fusion_teacher": false
+      },
+      "logged_scalars": {
+        "1": {
+          "loss": [
+            16,
+            8.72969141,
+            4.35961523,
+            33.8081706
+          ],
+          "kd/loss_bbox": [
+            16,
+            0.18869143,
+            0.05496621,
+            0.62976733
+          ],
+          "kd/loss_obj": [
+            16,
+            0.00518504,
+            0.00341399,
+            0.01149106
+          ],
+          "kd/loss_cls": [
+            16,
+            0.05967378,
+            0.04508939,
+            0.0936428
+          ]
+        },
+        "10": {
+          "loss": [
+            16,
+            1.80124285,
+            1.74771634,
+            1.86255953
+          ],
+          "kd/loss_bbox": [
+            16,
+            0.015068,
+            0.01462646,
+            0.01558506
+          ],
+          "kd/loss_obj": [
+            16,
+            0.00302282,
+            0.00283526,
+            0.00329638
+          ],
+          "kd/loss_cls": [
+            16,
+            0.01788949,
+            0.01683576,
+            0.01879627
+          ]
+        },
+        "50": {
+          "loss": [
+            16,
+            0.48952157,
+            0.46999516,
+            0.52896788
+          ],
+          "kd/loss_bbox": [
+            16,
+            0.00892122,
+            0.00869735,
+            0.00912186
+          ],
+          "kd/loss_obj": [
+            16,
+            0.00515226,
+            0.00461704,
+            0.00547434
+          ],
+          "kd/loss_cls": [
+            16,
+            0.01228121,
+            0.01157232,
+            0.01269719
+          ]
+        }
+      }
+    },
+    "sonar-2655-combinations/seed-0/c-flip": {
+      "status": {
+        "status": "completed",
+        "name": "c-flip",
+        "seed": 0,
+        "completed_epochs": 50,
+        "updates": 16600,
+        "dataset_sha256": "cc9703fefe1cfb3093a9461081324a18684afef2c2b512169a2751870b37b8e7",
+        "source_freeze_sha256": "a5c24647cffc5679ca00970dacd088b1adc254083c95ca84cadd97a30b439476",
+        "raw_sha256": "596a2ced8d99141f44ff7420b5b7e66f29abdba77f68c809da72c76008dd50fa",
+        "camera_config_sha256": "53801bbfc245c57bac095006ba888b4d6b2ead9119ae0c2e3c4c0e114dfb2566",
+        "checkpoint_sha256": "1f43b3bcf2f1cbb0fe368260818090edc570c047847bd6c8c594ed6a4f685256",
+        "teacher_sha256": "4754fc17f04537f3238a56f3132d1668261639e7617bc680eaedd04dbde88bdd",
+        "fusion_sha256": null,
+        "acoustic_teacher_sha256": null,
+        "camera_data_sha256": "f1363952156afda42097aa592ca5330a5d8f7d6ae561e9acc5a18e967635f0a6",
+        "torch": "2.7.1+cu128",
+        "cuda": "12.8"
+      },
+      "preflight": {
+        "first_epoch_sampler_sha256": "c132ea3561f4e59d73dba9a3c145b78a88720f32dac5ca96c5bd34dfd6cc5808",
+        "full_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.6413171291351318,
+          "uncoupled_sonar/loss_bbox": 4.892720699310303,
+          "uncoupled_sonar/loss_obj": 89.4037094116211
+        },
+        "full_kd_losses": {
+          "kd/loss_obj": 0.08455108106136322,
+          "kd/loss_cls": 2.1984736919403076,
+          "kd/mean_pairs": 9.0,
+          "kd/active_fraction": 1.0,
+          "kd/teacher_candidates": 9.0,
+          "kd/student_candidates": 2004.625
+        },
+        "tail_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.8695139288902283,
+          "uncoupled_sonar/loss_bbox": 4.836275577545166,
+          "uncoupled_sonar/loss_obj": 89.62932586669922
+        },
+        "tail_kd_losses": {
+          "kd/loss_obj": 0.08484204113483429,
+          "kd/loss_cls": 2.232887029647827,
+          "kd/mean_pairs": 9.0,
+          "kd/active_fraction": 1.0,
+          "kd/teacher_candidates": 9.0,
+          "kd/student_candidates": 1833.857177734375
+        }
+      },
+      "summary": {
+        "010": {
+          "mAP": 60.28012,
+          "AP50": 93.20078,
+          "AP75": 73.15619,
+          "AR1": 66.70818
+        },
+        "020": {
+          "mAP": 64.0157,
+          "AP50": 96.76832,
+          "AP75": 77.20452,
+          "AR1": 68.94801
+        },
+        "030": {
+          "mAP": 63.65301,
+          "AP50": 96.69773,
+          "AP75": 77.30537,
+          "AR1": 68.1144
+        },
+        "040": {
+          "mAP": 64.69458,
+          "AP50": 96.73784,
+          "AP75": 76.73804,
+          "AR1": 69.34304
+        },
+        "050": {
+          "mAP": 64.27957,
+          "AP50": 96.69905,
+          "AP75": 74.70837,
+          "AR1": 69.48802
+        }
+      },
+      "diagnostics": {
+        "000": {
+          "hits": {
+            "camera": 32,
+            "sonar": 0,
+            "both": 0
+          },
+          "count": 32
+        },
+        "010": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "020": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "030": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "040": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "050": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        }
+      },
+      "cfg_hash": {
+        "model": "55b5f591d1afbc12fca5d796136612d91778eb64c89cb2412b4dfbf7fd8e6205",
+        "optim_wrapper": "2978695e59179b224becf676f326ad85a7563568bbb0fdcc716006ad206df937",
+        "train_cfg": "59b8f7a989100677865a0d34f11dff837058dbf3a3111d7b67a1f9bf72678f6e",
+        "randomness": "f1164bc6b77f2ae580839d5fe1b3e7b741e09e82e64513a6847ae5bfbbebf4fb",
+        "train_pipeline": "11ad3e6d45ab6f88f82dd2f0ec901aa677c004072112cacc64d0f0956ef56d8e",
+        "train_dataloader": "210af89a7502cda57b6e5c5e48cc5c15d6e583a7b573eef69bb153f0353d6d38",
+        "val_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "test_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "param_scheduler": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "default_hooks": "b6ba2b596d3f14b8d104285d06bb4ba3bd6da7ba38ec1decb26739e26adbf228",
+        "custom_hooks": "d06318c2bb5c4f61e593eaf93b0ba208c56da5e7076fa51c9ec84ed55b1d3ba0"
+      },
+      "implementation": {
+        "evaluate_sonar_2655_pair_fusion.py": "a695311b10594920618969d38b8daa10d6f808f0f649a151452edbdeccea1463",
+        "evaluate_sonar_test885.py": "c8f032ed19a8674b12c2970ecbbd95f9edfe143e3a666ba83096abd23bebdb28",
+        "run_sonar_2655_combinations_queue.py": "c9a3bc91de62008e136ed062714a3e2cabc109e3c315083aba177055c806badb",
+        "run_sonar_teacher_cmold_2655.py": "45a951d0a34dbef67486e49b6af43ab122e1e5effca841ee572aa8c7d76cb5a8",
+        "sonar_2655_combinations_runtime.py": "8995bdfd552c967103bfffdc52be136a19e6ab9495e7036ae526ff181e074ccb",
+        "train_sonar_2655_fusion_teacher.py": "4ca7b2d05d26e8bcc4adde9d0f4038ed5437545d52cb296188f5b8d77bd73ea0"
+      },
+      "checked_options": {
+        "data": "frozen 6:2:2 acoustic Train2655 Val885",
+        "initialization": "fresh COCO-S backbone/neck; random 3-class head; no UXO resume",
+        "augmentation": false,
+        "geometry": "native sonar PNG, keep_ratio fixed640, right/bottom pad114, BGR0-255",
+        "annotation": "assistant reviewed visible sonar echo boxes, not projected or expert GT",
+        "distillation": "CMOLD variable K, threshold 0.10, T=2, weights 0.5/0.5",
+        "development_history": "old val/test used to define coverage; not untouched blind evaluation",
+        "primary_weights": "epoch50 actual raw",
+        "sonar_mirror": true,
+        "camera_multiview": false,
+        "fusion_teacher": false
+      },
+      "logged_scalars": {
+        "1": {
+          "loss": [
+            16,
+            9.97396751,
+            5.57988899,
+            34.9348249
+          ],
+          "kd/loss_obj": [
+            16,
+            0.1474327,
+            0.09216923,
+            0.26497272
+          ],
+          "kd/loss_cls": [
+            16,
+            0.9068336,
+            0.70397785,
+            1.11191107
+          ],
+          "kd/mean_pairs": [
+            16,
+            7.8125,
+            1.875,
+            9.0
+          ],
+          "kd/active_fraction": [
+            16,
+            0.953125,
+            0.25,
+            1.0
+          ],
+          "kd/teacher_candidates": [
+            16,
+            9.0078125,
+            9.0,
+            9.125
+          ],
+          "kd/student_candidates": [
+            16,
+            10.1015625,
+            2.0,
+            15.5
+          ]
+        },
+        "10": {
+          "loss": [
+            16,
+            1.77567583,
+            1.7396213,
+            1.84063722
+          ],
+          "kd/loss_obj": [
+            16,
+            0.01657439,
+            0.01539144,
+            0.0178604
+          ],
+          "kd/loss_cls": [
+            16,
+            0.00614524,
+            0.00410951,
+            0.00948762
+          ],
+          "kd/mean_pairs": [
+            16,
+            8.9609375,
+            8.625,
+            9.125
+          ],
+          "kd/active_fraction": [
+            16,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "kd/teacher_candidates": [
+            16,
+            9.0078125,
+            9.0,
+            9.125
+          ],
+          "kd/student_candidates": [
+            16,
+            9.828125,
+            9.25,
+            10.5
+          ]
+        },
+        "50": {
+          "loss": [
+            16,
+            0.47511687,
+            0.45680493,
+            0.49884566
+          ],
+          "kd/loss_obj": [
+            16,
+            0.00112448,
+            0.00087169,
+            0.00170268
+          ],
+          "kd/loss_cls": [
+            16,
+            0.00187783,
+            0.00159154,
+            0.00230212
+          ],
+          "kd/mean_pairs": [
+            16,
+            9.0,
+            9.0,
+            9.0
+          ],
+          "kd/active_fraction": [
+            16,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "kd/teacher_candidates": [
+            16,
+            9.0078125,
+            9.0,
+            9.125
+          ],
+          "kd/student_candidates": [
+            16,
+            9.15625,
+            9.0,
+            9.375
+          ]
+        }
+      }
+    },
+    "sonar-2655-combinations/seed-0/c-views": {
+      "status": {
+        "status": "completed",
+        "name": "c-views",
+        "seed": 0,
+        "completed_epochs": 50,
+        "updates": 16600,
+        "dataset_sha256": "cc9703fefe1cfb3093a9461081324a18684afef2c2b512169a2751870b37b8e7",
+        "source_freeze_sha256": "a5c24647cffc5679ca00970dacd088b1adc254083c95ca84cadd97a30b439476",
+        "raw_sha256": "ada375745113ec0c8e1158610f8729b6a5b73a103bcfe8e0e8711dfbb3616cd2",
+        "camera_config_sha256": "53801bbfc245c57bac095006ba888b4d6b2ead9119ae0c2e3c4c0e114dfb2566",
+        "checkpoint_sha256": "83b641bb8e44bd9ab8f3d46810e14645b54c637325715512617f8021d821a423",
+        "teacher_sha256": "4754fc17f04537f3238a56f3132d1668261639e7617bc680eaedd04dbde88bdd",
+        "fusion_sha256": null,
+        "acoustic_teacher_sha256": null,
+        "camera_data_sha256": "f1363952156afda42097aa592ca5330a5d8f7d6ae561e9acc5a18e967635f0a6",
+        "torch": "2.7.1+cu128",
+        "cuda": "12.8"
+      },
+      "preflight": {
+        "first_epoch_sampler_sha256": "c132ea3561f4e59d73dba9a3c145b78a88720f32dac5ca96c5bd34dfd6cc5808",
+        "full_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.8572309613227844,
+          "uncoupled_sonar/loss_bbox": 4.80816650390625,
+          "uncoupled_sonar/loss_obj": 89.30631256103516
+        },
+        "full_kd_losses": {
+          "kd/loss_obj": 0.08225050568580627,
+          "kd/loss_cls": 2.1186394691467285,
+          "kd/mean_pairs": 9.0,
+          "kd/active_fraction": 1.0,
+          "kd/teacher_candidates": 9.0,
+          "kd/student_candidates": 2005.0
+        },
+        "tail_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.8931674957275391,
+          "uncoupled_sonar/loss_bbox": 4.828469276428223,
+          "uncoupled_sonar/loss_obj": 89.5279769897461
+        },
+        "tail_kd_losses": {
+          "kd/loss_obj": 0.08190178871154785,
+          "kd/loss_cls": 2.2352921962738037,
+          "kd/mean_pairs": 9.0,
+          "kd/active_fraction": 1.0,
+          "kd/teacher_candidates": 9.0,
+          "kd/student_candidates": 1834.1429443359375
+        }
+      },
+      "summary": {
+        "010": {
+          "mAP": 52.14121,
+          "AP50": 87.00047,
+          "AP75": 60.21334,
+          "AR1": 59.15119
+        },
+        "020": {
+          "mAP": 50.62089,
+          "AP50": 84.82484,
+          "AP75": 56.87858,
+          "AR1": 58.81349
+        },
+        "030": {
+          "mAP": 54.91558,
+          "AP50": 87.77752,
+          "AP75": 63.31194,
+          "AR1": 61.20855
+        },
+        "040": {
+          "mAP": 55.54504,
+          "AP50": 89.60485,
+          "AP75": 63.31311,
+          "AR1": 62.32878
+        },
+        "050": {
+          "mAP": 56.52592,
+          "AP50": 91.38627,
+          "AP75": 64.82102,
+          "AR1": 63.26262
+        }
+      },
+      "diagnostics": {
+        "000": {
+          "hits": {
+            "camera": 32,
+            "sonar": 0,
+            "both": 0
+          },
+          "count": 32
+        },
+        "010": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "020": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "030": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "040": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "050": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        }
+      },
+      "cfg_hash": {
+        "model": "55b5f591d1afbc12fca5d796136612d91778eb64c89cb2412b4dfbf7fd8e6205",
+        "optim_wrapper": "2978695e59179b224becf676f326ad85a7563568bbb0fdcc716006ad206df937",
+        "train_cfg": "59b8f7a989100677865a0d34f11dff837058dbf3a3111d7b67a1f9bf72678f6e",
+        "randomness": "f1164bc6b77f2ae580839d5fe1b3e7b741e09e82e64513a6847ae5bfbbebf4fb",
+        "train_pipeline": "11ad3e6d45ab6f88f82dd2f0ec901aa677c004072112cacc64d0f0956ef56d8e",
+        "train_dataloader": "210af89a7502cda57b6e5c5e48cc5c15d6e583a7b573eef69bb153f0353d6d38",
+        "val_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "test_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "param_scheduler": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "default_hooks": "b6ba2b596d3f14b8d104285d06bb4ba3bd6da7ba38ec1decb26739e26adbf228",
+        "custom_hooks": "d06318c2bb5c4f61e593eaf93b0ba208c56da5e7076fa51c9ec84ed55b1d3ba0"
+      },
+      "implementation": {
+        "evaluate_sonar_2655_pair_fusion.py": "a695311b10594920618969d38b8daa10d6f808f0f649a151452edbdeccea1463",
+        "evaluate_sonar_test885.py": "c8f032ed19a8674b12c2970ecbbd95f9edfe143e3a666ba83096abd23bebdb28",
+        "run_sonar_2655_combinations_queue.py": "c9a3bc91de62008e136ed062714a3e2cabc109e3c315083aba177055c806badb",
+        "run_sonar_teacher_cmold_2655.py": "45a951d0a34dbef67486e49b6af43ab122e1e5effca841ee572aa8c7d76cb5a8",
+        "sonar_2655_combinations_runtime.py": "8995bdfd552c967103bfffdc52be136a19e6ab9495e7036ae526ff181e074ccb",
+        "train_sonar_2655_fusion_teacher.py": "4ca7b2d05d26e8bcc4adde9d0f4038ed5437545d52cb296188f5b8d77bd73ea0"
+      },
+      "checked_options": {
+        "data": "frozen 6:2:2 acoustic Train2655 Val885",
+        "initialization": "fresh COCO-S backbone/neck; random 3-class head; no UXO resume",
+        "augmentation": false,
+        "geometry": "native sonar PNG, keep_ratio fixed640, right/bottom pad114, BGR0-255",
+        "annotation": "assistant reviewed visible sonar echo boxes, not projected or expert GT",
+        "distillation": "CMOLD variable K, threshold 0.10, T=2, weights 0.5/0.5",
+        "development_history": "old val/test used to define coverage; not untouched blind evaluation",
+        "primary_weights": "epoch50 actual raw",
+        "sonar_mirror": false,
+        "camera_multiview": true,
+        "fusion_teacher": false
+      },
+      "logged_scalars": {
+        "1": {
+          "loss": [
+            16,
+            9.54682186,
+            4.90646865,
+            34.79749813
+          ],
+          "kd/loss_obj": [
+            16,
+            0.13987849,
+            0.08106075,
+            0.24793256
+          ],
+          "kd/loss_cls": [
+            16,
+            0.74097241,
+            0.4215183,
+            1.18996089
+          ],
+          "kd/mean_pairs": [
+            16,
+            8.12239587,
+            5.625,
+            9.04166698
+          ],
+          "kd/active_fraction": [
+            16,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "kd/teacher_candidates": [
+            16,
+            9.01562506,
+            9.0,
+            9.125
+          ],
+          "kd/student_candidates": [
+            16,
+            10.4921875,
+            6.75,
+            13.75
+          ]
+        },
+        "10": {
+          "loss": [
+            16,
+            1.65076612,
+            1.56796455,
+            1.82224031
+          ],
+          "kd/loss_obj": [
+            16,
+            0.01344614,
+            0.01166112,
+            0.01592328
+          ],
+          "kd/loss_cls": [
+            16,
+            0.01296342,
+            0.00315672,
+            0.05238056
+          ],
+          "kd/mean_pairs": [
+            16,
+            8.95052087,
+            8.75,
+            9.08333397
+          ],
+          "kd/active_fraction": [
+            16,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "kd/teacher_candidates": [
+            16,
+            9.00781256,
+            9.0,
+            9.08333397
+          ],
+          "kd/student_candidates": [
+            16,
+            9.6875,
+            8.75,
+            10.125
+          ]
+        },
+        "50": {
+          "loss": [
+            16,
+            0.29528877,
+            0.27673732,
+            0.31798627
+          ],
+          "kd/loss_obj": [
+            16,
+            0.00033721,
+            0.00017263,
+            0.00062202
+          ],
+          "kd/loss_cls": [
+            16,
+            0.00181717,
+            0.00163915,
+            0.00207854
+          ],
+          "kd/mean_pairs": [
+            16,
+            9.0,
+            9.0,
+            9.0
+          ],
+          "kd/active_fraction": [
+            16,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "kd/teacher_candidates": [
+            16,
+            9.01562506,
+            9.0,
+            9.125
+          ],
+          "kd/student_candidates": [
+            16,
+            9.078125,
+            9.0,
+            9.5
+          ]
+        }
+      }
+    },
+    "sonar-2655-combinations/seed-0/c-views-flip": {
+      "status": {
+        "status": "completed",
+        "name": "c-views-flip",
+        "seed": 0,
+        "completed_epochs": 50,
+        "updates": 16600,
+        "dataset_sha256": "cc9703fefe1cfb3093a9461081324a18684afef2c2b512169a2751870b37b8e7",
+        "source_freeze_sha256": "a5c24647cffc5679ca00970dacd088b1adc254083c95ca84cadd97a30b439476",
+        "raw_sha256": "1a6af7cc67301579554091dad2552a0859a59a0fc56615df810ca3a10ece56d1",
+        "camera_config_sha256": "53801bbfc245c57bac095006ba888b4d6b2ead9119ae0c2e3c4c0e114dfb2566",
+        "checkpoint_sha256": "279fcb057a4116c9b982d47ca7343388bb91ea11efef0e65e45d1f2b6f96c07c",
+        "teacher_sha256": "4754fc17f04537f3238a56f3132d1668261639e7617bc680eaedd04dbde88bdd",
+        "fusion_sha256": null,
+        "acoustic_teacher_sha256": null,
+        "camera_data_sha256": "f1363952156afda42097aa592ca5330a5d8f7d6ae561e9acc5a18e967635f0a6",
+        "torch": "2.7.1+cu128",
+        "cuda": "12.8"
+      },
+      "preflight": {
+        "first_epoch_sampler_sha256": "c132ea3561f4e59d73dba9a3c145b78a88720f32dac5ca96c5bd34dfd6cc5808",
+        "full_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.6413171291351318,
+          "uncoupled_sonar/loss_bbox": 4.892720699310303,
+          "uncoupled_sonar/loss_obj": 89.4037094116211
+        },
+        "full_kd_losses": {
+          "kd/loss_obj": 0.08427558839321136,
+          "kd/loss_cls": 2.1973509788513184,
+          "kd/mean_pairs": 9.0,
+          "kd/active_fraction": 1.0,
+          "kd/teacher_candidates": 9.0,
+          "kd/student_candidates": 2004.625
+        },
+        "tail_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.8695139288902283,
+          "uncoupled_sonar/loss_bbox": 4.836275577545166,
+          "uncoupled_sonar/loss_obj": 89.62932586669922
+        },
+        "tail_kd_losses": {
+          "kd/loss_obj": 0.08481872081756592,
+          "kd/loss_cls": 2.232719659805298,
+          "kd/mean_pairs": 9.0,
+          "kd/active_fraction": 1.0,
+          "kd/teacher_candidates": 9.0,
+          "kd/student_candidates": 1833.857177734375
+        }
+      },
+      "summary": {
+        "010": {
+          "mAP": 59.54988,
+          "AP50": 96.26151,
+          "AP75": 69.19898,
+          "AR1": 65.8623
+        },
+        "020": {
+          "mAP": 64.90357,
+          "AP50": 97.4855,
+          "AP75": 81.31122,
+          "AR1": 70.3153
+        },
+        "030": {
+          "mAP": 63.14439,
+          "AP50": 97.45508,
+          "AP75": 73.98419,
+          "AR1": 68.86968
+        },
+        "040": {
+          "mAP": 64.18565,
+          "AP50": 97.40825,
+          "AP75": 76.54748,
+          "AR1": 69.21407
+        },
+        "050": {
+          "mAP": 65.11129,
+          "AP50": 97.40574,
+          "AP75": 78.27438,
+          "AR1": 70.11712
+        }
+      },
+      "diagnostics": {
+        "000": {
+          "hits": {
+            "camera": 32,
+            "sonar": 0,
+            "both": 0
+          },
+          "count": 32
+        },
+        "010": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "020": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "030": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "040": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "050": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        }
+      },
+      "cfg_hash": {
+        "model": "55b5f591d1afbc12fca5d796136612d91778eb64c89cb2412b4dfbf7fd8e6205",
+        "optim_wrapper": "2978695e59179b224becf676f326ad85a7563568bbb0fdcc716006ad206df937",
+        "train_cfg": "59b8f7a989100677865a0d34f11dff837058dbf3a3111d7b67a1f9bf72678f6e",
+        "randomness": "f1164bc6b77f2ae580839d5fe1b3e7b741e09e82e64513a6847ae5bfbbebf4fb",
+        "train_pipeline": "11ad3e6d45ab6f88f82dd2f0ec901aa677c004072112cacc64d0f0956ef56d8e",
+        "train_dataloader": "210af89a7502cda57b6e5c5e48cc5c15d6e583a7b573eef69bb153f0353d6d38",
+        "val_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "test_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "param_scheduler": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "default_hooks": "b6ba2b596d3f14b8d104285d06bb4ba3bd6da7ba38ec1decb26739e26adbf228",
+        "custom_hooks": "d06318c2bb5c4f61e593eaf93b0ba208c56da5e7076fa51c9ec84ed55b1d3ba0"
+      },
+      "implementation": {
+        "evaluate_sonar_2655_pair_fusion.py": "a695311b10594920618969d38b8daa10d6f808f0f649a151452edbdeccea1463",
+        "evaluate_sonar_test885.py": "c8f032ed19a8674b12c2970ecbbd95f9edfe143e3a666ba83096abd23bebdb28",
+        "run_sonar_2655_combinations_queue.py": "c9a3bc91de62008e136ed062714a3e2cabc109e3c315083aba177055c806badb",
+        "run_sonar_teacher_cmold_2655.py": "45a951d0a34dbef67486e49b6af43ab122e1e5effca841ee572aa8c7d76cb5a8",
+        "sonar_2655_combinations_runtime.py": "8995bdfd552c967103bfffdc52be136a19e6ab9495e7036ae526ff181e074ccb",
+        "train_sonar_2655_fusion_teacher.py": "5c2ea95f4f09ac5260f575d2f62ef6b990fbe67b46e31bc3db4c39718ffee9ac"
+      },
+      "checked_options": {
+        "data": "frozen 6:2:2 acoustic Train2655 Val885",
+        "initialization": "fresh COCO-S backbone/neck; random 3-class head; no UXO resume",
+        "augmentation": false,
+        "geometry": "native sonar PNG, keep_ratio fixed640, right/bottom pad114, BGR0-255",
+        "annotation": "assistant reviewed visible sonar echo boxes, not projected or expert GT",
+        "distillation": "CMOLD variable K, threshold 0.10, T=2, weights 0.5/0.5",
+        "development_history": "old val/test used to define coverage; not untouched blind evaluation",
+        "primary_weights": "epoch50 actual raw",
+        "sonar_mirror": true,
+        "camera_multiview": true,
+        "fusion_teacher": false
+      },
+      "logged_scalars": {
+        "1": {
+          "loss": [
+            16,
+            9.83254686,
+            5.26821587,
+            34.75886946
+          ],
+          "kd/loss_obj": [
+            16,
+            0.1445639,
+            0.08226164,
+            0.24385848
+          ],
+          "kd/loss_cls": [
+            16,
+            0.89666778,
+            0.67677742,
+            1.13431916
+          ],
+          "kd/mean_pairs": [
+            16,
+            8.41666669,
+            7.0,
+            9.0
+          ],
+          "kd/active_fraction": [
+            16,
+            0.9921875,
+            0.875,
+            1.0
+          ],
+          "kd/teacher_candidates": [
+            16,
+            9.01562506,
+            9.0,
+            9.125
+          ],
+          "kd/student_candidates": [
+            16,
+            10.75,
+            8.5,
+            13.5
+          ]
+        },
+        "10": {
+          "loss": [
+            16,
+            1.78533139,
+            1.72224802,
+            1.86083404
+          ],
+          "kd/loss_obj": [
+            16,
+            0.01597448,
+            0.0146989,
+            0.0172974
+          ],
+          "kd/loss_cls": [
+            16,
+            0.00664947,
+            0.00374262,
+            0.01121503
+          ],
+          "kd/mean_pairs": [
+            16,
+            8.93750006,
+            8.75,
+            9.08333397
+          ],
+          "kd/active_fraction": [
+            16,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "kd/teacher_candidates": [
+            16,
+            9.00781256,
+            9.0,
+            9.08333397
+          ],
+          "kd/student_candidates": [
+            16,
+            9.71875,
+            8.75,
+            10.25
+          ]
+        },
+        "50": {
+          "loss": [
+            16,
+            0.51164267,
+            0.49479844,
+            0.53730371
+          ],
+          "kd/loss_obj": [
+            16,
+            0.00134115,
+            0.00100415,
+            0.00193124
+          ],
+          "kd/loss_cls": [
+            16,
+            0.00215412,
+            0.00176236,
+            0.00277249
+          ],
+          "kd/mean_pairs": [
+            16,
+            9.0,
+            9.0,
+            9.0
+          ],
+          "kd/active_fraction": [
+            16,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "kd/teacher_candidates": [
+            16,
+            9.01562506,
+            9.0,
+            9.125
+          ],
+          "kd/student_candidates": [
+            16,
+            9.171875,
+            9.0,
+            9.5
+          ]
+        }
+      }
+    },
+    "sonar-2655-combinations/seed-0/f": {
+      "status": {
+        "status": "completed",
+        "name": "f",
+        "seed": 0,
+        "completed_epochs": 50,
+        "updates": 16600,
+        "dataset_sha256": "cc9703fefe1cfb3093a9461081324a18684afef2c2b512169a2751870b37b8e7",
+        "source_freeze_sha256": "a5c24647cffc5679ca00970dacd088b1adc254083c95ca84cadd97a30b439476",
+        "raw_sha256": "3077b2f2b13a6ced1442f6599e7588e1676fc3f1535737e1d83a7a0d76495f5b",
+        "camera_config_sha256": "53801bbfc245c57bac095006ba888b4d6b2ead9119ae0c2e3c4c0e114dfb2566",
+        "checkpoint_sha256": "7145eff31cf02a93ba7c14177ca98e5f8e89e34f3a2e650d5428ed384ca8f436",
+        "teacher_sha256": "4754fc17f04537f3238a56f3132d1668261639e7617bc680eaedd04dbde88bdd",
+        "fusion_sha256": "f32e1ac0e0096aff69af45a34138ae3d620f7b14649e14b1e11138a71f3670f3",
+        "acoustic_teacher_sha256": "b0716e1d9a577f40c16d7bc65d474ebbafdfcb4009fc1cb27e33feb0c084197c",
+        "camera_data_sha256": "f1363952156afda42097aa592ca5330a5d8f7d6ae561e9acc5a18e967635f0a6",
+        "torch": "2.7.1+cu128",
+        "cuda": "12.8"
+      },
+      "preflight": {
+        "first_epoch_sampler_sha256": "c132ea3561f4e59d73dba9a3c145b78a88720f32dac5ca96c5bd34dfd6cc5808",
+        "full_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.8572309613227844,
+          "uncoupled_sonar/loss_bbox": 4.80816650390625,
+          "uncoupled_sonar/loss_obj": 89.30631256103516
+        },
+        "full_kd_losses": {
+          "kd/loss_obj": 0.08270823955535889,
+          "kd/loss_cls": 2.1197547912597656,
+          "kd/mean_pairs": 9.25,
+          "kd/active_fraction": 1.0,
+          "kd/teacher_candidates": 9.25,
+          "kd/student_candidates": 2005.0
+        },
+        "tail_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.8931674957275391,
+          "uncoupled_sonar/loss_bbox": 4.828469276428223,
+          "uncoupled_sonar/loss_obj": 89.5279769897461
+        },
+        "tail_kd_losses": {
+          "kd/loss_obj": 0.08230499178171158,
+          "kd/loss_cls": 2.2328600883483887,
+          "kd/mean_pairs": 9.0,
+          "kd/active_fraction": 1.0,
+          "kd/teacher_candidates": 9.0,
+          "kd/student_candidates": 1834.1429443359375
+        }
+      },
+      "summary": {
+        "010": {
+          "mAP": 56.09642,
+          "AP50": 91.09949,
+          "AP75": 64.56545,
+          "AR1": 62.15728
+        },
+        "020": {
+          "mAP": 57.18231,
+          "AP50": 90.3628,
+          "AP75": 70.39505,
+          "AR1": 64.3162
+        },
+        "030": {
+          "mAP": 57.78722,
+          "AP50": 95.53202,
+          "AP75": 67.10068,
+          "AR1": 65.39456
+        },
+        "040": {
+          "mAP": 58.96542,
+          "AP50": 95.89591,
+          "AP75": 69.19284,
+          "AR1": 66.52735
+        },
+        "050": {
+          "mAP": 58.45758,
+          "AP50": 95.84137,
+          "AP75": 67.19374,
+          "AR1": 66.36399
+        }
+      },
+      "diagnostics": {
+        "000": {
+          "hits": {
+            "camera": 32,
+            "sonar": 0,
+            "both": 0
+          },
+          "count": 32
+        },
+        "010": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "020": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "030": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "040": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "050": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        }
+      },
+      "cfg_hash": {
+        "model": "55b5f591d1afbc12fca5d796136612d91778eb64c89cb2412b4dfbf7fd8e6205",
+        "optim_wrapper": "2978695e59179b224becf676f326ad85a7563568bbb0fdcc716006ad206df937",
+        "train_cfg": "59b8f7a989100677865a0d34f11dff837058dbf3a3111d7b67a1f9bf72678f6e",
+        "randomness": "f1164bc6b77f2ae580839d5fe1b3e7b741e09e82e64513a6847ae5bfbbebf4fb",
+        "train_pipeline": "11ad3e6d45ab6f88f82dd2f0ec901aa677c004072112cacc64d0f0956ef56d8e",
+        "train_dataloader": "210af89a7502cda57b6e5c5e48cc5c15d6e583a7b573eef69bb153f0353d6d38",
+        "val_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "test_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "param_scheduler": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "default_hooks": "b6ba2b596d3f14b8d104285d06bb4ba3bd6da7ba38ec1decb26739e26adbf228",
+        "custom_hooks": "d06318c2bb5c4f61e593eaf93b0ba208c56da5e7076fa51c9ec84ed55b1d3ba0"
+      },
+      "implementation": {
+        "evaluate_sonar_2655_pair_fusion.py": "a695311b10594920618969d38b8daa10d6f808f0f649a151452edbdeccea1463",
+        "evaluate_sonar_test885.py": "c8f032ed19a8674b12c2970ecbbd95f9edfe143e3a666ba83096abd23bebdb28",
+        "run_sonar_2655_combinations_queue.py": "c9a3bc91de62008e136ed062714a3e2cabc109e3c315083aba177055c806badb",
+        "run_sonar_teacher_cmold_2655.py": "45a951d0a34dbef67486e49b6af43ab122e1e5effca841ee572aa8c7d76cb5a8",
+        "sonar_2655_combinations_runtime.py": "8995bdfd552c967103bfffdc52be136a19e6ab9495e7036ae526ff181e074ccb",
+        "train_sonar_2655_fusion_teacher.py": "5c2ea95f4f09ac5260f575d2f62ef6b990fbe67b46e31bc3db4c39718ffee9ac"
+      },
+      "checked_options": {
+        "data": "frozen 6:2:2 acoustic Train2655 Val885",
+        "initialization": "fresh COCO-S backbone/neck; random 3-class head; no UXO resume",
+        "augmentation": false,
+        "geometry": "native sonar PNG, keep_ratio fixed640, right/bottom pad114, BGR0-255",
+        "annotation": "assistant reviewed visible sonar echo boxes, not projected or expert GT",
+        "distillation": "CMOLD variable K, threshold 0.10, T=2, weights 0.5/0.5",
+        "development_history": "old val/test used to define coverage; not untouched blind evaluation",
+        "primary_weights": "epoch50 actual raw",
+        "sonar_mirror": false,
+        "camera_multiview": false,
+        "fusion_teacher": true
+      },
+      "logged_scalars": {
+        "1": {
+          "loss": [
+            16,
+            9.69730791,
+            4.89878583,
+            34.97400517
+          ],
+          "kd/loss_obj": [
+            16,
+            0.13987048,
+            0.07829426,
+            0.27209785
+          ],
+          "kd/loss_cls": [
+            16,
+            0.82269201,
+            0.50323538,
+            1.12311068
+          ],
+          "kd/mean_pairs": [
+            16,
+            7.9921875,
+            3.375,
+            9.0
+          ],
+          "kd/active_fraction": [
+            16,
+            0.984375,
+            0.875,
+            1.0
+          ],
+          "kd/teacher_candidates": [
+            16,
+            9.015625,
+            9.0,
+            9.125
+          ],
+          "kd/student_candidates": [
+            16,
+            10.015625,
+            3.375,
+            12.75
+          ]
+        },
+        "10": {
+          "loss": [
+            16,
+            1.58899188,
+            1.55337273,
+            1.61895304
+          ],
+          "kd/loss_obj": [
+            16,
+            0.01247259,
+            0.01150966,
+            0.01337042
+          ],
+          "kd/loss_cls": [
+            16,
+            0.00469077,
+            0.00321684,
+            0.00626529
+          ],
+          "kd/mean_pairs": [
+            16,
+            8.984375,
+            8.875,
+            9.125
+          ],
+          "kd/active_fraction": [
+            16,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "kd/teacher_candidates": [
+            16,
+            9.015625,
+            9.0,
+            9.125
+          ],
+          "kd/student_candidates": [
+            16,
+            9.6171875,
+            9.25,
+            10.125
+          ]
+        },
+        "50": {
+          "loss": [
+            16,
+            0.28540585,
+            0.2702064,
+            0.3023246
+          ],
+          "kd/loss_obj": [
+            16,
+            0.00025412,
+            0.00017703,
+            0.00034236
+          ],
+          "kd/loss_cls": [
+            16,
+            0.00160786,
+            0.00151256,
+            0.00183866
+          ],
+          "kd/mean_pairs": [
+            16,
+            9.0,
+            9.0,
+            9.0
+          ],
+          "kd/active_fraction": [
+            16,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "kd/teacher_candidates": [
+            16,
+            9.015625,
+            9.0,
+            9.125
+          ],
+          "kd/student_candidates": [
+            16,
+            9.0390625,
+            9.0,
+            9.125
+          ]
+        }
+      }
+    },
+    "sonar-2655-combinations/seed-0/f-flip": {
+      "status": {
+        "status": "completed",
+        "name": "f-flip",
+        "seed": 0,
+        "completed_epochs": 50,
+        "updates": 16600,
+        "dataset_sha256": "cc9703fefe1cfb3093a9461081324a18684afef2c2b512169a2751870b37b8e7",
+        "source_freeze_sha256": "a5c24647cffc5679ca00970dacd088b1adc254083c95ca84cadd97a30b439476",
+        "raw_sha256": "f8446008ffc644fd6f9e152d82408f44024a93fdd4a7a1b6b7b8522c8b086380",
+        "camera_config_sha256": "53801bbfc245c57bac095006ba888b4d6b2ead9119ae0c2e3c4c0e114dfb2566",
+        "checkpoint_sha256": "696864748e552c229f33bd5fd780062205ec02e82cd45fa80ceb6d686e51621d",
+        "teacher_sha256": "4754fc17f04537f3238a56f3132d1668261639e7617bc680eaedd04dbde88bdd",
+        "fusion_sha256": "f32e1ac0e0096aff69af45a34138ae3d620f7b14649e14b1e11138a71f3670f3",
+        "acoustic_teacher_sha256": "b0716e1d9a577f40c16d7bc65d474ebbafdfcb4009fc1cb27e33feb0c084197c",
+        "camera_data_sha256": "f1363952156afda42097aa592ca5330a5d8f7d6ae561e9acc5a18e967635f0a6",
+        "torch": "2.7.1+cu128",
+        "cuda": "12.8"
+      },
+      "preflight": {
+        "first_epoch_sampler_sha256": "c132ea3561f4e59d73dba9a3c145b78a88720f32dac5ca96c5bd34dfd6cc5808",
+        "full_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.6413171291351318,
+          "uncoupled_sonar/loss_bbox": 4.892720699310303,
+          "uncoupled_sonar/loss_obj": 89.4037094116211
+        },
+        "full_kd_losses": {
+          "kd/loss_obj": 0.07539714872837067,
+          "kd/loss_cls": 1.8522262573242188,
+          "kd/mean_pairs": 9.25,
+          "kd/active_fraction": 1.0,
+          "kd/teacher_candidates": 9.25,
+          "kd/student_candidates": 2004.625
+        },
+        "tail_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.8695139288902283,
+          "uncoupled_sonar/loss_bbox": 4.836275577545166,
+          "uncoupled_sonar/loss_obj": 89.62932586669922
+        },
+        "tail_kd_losses": {
+          "kd/loss_obj": 0.08075126260519028,
+          "kd/loss_cls": 2.206170082092285,
+          "kd/mean_pairs": 9.142857551574707,
+          "kd/active_fraction": 1.0,
+          "kd/teacher_candidates": 9.142857551574707,
+          "kd/student_candidates": 1833.857177734375
+        }
+      },
+      "summary": {
+        "010": {
+          "mAP": 61.59229,
+          "AP50": 95.90792,
+          "AP75": 74.95179,
+          "AR1": 68.09817
+        },
+        "020": {
+          "mAP": 64.05098,
+          "AP50": 97.19554,
+          "AP75": 79.1519,
+          "AR1": 69.64623
+        },
+        "030": {
+          "mAP": 64.45502,
+          "AP50": 97.86533,
+          "AP75": 81.01302,
+          "AR1": 69.87675
+        },
+        "040": {
+          "mAP": 65.85783,
+          "AP50": 97.09276,
+          "AP75": 81.03563,
+          "AR1": 71.68696
+        },
+        "050": {
+          "mAP": 66.42252,
+          "AP50": 96.897,
+          "AP75": 81.77505,
+          "AR1": 72.15084
+        }
+      },
+      "diagnostics": {
+        "000": {
+          "hits": {
+            "camera": 32,
+            "sonar": 0,
+            "both": 0
+          },
+          "count": 32
+        },
+        "010": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "020": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "030": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "040": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "050": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        }
+      },
+      "cfg_hash": {
+        "model": "55b5f591d1afbc12fca5d796136612d91778eb64c89cb2412b4dfbf7fd8e6205",
+        "optim_wrapper": "2978695e59179b224becf676f326ad85a7563568bbb0fdcc716006ad206df937",
+        "train_cfg": "59b8f7a989100677865a0d34f11dff837058dbf3a3111d7b67a1f9bf72678f6e",
+        "randomness": "f1164bc6b77f2ae580839d5fe1b3e7b741e09e82e64513a6847ae5bfbbebf4fb",
+        "train_pipeline": "11ad3e6d45ab6f88f82dd2f0ec901aa677c004072112cacc64d0f0956ef56d8e",
+        "train_dataloader": "210af89a7502cda57b6e5c5e48cc5c15d6e583a7b573eef69bb153f0353d6d38",
+        "val_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "test_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "param_scheduler": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "default_hooks": "b6ba2b596d3f14b8d104285d06bb4ba3bd6da7ba38ec1decb26739e26adbf228",
+        "custom_hooks": "d06318c2bb5c4f61e593eaf93b0ba208c56da5e7076fa51c9ec84ed55b1d3ba0"
+      },
+      "implementation": {
+        "evaluate_sonar_2655_pair_fusion.py": "a695311b10594920618969d38b8daa10d6f808f0f649a151452edbdeccea1463",
+        "evaluate_sonar_test885.py": "c8f032ed19a8674b12c2970ecbbd95f9edfe143e3a666ba83096abd23bebdb28",
+        "run_sonar_2655_combinations_queue.py": "c9a3bc91de62008e136ed062714a3e2cabc109e3c315083aba177055c806badb",
+        "run_sonar_teacher_cmold_2655.py": "45a951d0a34dbef67486e49b6af43ab122e1e5effca841ee572aa8c7d76cb5a8",
+        "sonar_2655_combinations_runtime.py": "8995bdfd552c967103bfffdc52be136a19e6ab9495e7036ae526ff181e074ccb",
+        "train_sonar_2655_fusion_teacher.py": "5c2ea95f4f09ac5260f575d2f62ef6b990fbe67b46e31bc3db4c39718ffee9ac"
+      },
+      "checked_options": {
+        "data": "frozen 6:2:2 acoustic Train2655 Val885",
+        "initialization": "fresh COCO-S backbone/neck; random 3-class head; no UXO resume",
+        "augmentation": false,
+        "geometry": "native sonar PNG, keep_ratio fixed640, right/bottom pad114, BGR0-255",
+        "annotation": "assistant reviewed visible sonar echo boxes, not projected or expert GT",
+        "distillation": "CMOLD variable K, threshold 0.10, T=2, weights 0.5/0.5",
+        "development_history": "old val/test used to define coverage; not untouched blind evaluation",
+        "primary_weights": "epoch50 actual raw",
+        "sonar_mirror": true,
+        "camera_multiview": false,
+        "fusion_teacher": true
+      },
+      "logged_scalars": {
+        "1": {
+          "loss": [
+            16,
+            9.77467396,
+            5.30828591,
+            34.87260022
+          ],
+          "kd/loss_obj": [
+            16,
+            0.13842895,
+            0.07891895,
+            0.25268879
+          ],
+          "kd/loss_cls": [
+            16,
+            0.87467262,
+            0.65889538,
+            1.21349627
+          ],
+          "kd/mean_pairs": [
+            16,
+            8.15625,
+            5.875,
+            9.0
+          ],
+          "kd/active_fraction": [
+            16,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "kd/teacher_candidates": [
+            16,
+            8.78125,
+            8.25,
+            9.25
+          ],
+          "kd/student_candidates": [
+            16,
+            10.9296875,
+            5.875,
+            13.375
+          ]
+        },
+        "10": {
+          "loss": [
+            16,
+            1.97260021,
+            1.88436957,
+            2.0900778
+          ],
+          "kd/loss_obj": [
+            16,
+            0.01495429,
+            0.01409321,
+            0.01613086
+          ],
+          "kd/loss_cls": [
+            16,
+            0.11613007,
+            0.08452572,
+            0.15911417
+          ],
+          "kd/mean_pairs": [
+            16,
+            8.640625,
+            7.625,
+            9.375
+          ],
+          "kd/active_fraction": [
+            16,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "kd/teacher_candidates": [
+            16,
+            8.796875,
+            7.75,
+            9.5
+          ],
+          "kd/student_candidates": [
+            16,
+            9.8671875,
+            9.125,
+            11.0
+          ]
+        },
+        "50": {
+          "loss": [
+            16,
+            0.68125328,
+            0.64290531,
+            0.71623662
+          ],
+          "kd/loss_obj": [
+            16,
+            0.0039116,
+            0.00305479,
+            0.00493889
+          ],
+          "kd/loss_cls": [
+            16,
+            0.09441325,
+            0.08107981,
+            0.10444127
+          ],
+          "kd/mean_pairs": [
+            16,
+            8.6640625,
+            7.875,
+            9.0
+          ],
+          "kd/active_fraction": [
+            16,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "kd/teacher_candidates": [
+            16,
+            8.7734375,
+            7.875,
+            9.375
+          ],
+          "kd/student_candidates": [
+            16,
+            9.2265625,
+            9.0,
+            10.0
+          ]
+        }
+      }
+    },
+    "sonar-2655-combinations/seed-0/f-views": {
+      "status": {
+        "status": "completed",
+        "name": "f-views",
+        "seed": 0,
+        "completed_epochs": 50,
+        "updates": 16600,
+        "dataset_sha256": "cc9703fefe1cfb3093a9461081324a18684afef2c2b512169a2751870b37b8e7",
+        "source_freeze_sha256": "a5c24647cffc5679ca00970dacd088b1adc254083c95ca84cadd97a30b439476",
+        "raw_sha256": "ca5df4afaf701d6f4218a6343a24b04f3be319e8b03327ac4fe0076948b64dbb",
+        "camera_config_sha256": "53801bbfc245c57bac095006ba888b4d6b2ead9119ae0c2e3c4c0e114dfb2566",
+        "checkpoint_sha256": "9f9e96b9eb105182295ed8323bf1e4a3cbe9ee4fc6d8d20da2eaba3f63ec6d2b",
+        "teacher_sha256": "4754fc17f04537f3238a56f3132d1668261639e7617bc680eaedd04dbde88bdd",
+        "fusion_sha256": "f32e1ac0e0096aff69af45a34138ae3d620f7b14649e14b1e11138a71f3670f3",
+        "acoustic_teacher_sha256": "b0716e1d9a577f40c16d7bc65d474ebbafdfcb4009fc1cb27e33feb0c084197c",
+        "camera_data_sha256": "f1363952156afda42097aa592ca5330a5d8f7d6ae561e9acc5a18e967635f0a6",
+        "torch": "2.7.1+cu128",
+        "cuda": "12.8"
+      },
+      "preflight": {
+        "first_epoch_sampler_sha256": "c132ea3561f4e59d73dba9a3c145b78a88720f32dac5ca96c5bd34dfd6cc5808",
+        "full_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.8572309613227844,
+          "uncoupled_sonar/loss_bbox": 4.80816650390625,
+          "uncoupled_sonar/loss_obj": 89.30631256103516
+        },
+        "full_kd_losses": {
+          "kd/loss_obj": 0.08270823955535889,
+          "kd/loss_cls": 2.1197547912597656,
+          "kd/mean_pairs": 9.25,
+          "kd/active_fraction": 1.0,
+          "kd/teacher_candidates": 9.25,
+          "kd/student_candidates": 2005.0
+        },
+        "tail_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.8931674957275391,
+          "uncoupled_sonar/loss_bbox": 4.828469276428223,
+          "uncoupled_sonar/loss_obj": 89.5279769897461
+        },
+        "tail_kd_losses": {
+          "kd/loss_obj": 0.08230499923229218,
+          "kd/loss_cls": 2.2328600883483887,
+          "kd/mean_pairs": 9.0,
+          "kd/active_fraction": 1.0,
+          "kd/teacher_candidates": 9.0,
+          "kd/student_candidates": 1834.1429443359375
+        }
+      },
+      "summary": {
+        "010": {
+          "mAP": 52.62732,
+          "AP50": 91.43369,
+          "AP75": 59.65614,
+          "AR1": 59.83128
+        },
+        "020": {
+          "mAP": 56.85261,
+          "AP50": 94.05246,
+          "AP75": 63.64045,
+          "AR1": 63.00944
+        },
+        "030": {
+          "mAP": 60.69741,
+          "AP50": 94.9628,
+          "AP75": 70.64453,
+          "AR1": 67.16284
+        },
+        "040": {
+          "mAP": 59.28054,
+          "AP50": 96.21353,
+          "AP75": 66.856,
+          "AR1": 66.0028
+        },
+        "050": {
+          "mAP": 59.3175,
+          "AP50": 96.50551,
+          "AP75": 66.23382,
+          "AR1": 66.50212
+        }
+      },
+      "diagnostics": {
+        "000": {
+          "hits": {
+            "camera": 32,
+            "sonar": 0,
+            "both": 0
+          },
+          "count": 32
+        },
+        "010": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "020": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "030": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "040": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "050": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        }
+      },
+      "cfg_hash": {
+        "model": "55b5f591d1afbc12fca5d796136612d91778eb64c89cb2412b4dfbf7fd8e6205",
+        "optim_wrapper": "2978695e59179b224becf676f326ad85a7563568bbb0fdcc716006ad206df937",
+        "train_cfg": "59b8f7a989100677865a0d34f11dff837058dbf3a3111d7b67a1f9bf72678f6e",
+        "randomness": "f1164bc6b77f2ae580839d5fe1b3e7b741e09e82e64513a6847ae5bfbbebf4fb",
+        "train_pipeline": "11ad3e6d45ab6f88f82dd2f0ec901aa677c004072112cacc64d0f0956ef56d8e",
+        "train_dataloader": "210af89a7502cda57b6e5c5e48cc5c15d6e583a7b573eef69bb153f0353d6d38",
+        "val_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "test_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "param_scheduler": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "default_hooks": "b6ba2b596d3f14b8d104285d06bb4ba3bd6da7ba38ec1decb26739e26adbf228",
+        "custom_hooks": "d06318c2bb5c4f61e593eaf93b0ba208c56da5e7076fa51c9ec84ed55b1d3ba0"
+      },
+      "implementation": {
+        "evaluate_sonar_2655_pair_fusion.py": "a695311b10594920618969d38b8daa10d6f808f0f649a151452edbdeccea1463",
+        "evaluate_sonar_test885.py": "c8f032ed19a8674b12c2970ecbbd95f9edfe143e3a666ba83096abd23bebdb28",
+        "run_sonar_2655_combinations_queue.py": "c9a3bc91de62008e136ed062714a3e2cabc109e3c315083aba177055c806badb",
+        "run_sonar_teacher_cmold_2655.py": "45a951d0a34dbef67486e49b6af43ab122e1e5effca841ee572aa8c7d76cb5a8",
+        "sonar_2655_combinations_runtime.py": "8995bdfd552c967103bfffdc52be136a19e6ab9495e7036ae526ff181e074ccb",
+        "train_sonar_2655_fusion_teacher.py": "5c2ea95f4f09ac5260f575d2f62ef6b990fbe67b46e31bc3db4c39718ffee9ac"
+      },
+      "checked_options": {
+        "data": "frozen 6:2:2 acoustic Train2655 Val885",
+        "initialization": "fresh COCO-S backbone/neck; random 3-class head; no UXO resume",
+        "augmentation": false,
+        "geometry": "native sonar PNG, keep_ratio fixed640, right/bottom pad114, BGR0-255",
+        "annotation": "assistant reviewed visible sonar echo boxes, not projected or expert GT",
+        "distillation": "CMOLD variable K, threshold 0.10, T=2, weights 0.5/0.5",
+        "development_history": "old val/test used to define coverage; not untouched blind evaluation",
+        "primary_weights": "epoch50 actual raw",
+        "sonar_mirror": false,
+        "camera_multiview": true,
+        "fusion_teacher": true
+      },
+      "logged_scalars": {
+        "1": {
+          "loss": [
+            16,
+            9.39240627,
+            4.47708223,
+            34.57240138
+          ],
+          "kd/loss_obj": [
+            16,
+            0.1337664,
+            0.07714087,
+            0.23486195
+          ],
+          "kd/loss_cls": [
+            16,
+            0.80388377,
+            0.29606827,
+            1.24322756
+          ],
+          "kd/mean_pairs": [
+            16,
+            8.3828125,
+            7.0,
+            9.0
+          ],
+          "kd/active_fraction": [
+            16,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "kd/teacher_candidates": [
+            16,
+            9.015625,
+            9.0,
+            9.125
+          ],
+          "kd/student_candidates": [
+            16,
+            10.4609375,
+            8.25,
+            12.0
+          ]
+        },
+        "10": {
+          "loss": [
+            16,
+            1.55880077,
+            1.4898015,
+            1.62108982
+          ],
+          "kd/loss_obj": [
+            16,
+            0.01252775,
+            0.011337,
+            0.01407151
+          ],
+          "kd/loss_cls": [
+            16,
+            0.00488618,
+            0.00338849,
+            0.00667551
+          ],
+          "kd/mean_pairs": [
+            16,
+            8.953125,
+            8.875,
+            9.125
+          ],
+          "kd/active_fraction": [
+            16,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "kd/teacher_candidates": [
+            16,
+            9.015625,
+            9.0,
+            9.125
+          ],
+          "kd/student_candidates": [
+            16,
+            9.75,
+            9.25,
+            10.25
+          ]
+        },
+        "50": {
+          "loss": [
+            16,
+            0.27812197,
+            0.25899263,
+            0.29953755
+          ],
+          "kd/loss_obj": [
+            16,
+            0.00019483,
+            0.00011542,
+            0.00035274
+          ],
+          "kd/loss_cls": [
+            16,
+            0.00163201,
+            0.00148897,
+            0.00206654
+          ],
+          "kd/mean_pairs": [
+            16,
+            9.0,
+            9.0,
+            9.0
+          ],
+          "kd/active_fraction": [
+            16,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "kd/teacher_candidates": [
+            16,
+            9.015625,
+            9.0,
+            9.125
+          ],
+          "kd/student_candidates": [
+            16,
+            9.046875,
+            9.0,
+            9.25
+          ]
+        }
+      }
+    },
+    "sonar-2655-combinations/seed-0/f-views-flip": {
+      "status": {
+        "status": "completed",
+        "name": "f-views-flip",
+        "seed": 0,
+        "completed_epochs": 50,
+        "updates": 16600,
+        "dataset_sha256": "cc9703fefe1cfb3093a9461081324a18684afef2c2b512169a2751870b37b8e7",
+        "source_freeze_sha256": "a5c24647cffc5679ca00970dacd088b1adc254083c95ca84cadd97a30b439476",
+        "raw_sha256": "bd8290058ee20c6cc9b1f6d06bfec3af62ca18f2a7fec3730e9b4b2d8db60180",
+        "camera_config_sha256": "53801bbfc245c57bac095006ba888b4d6b2ead9119ae0c2e3c4c0e114dfb2566",
+        "checkpoint_sha256": "09cfafb40065ae71f7c99b8feee06ab2ebeb62fe3290efba9395b1b089315dcb",
+        "teacher_sha256": "4754fc17f04537f3238a56f3132d1668261639e7617bc680eaedd04dbde88bdd",
+        "fusion_sha256": "f32e1ac0e0096aff69af45a34138ae3d620f7b14649e14b1e11138a71f3670f3",
+        "acoustic_teacher_sha256": "b0716e1d9a577f40c16d7bc65d474ebbafdfcb4009fc1cb27e33feb0c084197c",
+        "camera_data_sha256": "f1363952156afda42097aa592ca5330a5d8f7d6ae561e9acc5a18e967635f0a6",
+        "torch": "2.7.1+cu128",
+        "cuda": "12.8"
+      },
+      "preflight": {
+        "first_epoch_sampler_sha256": "c132ea3561f4e59d73dba9a3c145b78a88720f32dac5ca96c5bd34dfd6cc5808",
+        "full_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.6413171291351318,
+          "uncoupled_sonar/loss_bbox": 4.892720699310303,
+          "uncoupled_sonar/loss_obj": 89.4037094116211
+        },
+        "full_kd_losses": {
+          "kd/loss_obj": 0.07539714872837067,
+          "kd/loss_cls": 1.8522262573242188,
+          "kd/mean_pairs": 9.25,
+          "kd/active_fraction": 1.0,
+          "kd/teacher_candidates": 9.25,
+          "kd/student_candidates": 2004.625
+        },
+        "tail_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.8695139288902283,
+          "uncoupled_sonar/loss_bbox": 4.836275577545166,
+          "uncoupled_sonar/loss_obj": 89.62932586669922
+        },
+        "tail_kd_losses": {
+          "kd/loss_obj": 0.08075126260519028,
+          "kd/loss_cls": 2.206170082092285,
+          "kd/mean_pairs": 9.142858505249023,
+          "kd/active_fraction": 1.0,
+          "kd/teacher_candidates": 9.142858505249023,
+          "kd/student_candidates": 1833.857177734375
+        }
+      },
+      "summary": {
+        "010": {
+          "mAP": 64.57833,
+          "AP50": 96.14328,
+          "AP75": 80.03525,
+          "AR1": 69.12951
+        },
+        "020": {
+          "mAP": 64.27874,
+          "AP50": 97.31884,
+          "AP75": 73.23715,
+          "AR1": 70.17609
+        },
+        "030": {
+          "mAP": 64.16151,
+          "AP50": 97.14921,
+          "AP75": 72.35273,
+          "AR1": 69.95576
+        },
+        "040": {
+          "mAP": 62.72979,
+          "AP50": 96.96407,
+          "AP75": 69.71381,
+          "AR1": 69.78503
+        },
+        "050": {
+          "mAP": 62.75174,
+          "AP50": 96.69358,
+          "AP75": 69.95005,
+          "AR1": 69.97317
+        }
+      },
+      "diagnostics": {
+        "000": {
+          "hits": {
+            "camera": 32,
+            "sonar": 0,
+            "both": 0
+          },
+          "count": 32
+        },
+        "010": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "020": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "030": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "040": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "050": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        }
+      },
+      "cfg_hash": {
+        "model": "55b5f591d1afbc12fca5d796136612d91778eb64c89cb2412b4dfbf7fd8e6205",
+        "optim_wrapper": "2978695e59179b224becf676f326ad85a7563568bbb0fdcc716006ad206df937",
+        "train_cfg": "59b8f7a989100677865a0d34f11dff837058dbf3a3111d7b67a1f9bf72678f6e",
+        "randomness": "f1164bc6b77f2ae580839d5fe1b3e7b741e09e82e64513a6847ae5bfbbebf4fb",
+        "train_pipeline": "11ad3e6d45ab6f88f82dd2f0ec901aa677c004072112cacc64d0f0956ef56d8e",
+        "train_dataloader": "210af89a7502cda57b6e5c5e48cc5c15d6e583a7b573eef69bb153f0353d6d38",
+        "val_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "test_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "param_scheduler": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "default_hooks": "b6ba2b596d3f14b8d104285d06bb4ba3bd6da7ba38ec1decb26739e26adbf228",
+        "custom_hooks": "d06318c2bb5c4f61e593eaf93b0ba208c56da5e7076fa51c9ec84ed55b1d3ba0"
+      },
+      "implementation": {
+        "evaluate_sonar_2655_pair_fusion.py": "a695311b10594920618969d38b8daa10d6f808f0f649a151452edbdeccea1463",
+        "evaluate_sonar_test885.py": "c8f032ed19a8674b12c2970ecbbd95f9edfe143e3a666ba83096abd23bebdb28",
+        "run_sonar_2655_combinations_queue.py": "c9a3bc91de62008e136ed062714a3e2cabc109e3c315083aba177055c806badb",
+        "run_sonar_teacher_cmold_2655.py": "45a951d0a34dbef67486e49b6af43ab122e1e5effca841ee572aa8c7d76cb5a8",
+        "sonar_2655_combinations_runtime.py": "8995bdfd552c967103bfffdc52be136a19e6ab9495e7036ae526ff181e074ccb",
+        "train_sonar_2655_fusion_teacher.py": "5c2ea95f4f09ac5260f575d2f62ef6b990fbe67b46e31bc3db4c39718ffee9ac"
+      },
+      "checked_options": {
+        "data": "frozen 6:2:2 acoustic Train2655 Val885",
+        "initialization": "fresh COCO-S backbone/neck; random 3-class head; no UXO resume",
+        "augmentation": false,
+        "geometry": "native sonar PNG, keep_ratio fixed640, right/bottom pad114, BGR0-255",
+        "annotation": "assistant reviewed visible sonar echo boxes, not projected or expert GT",
+        "distillation": "CMOLD variable K, threshold 0.10, T=2, weights 0.5/0.5",
+        "development_history": "old val/test used to define coverage; not untouched blind evaluation",
+        "primary_weights": "epoch50 actual raw",
+        "sonar_mirror": true,
+        "camera_multiview": true,
+        "fusion_teacher": true
+      },
+      "logged_scalars": {
+        "1": {
+          "loss": [
+            16,
+            9.77064489,
+            5.10907431,
+            35.68042192
+          ],
+          "kd/loss_obj": [
+            16,
+            0.13165663,
+            0.0741613,
+            0.23666461
+          ],
+          "kd/loss_cls": [
+            16,
+            0.87740095,
+            0.64433208,
+            1.15273097
+          ],
+          "kd/mean_pairs": [
+            16,
+            8.0,
+            5.75,
+            9.25
+          ],
+          "kd/active_fraction": [
+            16,
+            0.984375,
+            0.75,
+            1.0
+          ],
+          "kd/teacher_candidates": [
+            16,
+            8.78125,
+            8.25,
+            9.25
+          ],
+          "kd/student_candidates": [
+            16,
+            10.3828125,
+            6.0,
+            13.0
+          ]
+        },
+        "10": {
+          "loss": [
+            16,
+            1.94855642,
+            1.87293156,
+            2.06761426
+          ],
+          "kd/loss_obj": [
+            16,
+            0.01416255,
+            0.0130007,
+            0.01586891
+          ],
+          "kd/loss_cls": [
+            16,
+            0.1203472,
+            0.08609849,
+            0.16287486
+          ],
+          "kd/mean_pairs": [
+            16,
+            8.625,
+            7.625,
+            9.375
+          ],
+          "kd/active_fraction": [
+            16,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "kd/teacher_candidates": [
+            16,
+            8.796875,
+            7.75,
+            9.5
+          ],
+          "kd/student_candidates": [
+            16,
+            9.9609375,
+            9.0,
+            11.375
+          ]
+        },
+        "50": {
+          "loss": [
+            16,
+            0.65840803,
+            0.623207,
+            0.6920371
+          ],
+          "kd/loss_obj": [
+            16,
+            0.00398674,
+            0.0033243,
+            0.00478893
+          ],
+          "kd/loss_cls": [
+            16,
+            0.09343393,
+            0.07841526,
+            0.10342303
+          ],
+          "kd/mean_pairs": [
+            16,
+            8.671875,
+            7.875,
+            9.125
+          ],
+          "kd/active_fraction": [
+            16,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "kd/teacher_candidates": [
+            16,
+            8.7734375,
+            7.875,
+            9.375
+          ],
+          "kd/student_candidates": [
+            16,
+            9.2890625,
+            9.0,
+            10.25
+          ]
+        }
+      }
+    },
+    "sonar-2655-combinations/seed-1/a": {
+      "status": {
+        "status": "completed",
+        "name": "a",
+        "seed": 1,
+        "completed_epochs": 50,
+        "updates": 16600,
+        "dataset_sha256": "cc9703fefe1cfb3093a9461081324a18684afef2c2b512169a2751870b37b8e7",
+        "source_freeze_sha256": "a5c24647cffc5679ca00970dacd088b1adc254083c95ca84cadd97a30b439476",
+        "raw_sha256": "df6f8549affb87a1ead710f8ed510f3c6ba1076c6cd816d613ea888d4775c4eb",
+        "camera_config_sha256": "53801bbfc245c57bac095006ba888b4d6b2ead9119ae0c2e3c4c0e114dfb2566",
+        "checkpoint_sha256": "f1d85e5a5ce23ee1a7b1d3f6e316e6f17820a5e16367df8785c7c7d1369075f8",
+        "teacher_sha256": null,
+        "fusion_sha256": null,
+        "acoustic_teacher_sha256": null,
+        "camera_data_sha256": null,
+        "torch": "2.7.1+cu128",
+        "cuda": "12.8"
+      },
+      "preflight": {
+        "first_epoch_sampler_sha256": "225d251aa58baa3890ee9ff638f63b07a79786fd0d3b372960c4d9e6ca2d5faf",
+        "full_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.8537963628768921,
+          "uncoupled_sonar/loss_bbox": 4.797091007232666,
+          "uncoupled_sonar/loss_obj": 85.199951171875
+        },
+        "full_kd_losses": {},
+        "tail_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.8884465098381042,
+          "uncoupled_sonar/loss_bbox": 4.795551300048828,
+          "uncoupled_sonar/loss_obj": 85.01600646972656
+        },
+        "tail_kd_losses": {}
+      },
+      "summary": {
+        "010": {
+          "mAP": 52.41595,
+          "AP50": 93.85648,
+          "AP75": 55.41004,
+          "AR1": 60.21291
+        },
+        "020": {
+          "mAP": 55.4339,
+          "AP50": 94.05396,
+          "AP75": 65.92811,
+          "AR1": 63.64204
+        },
+        "030": {
+          "mAP": 53.78559,
+          "AP50": 92.78536,
+          "AP75": 61.90923,
+          "AR1": 62.47592
+        },
+        "040": {
+          "mAP": 52.15843,
+          "AP50": 94.26532,
+          "AP75": 54.29781,
+          "AR1": 61.14541
+        },
+        "050": {
+          "mAP": 52.9225,
+          "AP50": 94.30499,
+          "AP75": 55.44741,
+          "AR1": 61.71956
+        }
+      },
+      "diagnostics": {},
+      "cfg_hash": {
+        "model": "55b5f591d1afbc12fca5d796136612d91778eb64c89cb2412b4dfbf7fd8e6205",
+        "optim_wrapper": "2978695e59179b224becf676f326ad85a7563568bbb0fdcc716006ad206df937",
+        "train_cfg": "59b8f7a989100677865a0d34f11dff837058dbf3a3111d7b67a1f9bf72678f6e",
+        "randomness": "3fc3ef1d57e73573587a9b7d6f3e6ee551d0d35cbdfca0de32722049ab9bee19",
+        "train_pipeline": "11ad3e6d45ab6f88f82dd2f0ec901aa677c004072112cacc64d0f0956ef56d8e",
+        "train_dataloader": "3a00ad7a678a76bc0f7b3eb06b9ce44da6c2dc5ea3bd8fd0bdf37aaa67a24c34",
+        "val_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "test_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "param_scheduler": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "default_hooks": "b6ba2b596d3f14b8d104285d06bb4ba3bd6da7ba38ec1decb26739e26adbf228",
+        "custom_hooks": "65cc0694729f65a05533b1d665f20e90a8763a057ee4871c77549adb8d4af116"
+      },
+      "implementation": {
+        "evaluate_sonar_2655_pair_fusion.py": "a695311b10594920618969d38b8daa10d6f808f0f649a151452edbdeccea1463",
+        "evaluate_sonar_test885.py": "c8f032ed19a8674b12c2970ecbbd95f9edfe143e3a666ba83096abd23bebdb28",
+        "run_sonar_2655_combinations_queue.py": "c9a3bc91de62008e136ed062714a3e2cabc109e3c315083aba177055c806badb",
+        "run_sonar_teacher_cmold_2655.py": "45a951d0a34dbef67486e49b6af43ab122e1e5effca841ee572aa8c7d76cb5a8",
+        "sonar_2655_combinations_runtime.py": "8995bdfd552c967103bfffdc52be136a19e6ab9495e7036ae526ff181e074ccb",
+        "train_sonar_2655_fusion_teacher.py": "5c2ea95f4f09ac5260f575d2f62ef6b990fbe67b46e31bc3db4c39718ffee9ac"
+      },
+      "checked_options": {
+        "data": "frozen 6:2:2 acoustic Train2655 Val885",
+        "initialization": "fresh COCO-S backbone/neck; random 3-class head; no UXO resume",
+        "augmentation": false,
+        "geometry": "native sonar PNG, keep_ratio fixed640, right/bottom pad114, BGR0-255",
+        "annotation": "assistant reviewed visible sonar echo boxes, not projected or expert GT",
+        "distillation": false,
+        "development_history": "old val/test used to define coverage; not untouched blind evaluation",
+        "primary_weights": "epoch50 actual raw",
+        "sonar_mirror": false,
+        "camera_multiview": false,
+        "fusion_teacher": false
+      },
+      "logged_scalars": {
+        "1": {
+          "loss": [
+            16,
+            8.99723774,
+            4.53656488,
+            31.19959416
+          ]
+        },
+        "10": {
+          "loss": [
+            16,
+            1.62919821,
+            1.54962468,
+            1.72486766
+          ]
+        },
+        "50": {
+          "loss": [
+            16,
+            0.29420442,
+            0.2789545,
+            0.30522539
+          ]
+        }
+      }
+    },
+    "sonar-2655-combinations/seed-1/a-flip": {
+      "status": {
+        "status": "completed",
+        "name": "a-flip",
+        "seed": 1,
+        "completed_epochs": 50,
+        "updates": 16600,
+        "dataset_sha256": "cc9703fefe1cfb3093a9461081324a18684afef2c2b512169a2751870b37b8e7",
+        "source_freeze_sha256": "a5c24647cffc5679ca00970dacd088b1adc254083c95ca84cadd97a30b439476",
+        "raw_sha256": "4dac265521b84aa36639a40f53086d90a5d73afe7cfad8799a9196c1b9465bf5",
+        "camera_config_sha256": "53801bbfc245c57bac095006ba888b4d6b2ead9119ae0c2e3c4c0e114dfb2566",
+        "checkpoint_sha256": "d2ef74a0417c35586814e18b4c5ae00f70fd25b3050899eed99076ddcb9dcd74",
+        "teacher_sha256": null,
+        "fusion_sha256": null,
+        "acoustic_teacher_sha256": null,
+        "camera_data_sha256": null,
+        "torch": "2.7.1+cu128",
+        "cuda": "12.8"
+      },
+      "preflight": {
+        "first_epoch_sampler_sha256": "225d251aa58baa3890ee9ff638f63b07a79786fd0d3b372960c4d9e6ca2d5faf",
+        "full_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.7683759927749634,
+          "uncoupled_sonar/loss_bbox": 4.8322601318359375,
+          "uncoupled_sonar/loss_obj": 85.20033264160156
+        },
+        "full_kd_losses": {},
+        "tail_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.8542662858963013,
+          "uncoupled_sonar/loss_bbox": 4.807373046875,
+          "uncoupled_sonar/loss_obj": 84.8958740234375
+        },
+        "tail_kd_losses": {}
+      },
+      "summary": {
+        "010": {
+          "mAP": 57.80974,
+          "AP50": 95.09864,
+          "AP75": 65.1748,
+          "AR1": 65.50735
+        },
+        "020": {
+          "mAP": 61.2699,
+          "AP50": 96.97459,
+          "AP75": 68.2104,
+          "AR1": 67.1031
+        },
+        "030": {
+          "mAP": 60.79326,
+          "AP50": 94.53435,
+          "AP75": 69.82254,
+          "AR1": 67.10006
+        },
+        "040": {
+          "mAP": 59.01295,
+          "AP50": 93.78495,
+          "AP75": 64.40628,
+          "AR1": 67.15666
+        },
+        "050": {
+          "mAP": 59.89252,
+          "AP50": 93.96398,
+          "AP75": 66.11558,
+          "AR1": 67.78432
+        }
+      },
+      "diagnostics": {},
+      "cfg_hash": {
+        "model": "55b5f591d1afbc12fca5d796136612d91778eb64c89cb2412b4dfbf7fd8e6205",
+        "optim_wrapper": "2978695e59179b224becf676f326ad85a7563568bbb0fdcc716006ad206df937",
+        "train_cfg": "59b8f7a989100677865a0d34f11dff837058dbf3a3111d7b67a1f9bf72678f6e",
+        "randomness": "3fc3ef1d57e73573587a9b7d6f3e6ee551d0d35cbdfca0de32722049ab9bee19",
+        "train_pipeline": "11ad3e6d45ab6f88f82dd2f0ec901aa677c004072112cacc64d0f0956ef56d8e",
+        "train_dataloader": "3a00ad7a678a76bc0f7b3eb06b9ce44da6c2dc5ea3bd8fd0bdf37aaa67a24c34",
+        "val_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "test_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "param_scheduler": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "default_hooks": "b6ba2b596d3f14b8d104285d06bb4ba3bd6da7ba38ec1decb26739e26adbf228",
+        "custom_hooks": "65cc0694729f65a05533b1d665f20e90a8763a057ee4871c77549adb8d4af116"
+      },
+      "implementation": {
+        "evaluate_sonar_2655_pair_fusion.py": "a695311b10594920618969d38b8daa10d6f808f0f649a151452edbdeccea1463",
+        "evaluate_sonar_test885.py": "c8f032ed19a8674b12c2970ecbbd95f9edfe143e3a666ba83096abd23bebdb28",
+        "run_sonar_2655_combinations_queue.py": "c9a3bc91de62008e136ed062714a3e2cabc109e3c315083aba177055c806badb",
+        "run_sonar_teacher_cmold_2655.py": "45a951d0a34dbef67486e49b6af43ab122e1e5effca841ee572aa8c7d76cb5a8",
+        "sonar_2655_combinations_runtime.py": "8995bdfd552c967103bfffdc52be136a19e6ab9495e7036ae526ff181e074ccb",
+        "train_sonar_2655_fusion_teacher.py": "5c2ea95f4f09ac5260f575d2f62ef6b990fbe67b46e31bc3db4c39718ffee9ac"
+      },
+      "checked_options": {
+        "data": "frozen 6:2:2 acoustic Train2655 Val885",
+        "initialization": "fresh COCO-S backbone/neck; random 3-class head; no UXO resume",
+        "augmentation": false,
+        "geometry": "native sonar PNG, keep_ratio fixed640, right/bottom pad114, BGR0-255",
+        "annotation": "assistant reviewed visible sonar echo boxes, not projected or expert GT",
+        "distillation": false,
+        "development_history": "old val/test used to define coverage; not untouched blind evaluation",
+        "primary_weights": "epoch50 actual raw",
+        "sonar_mirror": true,
+        "camera_multiview": false,
+        "fusion_teacher": false
+      },
+      "logged_scalars": {
+        "1": {
+          "loss": [
+            16,
+            8.6607701,
+            4.3653661,
+            33.52705984
+          ]
+        },
+        "10": {
+          "loss": [
+            16,
+            1.74188053,
+            1.67229791,
+            1.83142784
+          ]
+        },
+        "50": {
+          "loss": [
+            16,
+            0.45474712,
+            0.428647,
+            0.47998869
+          ]
+        }
+      }
+    },
+    "sonar-2655-combinations/seed-1/b": {
+      "status": {
+        "status": "completed",
+        "name": "b",
+        "seed": 1,
+        "completed_epochs": 50,
+        "updates": 16600,
+        "dataset_sha256": "cc9703fefe1cfb3093a9461081324a18684afef2c2b512169a2751870b37b8e7",
+        "source_freeze_sha256": "a5c24647cffc5679ca00970dacd088b1adc254083c95ca84cadd97a30b439476",
+        "raw_sha256": "ea2263f8f983aa37dd47d4177f02287ea314b403c5179cc1c8577492616fd357",
+        "camera_config_sha256": "53801bbfc245c57bac095006ba888b4d6b2ead9119ae0c2e3c4c0e114dfb2566",
+        "checkpoint_sha256": "5b815c8c80210ba9a405b77191442e61b08c8de81e65a5b48e717305d52385ad",
+        "teacher_sha256": "b0716e1d9a577f40c16d7bc65d474ebbafdfcb4009fc1cb27e33feb0c084197c",
+        "fusion_sha256": null,
+        "acoustic_teacher_sha256": null,
+        "camera_data_sha256": null,
+        "torch": "2.7.1+cu128",
+        "cuda": "12.8"
+      },
+      "preflight": {
+        "first_epoch_sampler_sha256": "225d251aa58baa3890ee9ff638f63b07a79786fd0d3b372960c4d9e6ca2d5faf",
+        "full_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.8537963628768921,
+          "uncoupled_sonar/loss_bbox": 4.797091007232666,
+          "uncoupled_sonar/loss_obj": 85.199951171875
+        },
+        "full_kd_losses": {
+          "kd/loss_bbox": 0.6935807466506958,
+          "kd/loss_obj": 0.016278354451060295,
+          "kd/loss_cls": 0.10235385596752167
+        },
+        "tail_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.8884465098381042,
+          "uncoupled_sonar/loss_bbox": 4.795551300048828,
+          "uncoupled_sonar/loss_obj": 85.01600646972656
+        },
+        "tail_kd_losses": {
+          "kd/loss_bbox": 0.6906017065048218,
+          "kd/loss_obj": 0.015789393335580826,
+          "kd/loss_cls": 0.10434474796056747
+        }
+      },
+      "summary": {
+        "010": {
+          "mAP": 58.84731,
+          "AP50": 96.29518,
+          "AP75": 71.02818,
+          "AR1": 65.19942
+        },
+        "020": {
+          "mAP": 51.76702,
+          "AP50": 94.10444,
+          "AP75": 47.80182,
+          "AR1": 60.08951
+        },
+        "030": {
+          "mAP": 51.22594,
+          "AP50": 90.14723,
+          "AP75": 51.26503,
+          "AR1": 58.06511
+        },
+        "040": {
+          "mAP": 52.85859,
+          "AP50": 91.75777,
+          "AP75": 54.09136,
+          "AR1": 60.42551
+        },
+        "050": {
+          "mAP": 52.88525,
+          "AP50": 91.15411,
+          "AP75": 55.66969,
+          "AR1": 60.68431
+        }
+      },
+      "diagnostics": {},
+      "cfg_hash": {
+        "model": "55b5f591d1afbc12fca5d796136612d91778eb64c89cb2412b4dfbf7fd8e6205",
+        "optim_wrapper": "2978695e59179b224becf676f326ad85a7563568bbb0fdcc716006ad206df937",
+        "train_cfg": "59b8f7a989100677865a0d34f11dff837058dbf3a3111d7b67a1f9bf72678f6e",
+        "randomness": "3fc3ef1d57e73573587a9b7d6f3e6ee551d0d35cbdfca0de32722049ab9bee19",
+        "train_pipeline": "11ad3e6d45ab6f88f82dd2f0ec901aa677c004072112cacc64d0f0956ef56d8e",
+        "train_dataloader": "3a00ad7a678a76bc0f7b3eb06b9ce44da6c2dc5ea3bd8fd0bdf37aaa67a24c34",
+        "val_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "test_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "param_scheduler": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "default_hooks": "b6ba2b596d3f14b8d104285d06bb4ba3bd6da7ba38ec1decb26739e26adbf228",
+        "custom_hooks": "65cc0694729f65a05533b1d665f20e90a8763a057ee4871c77549adb8d4af116"
+      },
+      "implementation": {
+        "evaluate_sonar_2655_pair_fusion.py": "a695311b10594920618969d38b8daa10d6f808f0f649a151452edbdeccea1463",
+        "evaluate_sonar_test885.py": "c8f032ed19a8674b12c2970ecbbd95f9edfe143e3a666ba83096abd23bebdb28",
+        "run_sonar_2655_combinations_queue.py": "c9a3bc91de62008e136ed062714a3e2cabc109e3c315083aba177055c806badb",
+        "run_sonar_teacher_cmold_2655.py": "45a951d0a34dbef67486e49b6af43ab122e1e5effca841ee572aa8c7d76cb5a8",
+        "sonar_2655_combinations_runtime.py": "8995bdfd552c967103bfffdc52be136a19e6ab9495e7036ae526ff181e074ccb",
+        "train_sonar_2655_fusion_teacher.py": "5c2ea95f4f09ac5260f575d2f62ef6b990fbe67b46e31bc3db4c39718ffee9ac"
+      },
+      "checked_options": {
+        "data": "frozen 6:2:2 acoustic Train2655 Val885",
+        "initialization": "fresh COCO-S backbone/neck; random 3-class head; no UXO resume",
+        "augmentation": false,
+        "geometry": "native sonar PNG, keep_ratio fixed640, right/bottom pad114, BGR0-255",
+        "annotation": "assistant reviewed visible sonar echo boxes, not projected or expert GT",
+        "distillation": "same-grid MSE bbox, BCE objectness, class-axis KL, each weight 0.5",
+        "development_history": "old val/test used to define coverage; not untouched blind evaluation",
+        "primary_weights": "epoch50 actual raw",
+        "sonar_mirror": false,
+        "camera_multiview": false,
+        "fusion_teacher": false
+      },
+      "logged_scalars": {
+        "1": {
+          "loss": [
+            16,
+            9.05375543,
+            4.46067716,
+            33.4146822
+          ],
+          "kd/loss_bbox": [
+            16,
+            0.21295357,
+            0.05305277,
+            0.64070307
+          ],
+          "kd/loss_obj": [
+            16,
+            0.0059269,
+            0.00380578,
+            0.01142877
+          ],
+          "kd/loss_cls": [
+            16,
+            0.06205673,
+            0.04524079,
+            0.09857457
+          ]
+        },
+        "10": {
+          "loss": [
+            16,
+            1.60934909,
+            1.55552331,
+            1.67843324
+          ],
+          "kd/loss_bbox": [
+            16,
+            0.01359075,
+            0.01302752,
+            0.01466791
+          ],
+          "kd/loss_obj": [
+            16,
+            0.00633809,
+            0.00601019,
+            0.00671663
+          ],
+          "kd/loss_cls": [
+            16,
+            0.0143323,
+            0.01390945,
+            0.01482347
+          ]
+        },
+        "50": {
+          "loss": [
+            16,
+            0.31279445,
+            0.29620742,
+            0.32540697
+          ],
+          "kd/loss_bbox": [
+            16,
+            0.00757496,
+            0.00742967,
+            0.00764318
+          ],
+          "kd/loss_obj": [
+            16,
+            0.00802126,
+            0.00777563,
+            0.00845214
+          ],
+          "kd/loss_cls": [
+            16,
+            0.00926157,
+            0.00908427,
+            0.00948131
+          ]
+        }
+      }
+    },
+    "sonar-2655-combinations/seed-1/c": {
+      "status": {
+        "status": "completed",
+        "name": "c",
+        "seed": 1,
+        "completed_epochs": 50,
+        "updates": 16600,
+        "dataset_sha256": "cc9703fefe1cfb3093a9461081324a18684afef2c2b512169a2751870b37b8e7",
+        "source_freeze_sha256": "a5c24647cffc5679ca00970dacd088b1adc254083c95ca84cadd97a30b439476",
+        "raw_sha256": "8363e8d38898d4fc571cc5074cbf2bb83f1a632846c35f743b4a2c0c4d88f624",
+        "camera_config_sha256": "53801bbfc245c57bac095006ba888b4d6b2ead9119ae0c2e3c4c0e114dfb2566",
+        "checkpoint_sha256": "a588f6b013decaa791354b77ad7f6ac1cbb334f41318c068d67f3f5000f9b601",
+        "teacher_sha256": "4754fc17f04537f3238a56f3132d1668261639e7617bc680eaedd04dbde88bdd",
+        "fusion_sha256": null,
+        "acoustic_teacher_sha256": null,
+        "camera_data_sha256": "f1363952156afda42097aa592ca5330a5d8f7d6ae561e9acc5a18e967635f0a6",
+        "torch": "2.7.1+cu128",
+        "cuda": "12.8"
+      },
+      "preflight": {
+        "first_epoch_sampler_sha256": "225d251aa58baa3890ee9ff638f63b07a79786fd0d3b372960c4d9e6ca2d5faf",
+        "full_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.8537963628768921,
+          "uncoupled_sonar/loss_bbox": 4.797091007232666,
+          "uncoupled_sonar/loss_obj": 85.199951171875
+        },
+        "full_kd_losses": {
+          "kd/loss_obj": 0.11943817883729935,
+          "kd/loss_cls": 2.246030569076538,
+          "kd/mean_pairs": 9.0,
+          "kd/active_fraction": 1.0,
+          "kd/teacher_candidates": 9.0,
+          "kd/student_candidates": 2042.5
+        },
+        "tail_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.8884465098381042,
+          "uncoupled_sonar/loss_bbox": 4.795551300048828,
+          "uncoupled_sonar/loss_obj": 85.01600646972656
+        },
+        "tail_kd_losses": {
+          "kd/loss_obj": 0.11861161142587662,
+          "kd/loss_cls": 2.1966869831085205,
+          "kd/mean_pairs": 9.0,
+          "kd/active_fraction": 1.0,
+          "kd/teacher_candidates": 9.0,
+          "kd/student_candidates": 2137.14306640625
+        }
+      },
+      "summary": {
+        "010": {
+          "mAP": 45.68846,
+          "AP50": 90.93516,
+          "AP75": 38.65143,
+          "AR1": 54.31208
+        },
+        "020": {
+          "mAP": 52.46635,
+          "AP50": 91.26328,
+          "AP75": 57.32947,
+          "AR1": 62.36231
+        },
+        "030": {
+          "mAP": 54.06001,
+          "AP50": 95.36209,
+          "AP75": 58.4671,
+          "AR1": 62.23417
+        },
+        "040": {
+          "mAP": 52.95722,
+          "AP50": 92.91624,
+          "AP75": 57.98907,
+          "AR1": 62.18607
+        },
+        "050": {
+          "mAP": 52.65065,
+          "AP50": 92.08567,
+          "AP75": 58.52159,
+          "AR1": 61.92351
+        }
+      },
+      "diagnostics": {
+        "000": {
+          "hits": {
+            "camera": 32,
+            "sonar": 0,
+            "both": 0
+          },
+          "count": 32
+        },
+        "010": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "020": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "030": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "040": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "050": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        }
+      },
+      "cfg_hash": {
+        "model": "55b5f591d1afbc12fca5d796136612d91778eb64c89cb2412b4dfbf7fd8e6205",
+        "optim_wrapper": "2978695e59179b224becf676f326ad85a7563568bbb0fdcc716006ad206df937",
+        "train_cfg": "59b8f7a989100677865a0d34f11dff837058dbf3a3111d7b67a1f9bf72678f6e",
+        "randomness": "3fc3ef1d57e73573587a9b7d6f3e6ee551d0d35cbdfca0de32722049ab9bee19",
+        "train_pipeline": "11ad3e6d45ab6f88f82dd2f0ec901aa677c004072112cacc64d0f0956ef56d8e",
+        "train_dataloader": "210af89a7502cda57b6e5c5e48cc5c15d6e583a7b573eef69bb153f0353d6d38",
+        "val_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "test_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "param_scheduler": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "default_hooks": "b6ba2b596d3f14b8d104285d06bb4ba3bd6da7ba38ec1decb26739e26adbf228",
+        "custom_hooks": "d06318c2bb5c4f61e593eaf93b0ba208c56da5e7076fa51c9ec84ed55b1d3ba0"
+      },
+      "implementation": {
+        "evaluate_sonar_2655_pair_fusion.py": "a695311b10594920618969d38b8daa10d6f808f0f649a151452edbdeccea1463",
+        "evaluate_sonar_test885.py": "c8f032ed19a8674b12c2970ecbbd95f9edfe143e3a666ba83096abd23bebdb28",
+        "run_sonar_2655_combinations_queue.py": "c9a3bc91de62008e136ed062714a3e2cabc109e3c315083aba177055c806badb",
+        "run_sonar_teacher_cmold_2655.py": "45a951d0a34dbef67486e49b6af43ab122e1e5effca841ee572aa8c7d76cb5a8",
+        "sonar_2655_combinations_runtime.py": "8995bdfd552c967103bfffdc52be136a19e6ab9495e7036ae526ff181e074ccb",
+        "train_sonar_2655_fusion_teacher.py": "5c2ea95f4f09ac5260f575d2f62ef6b990fbe67b46e31bc3db4c39718ffee9ac"
+      },
+      "checked_options": {
+        "data": "frozen 6:2:2 acoustic Train2655 Val885",
+        "initialization": "fresh COCO-S backbone/neck; random 3-class head; no UXO resume",
+        "augmentation": false,
+        "geometry": "native sonar PNG, keep_ratio fixed640, right/bottom pad114, BGR0-255",
+        "annotation": "assistant reviewed visible sonar echo boxes, not projected or expert GT",
+        "distillation": "CMOLD variable K, threshold 0.10, T=2, weights 0.5/0.5",
+        "development_history": "old val/test used to define coverage; not untouched blind evaluation",
+        "primary_weights": "epoch50 actual raw",
+        "sonar_mirror": false,
+        "camera_multiview": false,
+        "fusion_teacher": false
+      },
+      "logged_scalars": {
+        "1": {
+          "loss": [
+            16,
+            10.11778371,
+            5.61545921,
+            33.71530948
+          ],
+          "kd/loss_obj": [
+            16,
+            0.1553759,
+            0.07985719,
+            0.26338124
+          ],
+          "kd/loss_cls": [
+            16,
+            0.95928641,
+            0.77797177,
+            1.27024801
+          ],
+          "kd/mean_pairs": [
+            16,
+            8.0703125,
+            2.875,
+            9.0
+          ],
+          "kd/active_fraction": [
+            16,
+            0.9921875,
+            0.875,
+            1.0
+          ],
+          "kd/teacher_candidates": [
+            16,
+            9.0,
+            9.0,
+            9.0
+          ],
+          "kd/student_candidates": [
+            16,
+            12.375,
+            2.875,
+            17.25
+          ]
+        },
+        "10": {
+          "loss": [
+            16,
+            1.63818648,
+            1.54205892,
+            1.73308772
+          ],
+          "kd/loss_obj": [
+            16,
+            0.01277783,
+            0.01165664,
+            0.01374937
+          ],
+          "kd/loss_cls": [
+            16,
+            0.00349872,
+            0.00237622,
+            0.00488153
+          ],
+          "kd/mean_pairs": [
+            16,
+            8.9375,
+            8.75,
+            9.0
+          ],
+          "kd/active_fraction": [
+            16,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "kd/teacher_candidates": [
+            16,
+            9.015625,
+            9.0,
+            9.125
+          ],
+          "kd/student_candidates": [
+            16,
+            9.4921875,
+            9.125,
+            9.875
+          ]
+        },
+        "50": {
+          "loss": [
+            16,
+            0.31621278,
+            0.30156596,
+            0.3299289
+          ],
+          "kd/loss_obj": [
+            16,
+            0.00046699,
+            0.00024974,
+            0.00063776
+          ],
+          "kd/loss_cls": [
+            16,
+            0.00173503,
+            0.00141981,
+            0.00204105
+          ],
+          "kd/mean_pairs": [
+            16,
+            8.984375,
+            8.875,
+            9.0
+          ],
+          "kd/active_fraction": [
+            16,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "kd/teacher_candidates": [
+            16,
+            9.0078125,
+            9.0,
+            9.125
+          ],
+          "kd/student_candidates": [
+            16,
+            9.0390625,
+            8.875,
+            9.25
+          ]
+        }
+      }
+    },
+    "sonar-2655-combinations/seed-1/c-flip": {
+      "status": {
+        "status": "completed",
+        "name": "c-flip",
+        "seed": 1,
+        "completed_epochs": 50,
+        "updates": 16600,
+        "dataset_sha256": "cc9703fefe1cfb3093a9461081324a18684afef2c2b512169a2751870b37b8e7",
+        "source_freeze_sha256": "a5c24647cffc5679ca00970dacd088b1adc254083c95ca84cadd97a30b439476",
+        "raw_sha256": "0c18e4345ed31b80c4c8621c5330aa842624ab3733d2bdc73e01996e6875297e",
+        "camera_config_sha256": "53801bbfc245c57bac095006ba888b4d6b2ead9119ae0c2e3c4c0e114dfb2566",
+        "checkpoint_sha256": "676b09ce4a657c0cb3907af502dce7ce4c3246727f51c04d31e3b3a9e5d50024",
+        "teacher_sha256": "4754fc17f04537f3238a56f3132d1668261639e7617bc680eaedd04dbde88bdd",
+        "fusion_sha256": null,
+        "acoustic_teacher_sha256": null,
+        "camera_data_sha256": "f1363952156afda42097aa592ca5330a5d8f7d6ae561e9acc5a18e967635f0a6",
+        "torch": "2.7.1+cu128",
+        "cuda": "12.8"
+      },
+      "preflight": {
+        "first_epoch_sampler_sha256": "225d251aa58baa3890ee9ff638f63b07a79786fd0d3b372960c4d9e6ca2d5faf",
+        "full_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.7683759927749634,
+          "uncoupled_sonar/loss_bbox": 4.8322601318359375,
+          "uncoupled_sonar/loss_obj": 85.20033264160156
+        },
+        "full_kd_losses": {
+          "kd/loss_obj": 0.12020977586507797,
+          "kd/loss_cls": 2.259326457977295,
+          "kd/mean_pairs": 9.0,
+          "kd/active_fraction": 1.0,
+          "kd/teacher_candidates": 9.0,
+          "kd/student_candidates": 2042.5
+        },
+        "tail_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.8542662858963013,
+          "uncoupled_sonar/loss_bbox": 4.807373046875,
+          "uncoupled_sonar/loss_obj": 84.8958740234375
+        },
+        "tail_kd_losses": {
+          "kd/loss_obj": 0.1139393001794815,
+          "kd/loss_cls": 2.232882499694824,
+          "kd/mean_pairs": 9.0,
+          "kd/active_fraction": 1.0,
+          "kd/teacher_candidates": 9.0,
+          "kd/student_candidates": 2137.14306640625
+        }
+      },
+      "summary": {
+        "010": {
+          "mAP": 58.88075,
+          "AP50": 96.3323,
+          "AP75": 68.09028,
+          "AR1": 65.72464
+        },
+        "020": {
+          "mAP": 66.8378,
+          "AP50": 96.75297,
+          "AP75": 81.62875,
+          "AR1": 71.90044
+        },
+        "030": {
+          "mAP": 65.0881,
+          "AP50": 97.31808,
+          "AP75": 75.35751,
+          "AR1": 69.88196
+        },
+        "040": {
+          "mAP": 65.7899,
+          "AP50": 97.73064,
+          "AP75": 77.59109,
+          "AR1": 70.38266
+        },
+        "050": {
+          "mAP": 65.56516,
+          "AP50": 97.05962,
+          "AP75": 75.24094,
+          "AR1": 70.617
+        }
+      },
+      "diagnostics": {
+        "000": {
+          "hits": {
+            "camera": 32,
+            "sonar": 0,
+            "both": 0
+          },
+          "count": 32
+        },
+        "010": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "020": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "030": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "040": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "050": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        }
+      },
+      "cfg_hash": {
+        "model": "55b5f591d1afbc12fca5d796136612d91778eb64c89cb2412b4dfbf7fd8e6205",
+        "optim_wrapper": "2978695e59179b224becf676f326ad85a7563568bbb0fdcc716006ad206df937",
+        "train_cfg": "59b8f7a989100677865a0d34f11dff837058dbf3a3111d7b67a1f9bf72678f6e",
+        "randomness": "3fc3ef1d57e73573587a9b7d6f3e6ee551d0d35cbdfca0de32722049ab9bee19",
+        "train_pipeline": "11ad3e6d45ab6f88f82dd2f0ec901aa677c004072112cacc64d0f0956ef56d8e",
+        "train_dataloader": "210af89a7502cda57b6e5c5e48cc5c15d6e583a7b573eef69bb153f0353d6d38",
+        "val_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "test_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "param_scheduler": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "default_hooks": "b6ba2b596d3f14b8d104285d06bb4ba3bd6da7ba38ec1decb26739e26adbf228",
+        "custom_hooks": "d06318c2bb5c4f61e593eaf93b0ba208c56da5e7076fa51c9ec84ed55b1d3ba0"
+      },
+      "implementation": {
+        "evaluate_sonar_2655_pair_fusion.py": "a695311b10594920618969d38b8daa10d6f808f0f649a151452edbdeccea1463",
+        "evaluate_sonar_test885.py": "c8f032ed19a8674b12c2970ecbbd95f9edfe143e3a666ba83096abd23bebdb28",
+        "run_sonar_2655_combinations_queue.py": "c9a3bc91de62008e136ed062714a3e2cabc109e3c315083aba177055c806badb",
+        "run_sonar_teacher_cmold_2655.py": "45a951d0a34dbef67486e49b6af43ab122e1e5effca841ee572aa8c7d76cb5a8",
+        "sonar_2655_combinations_runtime.py": "8995bdfd552c967103bfffdc52be136a19e6ab9495e7036ae526ff181e074ccb",
+        "train_sonar_2655_fusion_teacher.py": "5c2ea95f4f09ac5260f575d2f62ef6b990fbe67b46e31bc3db4c39718ffee9ac"
+      },
+      "checked_options": {
+        "data": "frozen 6:2:2 acoustic Train2655 Val885",
+        "initialization": "fresh COCO-S backbone/neck; random 3-class head; no UXO resume",
+        "augmentation": false,
+        "geometry": "native sonar PNG, keep_ratio fixed640, right/bottom pad114, BGR0-255",
+        "annotation": "assistant reviewed visible sonar echo boxes, not projected or expert GT",
+        "distillation": "CMOLD variable K, threshold 0.10, T=2, weights 0.5/0.5",
+        "development_history": "old val/test used to define coverage; not untouched blind evaluation",
+        "primary_weights": "epoch50 actual raw",
+        "sonar_mirror": true,
+        "camera_multiview": false,
+        "fusion_teacher": false
+      },
+      "logged_scalars": {
+        "1": {
+          "loss": [
+            16,
+            9.76340254,
+            5.27638169,
+            34.26122046
+          ],
+          "kd/loss_obj": [
+            16,
+            0.15369564,
+            0.08412373,
+            0.25265
+          ],
+          "kd/loss_cls": [
+            16,
+            0.83006767,
+            0.51767406,
+            1.19392974
+          ],
+          "kd/mean_pairs": [
+            16,
+            7.96875,
+            2.5,
+            9.0
+          ],
+          "kd/active_fraction": [
+            16,
+            0.984375,
+            0.875,
+            1.0
+          ],
+          "kd/teacher_candidates": [
+            16,
+            9.0,
+            9.0,
+            9.0
+          ],
+          "kd/student_candidates": [
+            16,
+            10.7734375,
+            2.5,
+            14.125
+          ]
+        },
+        "10": {
+          "loss": [
+            16,
+            1.74918102,
+            1.68188613,
+            1.83805899
+          ],
+          "kd/loss_obj": [
+            16,
+            0.01560003,
+            0.01398296,
+            0.01719601
+          ],
+          "kd/loss_cls": [
+            16,
+            0.00838516,
+            0.00252419,
+            0.02058336
+          ],
+          "kd/mean_pairs": [
+            16,
+            8.96875,
+            8.75,
+            9.125
+          ],
+          "kd/active_fraction": [
+            16,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "kd/teacher_candidates": [
+            16,
+            9.015625,
+            9.0,
+            9.125
+          ],
+          "kd/student_candidates": [
+            16,
+            9.8203125,
+            9.5,
+            11.25
+          ]
+        },
+        "50": {
+          "loss": [
+            16,
+            0.48320537,
+            0.46018049,
+            0.50891161
+          ],
+          "kd/loss_obj": [
+            16,
+            0.00126985,
+            0.00106374,
+            0.00157801
+          ],
+          "kd/loss_cls": [
+            16,
+            0.00186547,
+            0.00135924,
+            0.00338119
+          ],
+          "kd/mean_pairs": [
+            16,
+            9.0078125,
+            9.0,
+            9.125
+          ],
+          "kd/active_fraction": [
+            16,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "kd/teacher_candidates": [
+            16,
+            9.0078125,
+            9.0,
+            9.125
+          ],
+          "kd/student_candidates": [
+            16,
+            9.1796875,
+            9.0,
+            9.5
+          ]
+        }
+      }
+    },
+    "sonar-2655-combinations/seed-1/c-views": {
+      "status": {
+        "status": "training",
+        "name": "c-views",
+        "seed": 1,
+        "completed_epochs": 48,
+        "updates": 16180,
+        "dataset_sha256": "cc9703fefe1cfb3093a9461081324a18684afef2c2b512169a2751870b37b8e7",
+        "source_freeze_sha256": "a5c24647cffc5679ca00970dacd088b1adc254083c95ca84cadd97a30b439476",
+        "raw_sha256": null,
+        "camera_config_sha256": "53801bbfc245c57bac095006ba888b4d6b2ead9119ae0c2e3c4c0e114dfb2566",
+        "checkpoint_sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760",
+        "teacher_sha256": "4754fc17f04537f3238a56f3132d1668261639e7617bc680eaedd04dbde88bdd",
+        "fusion_sha256": null,
+        "acoustic_teacher_sha256": null,
+        "camera_data_sha256": "f1363952156afda42097aa592ca5330a5d8f7d6ae561e9acc5a18e967635f0a6",
+        "torch": "2.7.1+cu128",
+        "cuda": "12.8"
+      },
+      "preflight": {
+        "first_epoch_sampler_sha256": "225d251aa58baa3890ee9ff638f63b07a79786fd0d3b372960c4d9e6ca2d5faf",
+        "full_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.8537963628768921,
+          "uncoupled_sonar/loss_bbox": 4.797091007232666,
+          "uncoupled_sonar/loss_obj": 85.199951171875
+        },
+        "full_kd_losses": {
+          "kd/loss_obj": 0.11946277320384979,
+          "kd/loss_cls": 2.2459921836853027,
+          "kd/mean_pairs": 9.0,
+          "kd/active_fraction": 1.0,
+          "kd/teacher_candidates": 9.0,
+          "kd/student_candidates": 2042.5
+        },
+        "tail_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.8884465098381042,
+          "uncoupled_sonar/loss_bbox": 4.795551300048828,
+          "uncoupled_sonar/loss_obj": 85.01600646972656
+        },
+        "tail_kd_losses": {
+          "kd/loss_obj": 0.11842584609985352,
+          "kd/loss_cls": 2.196503162384033,
+          "kd/mean_pairs": 9.0,
+          "kd/active_fraction": 1.0,
+          "kd/teacher_candidates": 9.0,
+          "kd/student_candidates": 2137.14306640625
+        }
+      },
+      "summary": {
+        "010": {
+          "mAP": 51.38511,
+          "AP50": 96.64956,
+          "AP75": 43.08307,
+          "AR1": 57.13354
+        },
+        "020": {
+          "mAP": 51.49595,
+          "AP50": 95.35305,
+          "AP75": 46.63894,
+          "AR1": 58.80324
+        },
+        "030": {
+          "mAP": 54.37143,
+          "AP50": 94.39981,
+          "AP75": 56.03818,
+          "AR1": 60.85993
+        },
+        "040": {
+          "mAP": 54.44956,
+          "AP50": 94.55291,
+          "AP75": 57.96798,
+          "AR1": 61.08381
+        }
+      },
+      "diagnostics": {
+        "000": {
+          "hits": {
+            "camera": 32,
+            "sonar": 0,
+            "both": 0
+          },
+          "count": 32
+        },
+        "010": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "020": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "030": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        },
+        "040": {
+          "hits": {
+            "camera": 32,
+            "sonar": 32,
+            "both": 32
+          },
+          "count": 32
+        }
+      },
+      "cfg_hash": {
+        "model": "55b5f591d1afbc12fca5d796136612d91778eb64c89cb2412b4dfbf7fd8e6205",
+        "optim_wrapper": "2978695e59179b224becf676f326ad85a7563568bbb0fdcc716006ad206df937",
+        "train_cfg": "59b8f7a989100677865a0d34f11dff837058dbf3a3111d7b67a1f9bf72678f6e",
+        "randomness": "3fc3ef1d57e73573587a9b7d6f3e6ee551d0d35cbdfca0de32722049ab9bee19",
+        "train_pipeline": "11ad3e6d45ab6f88f82dd2f0ec901aa677c004072112cacc64d0f0956ef56d8e",
+        "train_dataloader": "210af89a7502cda57b6e5c5e48cc5c15d6e583a7b573eef69bb153f0353d6d38",
+        "val_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "test_dataloader": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "param_scheduler": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "default_hooks": "b6ba2b596d3f14b8d104285d06bb4ba3bd6da7ba38ec1decb26739e26adbf228",
+        "custom_hooks": "d06318c2bb5c4f61e593eaf93b0ba208c56da5e7076fa51c9ec84ed55b1d3ba0"
+      },
+      "implementation": {
+        "evaluate_sonar_2655_pair_fusion.py": "a695311b10594920618969d38b8daa10d6f808f0f649a151452edbdeccea1463",
+        "evaluate_sonar_test885.py": "c8f032ed19a8674b12c2970ecbbd95f9edfe143e3a666ba83096abd23bebdb28",
+        "run_sonar_2655_combinations_queue.py": "c9a3bc91de62008e136ed062714a3e2cabc109e3c315083aba177055c806badb",
+        "run_sonar_teacher_cmold_2655.py": "45a951d0a34dbef67486e49b6af43ab122e1e5effca841ee572aa8c7d76cb5a8",
+        "sonar_2655_combinations_runtime.py": "8995bdfd552c967103bfffdc52be136a19e6ab9495e7036ae526ff181e074ccb",
+        "train_sonar_2655_fusion_teacher.py": "5c2ea95f4f09ac5260f575d2f62ef6b990fbe67b46e31bc3db4c39718ffee9ac"
+      },
+      "checked_options": {
+        "data": "frozen 6:2:2 acoustic Train2655 Val885",
+        "initialization": "fresh COCO-S backbone/neck; random 3-class head; no UXO resume",
+        "augmentation": false,
+        "geometry": "native sonar PNG, keep_ratio fixed640, right/bottom pad114, BGR0-255",
+        "annotation": "assistant reviewed visible sonar echo boxes, not projected or expert GT",
+        "distillation": "CMOLD variable K, threshold 0.10, T=2, weights 0.5/0.5",
+        "development_history": "old val/test used to define coverage; not untouched blind evaluation",
+        "primary_weights": "epoch50 actual raw",
+        "sonar_mirror": false,
+        "camera_multiview": true,
+        "fusion_teacher": false
+      },
+      "logged_scalars": {
+        "1": {
+          "loss": [
+            16,
+            9.91413513,
+            4.90131592,
+            33.01846738
+          ],
+          "kd/loss_obj": [
+            16,
+            0.16202733,
+            0.08140052,
+            0.2736267
+          ],
+          "kd/loss_cls": [
+            16,
+            0.875522,
+            0.4235614,
+            1.35278174
+          ],
+          "kd/mean_pairs": [
+            16,
+            7.76041669,
+            3.375,
+            9.0
+          ],
+          "kd/active_fraction": [
+            16,
+            0.984375,
+            0.75,
+            1.0
+          ],
+          "kd/teacher_candidates": [
+            16,
+            9.00520837,
+            9.0,
+            9.04166698
+          ],
+          "kd/student_candidates": [
+            16,
+            10.984375,
+            3.375,
+            15.75
+          ]
+        },
+        "10": {
+          "loss": [
+            16,
+            1.68555346,
+            1.60933041,
+            1.80926134
+          ],
+          "kd/loss_obj": [
+            16,
+            0.01449911,
+            0.0131332,
+            0.01604975
+          ],
+          "kd/loss_cls": [
+            16,
+            0.00407775,
+            0.0023091,
+            0.00800469
+          ],
+          "kd/mean_pairs": [
+            16,
+            8.921875,
+            8.625,
+            9.125
+          ],
+          "kd/active_fraction": [
+            16,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "kd/teacher_candidates": [
+            16,
+            9.015625,
+            9.0,
+            9.125
+          ],
+          "kd/student_candidates": [
+            16,
+            9.609375,
+            9.0,
+            10.5
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "models": {
+    "seed-0/c-flip": {
+      "raw_epoch_50.pth": "b89f0ac8e2966349f1b512ac839b092ba47ed33c5c974fba77182085f6010d42",
+      "epoch_50.pth": "38cf26f4504b2839d0c30f46fc64f32473b3fe69079e6e5c83f16bf74991a2c2",
+      "resolved_config.py": "a9a7be65ba4a880d6a32d30e30001a74c3571619c3a9708e273b0e5de04ecdcd"
+    },
+    "seed-0/c-obj-flip": {
+      "raw_epoch_50.pth": "d2020bbab527d66282e6b00dcedc17d257a03f4409c9e27f32e8c33d2e976dd5",
+      "epoch_50.pth": "a6150d0ea4fd739691b85ecb5c543ace64a92d1cbf10f9849be459897210037a",
+      "resolved_config.py": "4abf060041291288093756a7c4156b40d36ed7022d0fbaa71a674340162361e9"
+    },
+    "seed-0/a-flip": {
+      "raw_epoch_50.pth": "92be55b3aa2dfd2065018118dd99b45d1b4ec935c60c589f3e8ddc0a8490c91c",
+      "epoch_50.pth": "16dffef46de7b57a6a18abdc5766e32f35bfbd0f900e7979faf83108d7c43d21",
+      "resolved_config.py": "07609f7609ee5c200246e1bfe53d78b11f97f7b833c206178378de514d73d5e5"
+    },
+    "seed-1/c-flip": {
+      "raw_epoch_50.pth": "2a5222b57e8177eb2a809bbd9cef17fb171d69ee7cd639fb28d173527cac1086",
+      "epoch_50.pth": "9fc2916d053a68fcfa9241b614638e89fd55eb4fb7e6f63a33fa72e45f81667d",
+      "resolved_config.py": "3b1efcf130bfb336ef46bc4a3a6a0191f94cecfa2c316f8157735deefff5c068"
+    },
+    "seed-1/c-obj-flip": {
+      "raw_epoch_50.pth": "bf0a1b31dd84f35baf841f43e70b025cd7c49bd3207d303fc8abe994e7785635",
+      "epoch_50.pth": "af25fddb36f1f9140e8a447e0855e9de3c3a2e98d2925b892215fe2b19704850",
+      "resolved_config.py": "c9784891a3cb6c9719fa3befe2acb219330bf48397ca741fd7d356ecda5f9935"
+    },
+    "seed-1/a-flip": {
+      "raw_epoch_50.pth": "1204aeba4f6d8d46b169ead1676d7a9ea0bd0c6807b4feb3583c31b2a9f98ea2",
+      "epoch_50.pth": "30e4fe57f87e568277646fe16a122216cca8cba999fb62174a7b3f969951cc8a",
+      "resolved_config.py": "a6206951fc50357143add0825a12de4ae021b919e5790992a35fe02af7e06cc0"
+    }
+  },
+  "dataset_freeze_sha256": "c4f852cab24ab54ae34f4672154d4d1a6e1f396606824eff6481426ff48ae727",
+  "protocol_sha256": "a6d9a800cb8de1d556959492cc90f0298e30d3e64b3d3c0679ea11c8d3dc8c75"
+}

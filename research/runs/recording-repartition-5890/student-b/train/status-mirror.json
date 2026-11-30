@@ -1,0 +1,24 @@
+{
+  "kind": "remote_training_status_mirror",
+  "not_a_local_training_run": true,
+  "remote_host": "5090-training",
+  "remote_path": "/root/wzl/recording-repartition-5890/runs/recording-repartition-5890/student-b/train/status.json",
+  "remote_sha256": "16498a5c664714dd96777ce80d076c6ec77006bde52356741053250a9e68f32e",
+  "raw_sha256": "daf474fb3920224279d37a12e2ff2ed990794960337f93c4f5e6ca318e213098",
+  "val_pooled": {
+    "mAP": 0.6057686325898984,
+    "AP50": 0.9884165450716429,
+    "AP75": 0.628712343510566,
+    "APsmall": -1.0,
+    "APmedium": 0.5469969959061217,
+    "APlarge": 0.6369644513282051,
+    "AR1": 0.6733920381116488,
+    "AR10": 0.6735173513948568,
+    "AR100": 0.6735173513948568,
+    "ARsmall": -1.0,
+    "ARmedium": 0.6553355449581864,
+    "ARlarge": 0.689121990976849
+  },
+  "test_content_read": false,
+  "mirrored_at_utc": "2026-11-23T21:56:03.446370+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "status": "completed",
+  "source": "camera-only cross-class replacement candidates",
+  "raw_sha256": "4754fc17f04537f3238a56f3132d1668261639e7617bc680eaedd04dbde88bdd",
+  "dataset_sha256": "9db96f7ef2f6d7cf26d85b6220931e39fc106bdf5612da644bf42dd314a23e4b",
+  "coco_sha256": "2bb5860e98c4fdb4726cfa79279768bfe0d39b183eb1995f13e6b4e653ad0300",
+  "processed_once": 370,
+  "metrics_sha256": "3d88710a5c774f0189481823038236b20e9343fbb71a438653cae785dbc5bebb",
+  "predictions_sha256": "35867a6c3724a1082e1264cc5738bb27b6b57bb406987d099cda9e3ac7917e2c",
+  "torch": "2.7.1+cu128",
+  "cuda": "12.8"
+}

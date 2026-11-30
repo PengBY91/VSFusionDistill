@@ -1,0 +1,691 @@
+{
+  "source_freeze_sha256": "82753b117cbc0b32f34f95d8696467005188fa0b4ddd159fb9c11afd43568599",
+  "files": {
+    "sonar-train-coco.json": "ead4cc8dc735127c00c8399f259aa062bff73c5ecbed26265745ab6e2d7bd0d9",
+    "sonar-train-dataset.json": "68000f91ec38c4cfba8223e1455e89f2430a3403e4e20d5aa2cb5e8507871e96",
+    "camera-train-coco.json": "5b0286451b5c06b0b6b8d20effe8ccb8b9974970b6a359f5c35a480736b9f744",
+    "camera-train-dataset.json": "ef41138f9f7370edcaec6a784a70442576ea81a54d3e25c5d858f1385881ff31"
+  },
+  "rows": [
+    {
+      "sample": "2023-09-20_175000_0135",
+      "recording": "2023-09-20_175000",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-20_175506_0143",
+      "recording": "2023-09-20_175506",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-20_175703_0285",
+      "recording": "2023-09-20_175703",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-20_175905_0157",
+      "recording": "2023-09-20_175905",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-20_180126_0083",
+      "recording": "2023-09-20_180126",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-20_180506_0116",
+      "recording": "2023-09-20_180506",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-20_180722_0139",
+      "recording": "2023-09-20_180722",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-20_181139_0159",
+      "recording": "2023-09-20_181139",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-20_182317_0140",
+      "recording": "2023-09-20_182317",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-21_102909_0243",
+      "recording": "2023-09-21_102909",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_103140_0084",
+      "recording": "2023-09-21_103140",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_103407_0216",
+      "recording": "2023-09-21_103407",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_103728_0114",
+      "recording": "2023-09-21_103728",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_103927_0090",
+      "recording": "2023-09-21_103927",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_104749_0072",
+      "recording": "2023-09-21_104749",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_105017_0080",
+      "recording": "2023-09-21_105017",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_105230_0073",
+      "recording": "2023-09-21_105230",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_105856_0289",
+      "recording": "2023-09-21_105856",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_110049_0198",
+      "recording": "2023-09-21_110049",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_121539_0072",
+      "recording": "2023-09-21_121539",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_121739_0094",
+      "recording": "2023-09-21_121739",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_122337_0206",
+      "recording": "2023-09-21_122337",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_122608_0066",
+      "recording": "2023-09-21_122608",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_122855_0088",
+      "recording": "2023-09-21_122855",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_123215_0103",
+      "recording": "2023-09-21_123215",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_123500_0077",
+      "recording": "2023-09-21_123500",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_123841_0103",
+      "recording": "2023-09-21_123841",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_124039_0081",
+      "recording": "2023-09-21_124039",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_124241_0070",
+      "recording": "2023-09-21_124241",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_124440_0067",
+      "recording": "2023-09-21_124440",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_124735_0072",
+      "recording": "2023-09-21_124735",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_124915_0062",
+      "recording": "2023-09-21_124915",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_160551_0066",
+      "recording": "2023-09-21_160551",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-21_161916_0052",
+      "recording": "2023-09-21_161916",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-20_175000_0270",
+      "recording": "2023-09-20_175000",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-20_175506_0308",
+      "recording": "2023-09-20_175506",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-20_175703_0432",
+      "recording": "2023-09-20_175703",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-20_175905_0295",
+      "recording": "2023-09-20_175905",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-20_180126_0329",
+      "recording": "2023-09-20_180126",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-20_180506_0302",
+      "recording": "2023-09-20_180506",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-20_180722_0298",
+      "recording": "2023-09-20_180722",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-20_181139_0309",
+      "recording": "2023-09-20_181139",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-20_182317_0188",
+      "recording": "2023-09-20_182317",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-21_102909_0382",
+      "recording": "2023-09-21_102909",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_103140_0132",
+      "recording": "2023-09-21_103140",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_103407_0367",
+      "recording": "2023-09-21_103407",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_103728_0291",
+      "recording": "2023-09-21_103728",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_103927_0302",
+      "recording": "2023-09-21_103927",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_104749_0120",
+      "recording": "2023-09-21_104749",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_105017_0209",
+      "recording": "2023-09-21_105017",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_105230_0301",
+      "recording": "2023-09-21_105230",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_105856_0310",
+      "recording": "2023-09-21_105856",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_110049_0210",
+      "recording": "2023-09-21_110049",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_121539_0216",
+      "recording": "2023-09-21_121539",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_121739_0328",
+      "recording": "2023-09-21_121739",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_122337_0344",
+      "recording": "2023-09-21_122337",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_122608_0260",
+      "recording": "2023-09-21_122608",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_122855_0230",
+      "recording": "2023-09-21_122855",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_123215_0354",
+      "recording": "2023-09-21_123215",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_123500_0276",
+      "recording": "2023-09-21_123500",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_123841_0307",
+      "recording": "2023-09-21_123841",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_124039_0296",
+      "recording": "2023-09-21_124039",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_124241_0321",
+      "recording": "2023-09-21_124241",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_124440_0333",
+      "recording": "2023-09-21_124440",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_124735_0111",
+      "recording": "2023-09-21_124735",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_124915_0098",
+      "recording": "2023-09-21_124915",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_160551_0136",
+      "recording": "2023-09-21_160551",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-21_161916_0120",
+      "recording": "2023-09-21_161916",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-20_175000_0357",
+      "recording": "2023-09-20_175000",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-20_175506_0516",
+      "recording": "2023-09-20_175506",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-20_175703_0580",
+      "recording": "2023-09-20_175703",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-20_175905_0500",
+      "recording": "2023-09-20_175905",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-20_180126_0576",
+      "recording": "2023-09-20_180126",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-20_180506_0523",
+      "recording": "2023-09-20_180506",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-20_180722_0531",
+      "recording": "2023-09-20_180722",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-20_181139_0470",
+      "recording": "2023-09-20_181139",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-20_182317_0237",
+      "recording": "2023-09-20_182317",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-21_102909_0522",
+      "recording": "2023-09-21_102909",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_103140_0194",
+      "recording": "2023-09-21_103140",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_103407_0519",
+      "recording": "2023-09-21_103407",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_103728_0438",
+      "recording": "2023-09-21_103728",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_103927_0532",
+      "recording": "2023-09-21_103927",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_104749_0173",
+      "recording": "2023-09-21_104749",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_105017_0325",
+      "recording": "2023-09-21_105017",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_105230_0377",
+      "recording": "2023-09-21_105230",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_105856_0334",
+      "recording": "2023-09-21_105856",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_110049_0238",
+      "recording": "2023-09-21_110049",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_121539_0360",
+      "recording": "2023-09-21_121539",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_121739_0500",
+      "recording": "2023-09-21_121739",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_122337_0483",
+      "recording": "2023-09-21_122337",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_122608_0676",
+      "recording": "2023-09-21_122608",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_122855_0372",
+      "recording": "2023-09-21_122855",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_123215_0600",
+      "recording": "2023-09-21_123215",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_123500_0528",
+      "recording": "2023-09-21_123500",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_123841_0567",
+      "recording": "2023-09-21_123841",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_124039_0564",
+      "recording": "2023-09-21_124039",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_124241_0572",
+      "recording": "2023-09-21_124241",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_124440_0547",
+      "recording": "2023-09-21_124440",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_124735_0157",
+      "recording": "2023-09-21_124735",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_124915_0133",
+      "recording": "2023-09-21_124915",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_160551_0794",
+      "recording": "2023-09-21_160551",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-21_161916_0180",
+      "recording": "2023-09-21_161916",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-20_175000_0827",
+      "recording": "2023-09-20_175000",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-20_175506_0875",
+      "recording": "2023-09-20_175506",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-20_175703_0727",
+      "recording": "2023-09-20_175703",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-20_175905_0723",
+      "recording": "2023-09-20_175905",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-20_180126_0822",
+      "recording": "2023-09-20_180126",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-20_180506_0851",
+      "recording": "2023-09-20_180506",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-20_180722_0880",
+      "recording": "2023-09-20_180722",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-20_181139_0902",
+      "recording": "2023-09-20_181139",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-20_182317_0285",
+      "recording": "2023-09-20_182317",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-21_102909_0661",
+      "recording": "2023-09-21_102909",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_103140_0270",
+      "recording": "2023-09-21_103140",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_103407_0670",
+      "recording": "2023-09-21_103407",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_103728_0782",
+      "recording": "2023-09-21_103728",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_103927_0853",
+      "recording": "2023-09-21_103927",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_104749_0239",
+      "recording": "2023-09-21_104749",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_105017_0756",
+      "recording": "2023-09-21_105017",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_105230_0777",
+      "recording": "2023-09-21_105230",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_105856_0355",
+      "recording": "2023-09-21_105856",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_110049_0250",
+      "recording": "2023-09-21_110049",
+      "category": "mortar_shell"
+    },
+    {
+      "sample": "2023-09-21_121539_0761",
+      "recording": "2023-09-21_121539",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_121739_0731",
+      "recording": "2023-09-21_121739",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_122337_0621",
+      "recording": "2023-09-21_122337",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_122608_0822",
+      "recording": "2023-09-21_122608",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_122855_0864",
+      "recording": "2023-09-21_122855",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_123215_0852",
+      "recording": "2023-09-21_123215",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_123500_0806",
+      "recording": "2023-09-21_123500",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_123841_0832",
+      "recording": "2023-09-21_123841",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_124039_0851",
+      "recording": "2023-09-21_124039",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_124241_0823",
+      "recording": "2023-09-21_124241",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_124440_0761",
+      "recording": "2023-09-21_124440",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_124735_0225",
+      "recording": "2023-09-21_124735",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_124915_0169",
+      "recording": "2023-09-21_124915",
+      "category": "incindiary_grenade"
+    },
+    {
+      "sample": "2023-09-21_160551_1448",
+      "recording": "2023-09-21_160551",
+      "category": "100lbs_aircraft_bomb"
+    },
+    {
+      "sample": "2023-09-21_161916_0242",
+      "recording": "2023-09-21_161916",
+      "category": "100lbs_aircraft_bomb"
+    }
+  ]
+}

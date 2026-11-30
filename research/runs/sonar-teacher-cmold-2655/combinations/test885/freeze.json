@@ -1,0 +1,589 @@
+{
+  "frozen_at_utc": "2026-11-29T16:54:31.318883+00:00",
+  "previous_test": "/root/wzl/sonar-teacher-cmold-2655/test885",
+  "original_freeze": {
+    "source_freeze_sha256": "a5c24647cffc5679ca00970dacd088b1adc254083c95ca84cadd97a30b439476",
+    "coco_sha256": "52e3c4b49048ca515c3c3b3c49f5a9edd5524d198b264162ea7dcae9024cca97",
+    "members_sha256": "402f3a748bee4f7dca40293b7bcfa2264e70b789f9e7433bfe5fc143fad64b5c",
+    "staged_ledger_sha256": "a715c39183d73663251991560c243c5d3674605c51771ef2cd5be59e245f8b80",
+    "staged_gt_sha256": "f6cce6c3e9e0f03c26286fb0db22024e93b9e5af2d608d0ebcbd269b15b63347",
+    "evaluator_sha256": "c8f032ed19a8674b12c2970ecbbd95f9edfe143e3a666ba83096abd23bebdb28",
+    "protocol_sha256": "98b0fa0aa2e0a33d01b373d71415f9d8adbe6cd3d03959a6308f52d4d026898c",
+    "counts": {
+      "images": 885,
+      "recordings": 13
+    }
+  },
+  "val_root": "/root/wzl/sonar-teacher-cmold-2655/data",
+  "repo": "/root/wzl/workflow_baselines/source",
+  "paired_methods": [
+    "a",
+    "b",
+    "c",
+    "c-views",
+    "f",
+    "a-flip",
+    "b-flip",
+    "c-flip",
+    "c-views-flip",
+    "f-flip"
+  ],
+  "seed_zero_only": [
+    "f-views",
+    "f-views-flip"
+  ],
+  "plan_sha256": "15c2a3ecbd597e5a86d8f3e16bc7404f142f90d238114343474824a0ab80aee0",
+  "worker_sha256": "59b09c84f70475bb34321a41c8edf421f033aba4c36177799eefe518d6005fa9",
+  "groups": {
+    "seed-0/a-flip": {
+      "seed": 0,
+      "name": "a-flip",
+      "train": "/root/wzl/sonar-2655-combinations/seed-0/a-flip/train",
+      "reused": false,
+      "val": {
+        "mAP": 0.6511963204889197,
+        "AP50": 0.9785004643711012,
+        "AP75": 0.7351902128627877,
+        "APsmall": -1.0,
+        "APmedium": 0.42705940273476045,
+        "APlarge": 0.7266838659625854,
+        "AR1": 0.7000633478569883,
+        "AR10": 0.7033177796318614,
+        "AR100": 0.7033177796318614,
+        "ARsmall": -1.0,
+        "ARmedium": 0.5046025559223606,
+        "ARlarge": 0.7716575884505222
+      },
+      "files": {
+        "raw_epoch_50.pth": "b9d2eaa124f917f7a4c37a8f19b31f4d459882f8724931f608cd10e7eefaca83",
+        "epoch_50.pth": "5f06b562115f3c1f0080e0b86b8b97d4554682fb01b3b2cec8cb0497b1fafe66",
+        "resolved_config.py": "00d2588b47f2101fbe8feab6630d06122f958846d73b99e05eb9fb7442cc9115"
+      }
+    },
+    "seed-0/c-flip": {
+      "seed": 0,
+      "name": "c-flip",
+      "train": "/root/wzl/sonar-2655-combinations/seed-0/c-flip/train",
+      "reused": false,
+      "val": {
+        "mAP": 0.642795690892943,
+        "AP50": 0.9669904535918672,
+        "AP75": 0.7470836743746051,
+        "APsmall": -1.0,
+        "APmedium": 0.4867342973398772,
+        "APlarge": 0.7014976869081446,
+        "AR1": 0.6948801540949497,
+        "AR10": 0.6963932923374844,
+        "AR100": 0.6963932923374844,
+        "ARsmall": -1.0,
+        "ARmedium": 0.596513656553327,
+        "ARlarge": 0.7448382845022803
+      },
+      "files": {
+        "raw_epoch_50.pth": "596a2ced8d99141f44ff7420b5b7e66f29abdba77f68c809da72c76008dd50fa",
+        "epoch_50.pth": "1f43b3bcf2f1cbb0fe368260818090edc570c047847bd6c8c594ed6a4f685256",
+        "resolved_config.py": "f1bebe11d29120ad967d5f9de16664e4c452a817001e92abdfc2a04cf26d2f71"
+      }
+    },
+    "seed-0/c-views": {
+      "seed": 0,
+      "name": "c-views",
+      "train": "/root/wzl/sonar-2655-combinations/seed-0/c-views/train",
+      "reused": false,
+      "val": {
+        "mAP": 0.5652592429965627,
+        "AP50": 0.9138626804996057,
+        "AP75": 0.6482101727895924,
+        "APsmall": -1.0,
+        "APmedium": 0.48771409858760945,
+        "APlarge": 0.5926168920175396,
+        "AR1": 0.6326262064419106,
+        "AR10": 0.6341187437553433,
+        "AR100": 0.6341187437553433,
+        "ARsmall": -1.0,
+        "ARmedium": 0.5688836796404694,
+        "ARlarge": 0.6497934912777381
+      },
+      "files": {
+        "raw_epoch_50.pth": "ada375745113ec0c8e1158610f8729b6a5b73a103bcfe8e0e8711dfbb3616cd2",
+        "epoch_50.pth": "83b641bb8e44bd9ab8f3d46810e14645b54c637325715512617f8021d821a423",
+        "resolved_config.py": "f07254dc4489d2c4b61a47245ca2fddef96540cd69f18340598ae1f543335063"
+      }
+    },
+    "seed-0/c-views-flip": {
+      "seed": 0,
+      "name": "c-views-flip",
+      "train": "/root/wzl/sonar-2655-combinations/seed-0/c-views-flip/train",
+      "reused": false,
+      "val": {
+        "mAP": 0.651112949420816,
+        "AP50": 0.9740573603964632,
+        "AP75": 0.782743823687783,
+        "APsmall": -1.0,
+        "APmedium": 0.4987423986383432,
+        "APlarge": 0.7156132241189032,
+        "AR1": 0.7011711628194431,
+        "AR10": 0.7029124563517815,
+        "AR100": 0.7029124563517815,
+        "ARsmall": -1.0,
+        "ARmedium": 0.5754919503241138,
+        "ARlarge": 0.7600614688130624
+      },
+      "files": {
+        "raw_epoch_50.pth": "1a6af7cc67301579554091dad2552a0859a59a0fc56615df810ca3a10ece56d1",
+        "epoch_50.pth": "279fcb057a4116c9b982d47ca7343388bb91ea11efef0e65e45d1f2b6f96c07c",
+        "resolved_config.py": "35bc39c350285155cc8d297364c2d2c51953d0ebdf76cb2262be0e5c34817ada"
+      }
+    },
+    "seed-0/b-flip": {
+      "seed": 0,
+      "name": "b-flip",
+      "train": "/root/wzl/sonar-2655-combinations/seed-0/b-flip/train",
+      "reused": false,
+      "val": {
+        "mAP": 0.6407442191829871,
+        "AP50": 0.981498783328618,
+        "AP75": 0.7097652242698135,
+        "APsmall": -1.0,
+        "APmedium": 0.5021337586884296,
+        "APlarge": 0.7008414378578482,
+        "AR1": 0.6990940741427438,
+        "AR10": 0.7005031776933139,
+        "AR100": 0.7005031776933139,
+        "ARsmall": -1.0,
+        "ARmedium": 0.5860532391353264,
+        "ARlarge": 0.7459953845502926
+      },
+      "files": {
+        "raw_epoch_50.pth": "4d74a951cacf29ae76cb7bd2f1c77a22aaa824bef5272721d98fda06a3a88d68",
+        "epoch_50.pth": "422248865e34c23e6328cb146587d846c105f043d535dd3a3aa3d295a95dbc44",
+        "resolved_config.py": "b2602df006245dc5c7f4b2865e2bb23ba9dc10500bfc804888664df96be72d37"
+      }
+    },
+    "seed-0/f": {
+      "seed": 0,
+      "name": "f",
+      "train": "/root/wzl/sonar-2655-combinations/seed-0/f/train",
+      "reused": false,
+      "val": {
+        "mAP": 0.5845757879183139,
+        "AP50": 0.9584136545341723,
+        "AP75": 0.6719373585911045,
+        "APsmall": -1.0,
+        "APmedium": 0.49060872087044777,
+        "APlarge": 0.6411381994000193,
+        "AR1": 0.6636398751583695,
+        "AR10": 0.6654640874303431,
+        "AR100": 0.6654640874303431,
+        "ARsmall": -1.0,
+        "ARmedium": 0.596789762131538,
+        "ARlarge": 0.7031132946658353
+      },
+      "files": {
+        "raw_epoch_50.pth": "3077b2f2b13a6ced1442f6599e7588e1676fc3f1535737e1d83a7a0d76495f5b",
+        "epoch_50.pth": "7145eff31cf02a93ba7c14177ca98e5f8e89e34f3a2e650d5428ed384ca8f436",
+        "resolved_config.py": "b675c5c7424f5abcb7f668050e0a08ecb2da72b38f286b784a2241e85441f6a9"
+      }
+    },
+    "seed-0/f-views": {
+      "seed": 0,
+      "name": "f-views",
+      "train": "/root/wzl/sonar-2655-combinations/seed-0/f-views/train",
+      "reused": false,
+      "val": {
+        "mAP": 0.5931750331937569,
+        "AP50": 0.9650551027696067,
+        "AP75": 0.6623382125865908,
+        "APsmall": -1.0,
+        "APmedium": 0.44694885755702396,
+        "APlarge": 0.6508668470681007,
+        "AR1": 0.6650211674546521,
+        "AR10": 0.6658086379695725,
+        "AR100": 0.6658086379695725,
+        "ARsmall": -1.0,
+        "ARmedium": 0.5892320365695405,
+        "ARlarge": 0.7071882731890017
+      },
+      "files": {
+        "raw_epoch_50.pth": "ca5df4afaf701d6f4218a6343a24b04f3be319e8b03327ac4fe0076948b64dbb",
+        "epoch_50.pth": "9f9e96b9eb105182295ed8323bf1e4a3cbe9ee4fc6d8d20da2eaba3f63ec6d2b",
+        "resolved_config.py": "897395752c4dc43c33deacb8409e1caca414e3784c24a6575fb3cee8f15ff6b4"
+      }
+    },
+    "seed-0/f-flip": {
+      "seed": 0,
+      "name": "f-flip",
+      "train": "/root/wzl/sonar-2655-combinations/seed-0/f-flip/train",
+      "reused": false,
+      "val": {
+        "mAP": 0.6642251547289972,
+        "AP50": 0.9689700070157838,
+        "AP75": 0.8177505043641964,
+        "APsmall": -1.0,
+        "APmedium": 0.5151028552341046,
+        "APlarge": 0.7283500642086864,
+        "AR1": 0.7215084000288413,
+        "AR10": 0.7252392282891958,
+        "AR100": 0.7252392282891958,
+        "ARsmall": -1.0,
+        "ARmedium": 0.5904979764073448,
+        "ARlarge": 0.7799930188793781
+      },
+      "files": {
+        "raw_epoch_50.pth": "f8446008ffc644fd6f9e152d82408f44024a93fdd4a7a1b6b7b8522c8b086380",
+        "epoch_50.pth": "696864748e552c229f33bd5fd780062205ec02e82cd45fa80ceb6d686e51621d",
+        "resolved_config.py": "c50b0007759e1a2083f20c49c2176ce90ecaa1b7e9db02aa5b312918a32572d4"
+      }
+    },
+    "seed-0/f-views-flip": {
+      "seed": 0,
+      "name": "f-views-flip",
+      "train": "/root/wzl/sonar-2655-combinations/seed-0/f-views-flip/train",
+      "reused": false,
+      "val": {
+        "mAP": 0.6275173765277594,
+        "AP50": 0.9669358101656412,
+        "AP75": 0.6995004733401059,
+        "APsmall": -1.0,
+        "APmedium": 0.46325237181590134,
+        "APlarge": 0.703526068680972,
+        "AR1": 0.6997316728984477,
+        "AR10": 0.702965503744219,
+        "AR100": 0.702965503744219,
+        "ARsmall": -1.0,
+        "ARmedium": 0.5544665452202833,
+        "ARlarge": 0.7642000224426012
+      },
+      "files": {
+        "raw_epoch_50.pth": "bd8290058ee20c6cc9b1f6d06bfec3af62ca18f2a7fec3730e9b4b2d8db60180",
+        "epoch_50.pth": "09cfafb40065ae71f7c99b8feee06ab2ebeb62fe3290efba9395b1b089315dcb",
+        "resolved_config.py": "d4ff9451ed6ddeba5739a1f9f2476d3ccf92b9cde88af0b9117293d0758a1187"
+      }
+    },
+    "seed-0/a": {
+      "seed": 0,
+      "name": "a",
+      "train": "/root/wzl/sonar-students-2655/a/train",
+      "reused": true,
+      "val": {
+        "mAP": 0.5888408217115234,
+        "AP50": 0.9429636035703456,
+        "AP75": 0.6872648430355285,
+        "APsmall": -1.0,
+        "APmedium": 0.5220599662768493,
+        "APlarge": 0.6174823971626004,
+        "AR1": 0.6603447565485204,
+        "AR10": 0.6614227001637775,
+        "AR100": 0.6614227001637775,
+        "ARsmall": -1.0,
+        "ARmedium": 0.6100338909386821,
+        "ARlarge": 0.6865689033846019
+      },
+      "files": {
+        "raw_epoch_50.pth": "09318369a96d2f29cdf760c88dd46b1ea0b5a3ddc2e638d45a11d6d1db8b54ad",
+        "epoch_50.pth": "fc18fec556291bdd37b5579235bbb2671c3eedb1233f1a55991620a9028da121",
+        "resolved_config.py": "8946a6cdde228ecd2626c5bdd2daba729cf64b4183044079e02c3fb52fb29d0d"
+      }
+    },
+    "seed-0/b": {
+      "seed": 0,
+      "name": "b",
+      "train": "/root/wzl/sonar-students-2655/b/train",
+      "reused": true,
+      "val": {
+        "mAP": 0.6080411911057357,
+        "AP50": 0.9741290150927747,
+        "AP75": 0.6780895957667196,
+        "APsmall": -1.0,
+        "APmedium": 0.4547024994108132,
+        "APlarge": 0.672983040719353,
+        "AR1": 0.6773806948693388,
+        "AR10": 0.6794536633602177,
+        "AR100": 0.6794536633602177,
+        "ARsmall": -1.0,
+        "ARmedium": 0.5867569500312865,
+        "ARlarge": 0.72267043959905
+      },
+      "files": {
+        "raw_epoch_50.pth": "78bf154afb7c071fd56cf05201c3acdcf8ed3555f098c6451ba0f498e33914af",
+        "epoch_50.pth": "5587c334e89dfa552c7f8783b0e4ce21cdbc64afbb25d8c640d5e65354b8ca12",
+        "resolved_config.py": "f25dfaf032ade34ddf6a26ca3e9755dad9c2331707f906f0f5cb961b840716ad"
+      }
+    },
+    "seed-0/c": {
+      "seed": 0,
+      "name": "c",
+      "train": "/root/wzl/sonar-teacher-cmold-2655/c/train",
+      "reused": true,
+      "val": {
+        "mAP": 0.5469711620723855,
+        "AP50": 0.8972142944671185,
+        "AP75": 0.6166030879721087,
+        "APsmall": -1.0,
+        "APmedium": 0.5082659617708424,
+        "APlarge": 0.5613887949049647,
+        "AR1": 0.6153811686907081,
+        "AR10": 0.6163761935663299,
+        "AR100": 0.6163761935663299,
+        "ARsmall": -1.0,
+        "ARmedium": 0.5757470956128264,
+        "ARlarge": 0.6247171680380567
+      },
+      "files": {
+        "raw_epoch_50.pth": "33acb899e3248f8727a4644bc0f8cd1c6a281d2347821a7c59184c534639c5b7",
+        "epoch_50.pth": "0c2d7b854ad73c99f69d2ba5bf3d29b60a4570e37fdbc6304186c175f1027f16",
+        "resolved_config.py": "8931e8aafb37503f45077a82192539e204e5808c89ea7a94a3cf1db4f84c0ab4"
+      }
+    },
+    "seed-1/a": {
+      "seed": 1,
+      "name": "a",
+      "train": "/root/wzl/sonar-2655-combinations/seed-1/a/train",
+      "reused": false,
+      "val": {
+        "mAP": 0.5292250455685865,
+        "AP50": 0.9430498708745441,
+        "AP75": 0.5544741117257506,
+        "APsmall": -1.0,
+        "APmedium": 0.45427029682399517,
+        "APlarge": 0.5807953101463748,
+        "AR1": 0.6171955955213578,
+        "AR10": 0.6205123451067642,
+        "AR100": 0.6205123451067642,
+        "ARsmall": -1.0,
+        "ARmedium": 0.5903354571038428,
+        "ARlarge": 0.6402610975903636
+      },
+      "files": {
+        "raw_epoch_50.pth": "df6f8549affb87a1ead710f8ed510f3c6ba1076c6cd816d613ea888d4775c4eb",
+        "epoch_50.pth": "f1d85e5a5ce23ee1a7b1d3f6e316e6f17820a5e16367df8785c7c7d1369075f8",
+        "resolved_config.py": "ab7b0043ae49a5afbb3bfec564ee06094cb52fbbf488bc34d9dbb8e0d35f1960"
+      }
+    },
+    "seed-1/a-flip": {
+      "seed": 1,
+      "name": "a-flip",
+      "train": "/root/wzl/sonar-2655-combinations/seed-1/a-flip/train",
+      "reused": false,
+      "val": {
+        "mAP": 0.5989251526734639,
+        "AP50": 0.9396398177881492,
+        "AP75": 0.6611557700723839,
+        "APsmall": -1.0,
+        "APmedium": 0.3992645237924793,
+        "APlarge": 0.6835760020477516,
+        "AR1": 0.6778431857276763,
+        "AR10": 0.6789211293429335,
+        "AR100": 0.6789211293429335,
+        "ARsmall": -1.0,
+        "ARmedium": 0.5355982775573865,
+        "ARlarge": 0.740242987147012
+      },
+      "files": {
+        "raw_epoch_50.pth": "4dac265521b84aa36639a40f53086d90a5d73afe7cfad8799a9196c1b9465bf5",
+        "epoch_50.pth": "d2ef74a0417c35586814e18b4c5ae00f70fd25b3050899eed99076ddcb9dcd74",
+        "resolved_config.py": "14f0eb8f432a914360c454d278f985f2aa20816911fcb73cf2a6e74b72dda1eb"
+      }
+    },
+    "seed-1/b": {
+      "seed": 1,
+      "name": "b",
+      "train": "/root/wzl/sonar-2655-combinations/seed-1/b/train",
+      "reused": false,
+      "val": {
+        "mAP": 0.5288524855521624,
+        "AP50": 0.9115411271999226,
+        "AP75": 0.5566968633924451,
+        "APsmall": -1.0,
+        "APmedium": 0.3142304159737765,
+        "APlarge": 0.6160288792516653,
+        "AR1": 0.6068431136244246,
+        "AR10": 0.6071747885829651,
+        "AR100": 0.6071747885829651,
+        "ARsmall": -1.0,
+        "ARmedium": 0.44628255394962757,
+        "ARlarge": 0.6581103513738735
+      },
+      "files": {
+        "raw_epoch_50.pth": "ea2263f8f983aa37dd47d4177f02287ea314b403c5179cc1c8577492616fd357",
+        "epoch_50.pth": "5b815c8c80210ba9a405b77191442e61b08c8de81e65a5b48e717305d52385ad",
+        "resolved_config.py": "5ba0dc86fd42e245d2921936f9bb06d838bc493e698548f2403fb13de243960e"
+      }
+    },
+    "seed-1/b-flip": {
+      "seed": 1,
+      "name": "b-flip",
+      "train": "/root/wzl/sonar-2655-combinations/seed-1/b-flip/train",
+      "reused": false,
+      "val": {
+        "mAP": 0.6578080120848786,
+        "AP50": 0.9731065427709936,
+        "AP75": 0.7659363204674305,
+        "APsmall": -1.0,
+        "APmedium": 0.5090404648518279,
+        "APlarge": 0.7123667832212133,
+        "AR1": 0.7049025061030253,
+        "AR10": 0.7074307551270563,
+        "AR100": 0.7074307551270563,
+        "ARsmall": -1.0,
+        "ARmedium": 0.5740827561547733,
+        "ARlarge": 0.7584057751067405
+      },
+      "files": {
+        "raw_epoch_50.pth": "4d20f56086fd2565dc21109fc6a023ce9b2617794f52587454148323af47a2d6",
+        "epoch_50.pth": "693198488d8758c068e9cc37cfc2836c2961beece3000efd53da4bf27cddaba5",
+        "resolved_config.py": "ab8c6da630393946d4ec634d01b8ae6559b9a85549a9289ffdee3cd3db455e44"
+      }
+    },
+    "seed-1/c": {
+      "seed": 1,
+      "name": "c",
+      "train": "/root/wzl/sonar-2655-combinations/seed-1/c/train",
+      "reused": false,
+      "val": {
+        "mAP": 0.5265065014726323,
+        "AP50": 0.920856711560817,
+        "AP75": 0.5852159090766916,
+        "APsmall": -1.0,
+        "APmedium": 0.4154024336025275,
+        "APlarge": 0.5866990151601172,
+        "AR1": 0.6192350875024463,
+        "AR10": 0.6211417034908273,
+        "AR100": 0.6211417034908273,
+        "ARsmall": -1.0,
+        "ARmedium": 0.5850992377235892,
+        "ARlarge": 0.6420858374309476
+      },
+      "files": {
+        "raw_epoch_50.pth": "8363e8d38898d4fc571cc5074cbf2bb83f1a632846c35f743b4a2c0c4d88f624",
+        "epoch_50.pth": "a588f6b013decaa791354b77ad7f6ac1cbb334f41318c068d67f3f5000f9b601",
+        "resolved_config.py": "997f7d9d529af65f814b8373ffc2e7ef64c3340e8a8763cfea3a6678a41b95e2"
+      }
+    },
+    "seed-1/c-flip": {
+      "seed": 1,
+      "name": "c-flip",
+      "train": "/root/wzl/sonar-2655-combinations/seed-1/c-flip/train",
+      "reused": false,
+      "val": {
+        "mAP": 0.655651599639091,
+        "AP50": 0.9705962095497351,
+        "AP75": 0.7524094365458425,
+        "APsmall": -1.0,
+        "APmedium": 0.4941682509819028,
+        "APlarge": 0.72136133391281,
+        "AR1": 0.7061699782660198,
+        "AR10": 0.7089062966739801,
+        "AR100": 0.7089062966739801,
+        "ARsmall": -1.0,
+        "ARmedium": 0.5707784281632314,
+        "ARlarge": 0.7683052064995246
+      },
+      "files": {
+        "raw_epoch_50.pth": "0c18e4345ed31b80c4c8621c5330aa842624ab3733d2bdc73e01996e6875297e",
+        "epoch_50.pth": "676b09ce4a657c0cb3907af502dce7ce4c3246727f51c04d31e3b3a9e5d50024",
+        "resolved_config.py": "bd22502738501bb89f4b0c5dcbc4fec155e6bc982cd127fd62d173ad40f70137"
+      }
+    },
+    "seed-1/c-views": {
+      "seed": 1,
+      "name": "c-views",
+      "train": "/root/wzl/sonar-2655-combinations/seed-1/c-views/train",
+      "reused": false,
+      "val": {
+        "mAP": 0.5509813282521345,
+        "AP50": 0.9466755255900635,
+        "AP75": 0.6076627776300452,
+        "APsmall": -1.0,
+        "APmedium": 0.4652328220191878,
+        "APlarge": 0.5928237444038361,
+        "AR1": 0.6159559346126511,
+        "AR10": 0.6179459843638947,
+        "AR100": 0.6179459843638947,
+        "ARsmall": -1.0,
+        "ARmedium": 0.5783396984800707,
+        "ARlarge": 0.633250433675675
+      },
+      "files": {
+        "raw_epoch_50.pth": "2dbac600df282dedefe9d97278a814f3617b4f90123c9e2ecfb1b6800c4b7263",
+        "epoch_50.pth": "c46f0bc71585224850639482713aa5af28124a7827b1736c213530bb3e01582a",
+        "resolved_config.py": "817b6c38b62236527d5478503502578b49e3e8a0cae92e7ba7fe74f694bffff1"
+      }
+    },
+    "seed-1/c-views-flip": {
+      "seed": 1,
+      "name": "c-views-flip",
+      "train": "/root/wzl/sonar-2655-combinations/seed-1/c-views-flip/train",
+      "reused": false,
+      "val": {
+        "mAP": 0.6524843920909766,
+        "AP50": 0.9706033316657026,
+        "AP75": 0.7879480897513828,
+        "APsmall": -1.0,
+        "APmedium": 0.5271250886574956,
+        "APlarge": 0.7016412050989574,
+        "AR1": 0.7043910880380706,
+        "AR10": 0.7072721279729717,
+        "AR100": 0.7072721279729717,
+        "ARsmall": -1.0,
+        "ARmedium": 0.6267861711407637,
+        "ARlarge": 0.7484203444019507
+      },
+      "files": {
+        "raw_epoch_50.pth": "1b5a20080fe1c9694e92162ab330f005e5326c81a956051ab51d0e6f82183f1b",
+        "epoch_50.pth": "12b12118031ecd4326e2ab71a5abd88e6595913d31c78b78ec60e04b974c2b1e",
+        "resolved_config.py": "56be172fab013a54ec644a0eb5e5225c6450d1bf5aad0671bb881621afc62f0e"
+      }
+    },
+    "seed-1/f": {
+      "seed": 1,
+      "name": "f",
+      "train": "/root/wzl/sonar-2655-combinations/seed-1/f/train",
+      "reused": false,
+      "val": {
+        "mAP": 0.5624750137179428,
+        "AP50": 0.9707191414410425,
+        "AP75": 0.6076814055442735,
+        "APsmall": -1.0,
+        "APmedium": 0.4443407513079195,
+        "APlarge": 0.6200732527150716,
+        "AR1": 0.6357992645468311,
+        "AR10": 0.6368772081620883,
+        "AR100": 0.6368772081620883,
+        "ARsmall": -1.0,
+        "ARmedium": 0.5877867013127921,
+        "ARlarge": 0.6661575599373813
+      },
+      "files": {
+        "raw_epoch_50.pth": "15596be0b9885fd5be888c45d8db85373f76e06b0cd69a26339e604a50867172",
+        "epoch_50.pth": "d59d94ee61e4fb5c731a8bb4184c5c28e38cd9faea53cc2e1c3cc2c70fd3e774",
+        "resolved_config.py": "a5520e6a811e6cbdbbba891e4f598f14a017d37ec82c6cc1e7110532c5e058c1"
+      }
+    },
+    "seed-1/f-flip": {
+      "seed": 1,
+      "name": "f-flip",
+      "train": "/root/wzl/sonar-2655-combinations/seed-1/f-flip/train",
+      "reused": false,
+      "val": {
+        "mAP": 0.6249963625150116,
+        "AP50": 0.9619974895104229,
+        "AP75": 0.7631799603742381,
+        "APsmall": -1.0,
+        "APmedium": 0.4942258039449003,
+        "APlarge": 0.6822656199439892,
+        "AR1": 0.6780682508781146,
+        "AR10": 0.6805558130671694,
+        "AR100": 0.6805558130671694,
+        "ARsmall": -1.0,
+        "ARmedium": 0.574177000397629,
+        "ARlarge": 0.7287797387460473
+      },
+      "files": {
+        "raw_epoch_50.pth": "29b0d56eeca2bc36e902a8a8dfacfb2566cee32bf66032f76d0de40ce5e01c7d",
+        "epoch_50.pth": "20424e3a32132e7888306880aa32e7c6c6e643300c20264eb3c188b699ff2764",
+        "resolved_config.py": "4cf41c87d66c50f8486bc6003cf1053f9f21195dd7c50bc134652341164c2855"
+      }
+    }
+  }
+}

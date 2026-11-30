@@ -1,0 +1,25 @@
+{
+  "candidate_counts_with_shift": [
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9
+  ],
+  "checked_zero_matches": true,
+  "initial_batch": {
+    "kd/loss_obj": 0.0,
+    "kd/loss_cls": 0.0,
+    "kd/mean_pairs": 0.0,
+    "kd/active_fraction": 0.0,
+    "kd/teacher_candidates": 9.0,
+    "kd/student_candidates": 0.0
+  },
+  "gradient_norms_with_shift": {
+    "obj": 0.686470402404666,
+    "cls": 3.165616560727358
+  }
+}

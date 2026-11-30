@@ -1,0 +1,29 @@
+{
+  "status": "completed",
+  "groups": {
+    "seed-0/a-flip": "verified",
+    "seed-0/c-flip": "verified",
+    "seed-0/c-views": "verified",
+    "seed-0/c-views-flip": "verified",
+    "seed-0/b-flip": "verified",
+    "seed-0/f": "verified",
+    "seed-0/f-views": "verified",
+    "seed-0/f-flip": "verified",
+    "seed-0/f-views-flip": "verified",
+    "seed-0/a": "verified",
+    "seed-0/b": "verified",
+    "seed-0/c": "verified",
+    "seed-1/a": "verified",
+    "seed-1/a-flip": "verified",
+    "seed-1/b": "verified",
+    "seed-1/b-flip": "verified",
+    "seed-1/c": "verified",
+    "seed-1/c-flip": "verified",
+    "seed-1/c-views": "verified",
+    "seed-1/c-views-flip": "verified",
+    "seed-1/f": "verified",
+    "seed-1/f-flip": "verified"
+  },
+  "errors": {},
+  "timestamp_utc": "2026-11-29T16:58:00.598666+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "status": "completed",
+  "mode": "polar",
+  "plan_sha256": "0351b0d07236874707b0414e837fbed64c7cab4dbfbd3fae76f3f1e59bd997fa",
+  "manifest_sha256": "8d1ee88d003b05b9bb2c393dcad7b29cbaf5d0f7b1a0b4338d3926f8e510ae86",
+  "freeze_sha256": "a4aff2c836d53d25fbb89f34b70c2f1311fa32d4c3b95edd5685f041e3f56dd4",
+  "schedule_updates": 11250,
+  "dataset_sha256": "11c51198662901ea62af9b35cb1284c2b860d57e84f9d83414ed5f6c4ff9e4a9",
+  "completed_epochs": 20,
+  "test_content_read": false,
+  "initial_student_sha256": "c2db886102f9022c93a54e5755dba0146a9a237410dcf876cc8919c1c9c7f071",
+  "updates": 4500,
+  "checkpoint_sha256": "5a8d4639898c79be0a32c1f254fea58641c4194a2f6f9f0a18ce473f5574cde6"
+}

@@ -1,0 +1,11 @@
+{
+  "status": "configured",
+  "name": "kd-clear",
+  "run_sha256": "133d788f138eaecac2221a97740aba937a54ffbf4eba5dd58772545a5b4415c3",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "counts": {
+    "train": 4787,
+    "val": 445
+  },
+  "steps": 29950
+}

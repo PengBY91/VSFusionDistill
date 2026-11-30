@@ -1,0 +1,213 @@
+{
+  "device": "cuda",
+  "images": 885,
+  "gt_sha256": "dc6bc34cd78022a463c62f06750899634e078d28cf8115c701eb42d1aff0ddf5",
+  "fit_control_available": true,
+  "original_replay_ap_errors": {
+    "paired": 0.0,
+    "acoustic_candidates": 0.0,
+    "permuted": 0.0
+  },
+  "variants": {
+    "original": {
+      "acoustic_candidates": {
+        "counts": {
+          "has_candidate": 884,
+          "top_objectness_label_correct": 829,
+          "top_objectness_iou50": 862
+        },
+        "predictions": 1173,
+        "pooled": {
+          "mAP": 0.5902501780964708,
+          "AP50": 0.9310858098071775,
+          "AP75": 0.6665012013733241,
+          "AR1": 0.6761441240999969
+        }
+      },
+      "paired": {
+        "counts": {
+          "has_candidate": 884,
+          "top_objectness_label_correct": 820,
+          "top_objectness_iou50": 862
+        },
+        "predictions": 1174,
+        "pooled": {
+          "mAP": 0.5906341235945252,
+          "AP50": 0.9314923601989235,
+          "AP75": 0.6671532395701597,
+          "AR1": 0.6750677255544224
+        }
+      },
+      "permuted": {
+        "counts": {
+          "has_candidate": 884,
+          "top_objectness_label_correct": 820,
+          "top_objectness_iou50": 862
+        },
+        "predictions": 1174,
+        "pooled": {
+          "mAP": 0.5884691775988894,
+          "AP50": 0.930901359475474,
+          "AP75": 0.6662292585986545,
+          "AR1": 0.6757300454250487
+        }
+      },
+      "within_class_cross_recording_seed0": {
+        "counts": {
+          "has_candidate": 884,
+          "top_objectness_label_correct": 820,
+          "top_objectness_iou50": 862
+        },
+        "predictions": 1174,
+        "pooled": {
+          "mAP": 0.5905990026871433,
+          "AP50": 0.9314933373489755,
+          "AP75": 0.6670222066920141,
+          "AR1": 0.6750677255544224
+        }
+      },
+      "within_class_cross_recording_seed1": {
+        "counts": {
+          "has_candidate": 884,
+          "top_objectness_label_correct": 820,
+          "top_objectness_iou50": 862
+        },
+        "predictions": 1174,
+        "pooled": {
+          "mAP": 0.5905650864108264,
+          "AP50": 0.9315297446806043,
+          "AP75": 0.6668552528874861,
+          "AR1": 0.6751712452231595
+        }
+      },
+      "within_class_cross_recording_seed2": {
+        "counts": {
+          "has_candidate": 884,
+          "top_objectness_label_correct": 820,
+          "top_objectness_iou50": 862
+        },
+        "predictions": 1174,
+        "pooled": {
+          "mAP": 0.5905426900895682,
+          "AP50": 0.9315053698109985,
+          "AP75": 0.6669784753927946,
+          "AR1": 0.6750677255544224
+        }
+      },
+      "acoustic_calibration": {
+        "counts": {
+          "has_candidate": 884,
+          "top_objectness_label_correct": 799,
+          "top_objectness_iou50": 862
+        },
+        "predictions": 1174,
+        "pooled": {
+          "mAP": 0.5905633182851531,
+          "AP50": 0.9311802921524954,
+          "AP75": 0.6667935433360401,
+          "AR1": 0.6754818042293708
+        }
+      }
+    },
+    "mirror": {
+      "acoustic_candidates": {
+        "counts": {
+          "has_candidate": 884,
+          "top_objectness_label_correct": 798,
+          "top_objectness_iou50": 863
+        },
+        "predictions": 1284,
+        "pooled": {
+          "mAP": 0.6296245148691454,
+          "AP50": 0.9296720689405151,
+          "AP75": 0.7606352995452154,
+          "AR1": 0.6933139684599776
+        }
+      },
+      "paired": {
+        "counts": {
+          "has_candidate": 884,
+          "top_objectness_label_correct": 794,
+          "top_objectness_iou50": 863
+        },
+        "predictions": 1297,
+        "pooled": {
+          "mAP": 0.62877168905697,
+          "AP50": 0.9293973592653809,
+          "AP75": 0.7592125581435103,
+          "AR1": 0.6924028923704459
+        }
+      },
+      "permuted": {
+        "counts": {
+          "has_candidate": 884,
+          "top_objectness_label_correct": 794,
+          "top_objectness_iou50": 863
+        },
+        "predictions": 1298,
+        "pooled": {
+          "mAP": 0.6287073236768836,
+          "AP50": 0.9293041040717411,
+          "AP75": 0.7607450801724805,
+          "AR1": 0.6925476138973868
+        }
+      },
+      "within_class_cross_recording_seed0": {
+        "counts": {
+          "has_candidate": 884,
+          "top_objectness_label_correct": 794,
+          "top_objectness_iou50": 863
+        },
+        "predictions": 1297,
+        "pooled": {
+          "mAP": 0.6286934750894976,
+          "AP50": 0.9294125072144813,
+          "AP75": 0.7591886698181595,
+          "AR1": 0.6922993727017089
+        }
+      },
+      "within_class_cross_recording_seed1": {
+        "counts": {
+          "has_candidate": 884,
+          "top_objectness_label_correct": 794,
+          "top_objectness_iou50": 863
+        },
+        "predictions": 1297,
+        "pooled": {
+          "mAP": 0.6286466205955966,
+          "AP50": 0.92938056427869,
+          "AP75": 0.7591687505425724,
+          "AR1": 0.6922993727017089
+        }
+      },
+      "within_class_cross_recording_seed2": {
+        "counts": {
+          "has_candidate": 884,
+          "top_objectness_label_correct": 794,
+          "top_objectness_iou50": 863
+        },
+        "predictions": 1297,
+        "pooled": {
+          "mAP": 0.6285428588017057,
+          "AP50": 0.929410624686988,
+          "AP75": 0.7591913077733796,
+          "AR1": 0.6924028923704459
+        }
+      },
+      "acoustic_calibration": {
+        "counts": {
+          "has_candidate": 884,
+          "top_objectness_label_correct": 799,
+          "top_objectness_iou50": 863
+        },
+        "predictions": 1295,
+        "pooled": {
+          "mAP": 0.6290351406428815,
+          "AP50": 0.929706284448227,
+          "AP75": 0.759711769606271,
+          "AR1": 0.6925064120391831
+        }
+      }
+    }
+  }
+}

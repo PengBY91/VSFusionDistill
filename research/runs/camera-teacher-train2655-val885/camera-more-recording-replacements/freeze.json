@@ -1,0 +1,19 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5090 D v2",
+  "count": 5,
+  "input_sha256": {
+    "camera/2023-09-20_173329_0523.jpg": "222340169ed4598a890fb841a9fd1ff610d8125b03d2f9f340d26c10de2c22f6",
+    "camera/2023-09-21_100927_0438.jpg": "b26549e9e19b4a71e29cdb7eaa68cf6675a04613d228287e93f0be255e843c58",
+    "camera/2023-09-21_101131_0493.jpg": "cfcf3ecf5d3ed1576fe544fd6a8480c479ea4ff726e22bae1f3bf4e52c27fa3a",
+    "camera/2023-09-21_110229_0234.jpg": "ea2afdcfa9a79e5eacb1aee41cc0f4dcabc49a105a4f389ab71897e2fc0ad2c8",
+    "camera/2023-09-21_110411_0331.jpg": "7ceb786a104b095822230aea2ff0a4d02c44fb664f6008db7d7922adfdc9c190",
+    "camera-extra-coco.json": "2a50b1a15e254e7b0f7f8b5ddfff098df47a17545e3c56ffbc0ad31e2f251125",
+    "camera-extra-dataset.json": "e67846e51973cc90dd9e0ab3afd9a1bdfc5e143c1aebe7ce96422742e3b71ff7"
+  },
+  "evaluator_sha256": "9596e0188989e2a5033c8ee5c1465c931240eecbcc4237e4e27d5a70624800c9",
+  "plan_sha256": "4c30cd2b9fd521da144ac6eb4c64e2f6ebd29fd2ef73e37aa7fb11a1e0aa4872",
+  "weight_sha256": "4754fc17f04537f3238a56f3132d1668261639e7617bc680eaedd04dbde88bdd",
+  "config_sha256": "53801bbfc245c57bac095006ba888b4d6b2ead9119ae0c2e3c4c0e114dfb2566",
+  "input_ledger_sha256": "b8f2bd0868e5cf80269160962a7ebf74e696f621fd0b111a8522ac014b0e20d6",
+  "previous_freeze_sha256": "9c35edbe79ae8144985f780ef3b620b84b14304478c411c68cb6026545aa3ee6"
+}

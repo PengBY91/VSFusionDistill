@@ -1,0 +1,21 @@
+{
+  "status": "completed",
+  "arm": "supervised-repeat",
+  "start_epoch": 0,
+  "end_epoch": 20,
+  "planned_updates": 4500,
+  "schedule_updates": 11250,
+  "manifest_sha256": "67b4334bc5ebc71e3d07b200102d6ba868e1ced7fbd84d19938be11da30cf2f8",
+  "plan_sha256": "7a1f61a51bed4b259cc663b608b52141e321c0fbb0b29bee7169e485065142a7",
+  "dataset_sha256": "11c51198662901ea62af9b35cb1284c2b860d57e84f9d83414ed5f6c4ff9e4a9",
+  "test_content_read": false,
+  "reference_checkpoint_sha256": "113d826fd791b90657a47a0ffbc4270252a8b77e3553e17d82f1be3680cfd6a3",
+  "completed_epoch": 20,
+  "bbox_weight": 5.0,
+  "updates": 4500,
+  "global_updates": 4500,
+  "checkpoint_sha256": "6f229dec0cb2d2632adcefa9fa08efa4a46730ddd46a218540288e301d213d1e",
+  "raw_tensor_sha256": "9f0f9711914b8a1d963f551c37f1f4929a033626446d3ba6a5a138d9e57e019e",
+  "first_lr": 0.00125,
+  "last_lr": 0.0008398234609299326
+}

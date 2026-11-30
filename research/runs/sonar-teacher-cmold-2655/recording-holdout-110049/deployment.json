@@ -1,0 +1,17 @@
+{
+  "remote": "/root/wzl/sonar-110049-holdout",
+  "task": "UXOSonar110049RecordingHoldout",
+  "payload_sha256": {
+    "scripts/run_sonar_recording_holdout.py": "06357219eb1899dce925ff47607930e7c3ab5490006ff168f89ce53c42077c17",
+    "scripts/recording_holdout_110049.py": "d9c4c3a1c9a806e7d0cdbedff1cde48a2a395b0b99ba8cc9a45d0973bee1a654",
+    "scripts/run_sonar_teacher_cmold_2655.py": "f962a01f977d72247b9e2d486e928a03d14adc778b1f642ed8897722473e4243",
+    "scripts/run_camera_teacher_6_2_2.py": "766ddd5d4b9a1e7e4f6317df455b67e1cb0240299ee1fa42f23d48afbf3ff25e",
+    "scripts/run_sonar_2655_kd_mechanisms.py": "79da40be62e3aa62c8c8c65805f69fa418d033ad2fd6d65772a8bae1c3cb0c88",
+    "scripts/sonar_2655_combinations_runtime.py": "7ca068be194ad2119e0a8ce5f9f5666b6afd480610d4b4cfb69e73156a9865c7",
+    "scripts/evaluate_sonar_test885.py": "c8f032ed19a8674b12c2970ecbbd95f9edfe143e3a666ba83096abd23bebdb28",
+    "scripts/evaluate_sonar_recording_holdout.py": "4a2ca87188f82609a96c3275c66bf0b086f82e84821b08af41407abbaf0803e2",
+    "protocol.md": "a6d9a800cb8de1d556959492cc90f0298e30d3e64b3d3c0679ea11c8d3dc8c75",
+    "freeze.json": "c4f852cab24ab54ae34f4672154d4d1a6e1f396606824eff6481426ff48ae727",
+    "run.sh": "d1e9910a8784b7a0ff87ef8697bacd4d79d51552004b9768090bd154a2c48530"
+  }
+}

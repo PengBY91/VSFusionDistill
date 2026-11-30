@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "arm": "cmhd-grid",
+  "start_epoch": 0,
+  "end_epoch": 20,
+  "planned_updates": 4500,
+  "schedule_updates": 11250,
+  "manifest_sha256": "67b4334bc5ebc71e3d07b200102d6ba868e1ced7fbd84d19938be11da30cf2f8",
+  "plan_sha256": "471b93eede30a9025c26406cb05b5bc9b20d73fcd85b6ea0833f692c2f23e3ab",
+  "dataset_sha256": "11c51198662901ea62af9b35cb1284c2b860d57e84f9d83414ed5f6c4ff9e4a9",
+  "test_content_read": false,
+  "reference_checkpoint_sha256": "113d826fd791b90657a47a0ffbc4270252a8b77e3553e17d82f1be3680cfd6a3",
+  "teacher_sha256": "7efd8da51b35ec051c618e6c68b077fc77334896f279bc6ae0791a5dbd1a9c46",
+  "completed_epoch": 20,
+  "bbox_weight": 5.0,
+  "updates": 4500,
+  "global_updates": 4500,
+  "checkpoint_sha256": "c15650c1eeba61ae907277090623ad1a62f87c892d59f28083c80b8456a2cefc",
+  "raw_tensor_sha256": "05fc417a645275c0b9f78c504d15120cc40deef2f3000bc2f5dc49c176801977",
+  "first_lr": 0.00125,
+  "last_lr": 0.0008398234609299326
+}

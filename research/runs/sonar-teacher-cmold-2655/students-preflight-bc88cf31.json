@@ -1,0 +1,46 @@
+{
+  "launcher": {
+    "exit_code": 1,
+    "phase": "preflight"
+  },
+  "concurrency": {},
+  "a": {
+    "status": "preflight_passed",
+    "updates": 0,
+    "completed_epochs": 0,
+    "error": null,
+    "scored": false,
+    "log_tail": [
+      "/root/wzl/envs/site-packages/mmdet/models/backbones/csp_darknet.py:118: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.",
+      "  with torch.cuda.amp.autocast(enabled=False):",
+      "/root/wzl/envs/site-packages/mmdet/models/task_modules/assigners/sim_ota_assigner.py:118: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.",
+      "  with torch.cuda.amp.autocast(enabled=False):"
+    ]
+  },
+  "b": {
+    "status": "failed",
+    "updates": 0,
+    "completed_epochs": 0,
+    "error": "AttributeError(\"'YOLOXHead' object has no attribute 'bbox_coder'\")",
+    "scored": false,
+    "log_tail": [
+      "    assert type(teacher_head.bbox_coder) is type(student_head.bbox_coder)",
+      "  File \"/root/wzl/envs/site-packages/torch/nn/modules/module.py\", line 1940, in __getattr__",
+      "    raise AttributeError(",
+      "AttributeError: 'YOLOXHead' object has no attribute 'bbox_coder'. Did you mean: '_bbox_decode'?"
+    ]
+  },
+  "archived_remote": "/root/wzl/sonar-students-2655-preflight-bc88cf31",
+  "deployment": {
+    "remote": "/root/wzl/sonar-students-2655",
+    "task": "UXOSonarStudents2655",
+    "teacher_sha256": "b0716e1d9a577f40c16d7bc65d474ebbafdfcb4009fc1cb27e33feb0c084197c",
+    "payload_sha256": {
+      "tools/baselines/run_sonar_teacher_cmold_2655.py": "937fa5198a429f496696b432fad14e52055683de6b1a0c9a7e12986c5015ca4f",
+      "tools/baselines/sonar_response_kd_runtime.py": "c0276cceb3cef6da7311e308d86cb432e9ff7653b1628353d55fc28c35ab45ac",
+      "run.sh": "b9545bee100e97cc1c26e8c827b461ea3db0baa1f33fed02981ffcfc10722a2b"
+    },
+    "test_freeze_sha256": "b326d619de71fe77c920cac4efdc2e3125f98ff8bd9656a0b597d8177d014f18",
+    "plan_sha256": "98b0fa0aa2e0a33d01b373d71415f9d8adbe6cd3d03959a6308f52d4d026898c"
+  }
+}

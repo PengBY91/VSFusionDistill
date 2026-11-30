@@ -1,0 +1,565 @@
+{
+  "student_config": "07bc1c2ac74e582871bd11bdd1fd922fc849c24dd9bfcb8aa5be4cd828362384",
+  "teacher_config": "f805b767505d25a8f3c31e0338e24c854a636dd6d120de85984c945671e57716",
+  "sonar_camera_data": {
+    "sonar": "49d60997c86d87a2157d9e0728364714ecbddde84b2297e500c6563b7dabd735",
+    "camera": "c5dc40ea9583b79313b731367233a82d5e51e59dde196ed15cb96fb53064b7b7"
+  },
+  "initialization_sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760",
+  "teacher_sha256": "36b763e7a51d9c9006cc607b601f80c69e59e7b8ba7a0a66cf9efcaf9dc8feea",
+  "torch": "2.7.1+cu128",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "cfg": {
+    "_YOLOX_S_COCO": "https://download.openmmlab.com/mmdetection/v2.0/yolox/yolox_s_8x8_300e_coco/yolox_s_8x8_300e_coco_20211121_095711-4592a793.pth",
+    "_backbone": {
+      "deepen_factor": 0.33,
+      "init_cfg": {
+        "checkpoint": "https://download.openmmlab.com/mmdetection/v2.0/yolox/yolox_s_8x8_300e_coco/yolox_s_8x8_300e_coco_20211121_095711-4592a793.pth",
+        "prefix": "backbone.",
+        "type": "Pretrained"
+      },
+      "out_indices": [
+        2,
+        3,
+        4
+      ],
+      "type": "CSPDarknet",
+      "widen_factor": 0.5
+    },
+    "_backbone_s": {
+      "deepen_factor": 0.33,
+      "out_indices": [
+        2,
+        3,
+        4
+      ],
+      "type": "CSPDarknet",
+      "widen_factor": 0.5
+    },
+    "_head": {
+      "feat_channels": 128,
+      "in_channels": 128,
+      "num_classes": 3,
+      "type": "YOLOXHead"
+    },
+    "_head_s": {
+      "feat_channels": 128,
+      "in_channels": 128,
+      "num_classes": 3,
+      "type": "YOLOXHead"
+    },
+    "_neck": {
+      "in_channels": [
+        128,
+        256,
+        512
+      ],
+      "init_cfg": {
+        "checkpoint": "https://download.openmmlab.com/mmdetection/v2.0/yolox/yolox_s_8x8_300e_coco/yolox_s_8x8_300e_coco_20211121_095711-4592a793.pth",
+        "prefix": "neck.",
+        "type": "Pretrained"
+      },
+      "num_csp_blocks": 1,
+      "out_channels": 128,
+      "type": "YOLOXPAFPN"
+    },
+    "_neck_s": {
+      "in_channels": [
+        128,
+        256,
+        512
+      ],
+      "num_csp_blocks": 1,
+      "out_channels": 128,
+      "type": "YOLOXPAFPN"
+    },
+    "_yolox_s_ckpt": "https://download.openmmlab.com/mmdetection/v2.0/yolox/yolox_s_8x8_300e_coco/yolox_s_8x8_300e_coco_20211121_095711-4592a793.pth",
+    "auto_scale_lr": {
+      "base_batch_size": 8,
+      "enable": false
+    },
+    "base_lr": 0.00125,
+    "custom_hooks": [
+      {
+        "ema_type": "ExpMomentumEMA",
+        "momentum": 0.0001,
+        "priority": 49,
+        "type": "EMAHook",
+        "update_buffers": true
+      },
+      {
+        "type": "FiniteCameraLossHook"
+      },
+      {
+        "type": "SceneWeightIdentityHook"
+      },
+      {
+        "type": "RankKDSonarValHook",
+        "data_root": "/home/ty/kd-clear-4787-inputs/sonar",
+        "val_spec": {
+          "batch_size": 8,
+          "collate_fn": {
+            "type": "pseudo_collate"
+          },
+          "dataset": {
+            "ann_file": "/home/ty/kd-clear-4787-inputs/sonar/sonar-val-dataset.json",
+            "pipeline": [
+              {
+                "type": "AOLoadPaired"
+              },
+              {
+                "keep_ratio": true,
+                "sonar_size": [
+                  640,
+                  640
+                ],
+                "type": "AOPairedResize"
+              },
+              {
+                "type": "AOPackPairedInputs"
+              },
+              {
+                "type": "SceneFixedCanvas"
+              }
+            ],
+            "serialize_data": false,
+            "type": "SceneSingleModalDataset"
+          },
+          "num_workers": 2,
+          "persistent_workers": true,
+          "sampler": {
+            "shuffle": false,
+            "type": "DefaultSampler"
+          }
+        }
+      },
+      {
+        "total_updates": 29950,
+        "type": "SceneStratifiedLearningRateHook"
+      }
+    ],
+    "custom_imports": {
+      "allow_failed_imports": false,
+      "imports": [
+        "aodet.datasets",
+        "aodet.models",
+        "aodet.engine",
+        "camera_baseline_runtime",
+        "scene_baseline_runtime",
+        "weak_coverage_sonar_runtime",
+        "scene_stratified_camera_runtime",
+        "rank_kd_runtime"
+      ]
+    },
+    "data_root": "/mnt/d/pby/uxo-full/paired",
+    "dataset_type": "FrameSplitPairedSonarCameraDataset",
+    "default_hooks": {
+      "checkpoint": {
+        "interval": 10,
+        "max_keep_ckpts": 2,
+        "save_last": true,
+        "type": "CheckpointHook"
+      },
+      "logger": {
+        "interval": 20,
+        "type": "LoggerHook"
+      },
+      "param_scheduler": {
+        "type": "ParamSchedulerHook"
+      },
+      "sampler_seed": {
+        "type": "DistSamplerSeedHook"
+      },
+      "timer": {
+        "type": "IterTimerHook"
+      }
+    },
+    "default_scope": "mmdet",
+    "env_cfg": {
+      "cudnn_benchmark": false,
+      "dist_cfg": {
+        "backend": "nccl"
+      },
+      "mp_cfg": {
+        "mp_start_method": "fork",
+        "opencv_num_threads": 0
+      }
+    },
+    "experiment_name": "cmold-topk-4787",
+    "img_scale": [
+      640,
+      640
+    ],
+    "keep_ratio": true,
+    "known_deviations": {
+      "annotation": "assistant reviewed visible sonar echo boxes, not projected or expert GT",
+      "augmentation": false,
+      "data": "sonar 4787 Train / Val445",
+      "development_history": "old val/test used to define coverage; not untouched blind evaluation",
+      "distillation": "CMOLD variable K, T=2, weights=0.5/0.5",
+      "geometry": "native sonar PNG, keep_ratio fixed640, right/bottom pad114, BGR0-255",
+      "initialization": "fresh COCO-S backbone/neck; random 3-class head; no UXO resume",
+      "primary_weights": "epoch50 actual raw"
+    },
+    "load_from": null,
+    "log_level": "INFO",
+    "log_processor": {
+      "by_epoch": true,
+      "type": "LogProcessor",
+      "window_size": 50
+    },
+    "max_epochs": 50,
+    "model": {
+      "camera_backbone": null,
+      "camera_head": null,
+      "camera_neck": null,
+      "data_preprocessor": {
+        "bgr_to_rgb": false,
+        "mean": null,
+        "pad_size_divisor": 32,
+        "pad_value": 114.0,
+        "std": null,
+        "type": "PairedDataPreprocessor"
+      },
+      "fused_sonar_head": null,
+      "fusion": {
+        "type": "NoneFusion"
+      },
+      "loss_weights": {
+        "camera": 0.0,
+        "fused_sonar": 0.0,
+        "uncoupled_sonar": 1.0
+      },
+      "sonar_backbone": {
+        "deepen_factor": 0.33,
+        "init_cfg": {
+          "checkpoint": "/home/ty/.cache/torch/hub/checkpoints/yolox_s_8x8_300e_coco_20211121_095711-4592a793.pth",
+          "prefix": "backbone.",
+          "type": "Pretrained"
+        },
+        "out_indices": [
+          2,
+          3,
+          4
+        ],
+        "type": "CSPDarknet",
+        "widen_factor": 0.5
+      },
+      "sonar_neck": {
+        "in_channels": [
+          128,
+          256,
+          512
+        ],
+        "init_cfg": {
+          "checkpoint": "/home/ty/.cache/torch/hub/checkpoints/yolox_s_8x8_300e_coco_20211121_095711-4592a793.pth",
+          "prefix": "neck.",
+          "type": "Pretrained"
+        },
+        "num_csp_blocks": 1,
+        "out_channels": 128,
+        "type": "YOLOXPAFPN"
+      },
+      "test_cfg": {
+        "max_per_img": 100,
+        "min_bbox_size": 0,
+        "nms": {
+          "iou_threshold": 0.65,
+          "type": "nms"
+        },
+        "nms_pre": 1000,
+        "score_thr": 0.01
+      },
+      "train_cfg": {
+        "assigner": {
+          "candidate_topk": 10,
+          "center_radius": 2.5,
+          "type": "SimOTAAssigner"
+        }
+      },
+      "type": "TwoStreamYOLOX",
+      "uncoupled_sonar_head": {
+        "feat_channels": 128,
+        "in_channels": 128,
+        "num_classes": 3,
+        "type": "YOLOXHead"
+      }
+    },
+    "num_classes": 3,
+    "num_last_epochs": 0,
+    "optim_wrapper": {
+      "clip_grad": {
+        "max_norm": 35,
+        "norm_type": 2,
+        "error_if_nonfinite": true
+      },
+      "optimizer": {
+        "lr": 0.00125,
+        "momentum": 0.9,
+        "nesterov": true,
+        "type": "SGD",
+        "weight_decay": 0.0005
+      },
+      "paramwise_cfg": {
+        "bias_decay_mult": 0.0,
+        "norm_decay_mult": 0.0
+      },
+      "type": "OptimWrapper"
+    },
+    "paired_root": "/mnt/d/pby/uxo-full/paired",
+    "param_scheduler": [],
+    "randomness": {
+      "deterministic": false,
+      "seed": 0
+    },
+    "resume": false,
+    "split_file": "/mnt/d/pby/uxo-full/repro/frame_split.json",
+    "teacher_checkpoint": "work_dirs/repro_cmold_teacher/t_camera_s/epoch_200.pth",
+    "test_cfg": null,
+    "test_dataloader": null,
+    "test_evaluator": null,
+    "test_pipeline": [
+      {
+        "type": "AOLoadPaired"
+      },
+      {
+        "keep_ratio": true,
+        "sonar_size": [
+          640,
+          640
+        ],
+        "type": "AOPairedResize"
+      },
+      {
+        "type": "AOPackPairedInputs"
+      },
+      {
+        "type": "SceneFixedCanvas"
+      }
+    ],
+    "train_cfg": {
+      "max_epochs": 50,
+      "type": "EpochBasedTrainLoop",
+      "val_interval": 10
+    },
+    "train_dataloader": {
+      "batch_size": 8,
+      "collate_fn": {
+        "type": "pseudo_collate"
+      },
+      "dataset": {
+        "ann_file": "/home/ty/kd-clear-4787-inputs/sonar/sonar-train-dataset.json",
+        "pipeline": [
+          {
+            "type": "AOLoadPaired"
+          },
+          {
+            "keep_ratio": true,
+            "sonar_size": [
+              640,
+              640
+            ],
+            "type": "AOPairedResize"
+          },
+          {
+            "type": "AOPackPairedInputs"
+          },
+          {
+            "type": "SceneFixedCanvas"
+          }
+        ],
+        "serialize_data": false,
+        "type": "RankKDTrainDataset",
+        "camera_dataset": {
+          "ann_file": "/home/ty/kd-clear-4787-inputs/camera/camera-train-dataset.json",
+          "pipeline": [
+            {
+              "type": "AOLoadPaired"
+            },
+            {
+              "camera_size": [
+                640,
+                640
+              ],
+              "keep_ratio": true,
+              "type": "AOPairedResize"
+            },
+            {
+              "type": "AOPackPairedInputs"
+            },
+            {
+              "type": "SceneFixedCanvas"
+            }
+          ],
+          "serialize_data": false
+        }
+      },
+      "num_workers": 2,
+      "persistent_workers": true,
+      "sampler": {
+        "shuffle": true,
+        "type": "DefaultSampler"
+      }
+    },
+    "train_pipeline": [
+      {
+        "type": "AOLoadPaired"
+      },
+      {
+        "keep_ratio": true,
+        "sonar_size": [
+          640,
+          640
+        ],
+        "type": "AOPairedResize"
+      },
+      {
+        "type": "AOPackPairedInputs"
+      },
+      {
+        "type": "SceneFixedCanvas"
+      }
+    ],
+    "val_cfg": null,
+    "val_dataloader": null,
+    "val_evaluator": null,
+    "vis_backends": [
+      {
+        "type": "LocalVisBackend"
+      }
+    ],
+    "visualizer": {
+      "name": "visualizer",
+      "type": "DetLocalVisualizer",
+      "vis_backends": [
+        {
+          "type": "LocalVisBackend"
+        }
+      ]
+    },
+    "warmup_epochs": 0,
+    "rank_kd": {
+      "teacher_sha256": "36b763e7a51d9c9006cc607b601f80c69e59e7b8ba7a0a66cf9efcaf9dc8feea",
+      "teacher_checkpoint": "/home/ty/kd-clear-4787-inputs/teacher_raw_epoch_50.pth",
+      "teacher_config": "/mnt/d/agent_workspace/水下/声呐目标检测_workflow/runs/cmhd50_camera_grenade_paired_4787/5090/train/resolved_config.py",
+      "teacher_dataset": {
+        "ann_file": "/home/ty/kd-clear-4787-inputs/camera/camera-train-dataset.json",
+        "pipeline": [
+          {
+            "type": "AOLoadPaired"
+          },
+          {
+            "camera_size": [
+              640,
+              640
+            ],
+            "keep_ratio": true,
+            "type": "AOPairedResize"
+          },
+          {
+            "type": "AOPackPairedInputs"
+          },
+          {
+            "type": "SceneFixedCanvas"
+          }
+        ],
+        "serialize_data": false
+      },
+      "sample_seed": 0,
+      "minimum_objectness": 0.1,
+      "reduction": "mean per pair, then batch mean",
+      "empty_pair": "zero KD"
+    }
+  },
+  "implementation_sha256": {
+    "camera_baseline_runtime.py": "b9657268efd40b24ee8c2f9eb34ba85b91de5d210222027ba734813bdfc6689f",
+    "cmhd50_runtime.py": "0c9393b900c35239ce73c031ba5fc83e349c1a820e5648ce4ae0837049e2c41e",
+    "deploy_rank_kd_blur_4787.py": "c91863814262798e08f1b250585285ca2f20ca09dc3b0b6174e4bb7085757ced",
+    "deploy_recording_paper_scale_sonar.py": "f6003fb9e7de10c0f51019756d566bc0c2a6c91260ee3fae5c500499da9f163a",
+    "deploy_recording_repartition_5090.py": "12b045fd7f90d7f05814075d8415d91230742bf786e89efb544a2b32b5b4096f",
+    "deploy_sonar_label_budget.py": "ca9c0e218da412ab101067d0e2444e5cc0dcc0e3433245b9326132c85b27f4cf",
+    "evaluate_camera_first_common_val.py": "8f1e32cf78967c441e18817c370325abbce3c7bae1ca98e900f7a83bd930f0e6",
+    "evaluate_cmhd50_camera_test518.py": "488c125e811ed71158614a46965712c6242f1c8a1efaa519c11f14eb4a471b8e",
+    "evaluate_compact_test518.py": "8fb9ceba257ca32884885e98edee841e3f3c81c7631a5d2317fea86f20c2b025",
+    "evaluate_rank_kd_test608.py": "6b70805d847a60e005758fc693279f60fc8a47f3a785b91a8b7d480638189461",
+    "evaluate_recording_repartition.py": "aeb62f6ee2aa8a3935d26434bf7d0206e9a357fc98c6a1d14fc9459a0808d922",
+    "launch_cmhd50_camera_light_affine.py": "99f3c8726322a58ac90524620a54c71cc468d1142b7888431673426d69aa9b2a",
+    "prepare_camera_coverage_contrast.py": "48c4e253f290e08944013ed3260ce1f88b8c3c4e2fd94d1ec007c246e69b5b45",
+    "prepare_recording_repartition_half_ab.py": "12d55c3c52f13c9cba14d02400824094e9979465b0dd53370261c13d2010a2af",
+    "prepare_scene_baselines.py": "cac307bceaae7be7ff68e59854c240267df6e94c44981e857d0ebb9ece9f7a72",
+    "prepare_sonar_budget_schedule.py": "6e18bd4c9c93f632e4d013b8f56cfbe58c67b621802b54148573f6507d8874bf",
+    "rank_kd_runtime.py": "68183b5d5b318de34a715028b603fffb7c85a1dd78b4a95936f55475b0ceda6f",
+    "recording_repartition_runtime.py": "d95b047d43d535c41e6a4c823d25a6754dc0e5dc624650f02d92f085c00a00de",
+    "run_camera_coverage_contrast.py": "9302919292c6d43642b3eb1dcb93f86335b0d28c487211045900a680dcaa880b",
+    "run_camera_first_distribution.py": "e3a1815ab354dbcaeb2ea18d72f627e086509c24e6cf716c69f92185e6326bd9",
+    "run_camera_scale_4787.py": "6d56506bdb1747b7c2d20ee9831da4380d13405b007e69adc3cbc33d1107906d",
+    "run_cmhd50_camera_light_affine.py": "b10c1ce6d790c30b70496c98c50c1ad256662bec5c1dd825eefa4bc0a4657d4e",
+    "run_cmhd50_camera_m_teacher.py": "db1171c7f78fb6b579140d10b0efe73bd9a8b3033aac07666b7ce7b027817824",
+    "run_cmhd50_camera_m_teacher_lrfix.py": "c3c1af5f77f9f8e453f6cc12b778f08e993cb7aedf3263becd792b5f18e982c5",
+    "run_compact_camera_m_teacher.py": "9b8ba84e8cf9528bb1f6f3c18b36b95cd918fe746165c2bfef1093ba664c008e",
+    "run_compact_sonar_s_student.py": "362116d1de14f3df7d9dc44f19b8b8541b103a488dc0e6248613be022b68ed4b",
+    "run_rank_kd_4787.py": "4e1b6e20dface2687c016e9308f1e81462a3f72d9b526ae94cf3c2cd3d999b50",
+    "run_recording_paper_scale_teacher.py": "4f52e121b286537f9c73a7271920dc9a9621a85fe2040b8c3c836eba05129bcd",
+    "run_recording_repartition_early_ab.py": "561f08261dd7e32f42b7475b03c29e2077ffdd451def20cb0139a154932d17d7",
+    "run_recording_repartition_student.py": "912607af00fccf66762f83d4f16239e0f4a5ea34328bb30f5648cc4a0f4df445",
+    "run_recording_repartition_teacher.py": "91812dd18e69cb9f6f03efff40a6f90bb573dc5712ff6b78201ee87a0da30ce0",
+    "run_scene_baseline.py": "1eaeecd471f7bb475cd99aa871f021e14a12de83197ced9f9bfe882001973db3",
+    "run_scene_stratified_camera_m.py": "b576a377c55a1f87935df10f79a259bb5e62f487237db280f97eca5b3c8bf4ae",
+    "run_sonar_kd_gt_query.py": "242dc8e0924834f88133f951b0c869ba7145dd95e9d5b8d328a56a7a47ff4072",
+    "run_sonar_label_budget.py": "cb4a95c273f5ea9870f795ad3d86bc232a6b1714d918f846db72206b1b62a130",
+    "run_sonar_s_baseline_4787.py": "ec15fe45bf52da6ccbba2ddb59d6351dd303c655c2dd930a0f93c159cbd6cc99",
+    "run_weak_coverage_camera_teacher.py": "c1b8d450e5e9a4e61df82eb61948012c9d589285fce9a57f915022bc51ba4836",
+    "run_weak_coverage_sonar_student.py": "fa40584153553a262bbc31dc53c8a56a1752169c4b696806a4813d67d837686e",
+    "scene_baseline_runtime.py": "62b58b45d16421de5f8f86bcf0485508f8c333911cdf9a21202ff50f2400a715",
+    "scene_stratified_camera_runtime.py": "86b6d23b7372641bed5e78c9fd4a1820cee46c7038a85068dcc9931e3efdbb77",
+    "summarize_recording_repartition_resume_ab.py": "253eee4a08302c337c709b57edd9859580e991edc23efc3d4b91078ad2b3433c",
+    "summarize_sonar_label_budget.py": "fcc5667118923f7ef9bdefd1af0d6cf5c2cb91a9e8295811bec989d1691035c4",
+    "weak_coverage_sonar_runtime.py": "f7063a4738e1acbc1f5b3bb5043d65c5961b03b049bfbaaedd097dc74425eff4",
+    "weak_coverage_teacher_runtime.py": "412a6ba0385288dd4232653147eb0a9fb348052a7786418dfc8932f395d3cb9a"
+  },
+  "source_sha256": {
+    "aodet/__init__.py": "4e680d08ecd79ccea984a3c8fc65af5498d33f9b6915a38d95c3366d0cbd0c07",
+    "aodet/cuda_compat.py": "50639b9a1fd88f7017365332008cb9c45009be0075bfd0008321fc7e9fe65e82",
+    "aodet/datasets/__init__.py": "9ee92f227f64960a2a976f4b41de219d6f78444dbc5fb4cc5203c1369ae2c678",
+    "aodet/datasets/converters/__init__.py": "f4ca2045dc85ff31cf3cc0988e9db52f9da7eaf7fefa4cc08ca935d009789d2a",
+    "aodet/datasets/converters/rsfusion_to_paired.py": "3a2c9e9cf1c30813d7b3d32807c072935622fc1e36268d7b4dcc7073b123f6b5",
+    "aodet/datasets/converters/umod_to_paired.py": "e4be9f1728dcf24e57178b283c0e32dc1adfaae850730488efcd0c421e2d034f",
+    "aodet/datasets/converters/uxo_layout.py": "1198cefb62e17dd87f749cc9eecb84b34d880db707e5517ca762313baec38c01",
+    "aodet/datasets/converters/uxo_projection.py": "2f89a3f63418a4beeaac08a2a413980a9e74797d3d101d636049a9b20068d01e",
+    "aodet/datasets/converters/uxo_to_paired.py": "82af9f92127513d19fab1da40edab8fcbfeb8dda5c31edd4af350f16ca71bfae",
+    "aodet/datasets/paired_dataset.py": "a3ddc32b70f406d5a8b8c66bf31ad7d5b7538e8b01939063690c066312124f72",
+    "aodet/datasets/paired_format.py": "e6dc807ec9dd82f8208bcad175749c610133f83b68ebb13ca1c6d2d9f60d3d28",
+    "aodet/datasets/repro_frame_split.py": "eba20188d5b77557f4050ac8912f7dfbd9df3524ac9380badd0cbec415a533d5",
+    "aodet/datasets/transforms/__init__.py": "70a3102bd989f6125f8a1120e0068edf017b6e2292857164e954fe75f552c7a2",
+    "aodet/datasets/transforms/camera_degradation.py": "88a07319c1c7335e47f4fdd5d15f4875969a0aded772e124f03d4536472958d0",
+    "aodet/datasets/transforms/pack_paired.py": "bcd759d3c1489d94eed2559de9d3edb8df7947ed94d388f5196ceb224caab606",
+    "aodet/datasets/transforms/paired_geometric.py": "727f76f2e931fb5a6f88e9898ad724406560bfb8de222fdf9a0d265e360b6d90",
+    "aodet/engine/__init__.py": "cd7b68c60c7630f77201cebba7ef06b15db9e47caf7b7cfb6b716d4d929b34b8",
+    "aodet/engine/periodic_val_hook.py": "e0ae9d0451a154de1ae31b619699b524541430fae314659b396f2f5bced8d896",
+    "aodet/evaluation/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "aodet/evaluation/branch_correlation.py": "6b17af1db625c46b998a88a9e8fa63bf5ada0082a4c77e0f6eaa4d9d0309ac59",
+    "aodet/evaluation/class_transplant.py": "51885b399234e95d43aac7c5bdcb160dd8bf708f762474694a760f501da981b9",
+    "aodet/evaluation/coco_results.py": "6827fc5de8ac1d7c1b0395abb296df48948200dd172fd0741614fd9a58a420d2",
+    "aodet/evaluation/per_branch_metric.py": "8215f35141c9f6c9d815b3cb8da9e6c195b530a221ed827a8f08537c8af7ad15",
+    "aodet/geometry/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "aodet/geometry/aris_beam_table.py": "107ee539fbe708b2b8700e88eafcde530d89e2c03edaea4124b3d122f8f92f44",
+    "aodet/geometry/m0.py": "0368bea1042e22ef0a8fb05e327cd9b316bec6f5c4d7765e6e3e597965b1c720",
+    "aodet/models/__init__.py": "b330f0c37871ce78d56bb8bd68599ad4424678320e6f75878b399d002b810852",
+    "aodet/models/data_preprocessors/__init__.py": "ddfd8f74828f3a73cc9f2cae83339323fc8691c0946f273c40fcc4fa18afda0b",
+    "aodet/models/data_preprocessors/paired_preprocessor.py": "d3c2852fc4eeba131f1d1c824f1b7d157be246c886abc96e61ed194424dd0a84",
+    "aodet/models/detectors/__init__.py": "262b98f0a3f3694943c3708462c6f356e84d1ce625a8735005ddf95444611238",
+    "aodet/models/detectors/two_stream_yolox.py": "90bb7e0a77d5d804198015742acb60973fe8a659ec92d0c1371e62741efa6ae9",
+    "aodet/models/fusion/__init__.py": "4f937e1c1672bcaef4ca4b7d45b53b4752c872dff4cdcdfa0e617820e2729992",
+    "aodet/models/fusion/bearing_attn.py": "98474cc7e5286a7987c953d0088adc6ed8719635722b947c247ab81f24bb7c4e",
+    "aodet/models/fusion/concat.py": "ebe58c6c14a78e676115e26a342ef717cb98498bb15f520fcf5946250684087c",
+    "aodet/models/fusion/cross_attn.py": "ac0dc0e86efce6fce1d36044d098c4af4581555f1f794791b7e4ce351c134dd4",
+    "aodet/models/fusion/none_fusion.py": "9aae4160b438f22c38cf36c38cf1ad129520fb1cac61cbdc49b92f75bc77cdbc",
+    "aodet/models/losses/__init__.py": "4529b561388d167d7d1763f33d36e5d3e0690751e91a805201ff7a948f7f696f",
+    "aodet/models/losses/branch_kd.py": "668d54e87065d0032d7dc51d02b36010fcb1686b86dd3abd2b18b552f77f5bf8",
+    "aodet/models/losses/cmold_kd.py": "d934a45e2cb6418d7d3f6822434f521346db98169bb19eedf5a9fc01499e3010",
+    "aodet/models/losses/cross_plane_mil.py": "9121e6f3da1896630b3e334d5ee8e759d3b5afb486c442e69ac89fb8a9dcb81f",
+    "aodet/models/teachers/__init__.py": "7587a8e8db008e7070663986970ce9530ac29fe4264a71b7f97ecfba38b1c587",
+    "aodet/models/teachers/frozen_teacher.py": "d23702a18d7850cb746289d6068f9fc788dab6fa35cd4b94725549f12e5e1fd5",
+    "aodet/torch_load_compat.py": "de2897146ac6bf287b32c9e76e848d4e06edb998d661d5d8cd2d75e3a7bc32b1"
+  }
+}

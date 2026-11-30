@@ -1,0 +1,82 @@
+{
+  "status": "preflight_passed",
+  "mode": "preflight",
+  "identity": {
+    "manifest_sha256": "6bec56610aa6fc296e8355763b24f5e562f9995a38588370e63f5fd6600f565a",
+    "source_sha256": "9302919292c6d43642b3eb1dcb93f86335b0d28c487211045900a680dcaa880b",
+    "initialization_sha256": "eaab1cad97fa5f3b404db01e75e7cd7931b6d81a21b4c0fbee7be4eefea11488",
+    "gpu": "NVIDIA GeForce RTX 5090 D v2",
+    "seed": 0,
+    "torch": "2.7.1+cu128",
+    "cuda": "12.8",
+    "test_content_read": false
+  },
+  "completed_epochs": 0,
+  "proof": {
+    "initialization_strict_match": true,
+    "input_shape": [
+      8,
+      3,
+      640,
+      640
+    ],
+    "coverage": {
+      "train": [
+        [
+          [
+            0
+          ],
+          640,
+          360
+        ],
+        [
+          [
+            1
+          ],
+          640,
+          360
+        ],
+        [
+          [
+            2
+          ],
+          640,
+          360
+        ]
+      ],
+      "val": [
+        [
+          [
+            0
+          ],
+          640,
+          360
+        ],
+        [
+          [
+            1
+          ],
+          640,
+          360
+        ],
+        [
+          [
+            2
+          ],
+          640,
+          360
+        ]
+      ]
+    },
+    "loss": 93.07189178466797,
+    "geometry_max_abs_error": 0.0,
+    "inference_passed": true,
+    "checkpoint_roundtrip": {
+      "raw_field": "ema_state_dict",
+      "ema_field": "state_dict",
+      "verified_against_live_models": true,
+      "raw_equals_ema": false
+    },
+    "formal_training": false
+  }
+}

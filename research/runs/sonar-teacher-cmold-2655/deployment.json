@@ -1,0 +1,25 @@
+{
+  "remote": "/root/wzl/sonar-teacher-cmold-2655",
+  "task": "UXOSonarTeacherCMOLD2655",
+  "package_sha256": "bef3e681e7fd801af0947b28ed5ceb8944e5c3751cd06ebbbc6854944efaa807",
+  "plan_sha256": "96054550d93ec6b46b502b6a6c6f28e42a8675a06b56e8380e3c20cc6ff090b9",
+  "staged_freeze_sha256": "d5c3ab297a78863c3be50e28c3c43d0a5e3cade536c2a6c6b0a91b8e5000e171",
+  "payload_sha256": {
+    "run_sonar_teacher_cmold_2655.py": "38af1e7e632703aa4d737969b342a77bd21e34ecb38e8d3662eaa784acaf10a6",
+    "run_camera_teacher_6_2_2.py": "3eee6bca39ade25d3b66f2d0b0de8028ddfc7adb531b3d43e03042810c7807fb",
+    "run_compact_sonar_s_student.py": "362116d1de14f3df7d9dc44f19b8b8541b103a488dc0e6248613be022b68ed4b",
+    "run_rank_kd_4787.py": "4e1b6e20dface2687c016e9308f1e81462a3f72d9b526ae94cf3c2cd3d999b50",
+    "rank_kd_runtime.py": "68183b5d5b318de34a715028b603fffb7c85a1dd78b4a95936f55475b0ceda6f",
+    "run_scene_baseline.py": "1eaeecd471f7bb475cd99aa871f021e14a12de83197ced9f9bfe882001973db3",
+    "scene_baseline_runtime.py": "62b58b45d16421de5f8f86bcf0485508f8c333911cdf9a21202ff50f2400a715",
+    "scene_stratified_camera_runtime.py": "86b6d23b7372641bed5e78c9fd4a1820cee46c7038a85068dcc9931e3efdbb77",
+    "weak_coverage_sonar_runtime.py": "f7063a4738e1acbc1f5b3bb5043d65c5961b03b049bfbaaedd097dc74425eff4",
+    "camera_baseline_runtime.py": "b9657268efd40b24ee8c2f9eb34ba85b91de5d210222027ba734813bdfc6689f",
+    "prepare_scene_baselines.py": "cac307bceaae7be7ff68e59854c240267df6e94c44981e857d0ebb9ece9f7a72",
+    "recording_repartition_runtime.py": "d95b047d43d535c41e6a4c823d25a6754dc0e5dc624650f02d92f085c00a00de"
+  },
+  "camera": "/root/wzl/camera-teacher-train2655-val885",
+  "interpreter": "/usr/bin/python3",
+  "environment": "/root/wzl/envs/site-packages",
+  "repo": "/root/wzl/workflow_baselines/source"
+}

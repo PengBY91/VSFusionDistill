@@ -1,0 +1,8 @@
+{
+  "runs/p1/other/raw.pth": "b2801112f5f026607790693a517a198fbf81f7041772bc411c1a19661e14cd56",
+  "runs/p1/same/raw.pth": "3d93972a95ce536857df104e887b20366fad49125e45038eec384790faa20b65",
+  "runs/p1/inset/raw.pth": "9d396807fa53f5f63670c46e5642e8aa7296b0a4b4cf5099fc368b49a2b44df0",
+  "runs/p2/other/raw.pth": "17c9485c1f3e55cab41dd8e14769efbfe25f84d6e59d4b98d8fd565b0dbdbc2d",
+  "runs/p2/same/raw.pth": "e9edc973798af51254ab2239aa5720f38febf925a2f97f5f0b94d391c252f39f",
+  "runs/p2/inset/raw.pth": "f595e01833dec7e483ca935776c65341bcefc8c9671cae71e422e335d406ed02"
+}

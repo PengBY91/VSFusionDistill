@@ -1,0 +1,18 @@
+{
+  "task": "CameraFirstPaired1800Seed01",
+  "remote": "/root/wzl/camera-first-paired-1800-seed0-1",
+  "hashes": {
+    "data/camera-train-coco.json": "df762d8ad4978129b62a66f8295256aeda63ceffdc5c370a0a729b199155d913",
+    "data/camera-train-dataset.json": "7298bb2247881fb92de5b1112d8ebb5435423591e2f6d001fec480c2ef5bc479",
+    "data/camera-val-coco.json": "00e75a883196f5cf8d8d53b76fd45a252a040f6cb87a3d4aad927e7e67009f92",
+    "data/camera-val-dataset.json": "090f7bb152215187deee96350ed4bdd104cae23905376b0cb00c36f6f220a481",
+    "data/manifest.json": "ec4b6fd4b0181e6fe5ac017786330529ee9bbb31014f6d12f3637940857c0bea",
+    "data/sonar-train-coco.json": "c969703a1a72a28f8fa2f635e2f54a4317b9335309a34e73c5936cd51c0da16a",
+    "data/sonar-train-dataset.json": "4a8079cd70da49a83c6fc8314fe9fa7f7874310385717e50940ecb366761f17b",
+    "data/sonar-val-coco.json": "a3ff2d482dd98ad4a326481e107872c401c774942fc608c3b51d3cf948b5a72c",
+    "data/sonar-val-dataset.json": "8d81c22a46da0ff7238a4d35f4416d5928080cb36d0cd77c01ce13b7a381072c",
+    "tools/baselines/run_camera_first_distribution.py": "5b0fd2d633bd2e8f319b88118ae56116a3893f42a2f2e607663cb8732895d0e0",
+    "tools/baselines/run_camera_first_distribution.sh": "943844bbf7af9c0194579b0866ead280d7eca1237afa70faa80a9fe4de1d19c1",
+    "protocol.md": "2596e381ed39a1e073b8f27eff8e3c2fbdece3c6f7db21b98f9955f9b2546c3b"
+  }
+}
