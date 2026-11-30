@@ -1,23 +1,18 @@
 # 研究进展与证据入口
 
-**基线入口：[模型结果汇总](BASELINES.md) · [对应数据集与划分](DATASETS.md) · [指标 CSV](baselines.csv)。**
+更新于 2026-11-30。当前一轮使用双端配对的 Train2655 / Val885 / Test885，已完成相机教师、同卡声呐 A/B/C、22 份学生的冻结测试、蒸馏机制对照及 110049 录音留出。
 
-更新日期 2026-11-23。四个 baseline 均已完成，沿用冻结的 **4,787 Train / Val445 / Test608**。
+| 对照 | 结果 | 证据 |
+|---|---|---|
+| 纯相机 YOLOX-M，末轮 actual raw | Val885 89.53%，Test885 77.43% mAP | [相机教师](runs/camera-teacher-train2655-val885/README.md) |
+| 声呐原图训练，双 seed | 纯声呐 A 的平均 Test885 mAP 最高，为 50.04% | [冻结 Test885](runs/sonar-teacher-cmold-2655/combinations/test885/README.md) |
+| 声呐镜像训练，双 seed | C＋镜像平均 Test885 mAP 51.39%，相对同 seed A＋镜像平均提高 1.48 个百分点，两 seed 的 AP75 均提高 | [冻结 Test885](runs/sonar-teacher-cmold-2655/combinations/test885/README.md) |
+| 蒸馏机制及录音留出 | C objectness-only 在原 Val885 的 mAP 和 AP75 两 seed 同向提高，110049 留出的两项定位主判据随 seed 变号 | [机制对照](runs/sonar-teacher-cmold-2655/kd-mechanisms/README.md) · [录音留出](runs/sonar-teacher-cmold-2655/recording-holdout-110049/README.md) |
 
-## 当前基线
-
-| 模型 | Val445 mAP@[.5:.95] | Test608 mAP@[.5:.95] | 用途 |
-|---|---:|---:|---|
-| 纯相机 YOLOX-S | 96.22% | 93.57% | 相机规模对照 |
-| 纯相机 YOLOX-M | 96.57% | 95.46% | 当前可用教师 |
-| 纯相机 YOLOX-L | 96.53% | 95.02% | 相机规模对照 |
-| 纯声呐 YOLOX-S | 33.57% | 79.05% | 无 KD 基线 |
-
-各模型固定第 50 轮 actual raw。Test608 有开发使用史，Val445 和 Test608 的录音均与 Train 共 GoPro 母片。[完整指标](BASELINES.md) · [数据与测评边界](DATASETS.md) · [测试权重与流程](experiment/evaluation.md)
-
-## 蒸馏进度
-
-以固定声光配对和纯声呐 YOLOX-S 为对照，拟比较类别响应、目标区域特征和类别原型关系。教师暂用冻结的相机 YOLOX-M，学生部署时只输入声呐。目前完成候选筛选和对照设计，尚无蒸馏训练或测评结果。[候选与对照](experiment/distillation-plan.md)
+- [近期实验结果](experiment/results-2026-11-30.md) · [冻结测评协议](experiment/evaluation-2026-11-30.md) · [当前交接](handoff-2026-11-30.md)
+- [数据集与划分](DATASETS.md) · [训练、评价和复算代码](REPRODUCIBILITY.md) · [看板代码](dashboard/README.md)
+- [Train4787 多候选消融和 Test608](runs/cmold-topk-4787/README.md) · [历史基线与指标](BASELINES.md) · [历史基线 CSV](baselines.csv)
+- [论文与实际代码审计](复现/sonar-paper-alignment/README.md) · [相机实验历史索引](experiment/archive/camera-teacher-experiment-index.md)
 
 ## 历史阶段的工作（2026-11-14 快照）
 

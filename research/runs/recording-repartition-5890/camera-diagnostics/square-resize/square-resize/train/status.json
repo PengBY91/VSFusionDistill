@@ -1,0 +1,42 @@
+{
+  "status": "completed",
+  "name": "recording_repartition_camera_m_square_resize",
+  "run_sha256": "c0b1f8aee88fa418732a8d77748e38e064602fa1c43c3b2c3c655acc19d725d2",
+  "gpu": "NVIDIA GeForce RTX 5090 D v2",
+  "counts": {
+    "train": 3872,
+    "val": 1045,
+    "test": 973
+  },
+  "epochs": 10,
+  "batch": 8,
+  "seed": 0,
+  "steps_per_epoch": 484,
+  "total_updates": 4840,
+  "schedule_updates": 24200,
+  "initialization_sha256": "eaab1cad97fa5f3b404db01e75e7cd7931b6d81a21b4c0fbee7be4eefea11488",
+  "torch": "2.7.1+cu128",
+  "dataset_sha256": "11c51198662901ea62af9b35cb1284c2b860d57e84f9d83414ed5f6c4ff9e4a9",
+  "source_freeze_sha256": "82753b117cbc0b32f34f95d8696467005188fa0b4ddd159fb9c11afd43568599",
+  "test_content_read": false,
+  "square_resize": true,
+  "checkpoint_selection": "epoch10 actual raw; no AP-based selection",
+  "training_started_at": "2026-11-25T17:36:09.942127+00:00",
+  "checkpoint_sha256": "5c69d11b5ea26dae80779d7da10e68092a433357127e5007007c48ce5459024f",
+  "raw_sha256": "540a9b13650e8fe01179c49af28b6eaaed85514bd204a778ae545216accf86b3",
+  "val_pooled": {
+    "mAP": 0.7829260815139244,
+    "AP50": 0.9966571857636779,
+    "AP75": 0.9863140176113002,
+    "APsmall": -1.0,
+    "APmedium": -1.0,
+    "APlarge": 0.7829260815139244,
+    "AR1": 0.8184429417308317,
+    "AR10": 0.8193031567845952,
+    "AR100": 0.8193031567845952,
+    "ARsmall": -1.0,
+    "ARmedium": -1.0,
+    "ARlarge": 0.8193031567845952
+  },
+  "completed_at": "2026-11-25T17:52:26.985767+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "remote": "/root/wzl/sonar-students-2655",
+  "task": "UXOSonarStudents2655",
+  "teacher_sha256": "b0716e1d9a577f40c16d7bc65d474ebbafdfcb4009fc1cb27e33feb0c084197c",
+  "payload_sha256": {
+    "tools/baselines/run_sonar_teacher_cmold_2655.py": "48a896f51b3ddc82c3acf1a3f9507523c9df448a5241dafeb2f9403760d0ce79",
+    "tools/baselines/sonar_response_kd_runtime.py": "c0276cceb3cef6da7311e308d86cb432e9ff7653b1628353d55fc28c35ab45ac",
+    "run.sh": "b9545bee100e97cc1c26e8c827b461ea3db0baa1f33fed02981ffcfc10722a2b"
+  },
+  "test_freeze_sha256": "b326d619de71fe77c920cac4efdc2e3125f98ff8bd9656a0b597d8177d014f18",
+  "plan_sha256": "98b0fa0aa2e0a33d01b373d71415f9d8adbe6cd3d03959a6308f52d4d026898c"
+}

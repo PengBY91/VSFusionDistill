@@ -1,0 +1,12 @@
+{
+  "status": "completed",
+  "freeze_sha256": "89de7add0555ae52b4475e33b3c9bd3a4c6d83827375b1a231e03d45718dcb90",
+  "camera_coco_sha256": "72e5774a341cfbfecd0085c9bedb4732b29df3388e3f0f59231986c5b4aeee17",
+  "raw_sha256": "8573163916314b2c0212ff8ba17f50af2e91b8cdab5603303d93758c010ab730",
+  "processed_once": 973,
+  "images_with_predictions": 973,
+  "metrics_sha256": "de53519eb55c4b73d6ba43ee179362eb19d9a3610447a46fde153479fb462036",
+  "predictions_sha256": "0d097b2263122bc0642d391cceb4a0b12f184e6837fcda8ebd81e912add0e0ae",
+  "torch": "2.7.1+cu128",
+  "cuda": "12.8"
+}

@@ -1,0 +1,1748 @@
+{
+  "images": [
+    {
+      "id": 546,
+      "sample": "2023-09-20_180506_0116",
+      "recording": "2023-09-20_180506",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-20_180506_0116.jpg",
+      "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+      "source_group": "20230920-0010",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 548,
+      "sample": "2023-09-20_180506_0118",
+      "recording": "2023-09-20_180506",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-20_180506_0118.jpg",
+      "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+      "source_group": "20230920-0010",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 551,
+      "sample": "2023-09-20_180506_0127",
+      "recording": "2023-09-20_180506",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-20_180506_0127.jpg",
+      "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+      "source_group": "20230920-0010",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 553,
+      "sample": "2023-09-20_180506_0132",
+      "recording": "2023-09-20_180506",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-20_180506_0132.jpg",
+      "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+      "source_group": "20230920-0010",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 556,
+      "sample": "2023-09-20_180506_0142",
+      "recording": "2023-09-20_180506",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-20_180506_0142.jpg",
+      "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+      "source_group": "20230920-0010",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 558,
+      "sample": "2023-09-20_180506_0146",
+      "recording": "2023-09-20_180506",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-20_180506_0146.jpg",
+      "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+      "source_group": "20230920-0010",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 560,
+      "sample": "2023-09-20_180506_0153",
+      "recording": "2023-09-20_180506",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-20_180506_0153.jpg",
+      "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+      "source_group": "20230920-0010",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 563,
+      "sample": "2023-09-20_180506_0161",
+      "recording": "2023-09-20_180506",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-20_180506_0161.jpg",
+      "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+      "source_group": "20230920-0010",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 565,
+      "sample": "2023-09-20_180506_0168",
+      "recording": "2023-09-20_180506",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-20_180506_0168.jpg",
+      "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+      "source_group": "20230920-0010",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 568,
+      "sample": "2023-09-20_180506_0175",
+      "recording": "2023-09-20_180506",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-20_180506_0175.jpg",
+      "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+      "source_group": "20230920-0010",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 570,
+      "sample": "2023-09-20_180506_0183",
+      "recording": "2023-09-20_180506",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-20_180506_0183.jpg",
+      "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+      "source_group": "20230920-0010",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 572,
+      "sample": "2023-09-20_180506_0188",
+      "recording": "2023-09-20_180506",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-20_180506_0188.jpg",
+      "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+      "source_group": "20230920-0010",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 575,
+      "sample": "2023-09-20_180506_0197",
+      "recording": "2023-09-20_180506",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-20_180506_0197.jpg",
+      "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+      "source_group": "20230920-0010",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 577,
+      "sample": "2023-09-20_180506_0202",
+      "recording": "2023-09-20_180506",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-20_180506_0202.jpg",
+      "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+      "source_group": "20230920-0010",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 579,
+      "sample": "2023-09-20_180506_0208",
+      "recording": "2023-09-20_180506",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-20_180506_0208.jpg",
+      "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+      "source_group": "20230920-0010",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 582,
+      "sample": "2023-09-20_180506_0216",
+      "recording": "2023-09-20_180506",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-20_180506_0216.jpg",
+      "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+      "source_group": "20230920-0010",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 584,
+      "sample": "2023-09-20_180506_0223",
+      "recording": "2023-09-20_180506",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-20_180506_0223.jpg",
+      "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+      "source_group": "20230920-0010",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 587,
+      "sample": "2023-09-20_180506_0230",
+      "recording": "2023-09-20_180506",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-20_180506_0230.jpg",
+      "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+      "source_group": "20230920-0010",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 589,
+      "sample": "2023-09-20_180506_0238",
+      "recording": "2023-09-20_180506",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-20_180506_0238.jpg",
+      "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+      "source_group": "20230920-0010",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 591,
+      "sample": "2023-09-20_180506_0258",
+      "recording": "2023-09-20_180506",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-20_180506_0258.jpg",
+      "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+      "source_group": "20230920-0010",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 594,
+      "sample": "2023-09-20_180506_0267",
+      "recording": "2023-09-20_180506",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-20_180506_0267.jpg",
+      "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+      "source_group": "20230920-0010",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 596,
+      "sample": "2023-09-20_180506_0272",
+      "recording": "2023-09-20_180506",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-20_180506_0272.jpg",
+      "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+      "source_group": "20230920-0010",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 599,
+      "sample": "2023-09-20_180506_0288",
+      "recording": "2023-09-20_180506",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-20_180506_0288.jpg",
+      "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+      "source_group": "20230920-0010",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 601,
+      "sample": "2023-09-20_180506_0299",
+      "recording": "2023-09-20_180506",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-20_180506_0299.jpg",
+      "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+      "source_group": "20230920-0010",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 1926,
+      "sample": "2023-09-21_105230_0073",
+      "recording": "2023-09-21_105230",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_105230_0073.jpg",
+      "scene": "mortar_shell|standard|L_to_R",
+      "source_group": "20230921-0012",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 1928,
+      "sample": "2023-09-21_105230_0118",
+      "recording": "2023-09-21_105230",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_105230_0118.jpg",
+      "scene": "mortar_shell|standard|L_to_R",
+      "source_group": "20230921-0012",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 1930,
+      "sample": "2023-09-21_105230_0137",
+      "recording": "2023-09-21_105230",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_105230_0137.jpg",
+      "scene": "mortar_shell|standard|L_to_R",
+      "source_group": "20230921-0012",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 1932,
+      "sample": "2023-09-21_105230_0149",
+      "recording": "2023-09-21_105230",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_105230_0149.jpg",
+      "scene": "mortar_shell|standard|L_to_R",
+      "source_group": "20230921-0012",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 1933,
+      "sample": "2023-09-21_105230_0153",
+      "recording": "2023-09-21_105230",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_105230_0153.jpg",
+      "scene": "mortar_shell|standard|L_to_R",
+      "source_group": "20230921-0012",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 1935,
+      "sample": "2023-09-21_105230_0229",
+      "recording": "2023-09-21_105230",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_105230_0229.jpg",
+      "scene": "mortar_shell|standard|L_to_R",
+      "source_group": "20230921-0012",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 1937,
+      "sample": "2023-09-21_105230_0240",
+      "recording": "2023-09-21_105230",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_105230_0240.jpg",
+      "scene": "mortar_shell|standard|L_to_R",
+      "source_group": "20230921-0012",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 1939,
+      "sample": "2023-09-21_105230_0246",
+      "recording": "2023-09-21_105230",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_105230_0246.jpg",
+      "scene": "mortar_shell|standard|L_to_R",
+      "source_group": "20230921-0012",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 1941,
+      "sample": "2023-09-21_105230_0251",
+      "recording": "2023-09-21_105230",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_105230_0251.jpg",
+      "scene": "mortar_shell|standard|L_to_R",
+      "source_group": "20230921-0012",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 1943,
+      "sample": "2023-09-21_105230_0254",
+      "recording": "2023-09-21_105230",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_105230_0254.jpg",
+      "scene": "mortar_shell|standard|L_to_R",
+      "source_group": "20230921-0012",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 1945,
+      "sample": "2023-09-21_105230_0257",
+      "recording": "2023-09-21_105230",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_105230_0257.jpg",
+      "scene": "mortar_shell|standard|L_to_R",
+      "source_group": "20230921-0012",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 1947,
+      "sample": "2023-09-21_105230_0260",
+      "recording": "2023-09-21_105230",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_105230_0260.jpg",
+      "scene": "mortar_shell|standard|L_to_R",
+      "source_group": "20230921-0012",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 1948,
+      "sample": "2023-09-21_105230_0262",
+      "recording": "2023-09-21_105230",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_105230_0262.jpg",
+      "scene": "mortar_shell|standard|L_to_R",
+      "source_group": "20230921-0012",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 1950,
+      "sample": "2023-09-21_105230_0265",
+      "recording": "2023-09-21_105230",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_105230_0265.jpg",
+      "scene": "mortar_shell|standard|L_to_R",
+      "source_group": "20230921-0012",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 1952,
+      "sample": "2023-09-21_105230_0268",
+      "recording": "2023-09-21_105230",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_105230_0268.jpg",
+      "scene": "mortar_shell|standard|L_to_R",
+      "source_group": "20230921-0012",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 1954,
+      "sample": "2023-09-21_105230_0272",
+      "recording": "2023-09-21_105230",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_105230_0272.jpg",
+      "scene": "mortar_shell|standard|L_to_R",
+      "source_group": "20230921-0012",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 1956,
+      "sample": "2023-09-21_105230_0275",
+      "recording": "2023-09-21_105230",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_105230_0275.jpg",
+      "scene": "mortar_shell|standard|L_to_R",
+      "source_group": "20230921-0012",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 1958,
+      "sample": "2023-09-21_105230_0279",
+      "recording": "2023-09-21_105230",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_105230_0279.jpg",
+      "scene": "mortar_shell|standard|L_to_R",
+      "source_group": "20230921-0012",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 1960,
+      "sample": "2023-09-21_105230_0282",
+      "recording": "2023-09-21_105230",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_105230_0282.jpg",
+      "scene": "mortar_shell|standard|L_to_R",
+      "source_group": "20230921-0012",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 1962,
+      "sample": "2023-09-21_105230_0285",
+      "recording": "2023-09-21_105230",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_105230_0285.jpg",
+      "scene": "mortar_shell|standard|L_to_R",
+      "source_group": "20230921-0012",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 1963,
+      "sample": "2023-09-21_105230_0287",
+      "recording": "2023-09-21_105230",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_105230_0287.jpg",
+      "scene": "mortar_shell|standard|L_to_R",
+      "source_group": "20230921-0012",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 1965,
+      "sample": "2023-09-21_105230_0290",
+      "recording": "2023-09-21_105230",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_105230_0290.jpg",
+      "scene": "mortar_shell|standard|L_to_R",
+      "source_group": "20230921-0012",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 1967,
+      "sample": "2023-09-21_105230_0293",
+      "recording": "2023-09-21_105230",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_105230_0293.jpg",
+      "scene": "mortar_shell|standard|L_to_R",
+      "source_group": "20230921-0012",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 1969,
+      "sample": "2023-09-21_105230_0296",
+      "recording": "2023-09-21_105230",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_105230_0296.jpg",
+      "scene": "mortar_shell|standard|L_to_R",
+      "source_group": "20230921-0012",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 3225,
+      "sample": "2023-09-21_124440_0067",
+      "recording": "2023-09-21_124440",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_124440_0067.jpg",
+      "scene": "incindiary_grenade|standard|L_to_R",
+      "source_group": "20230921-0014",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 3228,
+      "sample": "2023-09-21_124440_0077",
+      "recording": "2023-09-21_124440",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_124440_0077.png",
+      "scene": "incindiary_grenade|standard|L_to_R",
+      "source_group": "20230921-0014",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 3230,
+      "sample": "2023-09-21_124440_0084",
+      "recording": "2023-09-21_124440",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_124440_0084.png",
+      "scene": "incindiary_grenade|standard|L_to_R",
+      "source_group": "20230921-0014",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 3233,
+      "sample": "2023-09-21_124440_0095",
+      "recording": "2023-09-21_124440",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_124440_0095.jpg",
+      "scene": "incindiary_grenade|standard|L_to_R",
+      "source_group": "20230921-0014",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 3235,
+      "sample": "2023-09-21_124440_0102",
+      "recording": "2023-09-21_124440",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_124440_0102.jpg",
+      "scene": "incindiary_grenade|standard|L_to_R",
+      "source_group": "20230921-0014",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 3238,
+      "sample": "2023-09-21_124440_0112",
+      "recording": "2023-09-21_124440",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_124440_0112.png",
+      "scene": "incindiary_grenade|standard|L_to_R",
+      "source_group": "20230921-0014",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 3241,
+      "sample": "2023-09-21_124440_0123",
+      "recording": "2023-09-21_124440",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_124440_0123.jpg",
+      "scene": "incindiary_grenade|standard|L_to_R",
+      "source_group": "20230921-0014",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 3243,
+      "sample": "2023-09-21_124440_0130",
+      "recording": "2023-09-21_124440",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_124440_0130.jpg",
+      "scene": "incindiary_grenade|standard|L_to_R",
+      "source_group": "20230921-0014",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 3246,
+      "sample": "2023-09-21_124440_0140",
+      "recording": "2023-09-21_124440",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_124440_0140.png",
+      "scene": "incindiary_grenade|standard|L_to_R",
+      "source_group": "20230921-0014",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 3248,
+      "sample": "2023-09-21_124440_0147",
+      "recording": "2023-09-21_124440",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_124440_0147.png",
+      "scene": "incindiary_grenade|standard|L_to_R",
+      "source_group": "20230921-0014",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 3251,
+      "sample": "2023-09-21_124440_0158",
+      "recording": "2023-09-21_124440",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_124440_0158.jpg",
+      "scene": "incindiary_grenade|standard|L_to_R",
+      "source_group": "20230921-0014",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 3254,
+      "sample": "2023-09-21_124440_0168",
+      "recording": "2023-09-21_124440",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_124440_0168.png",
+      "scene": "incindiary_grenade|standard|L_to_R",
+      "source_group": "20230921-0014",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 3256,
+      "sample": "2023-09-21_124440_0175",
+      "recording": "2023-09-21_124440",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_124440_0175.png",
+      "scene": "incindiary_grenade|standard|L_to_R",
+      "source_group": "20230921-0014",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 3259,
+      "sample": "2023-09-21_124440_0238",
+      "recording": "2023-09-21_124440",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_124440_0238.png",
+      "scene": "incindiary_grenade|standard|L_to_R",
+      "source_group": "20230921-0014",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 3262,
+      "sample": "2023-09-21_124440_0249",
+      "recording": "2023-09-21_124440",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_124440_0249.jpg",
+      "scene": "incindiary_grenade|standard|L_to_R",
+      "source_group": "20230921-0014",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 3264,
+      "sample": "2023-09-21_124440_0256",
+      "recording": "2023-09-21_124440",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_124440_0256.jpg",
+      "scene": "incindiary_grenade|standard|L_to_R",
+      "source_group": "20230921-0014",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 3267,
+      "sample": "2023-09-21_124440_0266",
+      "recording": "2023-09-21_124440",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_124440_0266.png",
+      "scene": "incindiary_grenade|standard|L_to_R",
+      "source_group": "20230921-0014",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 3269,
+      "sample": "2023-09-21_124440_0273",
+      "recording": "2023-09-21_124440",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_124440_0273.png",
+      "scene": "incindiary_grenade|standard|L_to_R",
+      "source_group": "20230921-0014",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 3272,
+      "sample": "2023-09-21_124440_0284",
+      "recording": "2023-09-21_124440",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_124440_0284.jpg",
+      "scene": "incindiary_grenade|standard|L_to_R",
+      "source_group": "20230921-0014",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 3275,
+      "sample": "2023-09-21_124440_0294",
+      "recording": "2023-09-21_124440",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_124440_0294.png",
+      "scene": "incindiary_grenade|standard|L_to_R",
+      "source_group": "20230921-0014",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 3277,
+      "sample": "2023-09-21_124440_0301",
+      "recording": "2023-09-21_124440",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_124440_0301.png",
+      "scene": "incindiary_grenade|standard|L_to_R",
+      "source_group": "20230921-0014",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 3280,
+      "sample": "2023-09-21_124440_0312",
+      "recording": "2023-09-21_124440",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_124440_0312.jpg",
+      "scene": "incindiary_grenade|standard|L_to_R",
+      "source_group": "20230921-0014",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 3282,
+      "sample": "2023-09-21_124440_0319",
+      "recording": "2023-09-21_124440",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_124440_0319.jpg",
+      "scene": "incindiary_grenade|standard|L_to_R",
+      "source_group": "20230921-0014",
+      "annotation_lineage": "frozen_5840"
+    },
+    {
+      "id": 3285,
+      "sample": "2023-09-21_124440_0329",
+      "recording": "2023-09-21_124440",
+      "width": 640,
+      "height": 360,
+      "file_name": "camera/2023-09-21_124440_0329.png",
+      "scene": "incindiary_grenade|standard|L_to_R",
+      "source_group": "20230921-0014",
+      "annotation_lineage": "frozen_5840"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 546,
+      "image_id": 546,
+      "category_id": 1,
+      "bbox": [
+        249,
+        120,
+        137,
+        160
+      ],
+      "area": 21920,
+      "iscrowd": 0
+    },
+    {
+      "id": 548,
+      "image_id": 548,
+      "category_id": 1,
+      "bbox": [
+        248,
+        120,
+        137,
+        160
+      ],
+      "area": 21920,
+      "iscrowd": 0
+    },
+    {
+      "id": 551,
+      "image_id": 551,
+      "category_id": 1,
+      "bbox": [
+        241,
+        121,
+        140,
+        156
+      ],
+      "area": 21840,
+      "iscrowd": 0
+    },
+    {
+      "id": 553,
+      "image_id": 553,
+      "category_id": 1,
+      "bbox": [
+        242,
+        121,
+        141,
+        155
+      ],
+      "area": 21855,
+      "iscrowd": 0
+    },
+    {
+      "id": 556,
+      "image_id": 556,
+      "category_id": 1,
+      "bbox": [
+        248,
+        121,
+        143,
+        152
+      ],
+      "area": 21736,
+      "iscrowd": 0
+    },
+    {
+      "id": 558,
+      "image_id": 558,
+      "category_id": 1,
+      "bbox": [
+        248,
+        120,
+        145,
+        152
+      ],
+      "area": 22040,
+      "iscrowd": 0
+    },
+    {
+      "id": 560,
+      "image_id": 560,
+      "category_id": 1,
+      "bbox": [
+        246,
+        120,
+        147,
+        151
+      ],
+      "area": 22197,
+      "iscrowd": 0
+    },
+    {
+      "id": 563,
+      "image_id": 563,
+      "category_id": 1,
+      "bbox": [
+        248,
+        121,
+        151,
+        140
+      ],
+      "area": 21140,
+      "iscrowd": 0
+    },
+    {
+      "id": 565,
+      "image_id": 565,
+      "category_id": 1,
+      "bbox": [
+        250,
+        122,
+        155,
+        138
+      ],
+      "area": 21390,
+      "iscrowd": 0
+    },
+    {
+      "id": 568,
+      "image_id": 568,
+      "category_id": 1,
+      "bbox": [
+        251,
+        121,
+        157,
+        138
+      ],
+      "area": 21666,
+      "iscrowd": 0
+    },
+    {
+      "id": 570,
+      "image_id": 570,
+      "category_id": 1,
+      "bbox": [
+        249,
+        123,
+        160,
+        142
+      ],
+      "area": 22720,
+      "iscrowd": 0
+    },
+    {
+      "id": 572,
+      "image_id": 572,
+      "category_id": 1,
+      "bbox": [
+        249,
+        123,
+        162,
+        137
+      ],
+      "area": 22194,
+      "iscrowd": 0
+    },
+    {
+      "id": 575,
+      "image_id": 575,
+      "category_id": 1,
+      "bbox": [
+        250,
+        124,
+        165,
+        136
+      ],
+      "area": 22440,
+      "iscrowd": 0
+    },
+    {
+      "id": 577,
+      "image_id": 577,
+      "category_id": 1,
+      "bbox": [
+        250,
+        125,
+        168,
+        137
+      ],
+      "area": 23016,
+      "iscrowd": 0
+    },
+    {
+      "id": 579,
+      "image_id": 579,
+      "category_id": 1,
+      "bbox": [
+        249,
+        125,
+        170,
+        136
+      ],
+      "area": 23120,
+      "iscrowd": 0
+    },
+    {
+      "id": 582,
+      "image_id": 582,
+      "category_id": 1,
+      "bbox": [
+        248,
+        125,
+        173,
+        135
+      ],
+      "area": 23355,
+      "iscrowd": 0
+    },
+    {
+      "id": 584,
+      "image_id": 584,
+      "category_id": 1,
+      "bbox": [
+        247,
+        127,
+        175,
+        132
+      ],
+      "area": 23100,
+      "iscrowd": 0
+    },
+    {
+      "id": 587,
+      "image_id": 587,
+      "category_id": 1,
+      "bbox": [
+        245,
+        126,
+        178,
+        133
+      ],
+      "area": 23674,
+      "iscrowd": 0
+    },
+    {
+      "id": 589,
+      "image_id": 589,
+      "category_id": 1,
+      "bbox": [
+        243,
+        128,
+        181,
+        130
+      ],
+      "area": 23530,
+      "iscrowd": 0
+    },
+    {
+      "id": 591,
+      "image_id": 591,
+      "category_id": 1,
+      "bbox": [
+        237,
+        128,
+        186,
+        129
+      ],
+      "area": 23994,
+      "iscrowd": 0
+    },
+    {
+      "id": 594,
+      "image_id": 594,
+      "category_id": 1,
+      "bbox": [
+        231,
+        129,
+        189,
+        127
+      ],
+      "area": 24003,
+      "iscrowd": 0
+    },
+    {
+      "id": 596,
+      "image_id": 596,
+      "category_id": 1,
+      "bbox": [
+        230,
+        130,
+        190,
+        123
+      ],
+      "area": 23370,
+      "iscrowd": 0
+    },
+    {
+      "id": 599,
+      "image_id": 599,
+      "category_id": 1,
+      "bbox": [
+        231,
+        132,
+        196,
+        118
+      ],
+      "area": 23128,
+      "iscrowd": 0
+    },
+    {
+      "id": 601,
+      "image_id": 601,
+      "category_id": 1,
+      "bbox": [
+        227,
+        134,
+        199,
+        119
+      ],
+      "area": 23681,
+      "iscrowd": 0
+    },
+    {
+      "id": 1926,
+      "image_id": 1926,
+      "category_id": 2,
+      "bbox": [
+        293,
+        61,
+        98,
+        127
+      ],
+      "area": 12446,
+      "iscrowd": 0
+    },
+    {
+      "id": 1928,
+      "image_id": 1928,
+      "category_id": 2,
+      "bbox": [
+        291,
+        88,
+        95,
+        136
+      ],
+      "area": 12920,
+      "iscrowd": 0
+    },
+    {
+      "id": 1930,
+      "image_id": 1930,
+      "category_id": 2,
+      "bbox": [
+        291,
+        103,
+        93,
+        142
+      ],
+      "area": 13206,
+      "iscrowd": 0
+    },
+    {
+      "id": 1932,
+      "image_id": 1932,
+      "category_id": 2,
+      "bbox": [
+        291,
+        114,
+        94,
+        141
+      ],
+      "area": 13254,
+      "iscrowd": 0
+    },
+    {
+      "id": 1933,
+      "image_id": 1933,
+      "category_id": 2,
+      "bbox": [
+        291,
+        117,
+        96,
+        140
+      ],
+      "area": 13440,
+      "iscrowd": 0
+    },
+    {
+      "id": 1935,
+      "image_id": 1935,
+      "category_id": 2,
+      "bbox": [
+        298,
+        179,
+        96,
+        149
+      ],
+      "area": 14304,
+      "iscrowd": 0
+    },
+    {
+      "id": 1937,
+      "image_id": 1937,
+      "category_id": 2,
+      "bbox": [
+        299,
+        190,
+        97,
+        150
+      ],
+      "area": 14550,
+      "iscrowd": 0
+    },
+    {
+      "id": 1939,
+      "image_id": 1939,
+      "category_id": 2,
+      "bbox": [
+        300,
+        192,
+        97,
+        151
+      ],
+      "area": 14647,
+      "iscrowd": 0
+    },
+    {
+      "id": 1941,
+      "image_id": 1941,
+      "category_id": 2,
+      "bbox": [
+        302,
+        195,
+        96,
+        152
+      ],
+      "area": 14592,
+      "iscrowd": 0
+    },
+    {
+      "id": 1943,
+      "image_id": 1943,
+      "category_id": 2,
+      "bbox": [
+        302,
+        197,
+        98,
+        151
+      ],
+      "area": 14798,
+      "iscrowd": 0
+    },
+    {
+      "id": 1945,
+      "image_id": 1945,
+      "category_id": 2,
+      "bbox": [
+        304,
+        197,
+        93,
+        155
+      ],
+      "area": 14415,
+      "iscrowd": 0
+    },
+    {
+      "id": 1947,
+      "image_id": 1947,
+      "category_id": 2,
+      "bbox": [
+        303,
+        198,
+        97,
+        152
+      ],
+      "area": 14744,
+      "iscrowd": 0
+    },
+    {
+      "id": 1948,
+      "image_id": 1948,
+      "category_id": 2,
+      "bbox": [
+        305,
+        199,
+        94,
+        152
+      ],
+      "area": 14288,
+      "iscrowd": 0
+    },
+    {
+      "id": 1950,
+      "image_id": 1950,
+      "category_id": 2,
+      "bbox": [
+        303,
+        197,
+        94,
+        155
+      ],
+      "area": 14570,
+      "iscrowd": 0
+    },
+    {
+      "id": 1952,
+      "image_id": 1952,
+      "category_id": 2,
+      "bbox": [
+        303,
+        195,
+        96,
+        157
+      ],
+      "area": 15072,
+      "iscrowd": 0
+    },
+    {
+      "id": 1954,
+      "image_id": 1954,
+      "category_id": 2,
+      "bbox": [
+        305,
+        193,
+        94,
+        158
+      ],
+      "area": 14852,
+      "iscrowd": 0
+    },
+    {
+      "id": 1956,
+      "image_id": 1956,
+      "category_id": 2,
+      "bbox": [
+        308,
+        193,
+        89,
+        156
+      ],
+      "area": 13884,
+      "iscrowd": 0
+    },
+    {
+      "id": 1958,
+      "image_id": 1958,
+      "category_id": 2,
+      "bbox": [
+        307,
+        188,
+        89,
+        160
+      ],
+      "area": 14240,
+      "iscrowd": 0
+    },
+    {
+      "id": 1960,
+      "image_id": 1960,
+      "category_id": 2,
+      "bbox": [
+        309,
+        188,
+        87,
+        160
+      ],
+      "area": 13920,
+      "iscrowd": 0
+    },
+    {
+      "id": 1962,
+      "image_id": 1962,
+      "category_id": 2,
+      "bbox": [
+        309,
+        187,
+        87,
+        158
+      ],
+      "area": 13746,
+      "iscrowd": 0
+    },
+    {
+      "id": 1963,
+      "image_id": 1963,
+      "category_id": 2,
+      "bbox": [
+        307,
+        186,
+        86,
+        160
+      ],
+      "area": 13760,
+      "iscrowd": 0
+    },
+    {
+      "id": 1965,
+      "image_id": 1965,
+      "category_id": 2,
+      "bbox": [
+        309,
+        184,
+        86,
+        160
+      ],
+      "area": 13760,
+      "iscrowd": 0
+    },
+    {
+      "id": 1967,
+      "image_id": 1967,
+      "category_id": 2,
+      "bbox": [
+        311,
+        184,
+        81,
+        159
+      ],
+      "area": 12879,
+      "iscrowd": 0
+    },
+    {
+      "id": 1969,
+      "image_id": 1969,
+      "category_id": 2,
+      "bbox": [
+        310,
+        183,
+        82,
+        159
+      ],
+      "area": 13038,
+      "iscrowd": 0
+    },
+    {
+      "id": 3225,
+      "image_id": 3225,
+      "category_id": 3,
+      "bbox": [
+        290,
+        227,
+        94,
+        80
+      ],
+      "area": 7520,
+      "iscrowd": 0
+    },
+    {
+      "id": 3228,
+      "image_id": 3228,
+      "category_id": 3,
+      "bbox": [
+        292,
+        233,
+        93,
+        82
+      ],
+      "area": 7626,
+      "iscrowd": 0
+    },
+    {
+      "id": 3230,
+      "image_id": 3230,
+      "category_id": 3,
+      "bbox": [
+        293,
+        239,
+        94,
+        81
+      ],
+      "area": 7614,
+      "iscrowd": 0
+    },
+    {
+      "id": 3233,
+      "image_id": 3233,
+      "category_id": 3,
+      "bbox": [
+        295,
+        246,
+        96,
+        83
+      ],
+      "area": 7968,
+      "iscrowd": 0
+    },
+    {
+      "id": 3235,
+      "image_id": 3235,
+      "category_id": 3,
+      "bbox": [
+        298,
+        251,
+        97,
+        85
+      ],
+      "area": 8245,
+      "iscrowd": 0
+    },
+    {
+      "id": 3238,
+      "image_id": 3238,
+      "category_id": 3,
+      "bbox": [
+        300,
+        254,
+        98,
+        87
+      ],
+      "area": 8526,
+      "iscrowd": 0
+    },
+    {
+      "id": 3241,
+      "image_id": 3241,
+      "category_id": 3,
+      "bbox": [
+        300,
+        245,
+        99,
+        89
+      ],
+      "area": 8811,
+      "iscrowd": 0
+    },
+    {
+      "id": 3243,
+      "image_id": 3243,
+      "category_id": 3,
+      "bbox": [
+        300,
+        234,
+        96,
+        92
+      ],
+      "area": 8832,
+      "iscrowd": 0
+    },
+    {
+      "id": 3246,
+      "image_id": 3246,
+      "category_id": 3,
+      "bbox": [
+        300,
+        223,
+        96,
+        97
+      ],
+      "area": 9312,
+      "iscrowd": 0
+    },
+    {
+      "id": 3248,
+      "image_id": 3248,
+      "category_id": 3,
+      "bbox": [
+        301,
+        216,
+        94,
+        98
+      ],
+      "area": 9212,
+      "iscrowd": 0
+    },
+    {
+      "id": 3251,
+      "image_id": 3251,
+      "category_id": 3,
+      "bbox": [
+        302,
+        207,
+        93,
+        99
+      ],
+      "area": 9207,
+      "iscrowd": 0
+    },
+    {
+      "id": 3254,
+      "image_id": 3254,
+      "category_id": 3,
+      "bbox": [
+        303,
+        193,
+        91,
+        103
+      ],
+      "area": 9373,
+      "iscrowd": 0
+    },
+    {
+      "id": 3256,
+      "image_id": 3256,
+      "category_id": 3,
+      "bbox": [
+        306,
+        182,
+        87,
+        106
+      ],
+      "area": 9222,
+      "iscrowd": 0
+    },
+    {
+      "id": 3259,
+      "image_id": 3259,
+      "category_id": 3,
+      "bbox": [
+        327,
+        112,
+        64,
+        124
+      ],
+      "area": 7936,
+      "iscrowd": 0
+    },
+    {
+      "id": 3262,
+      "image_id": 3262,
+      "category_id": 3,
+      "bbox": [
+        332,
+        98,
+        60,
+        127
+      ],
+      "area": 7620,
+      "iscrowd": 0
+    },
+    {
+      "id": 3264,
+      "image_id": 3264,
+      "category_id": 3,
+      "bbox": [
+        334,
+        92,
+        57,
+        127
+      ],
+      "area": 7239,
+      "iscrowd": 0
+    },
+    {
+      "id": 3267,
+      "image_id": 3267,
+      "category_id": 3,
+      "bbox": [
+        336,
+        90,
+        55,
+        131
+      ],
+      "area": 7205,
+      "iscrowd": 0
+    },
+    {
+      "id": 3269,
+      "image_id": 3269,
+      "category_id": 3,
+      "bbox": [
+        336,
+        95,
+        54,
+        131
+      ],
+      "area": 7074,
+      "iscrowd": 0
+    },
+    {
+      "id": 3272,
+      "image_id": 3272,
+      "category_id": 3,
+      "bbox": [
+        336,
+        104,
+        54,
+        131
+      ],
+      "area": 7074,
+      "iscrowd": 0
+    },
+    {
+      "id": 3275,
+      "image_id": 3275,
+      "category_id": 3,
+      "bbox": [
+        337,
+        112,
+        54,
+        133
+      ],
+      "area": 7182,
+      "iscrowd": 0
+    },
+    {
+      "id": 3277,
+      "image_id": 3277,
+      "category_id": 3,
+      "bbox": [
+        336,
+        122,
+        54,
+        133
+      ],
+      "area": 7182,
+      "iscrowd": 0
+    },
+    {
+      "id": 3280,
+      "image_id": 3280,
+      "category_id": 3,
+      "bbox": [
+        336,
+        133,
+        54,
+        134
+      ],
+      "area": 7236,
+      "iscrowd": 0
+    },
+    {
+      "id": 3282,
+      "image_id": 3282,
+      "category_id": 3,
+      "bbox": [
+        337,
+        141,
+        54,
+        132
+      ],
+      "area": 7128,
+      "iscrowd": 0
+    },
+    {
+      "id": 3285,
+      "image_id": 3285,
+      "category_id": 3,
+      "bbox": [
+        337,
+        151,
+        53,
+        131
+      ],
+      "area": 6943,
+      "iscrowd": 0
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "100lbs_aircraft_bomb"
+    },
+    {
+      "id": 2,
+      "name": "mortar_shell"
+    },
+    {
+      "id": 3,
+      "name": "incindiary_grenade"
+    }
+  ]
+}

@@ -1,0 +1,3714 @@
+{
+  "summary": {
+    "original": {
+      "pooled": {
+        "count": 144,
+        "hits": 144,
+        "classification_changes": 0,
+        "mean_objectness": 0.9990470028585858,
+        "mean_true_class_probability": 0.9989824377828174,
+        "mean_candidates": 9.006944444444445
+      },
+      "per_class": {
+        "100lbs_aircraft_bomb": {
+          "count": 48,
+          "hits": 48,
+          "classification_changes": 0,
+          "mean_objectness": 0.9992376938462257,
+          "mean_true_class_probability": 0.9991553351283073,
+          "mean_candidates": 9
+        },
+        "mortar_shell": {
+          "count": 48,
+          "hits": 48,
+          "classification_changes": 0,
+          "mean_objectness": 0.9990145328144232,
+          "mean_true_class_probability": 0.9990290353695551,
+          "mean_candidates": 9.020833333333334
+        },
+        "incindiary_grenade": {
+          "count": 48,
+          "hits": 48,
+          "classification_changes": 0,
+          "mean_objectness": 0.9988887819151083,
+          "mean_true_class_probability": 0.9987629428505898,
+          "mean_candidates": 9
+        }
+      }
+    },
+    "darker": {
+      "pooled": {
+        "count": 144,
+        "hits": 144,
+        "classification_changes": 0,
+        "mean_objectness": 0.9990364259315861,
+        "mean_true_class_probability": 0.9988352937830819,
+        "mean_candidates": 9.020833333333334
+      },
+      "per_class": {
+        "100lbs_aircraft_bomb": {
+          "count": 48,
+          "hits": 48,
+          "classification_changes": 0,
+          "mean_objectness": 0.9992277063429356,
+          "mean_true_class_probability": 0.9991582507888476,
+          "mean_candidates": 9
+        },
+        "mortar_shell": {
+          "count": 48,
+          "hits": 48,
+          "classification_changes": 0,
+          "mean_objectness": 0.9990115463733673,
+          "mean_true_class_probability": 0.9990896607438723,
+          "mean_candidates": 9.0625
+        },
+        "incindiary_grenade": {
+          "count": 48,
+          "hits": 48,
+          "classification_changes": 0,
+          "mean_objectness": 0.9988700250784556,
+          "mean_true_class_probability": 0.9982579698165258,
+          "mean_candidates": 9
+        }
+      }
+    },
+    "brighter": {
+      "pooled": {
+        "count": 144,
+        "hits": 144,
+        "classification_changes": 0,
+        "mean_objectness": 0.9990521652830971,
+        "mean_true_class_probability": 0.998936896936761,
+        "mean_candidates": 9.006944444444445
+      },
+      "per_class": {
+        "100lbs_aircraft_bomb": {
+          "count": 48,
+          "hits": 48,
+          "classification_changes": 0,
+          "mean_objectness": 0.9992418301602205,
+          "mean_true_class_probability": 0.9990974838534991,
+          "mean_candidates": 9
+        },
+        "mortar_shell": {
+          "count": 48,
+          "hits": 48,
+          "classification_changes": 0,
+          "mean_objectness": 0.9990181885659695,
+          "mean_true_class_probability": 0.9989532629648844,
+          "mean_candidates": 9.020833333333334
+        },
+        "incindiary_grenade": {
+          "count": 48,
+          "hits": 48,
+          "classification_changes": 0,
+          "mean_objectness": 0.9988964771231016,
+          "mean_true_class_probability": 0.9987599439918995,
+          "mean_candidates": 9
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "sample_id": "2023-09-21_161916_0084",
+      "label": 0,
+      "original": {
+        "iou": 0.9907060265541077,
+        "objectness": 0.9987384676933289,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.999656081199646
+      },
+      "darker": {
+        "iou": 0.9879190921783447,
+        "objectness": 0.9987472295761108,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.999360978603363
+      },
+      "brighter": {
+        "iou": 0.9799976944923401,
+        "objectness": 0.99872225522995,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.999677300453186
+      }
+    },
+    {
+      "sample_id": "2023-09-20_180126_0561",
+      "label": 0,
+      "original": {
+        "iou": 0.9864793419837952,
+        "objectness": 0.9995517134666443,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9991124272346497
+      },
+      "darker": {
+        "iou": 0.9807996153831482,
+        "objectness": 0.9995586276054382,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9992563128471375
+      },
+      "brighter": {
+        "iou": 0.9917725324630737,
+        "objectness": 0.9995693564414978,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9989583492279053
+      }
+    },
+    {
+      "sample_id": "2023-09-21_160551_0413",
+      "label": 0,
+      "original": {
+        "iou": 0.9899463057518005,
+        "objectness": 0.9987505674362183,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9987415671348572
+      },
+      "darker": {
+        "iou": 0.9896803498268127,
+        "objectness": 0.9987426400184631,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9987648725509644
+      },
+      "brighter": {
+        "iou": 0.9924947619438171,
+        "objectness": 0.9987459182739258,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9985306262969971
+      }
+    },
+    {
+      "sample_id": "2023-09-21_161916_0189",
+      "label": 0,
+      "original": {
+        "iou": 0.9929482340812683,
+        "objectness": 0.9988818764686584,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9993435740470886
+      },
+      "darker": {
+        "iou": 0.9911184906959534,
+        "objectness": 0.9987974166870117,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.999158501625061
+      },
+      "brighter": {
+        "iou": 0.9883878827095032,
+        "objectness": 0.9989157915115356,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9992986917495728
+      }
+    },
+    {
+      "sample_id": "2023-09-20_180506_0157",
+      "label": 0,
+      "original": {
+        "iou": 0.9841428399085999,
+        "objectness": 0.9995417594909668,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9981213212013245
+      },
+      "darker": {
+        "iou": 0.9798538088798523,
+        "objectness": 0.9995008707046509,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.998396098613739
+      },
+      "brighter": {
+        "iou": 0.985080361366272,
+        "objectness": 0.9995500445365906,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9979798197746277
+      }
+    },
+    {
+      "sample_id": "2023-09-20_175000_0375",
+      "label": 0,
+      "original": {
+        "iou": 0.9860811829566956,
+        "objectness": 0.9993181228637695,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9986873269081116
+      },
+      "darker": {
+        "iou": 0.9825523495674133,
+        "objectness": 0.9992907047271729,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9981040954589844
+      },
+      "brighter": {
+        "iou": 0.9894704818725586,
+        "objectness": 0.9993395209312439,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9990227222442627
+      }
+    },
+    {
+      "sample_id": "2023-09-20_175905_0224",
+      "label": 0,
+      "original": {
+        "iou": 0.9935283064842224,
+        "objectness": 0.9994537234306335,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9995836615562439
+      },
+      "darker": {
+        "iou": 0.9934123158454895,
+        "objectness": 0.9994139671325684,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9995697140693665
+      },
+      "brighter": {
+        "iou": 0.9938652515411377,
+        "objectness": 0.9994526505470276,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9994767308235168
+      }
+    },
+    {
+      "sample_id": "2023-09-20_180722_0255",
+      "label": 0,
+      "original": {
+        "iou": 0.9873629808425903,
+        "objectness": 0.999500036239624,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9996082186698914
+      },
+      "darker": {
+        "iou": 0.9859246015548706,
+        "objectness": 0.9994852542877197,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9995713829994202
+      },
+      "brighter": {
+        "iou": 0.9878060817718506,
+        "objectness": 0.9994865655899048,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9995792508125305
+      }
+    },
+    {
+      "sample_id": "2023-09-20_180506_0703",
+      "label": 0,
+      "original": {
+        "iou": 0.9968839883804321,
+        "objectness": 0.9994926452636719,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.999605119228363
+      },
+      "darker": {
+        "iou": 0.9935736656188965,
+        "objectness": 0.9994854927062988,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9995867609977722
+      },
+      "brighter": {
+        "iou": 0.9972050786018372,
+        "objectness": 0.9994766116142273,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9995135068893433
+      }
+    },
+    {
+      "sample_id": "2023-09-20_180126_0736",
+      "label": 0,
+      "original": {
+        "iou": 0.9861660003662109,
+        "objectness": 0.9994161128997803,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9988067150115967
+      },
+      "darker": {
+        "iou": 0.9894137382507324,
+        "objectness": 0.9994100332260132,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9991660118103027
+      },
+      "brighter": {
+        "iou": 0.9927564263343811,
+        "objectness": 0.9994099140167236,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9984413981437683
+      }
+    },
+    {
+      "sample_id": "2023-09-21_160551_0795",
+      "label": 0,
+      "original": {
+        "iou": 0.9720470905303955,
+        "objectness": 0.9992615580558777,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9985538125038147
+      },
+      "darker": {
+        "iou": 0.9734720587730408,
+        "objectness": 0.999214768409729,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9978306889533997
+      },
+      "brighter": {
+        "iou": 0.9824285507202148,
+        "objectness": 0.9992656111717224,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9983739852905273
+      }
+    },
+    {
+      "sample_id": "2023-09-21_160551_1448",
+      "label": 0,
+      "original": {
+        "iou": 0.9876817464828491,
+        "objectness": 0.9991403818130493,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9997952580451965
+      },
+      "darker": {
+        "iou": 0.9884769320487976,
+        "objectness": 0.9991180300712585,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9997550845146179
+      },
+      "brighter": {
+        "iou": 0.983956515789032,
+        "objectness": 0.9991301894187927,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9997808337211609
+      }
+    },
+    {
+      "sample_id": "2023-09-20_175905_0525",
+      "label": 0,
+      "original": {
+        "iou": 0.9907098412513733,
+        "objectness": 0.9994503855705261,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9995194673538208
+      },
+      "darker": {
+        "iou": 0.9860219359397888,
+        "objectness": 0.9994169473648071,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9995599389076233
+      },
+      "brighter": {
+        "iou": 0.9911746978759766,
+        "objectness": 0.999461829662323,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9995531439781189
+      }
+    },
+    {
+      "sample_id": "2023-09-20_180506_0663",
+      "label": 0,
+      "original": {
+        "iou": 0.9948790669441223,
+        "objectness": 0.9995296001434326,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9994770884513855
+      },
+      "darker": {
+        "iou": 0.9948760867118835,
+        "objectness": 0.9995318651199341,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9994205236434937
+      },
+      "brighter": {
+        "iou": 0.9937587976455688,
+        "objectness": 0.9995191097259521,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.999535083770752
+      }
+    },
+    {
+      "sample_id": "2023-09-20_180126_0314",
+      "label": 0,
+      "original": {
+        "iou": 0.9805859923362732,
+        "objectness": 0.9994093179702759,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.999526858329773
+      },
+      "darker": {
+        "iou": 0.9818664789199829,
+        "objectness": 0.9993927478790283,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9993721842765808
+      },
+      "brighter": {
+        "iou": 0.9797680974006653,
+        "objectness": 0.9994267225265503,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9995566010475159
+      }
+    },
+    {
+      "sample_id": "2023-09-20_181139_0178",
+      "label": 0,
+      "original": {
+        "iou": 0.9923718571662903,
+        "objectness": 0.9993278980255127,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9978541731834412
+      },
+      "darker": {
+        "iou": 0.9905657768249512,
+        "objectness": 0.9993103742599487,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9985454082489014
+      },
+      "brighter": {
+        "iou": 0.9919626116752625,
+        "objectness": 0.99934321641922,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9971160888671875
+      }
+    },
+    {
+      "sample_id": "2023-09-21_161916_0193",
+      "label": 0,
+      "original": {
+        "iou": 0.9893754124641418,
+        "objectness": 0.998506486415863,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.999193012714386
+      },
+      "darker": {
+        "iou": 0.9868063926696777,
+        "objectness": 0.9985480904579163,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9990962743759155
+      },
+      "brighter": {
+        "iou": 0.9912938475608826,
+        "objectness": 0.9985533356666565,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9975578784942627
+      }
+    },
+    {
+      "sample_id": "2023-09-21_161916_0232",
+      "label": 0,
+      "original": {
+        "iou": 0.988426685333252,
+        "objectness": 0.9979920387268066,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9995864033699036
+      },
+      "darker": {
+        "iou": 0.9868494868278503,
+        "objectness": 0.9980827569961548,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9994673132896423
+      },
+      "brighter": {
+        "iou": 0.9876377582550049,
+        "objectness": 0.9979586601257324,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9995896220207214
+      }
+    },
+    {
+      "sample_id": "2023-09-20_175703_0600",
+      "label": 0,
+      "original": {
+        "iou": 0.9891110062599182,
+        "objectness": 0.9992362260818481,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9993612170219421
+      },
+      "darker": {
+        "iou": 0.9896245002746582,
+        "objectness": 0.9992401599884033,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9991051554679871
+      },
+      "brighter": {
+        "iou": 0.9884423017501831,
+        "objectness": 0.9992395639419556,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9994820952415466
+      }
+    },
+    {
+      "sample_id": "2023-09-20_180722_0190",
+      "label": 0,
+      "original": {
+        "iou": 0.9979708194732666,
+        "objectness": 0.9995203018188477,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9975835084915161
+      },
+      "darker": {
+        "iou": 0.9975109100341797,
+        "objectness": 0.999506950378418,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9978583455085754
+      },
+      "brighter": {
+        "iou": 0.996421754360199,
+        "objectness": 0.9995390176773071,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9970325231552124
+      }
+    },
+    {
+      "sample_id": "2023-09-20_175506_0587",
+      "label": 0,
+      "original": {
+        "iou": 0.9912086129188538,
+        "objectness": 0.9992306232452393,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9996738433837891
+      },
+      "darker": {
+        "iou": 0.9972208738327026,
+        "objectness": 0.9992511868476868,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9996719360351562
+      },
+      "brighter": {
+        "iou": 0.9898973703384399,
+        "objectness": 0.9992251396179199,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.999640941619873
+      }
+    },
+    {
+      "sample_id": "2023-09-20_175905_0383",
+      "label": 0,
+      "original": {
+        "iou": 0.9894073605537415,
+        "objectness": 0.9992850422859192,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9993209838867188
+      },
+      "darker": {
+        "iou": 0.9930199980735779,
+        "objectness": 0.9992751479148865,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9993717074394226
+      },
+      "brighter": {
+        "iou": 0.9906847476959229,
+        "objectness": 0.9992852807044983,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9992471933364868
+      }
+    },
+    {
+      "sample_id": "2023-09-20_175506_0592",
+      "label": 0,
+      "original": {
+        "iou": 0.9897608160972595,
+        "objectness": 0.999241828918457,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9996662139892578
+      },
+      "darker": {
+        "iou": 0.9923022985458374,
+        "objectness": 0.9992621541023254,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9996726512908936
+      },
+      "brighter": {
+        "iou": 0.9919822812080383,
+        "objectness": 0.9992493987083435,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9992792010307312
+      }
+    },
+    {
+      "sample_id": "2023-09-21_160551_0231",
+      "label": 0,
+      "original": {
+        "iou": 0.9946531057357788,
+        "objectness": 0.9994792342185974,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9989234805107117
+      },
+      "darker": {
+        "iou": 0.9867470860481262,
+        "objectness": 0.9994811415672302,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9990942478179932
+      },
+      "brighter": {
+        "iou": 0.9909027218818665,
+        "objectness": 0.9994755387306213,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9988433122634888
+      }
+    },
+    {
+      "sample_id": "2023-09-20_175506_0246",
+      "label": 0,
+      "original": {
+        "iou": 0.9917653203010559,
+        "objectness": 0.9993166923522949,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9995306730270386
+      },
+      "darker": {
+        "iou": 0.9878472089767456,
+        "objectness": 0.9992413520812988,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9994914531707764
+      },
+      "brighter": {
+        "iou": 0.9935298562049866,
+        "objectness": 0.9993643164634705,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9995972514152527
+      }
+    },
+    {
+      "sample_id": "2023-09-20_181139_0447",
+      "label": 0,
+      "original": {
+        "iou": 0.9915080070495605,
+        "objectness": 0.9993212223052979,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9967345595359802
+      },
+      "darker": {
+        "iou": 0.9888540506362915,
+        "objectness": 0.9992246627807617,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.999206006526947
+      },
+      "brighter": {
+        "iou": 0.98775714635849,
+        "objectness": 0.9993840456008911,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9968008995056152
+      }
+    },
+    {
+      "sample_id": "2023-09-21_160551_0830",
+      "label": 0,
+      "original": {
+        "iou": 0.9820451736450195,
+        "objectness": 0.9994876384735107,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.998245120048523
+      },
+      "darker": {
+        "iou": 0.979633092880249,
+        "objectness": 0.9995173215866089,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9977832436561584
+      },
+      "brighter": {
+        "iou": 0.9768436551094055,
+        "objectness": 0.999466598033905,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9985982775688171
+      }
+    },
+    {
+      "sample_id": "2023-09-20_175905_0164",
+      "label": 0,
+      "original": {
+        "iou": 0.9905154705047607,
+        "objectness": 0.9993404746055603,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9987120628356934
+      },
+      "darker": {
+        "iou": 0.9893754720687866,
+        "objectness": 0.9992411136627197,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9985896944999695
+      },
+      "brighter": {
+        "iou": 0.9897380471229553,
+        "objectness": 0.9993658661842346,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9986898303031921
+      }
+    },
+    {
+      "sample_id": "2023-09-21_161916_0236",
+      "label": 0,
+      "original": {
+        "iou": 0.9900751113891602,
+        "objectness": 0.998080849647522,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9994074106216431
+      },
+      "darker": {
+        "iou": 0.9900358319282532,
+        "objectness": 0.9981339573860168,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9993077516555786
+      },
+      "brighter": {
+        "iou": 0.9813276529312134,
+        "objectness": 0.9980589747428894,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9994214773178101
+      }
+    },
+    {
+      "sample_id": "2023-09-20_180722_0448",
+      "label": 0,
+      "original": {
+        "iou": 0.9900750517845154,
+        "objectness": 0.9991082549095154,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9993494153022766
+      },
+      "darker": {
+        "iou": 0.9888515472412109,
+        "objectness": 0.9990850687026978,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.99935382604599
+      },
+      "brighter": {
+        "iou": 0.9920628070831299,
+        "objectness": 0.9990960359573364,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9993811845779419
+      }
+    },
+    {
+      "sample_id": "2023-09-20_182317_0213",
+      "label": 0,
+      "original": {
+        "iou": 0.9909829497337341,
+        "objectness": 0.999671220779419,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9994454979896545
+      },
+      "darker": {
+        "iou": 0.988689124584198,
+        "objectness": 0.9996644258499146,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.999339759349823
+      },
+      "brighter": {
+        "iou": 0.9904126524925232,
+        "objectness": 0.9996700286865234,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9995242357254028
+      }
+    },
+    {
+      "sample_id": "2023-09-21_160551_0976",
+      "label": 0,
+      "original": {
+        "iou": 0.9831724166870117,
+        "objectness": 0.9993953704833984,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9987229704856873
+      },
+      "darker": {
+        "iou": 0.9867789149284363,
+        "objectness": 0.9993826150894165,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9985806941986084
+      },
+      "brighter": {
+        "iou": 0.9795222282409668,
+        "objectness": 0.9993835687637329,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9987346529960632
+      }
+    },
+    {
+      "sample_id": "2023-09-20_181139_0346",
+      "label": 0,
+      "original": {
+        "iou": 0.9889935255050659,
+        "objectness": 0.9995775818824768,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9989362359046936
+      },
+      "darker": {
+        "iou": 0.9844444990158081,
+        "objectness": 0.9995961785316467,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9990216493606567
+      },
+      "brighter": {
+        "iou": 0.990827739238739,
+        "objectness": 0.9995278120040894,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9989902377128601
+      }
+    },
+    {
+      "sample_id": "2023-09-21_161916_0216",
+      "label": 0,
+      "original": {
+        "iou": 0.988849401473999,
+        "objectness": 0.998414158821106,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9997524619102478
+      },
+      "darker": {
+        "iou": 0.9919742941856384,
+        "objectness": 0.9984434247016907,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.999734103679657
+      },
+      "brighter": {
+        "iou": 0.9876408576965332,
+        "objectness": 0.9985029697418213,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9997430443763733
+      }
+    },
+    {
+      "sample_id": "2023-09-20_175506_0636",
+      "label": 0,
+      "original": {
+        "iou": 0.9910559058189392,
+        "objectness": 0.999276340007782,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.999184787273407
+      },
+      "darker": {
+        "iou": 0.9918548464775085,
+        "objectness": 0.9992916584014893,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9989638328552246
+      },
+      "brighter": {
+        "iou": 0.9893655776977539,
+        "objectness": 0.9992732405662537,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9993079900741577
+      }
+    },
+    {
+      "sample_id": "2023-09-20_175905_0572",
+      "label": 0,
+      "original": {
+        "iou": 0.9950653910636902,
+        "objectness": 0.9994831085205078,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9996403455734253
+      },
+      "darker": {
+        "iou": 0.995575487613678,
+        "objectness": 0.9994441866874695,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9995887875556946
+      },
+      "brighter": {
+        "iou": 0.9902644157409668,
+        "objectness": 0.9995023012161255,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9996172189712524
+      }
+    },
+    {
+      "sample_id": "2023-09-20_175506_0283",
+      "label": 0,
+      "original": {
+        "iou": 0.9885056018829346,
+        "objectness": 0.9993656277656555,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9997943043708801
+      },
+      "darker": {
+        "iou": 0.988545298576355,
+        "objectness": 0.9993718266487122,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.999786913394928
+      },
+      "brighter": {
+        "iou": 0.9935422539710999,
+        "objectness": 0.9993519186973572,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9997922778129578
+      }
+    },
+    {
+      "sample_id": "2023-09-20_182317_0256",
+      "label": 0,
+      "original": {
+        "iou": 0.9869047403335571,
+        "objectness": 0.9994358420372009,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9994608759880066
+      },
+      "darker": {
+        "iou": 0.9843379259109497,
+        "objectness": 0.9994316697120667,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9989578723907471
+      },
+      "brighter": {
+        "iou": 0.9855791926383972,
+        "objectness": 0.99943608045578,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.999503493309021
+      }
+    },
+    {
+      "sample_id": "2023-09-20_175000_0782",
+      "label": 0,
+      "original": {
+        "iou": 0.9923003911972046,
+        "objectness": 0.9996401071548462,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9986315369606018
+      },
+      "darker": {
+        "iou": 0.9941461086273193,
+        "objectness": 0.9996296167373657,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9987671375274658
+      },
+      "brighter": {
+        "iou": 0.9927040338516235,
+        "objectness": 0.9996439218521118,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9984623193740845
+      }
+    },
+    {
+      "sample_id": "2023-09-21_161916_0210",
+      "label": 0,
+      "original": {
+        "iou": 0.9757353663444519,
+        "objectness": 0.9984983205795288,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9990001320838928
+      },
+      "darker": {
+        "iou": 0.9726983904838562,
+        "objectness": 0.9984769225120544,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9995453953742981
+      },
+      "brighter": {
+        "iou": 0.9840547442436218,
+        "objectness": 0.9985032081604004,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9994418025016785
+      }
+    },
+    {
+      "sample_id": "2023-09-21_161916_0096",
+      "label": 0,
+      "original": {
+        "iou": 0.983504593372345,
+        "objectness": 0.9986510872840881,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9993125200271606
+      },
+      "darker": {
+        "iou": 0.980929970741272,
+        "objectness": 0.9986808896064758,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9987553358078003
+      },
+      "brighter": {
+        "iou": 0.9697670340538025,
+        "objectness": 0.9985992312431335,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9993140697479248
+      }
+    },
+    {
+      "sample_id": "2023-09-20_182317_0175",
+      "label": 0,
+      "original": {
+        "iou": 0.9775048494338989,
+        "objectness": 0.9994852542877197,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9991433620452881
+      },
+      "darker": {
+        "iou": 0.9763355255126953,
+        "objectness": 0.9994829893112183,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9990178346633911
+      },
+      "brighter": {
+        "iou": 0.9801726341247559,
+        "objectness": 0.9995144605636597,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9995997548103333
+      }
+    },
+    {
+      "sample_id": "2023-09-20_175905_0719",
+      "label": 0,
+      "original": {
+        "iou": 0.9927921891212463,
+        "objectness": 0.999197781085968,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9994749426841736
+      },
+      "darker": {
+        "iou": 0.9929661154747009,
+        "objectness": 0.9991939663887024,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9994565844535828
+      },
+      "brighter": {
+        "iou": 0.9940680265426636,
+        "objectness": 0.9991841912269592,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9994980096817017
+      }
+    },
+    {
+      "sample_id": "2023-09-20_180506_0625",
+      "label": 0,
+      "original": {
+        "iou": 0.9981253743171692,
+        "objectness": 0.9994027614593506,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9992550015449524
+      },
+      "darker": {
+        "iou": 0.9945806264877319,
+        "objectness": 0.9993836879730225,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9992376565933228
+      },
+      "brighter": {
+        "iou": 0.9943926334381104,
+        "objectness": 0.9994103908538818,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9992725253105164
+      }
+    },
+    {
+      "sample_id": "2023-09-20_180722_0661",
+      "label": 0,
+      "original": {
+        "iou": 0.9944948554039001,
+        "objectness": 0.9995077848434448,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9995667338371277
+      },
+      "darker": {
+        "iou": 0.9911538362503052,
+        "objectness": 0.9995101690292358,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9995203018188477
+      },
+      "brighter": {
+        "iou": 0.9962182641029358,
+        "objectness": 0.9995087385177612,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9995583891868591
+      }
+    },
+    {
+      "sample_id": "2023-09-20_175506_0301",
+      "label": 0,
+      "original": {
+        "iou": 0.9901289343833923,
+        "objectness": 0.9993889331817627,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9995427131652832
+      },
+      "darker": {
+        "iou": 0.9917145371437073,
+        "objectness": 0.999336302280426,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9995304346084595
+      },
+      "brighter": {
+        "iou": 0.9849161505699158,
+        "objectness": 0.9994322657585144,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9995341300964355
+      }
+    },
+    {
+      "sample_id": "2023-09-20_180126_0277",
+      "label": 0,
+      "original": {
+        "iou": 0.9854675531387329,
+        "objectness": 0.9995985627174377,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9996520280838013
+      },
+      "darker": {
+        "iou": 0.9925187230110168,
+        "objectness": 0.9996004700660706,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9996309280395508
+      },
+      "brighter": {
+        "iou": 0.9813715815544128,
+        "objectness": 0.9995775818824768,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9996053576469421
+      }
+    },
+    {
+      "sample_id": "2023-09-20_180506_0282",
+      "label": 0,
+      "original": {
+        "iou": 0.9841884970664978,
+        "objectness": 0.9995083808898926,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9996590614318848
+      },
+      "darker": {
+        "iou": 0.9795532822608948,
+        "objectness": 0.9995008707046509,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9996726512908936
+      },
+      "brighter": {
+        "iou": 0.9850788116455078,
+        "objectness": 0.9995088577270508,
+        "candidates": 9,
+        "predicted_class": 0,
+        "class_probability": 0.9996238946914673
+      }
+    },
+    {
+      "sample_id": "2023-09-21_103728_0650",
+      "label": 1,
+      "original": {
+        "iou": 0.9904911518096924,
+        "objectness": 0.9992208480834961,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9988210797309875
+      },
+      "darker": {
+        "iou": 0.9881274700164795,
+        "objectness": 0.999202311038971,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9989064931869507
+      },
+      "brighter": {
+        "iou": 0.9854899644851685,
+        "objectness": 0.9992107152938843,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9986407160758972
+      }
+    },
+    {
+      "sample_id": "2023-09-21_105230_0324",
+      "label": 1,
+      "original": {
+        "iou": 0.9892902970314026,
+        "objectness": 0.999208390712738,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.999315619468689
+      },
+      "darker": {
+        "iou": 0.9928267002105713,
+        "objectness": 0.9992639422416687,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9993647933006287
+      },
+      "brighter": {
+        "iou": 0.9844517707824707,
+        "objectness": 0.9991833567619324,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9993345141410828
+      }
+    },
+    {
+      "sample_id": "2023-09-21_105230_0410",
+      "label": 1,
+      "original": {
+        "iou": 0.9786229729652405,
+        "objectness": 0.9988045692443848,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9993353486061096
+      },
+      "darker": {
+        "iou": 0.9702309370040894,
+        "objectness": 0.9987773299217224,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9994103908538818
+      },
+      "brighter": {
+        "iou": 0.9774787425994873,
+        "objectness": 0.9988006353378296,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.999144434928894
+      }
+    },
+    {
+      "sample_id": "2023-09-21_103407_0422",
+      "label": 1,
+      "original": {
+        "iou": 0.9921607971191406,
+        "objectness": 0.9990233182907104,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9989964365959167
+      },
+      "darker": {
+        "iou": 0.978313684463501,
+        "objectness": 0.9989858269691467,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9990082383155823
+      },
+      "brighter": {
+        "iou": 0.9908909797668457,
+        "objectness": 0.9990371465682983,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9990347623825073
+      }
+    },
+    {
+      "sample_id": "2023-09-21_105017_0685",
+      "label": 1,
+      "original": {
+        "iou": 0.9872944355010986,
+        "objectness": 0.9989235997200012,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9990789890289307
+      },
+      "darker": {
+        "iou": 0.987777054309845,
+        "objectness": 0.9989367127418518,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9990389347076416
+      },
+      "brighter": {
+        "iou": 0.977864682674408,
+        "objectness": 0.998890221118927,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9990999698638916
+      }
+    },
+    {
+      "sample_id": "2023-09-21_104749_0195",
+      "label": 1,
+      "original": {
+        "iou": 0.9780744910240173,
+        "objectness": 0.9992559552192688,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.99932861328125
+      },
+      "darker": {
+        "iou": 0.9756807088851929,
+        "objectness": 0.9992496371269226,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9992499947547913
+      },
+      "brighter": {
+        "iou": 0.9751354455947876,
+        "objectness": 0.9992770552635193,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9993522763252258
+      }
+    },
+    {
+      "sample_id": "2023-09-21_104749_0128",
+      "label": 1,
+      "original": {
+        "iou": 0.9932244420051575,
+        "objectness": 0.998857855796814,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9993500113487244
+      },
+      "darker": {
+        "iou": 0.9887658357620239,
+        "objectness": 0.9988753199577332,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9994387030601501
+      },
+      "brighter": {
+        "iou": 0.9914274215698242,
+        "objectness": 0.99885094165802,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9993422627449036
+      }
+    },
+    {
+      "sample_id": "2023-09-21_105017_0263",
+      "label": 1,
+      "original": {
+        "iou": 0.9917629957199097,
+        "objectness": 0.9989981055259705,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9992187023162842
+      },
+      "darker": {
+        "iou": 0.9863618016242981,
+        "objectness": 0.999047577381134,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9993089437484741
+      },
+      "brighter": {
+        "iou": 0.996734619140625,
+        "objectness": 0.9990171194076538,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.998945415019989
+      }
+    },
+    {
+      "sample_id": "2023-09-21_103728_0205",
+      "label": 1,
+      "original": {
+        "iou": 0.9933281540870667,
+        "objectness": 0.9990593791007996,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9994252920150757
+      },
+      "darker": {
+        "iou": 0.9801676273345947,
+        "objectness": 0.9990547299385071,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9994431138038635
+      },
+      "brighter": {
+        "iou": 0.9931674599647522,
+        "objectness": 0.9990641474723816,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9994038343429565
+      }
+    },
+    {
+      "sample_id": "2023-09-21_102909_0625",
+      "label": 1,
+      "original": {
+        "iou": 0.9937508702278137,
+        "objectness": 0.9991180300712585,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.998936116695404
+      },
+      "darker": {
+        "iou": 0.9917026162147522,
+        "objectness": 0.9991520643234253,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9991532564163208
+      },
+      "brighter": {
+        "iou": 0.9874269962310791,
+        "objectness": 0.9990679621696472,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.998784601688385
+      }
+    },
+    {
+      "sample_id": "2023-09-21_105017_0365",
+      "label": 1,
+      "original": {
+        "iou": 0.9784657955169678,
+        "objectness": 0.9985373020172119,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9991998076438904
+      },
+      "darker": {
+        "iou": 0.9898784160614014,
+        "objectness": 0.9985408782958984,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9992139339447021
+      },
+      "brighter": {
+        "iou": 0.977625846862793,
+        "objectness": 0.9985407590866089,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9991979002952576
+      }
+    },
+    {
+      "sample_id": "2023-09-21_102909_0219",
+      "label": 1,
+      "original": {
+        "iou": 0.9904388189315796,
+        "objectness": 0.9991558790206909,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9992676377296448
+      },
+      "darker": {
+        "iou": 0.9862668514251709,
+        "objectness": 0.9991649389266968,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9992245435714722
+      },
+      "brighter": {
+        "iou": 0.9947727918624878,
+        "objectness": 0.9991617202758789,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9992247819900513
+      }
+    },
+    {
+      "sample_id": "2023-09-21_103140_0107",
+      "label": 1,
+      "original": {
+        "iou": 0.993436872959137,
+        "objectness": 0.9993364214897156,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.998802900314331
+      },
+      "darker": {
+        "iou": 0.9838387966156006,
+        "objectness": 0.9993371367454529,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9991751313209534
+      },
+      "brighter": {
+        "iou": 0.9954566359519958,
+        "objectness": 0.9993698000907898,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9989069700241089
+      }
+    },
+    {
+      "sample_id": "2023-09-21_110049_0156",
+      "label": 1,
+      "original": {
+        "iou": 0.9882341623306274,
+        "objectness": 0.9989374279975891,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9985802173614502
+      },
+      "darker": {
+        "iou": 0.990015983581543,
+        "objectness": 0.9989311099052429,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9986684322357178
+      },
+      "brighter": {
+        "iou": 0.9809260368347168,
+        "objectness": 0.9988933205604553,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9986863732337952
+      }
+    },
+    {
+      "sample_id": "2023-09-21_103927_0704",
+      "label": 1,
+      "original": {
+        "iou": 0.9915453195571899,
+        "objectness": 0.9990808963775635,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9989566802978516
+      },
+      "darker": {
+        "iou": 0.9909836053848267,
+        "objectness": 0.9991046786308289,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9989088773727417
+      },
+      "brighter": {
+        "iou": 0.9905418753623962,
+        "objectness": 0.9990861415863037,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9989344477653503
+      }
+    },
+    {
+      "sample_id": "2023-09-21_105856_0345",
+      "label": 1,
+      "original": {
+        "iou": 0.98894202709198,
+        "objectness": 0.9991693496704102,
+        "candidates": 10,
+        "predicted_class": 1,
+        "class_probability": 0.9994194507598877
+      },
+      "darker": {
+        "iou": 0.9883208870887756,
+        "objectness": 0.9991855025291443,
+        "candidates": 10,
+        "predicted_class": 1,
+        "class_probability": 0.9993374943733215
+      },
+      "brighter": {
+        "iou": 0.9851241111755371,
+        "objectness": 0.9991483688354492,
+        "candidates": 10,
+        "predicted_class": 1,
+        "class_probability": 0.9994164705276489
+      }
+    },
+    {
+      "sample_id": "2023-09-21_105856_0169",
+      "label": 1,
+      "original": {
+        "iou": 0.9872840642929077,
+        "objectness": 0.9992885589599609,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9988484382629395
+      },
+      "darker": {
+        "iou": 0.9847255349159241,
+        "objectness": 0.9993031024932861,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9987109899520874
+      },
+      "brighter": {
+        "iou": 0.9855333566665649,
+        "objectness": 0.9993158578872681,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9988752007484436
+      }
+    },
+    {
+      "sample_id": "2023-09-21_105230_0385",
+      "label": 1,
+      "original": {
+        "iou": 0.9816464185714722,
+        "objectness": 0.9985495209693909,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9989036321640015
+      },
+      "darker": {
+        "iou": 0.9937117695808411,
+        "objectness": 0.9985945820808411,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9990091323852539
+      },
+      "brighter": {
+        "iou": 0.9793243408203125,
+        "objectness": 0.9985415935516357,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9989293217658997
+      }
+    },
+    {
+      "sample_id": "2023-09-21_102909_0109",
+      "label": 1,
+      "original": {
+        "iou": 0.9959340691566467,
+        "objectness": 0.9991593360900879,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.999026894569397
+      },
+      "darker": {
+        "iou": 0.992824375629425,
+        "objectness": 0.9991517066955566,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9989696741104126
+      },
+      "brighter": {
+        "iou": 0.9937618374824524,
+        "objectness": 0.9991549253463745,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9990992546081543
+      }
+    },
+    {
+      "sample_id": "2023-09-21_105230_0332",
+      "label": 1,
+      "original": {
+        "iou": 0.9863554239273071,
+        "objectness": 0.999079704284668,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9995461106300354
+      },
+      "darker": {
+        "iou": 0.9876548647880554,
+        "objectness": 0.9990805387496948,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9995225667953491
+      },
+      "brighter": {
+        "iou": 0.9810740947723389,
+        "objectness": 0.9990898370742798,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9995325803756714
+      }
+    },
+    {
+      "sample_id": "2023-09-21_104749_0216",
+      "label": 1,
+      "original": {
+        "iou": 0.9802923202514648,
+        "objectness": 0.9991274476051331,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9992874264717102
+      },
+      "darker": {
+        "iou": 0.9809088110923767,
+        "objectness": 0.999097466468811,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.999148964881897
+      },
+      "brighter": {
+        "iou": 0.9787395000457764,
+        "objectness": 0.9991353154182434,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9993491768836975
+      }
+    },
+    {
+      "sample_id": "2023-09-21_103927_0097",
+      "label": 1,
+      "original": {
+        "iou": 0.9850047826766968,
+        "objectness": 0.9991366267204285,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9992573857307434
+      },
+      "darker": {
+        "iou": 0.9841398000717163,
+        "objectness": 0.9991158843040466,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9993209838867188
+      },
+      "brighter": {
+        "iou": 0.9862698912620544,
+        "objectness": 0.9991521835327148,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9992489218711853
+      }
+    },
+    {
+      "sample_id": "2023-09-21_103407_0743",
+      "label": 1,
+      "original": {
+        "iou": 0.9948521852493286,
+        "objectness": 0.9986268281936646,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9985346794128418
+      },
+      "darker": {
+        "iou": 0.9856274724006653,
+        "objectness": 0.9986384510993958,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9984279870986938
+      },
+      "brighter": {
+        "iou": 0.9943087697029114,
+        "objectness": 0.9986438155174255,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9985155463218689
+      }
+    },
+    {
+      "sample_id": "2023-09-21_110049_0198",
+      "label": 1,
+      "original": {
+        "iou": 0.9942107796669006,
+        "objectness": 0.9986652135848999,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9983407258987427
+      },
+      "darker": {
+        "iou": 0.9871960282325745,
+        "objectness": 0.9986515641212463,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9985986351966858
+      },
+      "brighter": {
+        "iou": 0.9814802408218384,
+        "objectness": 0.9986220598220825,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9984272718429565
+      }
+    },
+    {
+      "sample_id": "2023-09-21_103728_0733",
+      "label": 1,
+      "original": {
+        "iou": 0.9884283542633057,
+        "objectness": 0.9986653327941895,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9994207620620728
+      },
+      "darker": {
+        "iou": 0.9886494278907776,
+        "objectness": 0.9986563920974731,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9995204210281372
+      },
+      "brighter": {
+        "iou": 0.9913333654403687,
+        "objectness": 0.9986649751663208,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9995423555374146
+      }
+    },
+    {
+      "sample_id": "2023-09-21_105856_0320",
+      "label": 1,
+      "original": {
+        "iou": 0.9882808327674866,
+        "objectness": 0.9995237588882446,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9991900324821472
+      },
+      "darker": {
+        "iou": 0.9876659512519836,
+        "objectness": 0.9995388984680176,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9992764592170715
+      },
+      "brighter": {
+        "iou": 0.9938796162605286,
+        "objectness": 0.9995254278182983,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9993143081665039
+      }
+    },
+    {
+      "sample_id": "2023-09-21_102909_0635",
+      "label": 1,
+      "original": {
+        "iou": 0.9910737872123718,
+        "objectness": 0.9989064931869507,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9993851184844971
+      },
+      "darker": {
+        "iou": 0.9950019121170044,
+        "objectness": 0.998872697353363,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.999427318572998
+      },
+      "brighter": {
+        "iou": 0.985692024230957,
+        "objectness": 0.9988872408866882,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9993888139724731
+      }
+    },
+    {
+      "sample_id": "2023-09-21_103407_0315",
+      "label": 1,
+      "original": {
+        "iou": 0.991699755191803,
+        "objectness": 0.9993995428085327,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9983410835266113
+      },
+      "darker": {
+        "iou": 0.9868749976158142,
+        "objectness": 0.9994106292724609,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9987311959266663
+      },
+      "brighter": {
+        "iou": 0.9896994829177856,
+        "objectness": 0.999414324760437,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9983989596366882
+      }
+    },
+    {
+      "sample_id": "2023-09-21_105017_0725",
+      "label": 1,
+      "original": {
+        "iou": 0.9898597598075867,
+        "objectness": 0.9983885288238525,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9984468817710876
+      },
+      "darker": {
+        "iou": 0.9852981567382812,
+        "objectness": 0.9983406066894531,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9984912872314453
+      },
+      "brighter": {
+        "iou": 0.9845458269119263,
+        "objectness": 0.9984577894210815,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9983738660812378
+      }
+    },
+    {
+      "sample_id": "2023-09-21_103407_0555",
+      "label": 1,
+      "original": {
+        "iou": 0.9892105460166931,
+        "objectness": 0.9994714856147766,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9985085129737854
+      },
+      "darker": {
+        "iou": 0.9819947481155396,
+        "objectness": 0.9994478821754456,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9985923171043396
+      },
+      "brighter": {
+        "iou": 0.9905987977981567,
+        "objectness": 0.9994801878929138,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9984346032142639
+      }
+    },
+    {
+      "sample_id": "2023-09-21_103407_0704",
+      "label": 1,
+      "original": {
+        "iou": 0.9916045665740967,
+        "objectness": 0.9988349080085754,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9990624785423279
+      },
+      "darker": {
+        "iou": 0.98344886302948,
+        "objectness": 0.9986974596977234,
+        "candidates": 10,
+        "predicted_class": 1,
+        "class_probability": 0.9990012049674988
+      },
+      "brighter": {
+        "iou": 0.9926221966743469,
+        "objectness": 0.9987815022468567,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9990953207015991
+      }
+    },
+    {
+      "sample_id": "2023-09-21_103140_0215",
+      "label": 1,
+      "original": {
+        "iou": 0.9848315119743347,
+        "objectness": 0.9990829229354858,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.999339759349823
+      },
+      "darker": {
+        "iou": 0.9835312366485596,
+        "objectness": 0.9991139769554138,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9993588328361511
+      },
+      "brighter": {
+        "iou": 0.9872027039527893,
+        "objectness": 0.9990707635879517,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9993106126785278
+      }
+    },
+    {
+      "sample_id": "2023-09-21_105017_0352",
+      "label": 1,
+      "original": {
+        "iou": 0.9883966445922852,
+        "objectness": 0.9985637068748474,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9985613226890564
+      },
+      "darker": {
+        "iou": 0.9754242300987244,
+        "objectness": 0.9985582232475281,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9993496537208557
+      },
+      "brighter": {
+        "iou": 0.9875504374504089,
+        "objectness": 0.9986181259155273,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.998640239238739
+      }
+    },
+    {
+      "sample_id": "2023-09-21_104749_0138",
+      "label": 1,
+      "original": {
+        "iou": 0.9937892556190491,
+        "objectness": 0.9992629885673523,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.999064028263092
+      },
+      "darker": {
+        "iou": 0.9868528246879578,
+        "objectness": 0.9992669224739075,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9991468191146851
+      },
+      "brighter": {
+        "iou": 0.9877340197563171,
+        "objectness": 0.9992573857307434,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9990260601043701
+      }
+    },
+    {
+      "sample_id": "2023-09-21_103140_0102",
+      "label": 1,
+      "original": {
+        "iou": 0.9891873002052307,
+        "objectness": 0.9991902709007263,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.999163031578064
+      },
+      "darker": {
+        "iou": 0.9934356808662415,
+        "objectness": 0.9991903901100159,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9992534518241882
+      },
+      "brighter": {
+        "iou": 0.9899956583976746,
+        "objectness": 0.9992145299911499,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.999100923538208
+      }
+    },
+    {
+      "sample_id": "2023-09-21_102909_0783",
+      "label": 1,
+      "original": {
+        "iou": 0.9804673194885254,
+        "objectness": 0.9990062117576599,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9981374740600586
+      },
+      "darker": {
+        "iou": 0.9838316440582275,
+        "objectness": 0.9989514350891113,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9982524514198303
+      },
+      "brighter": {
+        "iou": 0.97514408826828,
+        "objectness": 0.9990180730819702,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9980463981628418
+      }
+    },
+    {
+      "sample_id": "2023-09-21_103728_0692",
+      "label": 1,
+      "original": {
+        "iou": 0.9849002957344055,
+        "objectness": 0.9992114305496216,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9989570379257202
+      },
+      "darker": {
+        "iou": 0.9939568042755127,
+        "objectness": 0.9991102814674377,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9988923668861389
+      },
+      "brighter": {
+        "iou": 0.9818173050880432,
+        "objectness": 0.9992164373397827,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9990311861038208
+      }
+    },
+    {
+      "sample_id": "2023-09-21_105017_0158",
+      "label": 1,
+      "original": {
+        "iou": 0.997059166431427,
+        "objectness": 0.9993545413017273,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9989804625511169
+      },
+      "darker": {
+        "iou": 0.993821918964386,
+        "objectness": 0.9993419051170349,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9991075396537781
+      },
+      "brighter": {
+        "iou": 0.9915785789489746,
+        "objectness": 0.9993438124656677,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9987980127334595
+      }
+    },
+    {
+      "sample_id": "2023-09-21_104749_0211",
+      "label": 1,
+      "original": {
+        "iou": 0.9790456891059875,
+        "objectness": 0.9991579055786133,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9993822574615479
+      },
+      "darker": {
+        "iou": 0.9748268723487854,
+        "objectness": 0.9991438388824463,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9992709755897522
+      },
+      "brighter": {
+        "iou": 0.9798049926757812,
+        "objectness": 0.9991532564163208,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9993833303451538
+      }
+    },
+    {
+      "sample_id": "2023-09-21_103140_0143",
+      "label": 1,
+      "original": {
+        "iou": 0.9898433685302734,
+        "objectness": 0.9994788765907288,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9989485144615173
+      },
+      "darker": {
+        "iou": 0.9932082295417786,
+        "objectness": 0.999497652053833,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9991357922554016
+      },
+      "brighter": {
+        "iou": 0.9868245124816895,
+        "objectness": 0.9994632601737976,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9989367127418518
+      }
+    },
+    {
+      "sample_id": "2023-09-21_103728_0536",
+      "label": 1,
+      "original": {
+        "iou": 0.9882609248161316,
+        "objectness": 0.9982036352157593,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9992815852165222
+      },
+      "darker": {
+        "iou": 0.9836744666099548,
+        "objectness": 0.998238205909729,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9994204044342041
+      },
+      "brighter": {
+        "iou": 0.993263304233551,
+        "objectness": 0.9982686042785645,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9972201585769653
+      }
+    },
+    {
+      "sample_id": "2023-09-21_105017_0682",
+      "label": 1,
+      "original": {
+        "iou": 0.99109947681427,
+        "objectness": 0.998974084854126,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.998985230922699
+      },
+      "darker": {
+        "iou": 0.9865739345550537,
+        "objectness": 0.9989598989486694,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9988730549812317
+      },
+      "brighter": {
+        "iou": 0.9868903160095215,
+        "objectness": 0.9989914298057556,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9989824891090393
+      }
+    },
+    {
+      "sample_id": "2023-09-21_103728_0454",
+      "label": 1,
+      "original": {
+        "iou": 0.9859805703163147,
+        "objectness": 0.9980448484420776,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9996767044067383
+      },
+      "darker": {
+        "iou": 0.9893285632133484,
+        "objectness": 0.9980500936508179,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9996696710586548
+      },
+      "brighter": {
+        "iou": 0.9642341136932373,
+        "objectness": 0.9980415105819702,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9987897276878357
+      }
+    },
+    {
+      "sample_id": "2023-09-21_105856_0331",
+      "label": 1,
+      "original": {
+        "iou": 0.981818675994873,
+        "objectness": 0.9994300007820129,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9994159936904907
+      },
+      "darker": {
+        "iou": 0.9770945310592651,
+        "objectness": 0.9994564652442932,
+        "candidates": 10,
+        "predicted_class": 1,
+        "class_probability": 0.9993335604667664
+      },
+      "brighter": {
+        "iou": 0.9834063053131104,
+        "objectness": 0.9994432330131531,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9993780851364136
+      }
+    },
+    {
+      "sample_id": "2023-09-21_103140_0180",
+      "label": 1,
+      "original": {
+        "iou": 0.9937859177589417,
+        "objectness": 0.9994000196456909,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9982282519340515
+      },
+      "darker": {
+        "iou": 0.9829146265983582,
+        "objectness": 0.999405026435852,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9985955357551575
+      },
+      "brighter": {
+        "iou": 0.9917588829994202,
+        "objectness": 0.9993996620178223,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9979504942893982
+      }
+    },
+    {
+      "sample_id": "2023-09-21_105017_0362",
+      "label": 1,
+      "original": {
+        "iou": 0.9873409867286682,
+        "objectness": 0.9988270401954651,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9984413981437683
+      },
+      "darker": {
+        "iou": 0.9836121201515198,
+        "objectness": 0.9988436698913574,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9983693957328796
+      },
+      "brighter": {
+        "iou": 0.9767866730690002,
+        "objectness": 0.9988299012184143,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9984431862831116
+      }
+    },
+    {
+      "sample_id": "2023-09-21_103927_0090",
+      "label": 1,
+      "original": {
+        "iou": 0.9917495250701904,
+        "objectness": 0.9988217949867249,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9994668364524841
+      },
+      "darker": {
+        "iou": 0.9911407828330994,
+        "objectness": 0.9988712668418884,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9995273351669312
+      },
+      "brighter": {
+        "iou": 0.9887638688087463,
+        "objectness": 0.998840868473053,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9994655251502991
+      }
+    },
+    {
+      "sample_id": "2023-09-21_105017_0345",
+      "label": 1,
+      "original": {
+        "iou": 0.9859482049942017,
+        "objectness": 0.9991766810417175,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9992307424545288
+      },
+      "darker": {
+        "iou": 0.9814392924308777,
+        "objectness": 0.9991474151611328,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9991464614868164
+      },
+      "brighter": {
+        "iou": 0.9819508194923401,
+        "objectness": 0.9992357492446899,
+        "candidates": 9,
+        "predicted_class": 1,
+        "class_probability": 0.9992782473564148
+      }
+    },
+    {
+      "sample_id": "2023-09-21_122608_0579",
+      "label": 2,
+      "original": {
+        "iou": 0.9874310493469238,
+        "objectness": 0.9989595413208008,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9994256496429443
+      },
+      "darker": {
+        "iou": 0.9841087460517883,
+        "objectness": 0.9989888072013855,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.998781144618988
+      },
+      "brighter": {
+        "iou": 0.9900193810462952,
+        "objectness": 0.9989035129547119,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9993348717689514
+      }
+    },
+    {
+      "sample_id": "2023-09-21_124735_0147",
+      "label": 2,
+      "original": {
+        "iou": 0.9910382628440857,
+        "objectness": 0.9989892840385437,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9989467263221741
+      },
+      "darker": {
+        "iou": 0.9882375001907349,
+        "objectness": 0.998995840549469,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9985774755477905
+      },
+      "brighter": {
+        "iou": 0.9861424565315247,
+        "objectness": 0.9989593029022217,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9990251064300537
+      }
+    },
+    {
+      "sample_id": "2023-09-21_124241_0268",
+      "label": 2,
+      "original": {
+        "iou": 0.9949697852134705,
+        "objectness": 0.9987390637397766,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.999413013458252
+      },
+      "darker": {
+        "iou": 0.9938111305236816,
+        "objectness": 0.9987473487854004,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9994124174118042
+      },
+      "brighter": {
+        "iou": 0.99367356300354,
+        "objectness": 0.9987102746963501,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9993013143539429
+      }
+    },
+    {
+      "sample_id": "2023-09-21_124039_0536",
+      "label": 2,
+      "original": {
+        "iou": 0.9926076531410217,
+        "objectness": 0.9988825917243958,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9996076226234436
+      },
+      "darker": {
+        "iou": 0.9885455965995789,
+        "objectness": 0.9988985061645508,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9995549321174622
+      },
+      "brighter": {
+        "iou": 0.9890108108520508,
+        "objectness": 0.9988868832588196,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9995594620704651
+      }
+    },
+    {
+      "sample_id": "2023-09-21_124241_0123",
+      "label": 2,
+      "original": {
+        "iou": 0.991398274898529,
+        "objectness": 0.9988910555839539,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9989853501319885
+      },
+      "darker": {
+        "iou": 0.9920457601547241,
+        "objectness": 0.9988717436790466,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9981275200843811
+      },
+      "brighter": {
+        "iou": 0.989708662033081,
+        "objectness": 0.9988574981689453,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9990468621253967
+      }
+    },
+    {
+      "sample_id": "2023-09-21_122855_0730",
+      "label": 2,
+      "original": {
+        "iou": 0.993773877620697,
+        "objectness": 0.999269425868988,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9983362555503845
+      },
+      "darker": {
+        "iou": 0.9864462018013,
+        "objectness": 0.9990792274475098,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9971517324447632
+      },
+      "brighter": {
+        "iou": 0.9947876930236816,
+        "objectness": 0.9992726445198059,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9979115128517151
+      }
+    },
+    {
+      "sample_id": "2023-09-21_123841_0364",
+      "label": 2,
+      "original": {
+        "iou": 0.9934966564178467,
+        "objectness": 0.9983788728713989,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.999626874923706
+      },
+      "darker": {
+        "iou": 0.98576420545578,
+        "objectness": 0.9983711838722229,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9992892742156982
+      },
+      "brighter": {
+        "iou": 0.9954406023025513,
+        "objectness": 0.9984567165374756,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9996285438537598
+      }
+    },
+    {
+      "sample_id": "2023-09-21_122337_0135",
+      "label": 2,
+      "original": {
+        "iou": 0.9897390007972717,
+        "objectness": 0.999175488948822,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9987187385559082
+      },
+      "darker": {
+        "iou": 0.9908562302589417,
+        "objectness": 0.9991663694381714,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9990348815917969
+      },
+      "brighter": {
+        "iou": 0.989780843257904,
+        "objectness": 0.9992024302482605,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9971103072166443
+      }
+    },
+    {
+      "sample_id": "2023-09-21_124241_0203",
+      "label": 2,
+      "original": {
+        "iou": 0.9904992580413818,
+        "objectness": 0.9988534450531006,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9996856451034546
+      },
+      "darker": {
+        "iou": 0.9861679673194885,
+        "objectness": 0.9988541603088379,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9995439648628235
+      },
+      "brighter": {
+        "iou": 0.9826295971870422,
+        "objectness": 0.9988617897033691,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9996730089187622
+      }
+    },
+    {
+      "sample_id": "2023-09-21_124735_0146",
+      "label": 2,
+      "original": {
+        "iou": 0.9888777136802673,
+        "objectness": 0.9990019202232361,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9987403750419617
+      },
+      "darker": {
+        "iou": 0.9863161444664001,
+        "objectness": 0.9989778995513916,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9986979961395264
+      },
+      "brighter": {
+        "iou": 0.9830448627471924,
+        "objectness": 0.9990252256393433,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.998938262462616
+      }
+    },
+    {
+      "sample_id": "2023-09-21_123500_0546",
+      "label": 2,
+      "original": {
+        "iou": 0.9960981607437134,
+        "objectness": 0.9991387128829956,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9979950189590454
+      },
+      "darker": {
+        "iou": 0.990619421005249,
+        "objectness": 0.9991397857666016,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9977153539657593
+      },
+      "brighter": {
+        "iou": 0.9980679154396057,
+        "objectness": 0.999131977558136,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9976091384887695
+      }
+    },
+    {
+      "sample_id": "2023-09-21_122855_0822",
+      "label": 2,
+      "original": {
+        "iou": 0.9910849332809448,
+        "objectness": 0.9991538524627686,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9993550181388855
+      },
+      "darker": {
+        "iou": 0.9889552593231201,
+        "objectness": 0.9990930557250977,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9993987083435059
+      },
+      "brighter": {
+        "iou": 0.9903872013092041,
+        "objectness": 0.9991614818572998,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9992747902870178
+      }
+    },
+    {
+      "sample_id": "2023-09-21_124039_0803",
+      "label": 2,
+      "original": {
+        "iou": 0.9943221211433411,
+        "objectness": 0.9987186193466187,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9996763467788696
+      },
+      "darker": {
+        "iou": 0.9902200102806091,
+        "objectness": 0.9987469911575317,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9997413754463196
+      },
+      "brighter": {
+        "iou": 0.9929013252258301,
+        "objectness": 0.9987019300460815,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.999657154083252
+      }
+    },
+    {
+      "sample_id": "2023-09-21_122608_0754",
+      "label": 2,
+      "original": {
+        "iou": 0.9852155447006226,
+        "objectness": 0.9990365505218506,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9993041753768921
+      },
+      "darker": {
+        "iou": 0.9784835577011108,
+        "objectness": 0.9990259408950806,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.999421238899231
+      },
+      "brighter": {
+        "iou": 0.9841410517692566,
+        "objectness": 0.9990087151527405,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9993693232536316
+      }
+    },
+    {
+      "sample_id": "2023-09-21_122855_0738",
+      "label": 2,
+      "original": {
+        "iou": 0.9957320094108582,
+        "objectness": 0.9992321729660034,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9988732933998108
+      },
+      "darker": {
+        "iou": 0.9839984178543091,
+        "objectness": 0.9990639090538025,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9986494183540344
+      },
+      "brighter": {
+        "iou": 0.9898570775985718,
+        "objectness": 0.9992517828941345,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9988582134246826
+      }
+    },
+    {
+      "sample_id": "2023-09-21_122608_0233",
+      "label": 2,
+      "original": {
+        "iou": 0.9950937032699585,
+        "objectness": 0.9989848732948303,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9993277788162231
+      },
+      "darker": {
+        "iou": 0.9910489916801453,
+        "objectness": 0.99898761510849,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9994497895240784
+      },
+      "brighter": {
+        "iou": 0.9964350461959839,
+        "objectness": 0.9989885687828064,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9992595314979553
+      }
+    },
+    {
+      "sample_id": "2023-09-21_122608_0271",
+      "label": 2,
+      "original": {
+        "iou": 0.9883342385292053,
+        "objectness": 0.9989510774612427,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9996225833892822
+      },
+      "darker": {
+        "iou": 0.9873848557472229,
+        "objectness": 0.9989432692527771,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9995831847190857
+      },
+      "brighter": {
+        "iou": 0.9896814823150635,
+        "objectness": 0.9989763498306274,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9996104836463928
+      }
+    },
+    {
+      "sample_id": "2023-09-21_124735_0206",
+      "label": 2,
+      "original": {
+        "iou": 0.9900738000869751,
+        "objectness": 0.9987331032752991,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9994503855705261
+      },
+      "darker": {
+        "iou": 0.9895262122154236,
+        "objectness": 0.9987448453903198,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9994714856147766
+      },
+      "brighter": {
+        "iou": 0.9889448881149292,
+        "objectness": 0.9987205266952515,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9994487166404724
+      }
+    },
+    {
+      "sample_id": "2023-09-21_122608_0256",
+      "label": 2,
+      "original": {
+        "iou": 0.9920886754989624,
+        "objectness": 0.998968243598938,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9992420673370361
+      },
+      "darker": {
+        "iou": 0.9901806116104126,
+        "objectness": 0.9989350438117981,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9992198944091797
+      },
+      "brighter": {
+        "iou": 0.99564129114151,
+        "objectness": 0.9990353584289551,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9993705153465271
+      }
+    },
+    {
+      "sample_id": "2023-09-21_121539_0298",
+      "label": 2,
+      "original": {
+        "iou": 0.9938864707946777,
+        "objectness": 0.9994237422943115,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9993244409561157
+      },
+      "darker": {
+        "iou": 0.9951756000518799,
+        "objectness": 0.9994413256645203,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9988441467285156
+      },
+      "brighter": {
+        "iou": 0.9878857135772705,
+        "objectness": 0.9994233846664429,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9992863535881042
+      }
+    },
+    {
+      "sample_id": "2023-09-21_124241_0359",
+      "label": 2,
+      "original": {
+        "iou": 0.9891982674598694,
+        "objectness": 0.9993409514427185,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9990819692611694
+      },
+      "darker": {
+        "iou": 0.9868848323822021,
+        "objectness": 0.9993062019348145,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9987420439720154
+      },
+      "brighter": {
+        "iou": 0.9890010952949524,
+        "objectness": 0.9993531107902527,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9990198612213135
+      }
+    },
+    {
+      "sample_id": "2023-09-21_124241_0762",
+      "label": 2,
+      "original": {
+        "iou": 0.9880806803703308,
+        "objectness": 0.9987334609031677,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9989818930625916
+      },
+      "darker": {
+        "iou": 0.9905827641487122,
+        "objectness": 0.9986967444419861,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9966799020767212
+      },
+      "brighter": {
+        "iou": 0.9829822182655334,
+        "objectness": 0.9987176656723022,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9993423819541931
+      }
+    },
+    {
+      "sample_id": "2023-09-21_122855_0190",
+      "label": 2,
+      "original": {
+        "iou": 0.9930887818336487,
+        "objectness": 0.9986556768417358,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9993221759796143
+      },
+      "darker": {
+        "iou": 0.9926663041114807,
+        "objectness": 0.9986615180969238,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9993565678596497
+      },
+      "brighter": {
+        "iou": 0.9914057850837708,
+        "objectness": 0.9986580610275269,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.999248206615448
+      }
+    },
+    {
+      "sample_id": "2023-09-21_123841_0643",
+      "label": 2,
+      "original": {
+        "iou": 0.9930242300033569,
+        "objectness": 0.9992765784263611,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9993799924850464
+      },
+      "darker": {
+        "iou": 0.9902274012565613,
+        "objectness": 0.999248206615448,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9993645548820496
+      },
+      "brighter": {
+        "iou": 0.9906161427497864,
+        "objectness": 0.9992832541465759,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9993085861206055
+      }
+    },
+    {
+      "sample_id": "2023-09-21_121539_0695",
+      "label": 2,
+      "original": {
+        "iou": 0.9940005540847778,
+        "objectness": 0.9991376399993896,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9992903470993042
+      },
+      "darker": {
+        "iou": 0.9914618134498596,
+        "objectness": 0.9991324543952942,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9993104934692383
+      },
+      "brighter": {
+        "iou": 0.9888063669204712,
+        "objectness": 0.9991394281387329,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9991629123687744
+      }
+    },
+    {
+      "sample_id": "2023-09-21_122337_0114",
+      "label": 2,
+      "original": {
+        "iou": 0.9934308528900146,
+        "objectness": 0.9990259408950806,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9992183446884155
+      },
+      "darker": {
+        "iou": 0.9901096820831299,
+        "objectness": 0.998979389667511,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9990715980529785
+      },
+      "brighter": {
+        "iou": 0.9932365417480469,
+        "objectness": 0.9990342855453491,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9992302656173706
+      }
+    },
+    {
+      "sample_id": "2023-09-21_124440_0235",
+      "label": 2,
+      "original": {
+        "iou": 0.9843322038650513,
+        "objectness": 0.9989548921585083,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.998852014541626
+      },
+      "darker": {
+        "iou": 0.9852956533432007,
+        "objectness": 0.998961329460144,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9989640712738037
+      },
+      "brighter": {
+        "iou": 0.9800721406936646,
+        "objectness": 0.9989172220230103,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9986231327056885
+      }
+    },
+    {
+      "sample_id": "2023-09-21_124735_0083",
+      "label": 2,
+      "original": {
+        "iou": 0.9743601083755493,
+        "objectness": 0.9986171722412109,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9986565113067627
+      },
+      "darker": {
+        "iou": 0.9704477190971375,
+        "objectness": 0.998595654964447,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9984762072563171
+      },
+      "brighter": {
+        "iou": 0.9743652939796448,
+        "objectness": 0.9986698627471924,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9987596273422241
+      }
+    },
+    {
+      "sample_id": "2023-09-21_122337_0463",
+      "label": 2,
+      "original": {
+        "iou": 0.9890772104263306,
+        "objectness": 0.9994408488273621,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9977961778640747
+      },
+      "darker": {
+        "iou": 0.9865413904190063,
+        "objectness": 0.9993984699249268,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9950963854789734
+      },
+      "brighter": {
+        "iou": 0.9907208681106567,
+        "objectness": 0.9994480013847351,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9987176656723022
+      }
+    },
+    {
+      "sample_id": "2023-09-21_124915_0131",
+      "label": 2,
+      "original": {
+        "iou": 0.9882165193557739,
+        "objectness": 0.9985619187355042,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9989156723022461
+      },
+      "darker": {
+        "iou": 0.9848178029060364,
+        "objectness": 0.9984480142593384,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9988352656364441
+      },
+      "brighter": {
+        "iou": 0.988727867603302,
+        "objectness": 0.9986036419868469,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9988200068473816
+      }
+    },
+    {
+      "sample_id": "2023-09-21_122337_0626",
+      "label": 2,
+      "original": {
+        "iou": 0.9939742684364319,
+        "objectness": 0.9991251826286316,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9859151840209961
+      },
+      "darker": {
+        "iou": 0.9845200777053833,
+        "objectness": 0.9991400241851807,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.970863938331604
+      },
+      "brighter": {
+        "iou": 0.9979181885719299,
+        "objectness": 0.9991186261177063,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9906534552574158
+      }
+    },
+    {
+      "sample_id": "2023-09-21_121539_0329",
+      "label": 2,
+      "original": {
+        "iou": 0.9928301572799683,
+        "objectness": 0.9993578791618347,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.998689591884613
+      },
+      "darker": {
+        "iou": 0.9927414655685425,
+        "objectness": 0.9993830919265747,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9978195428848267
+      },
+      "brighter": {
+        "iou": 0.989009439945221,
+        "objectness": 0.9993539452552795,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9985199570655823
+      }
+    },
+    {
+      "sample_id": "2023-09-21_124915_0080",
+      "label": 2,
+      "original": {
+        "iou": 0.9934483170509338,
+        "objectness": 0.9982026815414429,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9991539716720581
+      },
+      "darker": {
+        "iou": 0.9944572448730469,
+        "objectness": 0.998101532459259,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9990184307098389
+      },
+      "brighter": {
+        "iou": 0.9902525544166565,
+        "objectness": 0.9982971549034119,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9991356730461121
+      }
+    },
+    {
+      "sample_id": "2023-09-21_121539_0754",
+      "label": 2,
+      "original": {
+        "iou": 0.9961445331573486,
+        "objectness": 0.9986967444419861,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9992117881774902
+      },
+      "darker": {
+        "iou": 0.9952300190925598,
+        "objectness": 0.9986900687217712,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9991169571876526
+      },
+      "brighter": {
+        "iou": 0.9807980060577393,
+        "objectness": 0.9987247586250305,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9979053735733032
+      }
+    },
+    {
+      "sample_id": "2023-09-21_124915_0156",
+      "label": 2,
+      "original": {
+        "iou": 0.9896081686019897,
+        "objectness": 0.9987775683403015,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.999049723148346
+      },
+      "darker": {
+        "iou": 0.9807091951370239,
+        "objectness": 0.9987187385559082,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9990957975387573
+      },
+      "brighter": {
+        "iou": 0.9865952134132385,
+        "objectness": 0.9987834095954895,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9989749193191528
+      }
+    },
+    {
+      "sample_id": "2023-09-21_124440_0364",
+      "label": 2,
+      "original": {
+        "iou": 0.9886839985847473,
+        "objectness": 0.997882068157196,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9987660646438599
+      },
+      "darker": {
+        "iou": 0.9850391745567322,
+        "objectness": 0.9979380965232849,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9989960789680481
+      },
+      "brighter": {
+        "iou": 0.9809048175811768,
+        "objectness": 0.9978540539741516,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9987326264381409
+      }
+    },
+    {
+      "sample_id": "2023-09-21_124735_0225",
+      "label": 2,
+      "original": {
+        "iou": 0.9872714281082153,
+        "objectness": 0.9982604384422302,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9992120265960693
+      },
+      "darker": {
+        "iou": 0.9847513437271118,
+        "objectness": 0.998229444026947,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9992567896842957
+      },
+      "brighter": {
+        "iou": 0.9897743463516235,
+        "objectness": 0.9983055591583252,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9992986917495728
+      }
+    },
+    {
+      "sample_id": "2023-09-21_124039_0472",
+      "label": 2,
+      "original": {
+        "iou": 0.9898847341537476,
+        "objectness": 0.9989035129547119,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9996662139892578
+      },
+      "darker": {
+        "iou": 0.9821783304214478,
+        "objectness": 0.9988954067230225,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9996554851531982
+      },
+      "brighter": {
+        "iou": 0.9911484122276306,
+        "objectness": 0.9988927245140076,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9995354413986206
+      }
+    },
+    {
+      "sample_id": "2023-09-21_124440_0249",
+      "label": 2,
+      "original": {
+        "iou": 0.9881380796432495,
+        "objectness": 0.9991088509559631,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9981536269187927
+      },
+      "darker": {
+        "iou": 0.9869792461395264,
+        "objectness": 0.9990890026092529,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9982492923736572
+      },
+      "brighter": {
+        "iou": 0.9891998767852783,
+        "objectness": 0.9991150498390198,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9983490705490112
+      }
+    },
+    {
+      "sample_id": "2023-09-21_123500_0601",
+      "label": 2,
+      "original": {
+        "iou": 0.9895098209381104,
+        "objectness": 0.9992914199829102,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.999018669128418
+      },
+      "darker": {
+        "iou": 0.9775568246841431,
+        "objectness": 0.999264657497406,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9986925721168518
+      },
+      "brighter": {
+        "iou": 0.986564576625824,
+        "objectness": 0.9992862343788147,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9988769888877869
+      }
+    },
+    {
+      "sample_id": "2023-09-21_124915_0072",
+      "label": 2,
+      "original": {
+        "iou": 0.9902589917182922,
+        "objectness": 0.998193085193634,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9994080066680908
+      },
+      "darker": {
+        "iou": 0.9922337532043457,
+        "objectness": 0.9982208609580994,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.999180257320404
+      },
+      "brighter": {
+        "iou": 0.9880976676940918,
+        "objectness": 0.9981880784034729,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9994480013847351
+      }
+    },
+    {
+      "sample_id": "2023-09-21_124440_0414",
+      "label": 2,
+      "original": {
+        "iou": 0.9881806969642639,
+        "objectness": 0.9980619549751282,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9979203343391418
+      },
+      "darker": {
+        "iou": 0.9844908714294434,
+        "objectness": 0.9980798959732056,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9982806444168091
+      },
+      "brighter": {
+        "iou": 0.978402316570282,
+        "objectness": 0.9980105757713318,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9973209500312805
+      }
+    },
+    {
+      "sample_id": "2023-09-21_124039_0328",
+      "label": 2,
+      "original": {
+        "iou": 0.9860876798629761,
+        "objectness": 0.9990602135658264,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9983515739440918
+      },
+      "darker": {
+        "iou": 0.9820855259895325,
+        "objectness": 0.9990537762641907,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9987922310829163
+      },
+      "brighter": {
+        "iou": 0.9882910847663879,
+        "objectness": 0.9990618824958801,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9982969164848328
+      }
+    },
+    {
+      "sample_id": "2023-09-21_122855_0336",
+      "label": 2,
+      "original": {
+        "iou": 0.9942874312400818,
+        "objectness": 0.9992282390594482,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9990729093551636
+      },
+      "darker": {
+        "iou": 0.9913022518157959,
+        "objectness": 0.9991900324821472,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9993413090705872
+      },
+      "brighter": {
+        "iou": 0.99470454454422,
+        "objectness": 0.9992534518241882,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9988294243812561
+      }
+    },
+    {
+      "sample_id": "2023-09-21_124039_0304",
+      "label": 2,
+      "original": {
+        "iou": 0.9895372986793518,
+        "objectness": 0.9988135099411011,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9986613988876343
+      },
+      "darker": {
+        "iou": 0.9809535145759583,
+        "objectness": 0.9988234639167786,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9988541603088379
+      },
+      "brighter": {
+        "iou": 0.9919233918190002,
+        "objectness": 0.9988044500350952,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9986881613731384
+      }
+    },
+    {
+      "sample_id": "2023-09-21_124735_0179",
+      "label": 2,
+      "original": {
+        "iou": 0.9845603108406067,
+        "objectness": 0.9990424513816833,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9991527795791626
+      },
+      "darker": {
+        "iou": 0.9825146198272705,
+        "objectness": 0.9990345239639282,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9992364645004272
+      },
+      "brighter": {
+        "iou": 0.9830783009529114,
+        "objectness": 0.9990736246109009,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9990512728691101
+      }
+    },
+    {
+      "sample_id": "2023-09-21_122608_0704",
+      "label": 2,
+      "original": {
+        "iou": 0.9924643635749817,
+        "objectness": 0.9991469383239746,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9987371563911438
+      },
+      "darker": {
+        "iou": 0.988162100315094,
+        "objectness": 0.9991536140441895,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9988940358161926
+      },
+      "brighter": {
+        "iou": 0.9960311651229858,
+        "objectness": 0.9991368651390076,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9981387853622437
+      }
+    },
+    {
+      "sample_id": "2023-09-21_124915_0090",
+      "label": 2,
+      "original": {
+        "iou": 0.9880077838897705,
+        "objectness": 0.9982820749282837,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9993277788162231
+      },
+      "darker": {
+        "iou": 0.9871090650558472,
+        "objectness": 0.998254120349884,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9994755387306213
+      },
+      "brighter": {
+        "iou": 0.9857543110847473,
+        "objectness": 0.9984095692634583,
+        "candidates": 9,
+        "predicted_class": 2,
+        "class_probability": 0.9992154836654663
+      }
+    }
+  ]
+}

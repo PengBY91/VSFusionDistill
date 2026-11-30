@@ -1,0 +1,12 @@
+{
+  "status": "completed",
+  "panel": "p1",
+  "arm": "support",
+  "parent_sha256": "3d08eaac606023e9d662f79c17ca593c8216d66dfe6bdb2c4187925c83c6c0ea",
+  "freeze_sha256": "bbe938bb1bbecf40596b3d596468797835ff0fecda3b5f1fddddfedcc28ed993",
+  "test_content_read": false,
+  "lr": 0.000125,
+  "gpu": "NVIDIA GeForce RTX 5090 D v2",
+  "seed": 0,
+  "updates": 0
+}

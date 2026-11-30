@@ -1,0 +1,42 @@
+{
+  "repartition-rank-epoch000.json": {
+    "sha256": "e5a45b17f28a4bb60cc22e36a91cd84420844453d90d720be268d38f7ff5b4b3",
+    "hits": {
+      "camera": 32,
+      "sonar": 0,
+      "both": 0
+    },
+    "objectness_mse": 0.9769346786825204,
+    "class_kl_T2": 1.0947088950988237
+  },
+  "repartition-rank-epoch010.json": {
+    "sha256": "acaa9060f6548166a005c28ec164adf904fbb4c93c31112066de13285b270df7",
+    "hits": {
+      "camera": 32,
+      "sonar": 32,
+      "both": 32
+    },
+    "objectness_mse": 0.00022127512908853841,
+    "class_kl_T2": 0.0010272733249846373
+  },
+  "repartition-rank-epoch020.json": {
+    "sha256": "50065edcd604964c4a3cc507224234369093505c5b18c2142476c81a93cc3fc2",
+    "hits": {
+      "camera": 32,
+      "sonar": 32,
+      "both": 32
+    },
+    "objectness_mse": 3.8271955882462905e-05,
+    "class_kl_T2": 0.0011424040940566308
+  },
+  "repartition-rank-epoch030.json": {
+    "sha256": "9e890a330835c61f2370c8d5c3ed147219814546eecdb9ca0e245c456ebede64",
+    "hits": {
+      "camera": 32,
+      "sonar": 32,
+      "both": 32
+    },
+    "objectness_mse": 9.065398722252205e-06,
+    "class_kl_T2": 0.0010664893572498641
+  }
+}

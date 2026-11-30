@@ -1,5 +1,13 @@
 # Baseline 对应的数据集与划分
 
+## 近期冻结版本
+
+| 版本 | Train / Val / Test | 清单与证据 |
+|---|---:|---|
+| 6:2:2，共 4,425 对 | 2,655 / 885 / 885 | 56 条录音，双端 COCO、配对成员、录音表及冻结指纹。部分录音共享 GoPro 母片。 [清单](DataSet/paired_scene_coverage_compact/recording-repartition/recording-pairs-6-2-2/README.md) |
+| 110049 录音留出 | 2,601 / 885 / 另设 54 对开发留出 | 双端训练移除同一整条录音，Val885 继续监测。留出属于同登记来源组。 [冻结记录](runs/sonar-teacher-cmold-2655/recording-holdout-110049/freeze.json) |
+| 每录音 68 对，共 2,652 对 | 1,768 / 476 / 408 | 按可验证配对筛选，保留双端 COCO、成员和来源信息。该版本尚无训练或评分。 [清单](DataSet/paired_scene_coverage_compact/recording-repartition/equal-pairs-68/README.md) |
+
 本页把每组模型成绩对应到当时使用的数据版本。仓库发布成员身份、标签/框元数据、划分协议、文件hash及部分配置；全量图像、视频和模型权重仍保存在本地。本次没有建立这些大文件的下载地址，不能把本仓库称为开箱即用的完整数据集。
 
 | 版本 | baseline模型 | train / val / test | 划分性质与入口 |

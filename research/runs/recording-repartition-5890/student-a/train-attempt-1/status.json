@@ -1,0 +1,25 @@
+{
+  "status": "failed",
+  "name": "recording_repartition_a",
+  "run_sha256": "3613527d7ec3081cf16f637d8c74863a5ce9a6436950dc6e97db4dc01fdb98b2",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "counts": {
+    "train": 3872,
+    "val": 1045,
+    "test": 973
+  },
+  "epochs": 50,
+  "batch": 8,
+  "seed": 0,
+  "steps_per_epoch": 484,
+  "total_updates": 24200,
+  "distillation": false,
+  "augmentation": false,
+  "initialization_sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760",
+  "teacher_sha256": null,
+  "dataset_sha256": "11c51198662901ea62af9b35cb1284c2b860d57e84f9d83414ed5f6c4ff9e4a9",
+  "source_freeze_sha256": "82753b117cbc0b32f34f95d8696467005188fa0b4ddd159fb9c11afd43568599",
+  "test_content_read": false,
+  "checkpoint_selection": "epoch50 actual raw; no AP-based selection",
+  "error": "AssertionError()"
+}

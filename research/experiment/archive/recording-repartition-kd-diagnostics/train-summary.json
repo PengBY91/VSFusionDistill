@@ -1,0 +1,3570 @@
+{
+  "40": {
+    "overall": {
+      "pairs": 136,
+      "ranks": [
+        {
+          "both": 135,
+          "both_correct": 135,
+          "camera_correct": 136,
+          "sonar_correct": 135,
+          "camera_only": 1
+        },
+        {
+          "both": 135,
+          "both_correct": 135,
+          "camera_correct": 136,
+          "sonar_correct": 135,
+          "camera_only": 1
+        },
+        {
+          "both": 135,
+          "both_correct": 135,
+          "camera_correct": 136,
+          "sonar_correct": 135,
+          "camera_only": 1
+        },
+        {
+          "both": 135,
+          "both_correct": 135,
+          "camera_correct": 136,
+          "sonar_correct": 135,
+          "camera_only": 1
+        },
+        {
+          "both": 135,
+          "both_correct": 135,
+          "camera_correct": 136,
+          "sonar_correct": 135,
+          "camera_only": 1
+        }
+      ],
+      "top1_rescued": 0,
+      "top1_ok_with_additional_joint_rank": 135,
+      "additional_joint_ranks": 540,
+      "additional_joint_ranks_possible": 544,
+      "recordings_with_additional": 34,
+      "redundant_with_top1": 540,
+      "redundancy_denominator": 540,
+      "unmatched_rank_despite_both_sides_have_a_hit": 0,
+      "first_class_counts": {
+        "camera_1_sonar_1": 135,
+        "camera_1_sonar_0": 1
+      },
+      "recording_equal_top1_rescued_rate": 0.0,
+      "recording_equal_additional_joint_rank_rate": 0.9926470588235294
+    },
+    "recording": {
+      "2023-09-20_175000": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-20_175506": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-20_175703": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-20_175905": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-20_180126": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-20_180506": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-20_180722": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-20_181139": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-20_182317": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_102909": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_103140": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_103407": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 3,
+            "both_correct": 3,
+            "camera_correct": 4,
+            "sonar_correct": 3,
+            "camera_only": 1
+          },
+          {
+            "both": 3,
+            "both_correct": 3,
+            "camera_correct": 4,
+            "sonar_correct": 3,
+            "camera_only": 1
+          },
+          {
+            "both": 3,
+            "both_correct": 3,
+            "camera_correct": 4,
+            "sonar_correct": 3,
+            "camera_only": 1
+          },
+          {
+            "both": 3,
+            "both_correct": 3,
+            "camera_correct": 4,
+            "sonar_correct": 3,
+            "camera_only": 1
+          },
+          {
+            "both": 3,
+            "both_correct": 3,
+            "camera_correct": 4,
+            "sonar_correct": 3,
+            "camera_only": 1
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 3,
+        "additional_joint_ranks": 12,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 12,
+        "redundancy_denominator": 12,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 3,
+          "camera_1_sonar_0": 1
+        }
+      },
+      "2023-09-21_103728": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_103927": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_104749": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_105017": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_105230": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_105856": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_110049": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_121539": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_121739": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_122337": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_122608": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_122855": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_123215": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_123500": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_123841": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_124039": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_124241": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_124440": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_124735": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_124915": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_160551": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_161916": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      }
+    },
+    "category": {
+      "100lbs_aircraft_bomb": {
+        "pairs": 44,
+        "ranks": [
+          {
+            "both": 44,
+            "both_correct": 44,
+            "camera_correct": 44,
+            "sonar_correct": 44
+          },
+          {
+            "both": 44,
+            "both_correct": 44,
+            "camera_correct": 44,
+            "sonar_correct": 44
+          },
+          {
+            "both": 44,
+            "both_correct": 44,
+            "camera_correct": 44,
+            "sonar_correct": 44
+          },
+          {
+            "both": 44,
+            "both_correct": 44,
+            "camera_correct": 44,
+            "sonar_correct": 44
+          },
+          {
+            "both": 44,
+            "both_correct": 44,
+            "camera_correct": 44,
+            "sonar_correct": 44
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 44,
+        "additional_joint_ranks": 176,
+        "additional_joint_ranks_possible": 176,
+        "recordings_with_additional": 11,
+        "redundant_with_top1": 176,
+        "redundancy_denominator": 176,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 44
+        }
+      },
+      "incindiary_grenade": {
+        "pairs": 52,
+        "ranks": [
+          {
+            "both": 52,
+            "both_correct": 52,
+            "camera_correct": 52,
+            "sonar_correct": 52
+          },
+          {
+            "both": 52,
+            "both_correct": 52,
+            "camera_correct": 52,
+            "sonar_correct": 52
+          },
+          {
+            "both": 52,
+            "both_correct": 52,
+            "camera_correct": 52,
+            "sonar_correct": 52
+          },
+          {
+            "both": 52,
+            "both_correct": 52,
+            "camera_correct": 52,
+            "sonar_correct": 52
+          },
+          {
+            "both": 52,
+            "both_correct": 52,
+            "camera_correct": 52,
+            "sonar_correct": 52
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 52,
+        "additional_joint_ranks": 208,
+        "additional_joint_ranks_possible": 208,
+        "recordings_with_additional": 13,
+        "redundant_with_top1": 208,
+        "redundancy_denominator": 208,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 52
+        }
+      },
+      "mortar_shell": {
+        "pairs": 40,
+        "ranks": [
+          {
+            "both": 39,
+            "both_correct": 39,
+            "camera_correct": 40,
+            "sonar_correct": 39,
+            "camera_only": 1
+          },
+          {
+            "both": 39,
+            "both_correct": 39,
+            "camera_correct": 40,
+            "sonar_correct": 39,
+            "camera_only": 1
+          },
+          {
+            "both": 39,
+            "both_correct": 39,
+            "camera_correct": 40,
+            "sonar_correct": 39,
+            "camera_only": 1
+          },
+          {
+            "both": 39,
+            "both_correct": 39,
+            "camera_correct": 40,
+            "sonar_correct": 39,
+            "camera_only": 1
+          },
+          {
+            "both": 39,
+            "both_correct": 39,
+            "camera_correct": 40,
+            "sonar_correct": 39,
+            "camera_only": 1
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 39,
+        "additional_joint_ranks": 156,
+        "additional_joint_ranks_possible": 160,
+        "recordings_with_additional": 10,
+        "redundant_with_top1": 156,
+        "redundancy_denominator": 156,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 39,
+          "camera_1_sonar_0": 1
+        }
+      }
+    },
+    "review": [
+      {
+        "failure_type": [
+          true,
+          false
+        ],
+        "failure": "2023-09-21_103407_0670",
+        "control": "2023-09-21_103407_0519"
+      }
+    ]
+  },
+  "50": {
+    "overall": {
+      "pairs": 136,
+      "ranks": [
+        {
+          "both": 135,
+          "both_correct": 135,
+          "camera_correct": 136,
+          "sonar_correct": 135,
+          "camera_only": 1
+        },
+        {
+          "both": 135,
+          "both_correct": 135,
+          "camera_correct": 136,
+          "sonar_correct": 135,
+          "camera_only": 1
+        },
+        {
+          "both": 135,
+          "both_correct": 135,
+          "camera_correct": 136,
+          "sonar_correct": 135,
+          "camera_only": 1
+        },
+        {
+          "both": 135,
+          "both_correct": 135,
+          "camera_correct": 136,
+          "sonar_correct": 135,
+          "camera_only": 1
+        },
+        {
+          "both": 135,
+          "both_correct": 135,
+          "camera_correct": 136,
+          "sonar_correct": 135,
+          "camera_only": 1
+        }
+      ],
+      "top1_rescued": 0,
+      "top1_ok_with_additional_joint_rank": 135,
+      "additional_joint_ranks": 540,
+      "additional_joint_ranks_possible": 544,
+      "recordings_with_additional": 34,
+      "redundant_with_top1": 540,
+      "redundancy_denominator": 540,
+      "unmatched_rank_despite_both_sides_have_a_hit": 0,
+      "first_class_counts": {
+        "camera_1_sonar_1": 135,
+        "camera_1_sonar_0": 1
+      },
+      "recording_equal_top1_rescued_rate": 0.0,
+      "recording_equal_additional_joint_rank_rate": 0.9926470588235294
+    },
+    "recording": {
+      "2023-09-20_175000": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-20_175506": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-20_175703": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-20_175905": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-20_180126": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-20_180506": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-20_180722": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-20_181139": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-20_182317": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_102909": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_103140": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_103407": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 3,
+            "both_correct": 3,
+            "camera_correct": 4,
+            "sonar_correct": 3,
+            "camera_only": 1
+          },
+          {
+            "both": 3,
+            "both_correct": 3,
+            "camera_correct": 4,
+            "sonar_correct": 3,
+            "camera_only": 1
+          },
+          {
+            "both": 3,
+            "both_correct": 3,
+            "camera_correct": 4,
+            "sonar_correct": 3,
+            "camera_only": 1
+          },
+          {
+            "both": 3,
+            "both_correct": 3,
+            "camera_correct": 4,
+            "sonar_correct": 3,
+            "camera_only": 1
+          },
+          {
+            "both": 3,
+            "both_correct": 3,
+            "camera_correct": 4,
+            "sonar_correct": 3,
+            "camera_only": 1
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 3,
+        "additional_joint_ranks": 12,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 12,
+        "redundancy_denominator": 12,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 3,
+          "camera_1_sonar_0": 1
+        }
+      },
+      "2023-09-21_103728": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_103927": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_104749": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_105017": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_105230": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_105856": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_110049": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_121539": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_121739": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_122337": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_122608": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_122855": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_123215": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_123500": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_123841": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_124039": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_124241": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_124440": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_124735": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_124915": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_160551": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      },
+      "2023-09-21_161916": {
+        "pairs": 4,
+        "ranks": [
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          },
+          {
+            "both": 4,
+            "both_correct": 4,
+            "camera_correct": 4,
+            "sonar_correct": 4
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 4,
+        "additional_joint_ranks": 16,
+        "additional_joint_ranks_possible": 16,
+        "recordings_with_additional": 1,
+        "redundant_with_top1": 16,
+        "redundancy_denominator": 16,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 4
+        }
+      }
+    },
+    "category": {
+      "100lbs_aircraft_bomb": {
+        "pairs": 44,
+        "ranks": [
+          {
+            "both": 44,
+            "both_correct": 44,
+            "camera_correct": 44,
+            "sonar_correct": 44
+          },
+          {
+            "both": 44,
+            "both_correct": 44,
+            "camera_correct": 44,
+            "sonar_correct": 44
+          },
+          {
+            "both": 44,
+            "both_correct": 44,
+            "camera_correct": 44,
+            "sonar_correct": 44
+          },
+          {
+            "both": 44,
+            "both_correct": 44,
+            "camera_correct": 44,
+            "sonar_correct": 44
+          },
+          {
+            "both": 44,
+            "both_correct": 44,
+            "camera_correct": 44,
+            "sonar_correct": 44
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 44,
+        "additional_joint_ranks": 176,
+        "additional_joint_ranks_possible": 176,
+        "recordings_with_additional": 11,
+        "redundant_with_top1": 176,
+        "redundancy_denominator": 176,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 44
+        }
+      },
+      "incindiary_grenade": {
+        "pairs": 52,
+        "ranks": [
+          {
+            "both": 52,
+            "both_correct": 52,
+            "camera_correct": 52,
+            "sonar_correct": 52
+          },
+          {
+            "both": 52,
+            "both_correct": 52,
+            "camera_correct": 52,
+            "sonar_correct": 52
+          },
+          {
+            "both": 52,
+            "both_correct": 52,
+            "camera_correct": 52,
+            "sonar_correct": 52
+          },
+          {
+            "both": 52,
+            "both_correct": 52,
+            "camera_correct": 52,
+            "sonar_correct": 52
+          },
+          {
+            "both": 52,
+            "both_correct": 52,
+            "camera_correct": 52,
+            "sonar_correct": 52
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 52,
+        "additional_joint_ranks": 208,
+        "additional_joint_ranks_possible": 208,
+        "recordings_with_additional": 13,
+        "redundant_with_top1": 208,
+        "redundancy_denominator": 208,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 52
+        }
+      },
+      "mortar_shell": {
+        "pairs": 40,
+        "ranks": [
+          {
+            "both": 39,
+            "both_correct": 39,
+            "camera_correct": 40,
+            "sonar_correct": 39,
+            "camera_only": 1
+          },
+          {
+            "both": 39,
+            "both_correct": 39,
+            "camera_correct": 40,
+            "sonar_correct": 39,
+            "camera_only": 1
+          },
+          {
+            "both": 39,
+            "both_correct": 39,
+            "camera_correct": 40,
+            "sonar_correct": 39,
+            "camera_only": 1
+          },
+          {
+            "both": 39,
+            "both_correct": 39,
+            "camera_correct": 40,
+            "sonar_correct": 39,
+            "camera_only": 1
+          },
+          {
+            "both": 39,
+            "both_correct": 39,
+            "camera_correct": 40,
+            "sonar_correct": 39,
+            "camera_only": 1
+          }
+        ],
+        "top1_rescued": 0,
+        "top1_ok_with_additional_joint_rank": 39,
+        "additional_joint_ranks": 156,
+        "additional_joint_ranks_possible": 160,
+        "recordings_with_additional": 10,
+        "redundant_with_top1": 156,
+        "redundancy_denominator": 156,
+        "unmatched_rank_despite_both_sides_have_a_hit": 0,
+        "first_class_counts": {
+          "camera_1_sonar_1": 39,
+          "camera_1_sonar_0": 1
+        }
+      }
+    },
+    "review": [
+      {
+        "failure_type": [
+          true,
+          false
+        ],
+        "failure": "2023-09-21_103407_0670",
+        "control": "2023-09-21_103407_0519"
+      }
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "task": "RecordingPaperScaleSonarAB1",
+  "remote": "/root/wzl/recording-paper-scale/sonar-quality-coverage-1",
+  "teacher": "/root/wzl/recording-paper-scale/runs/recording-paper-scale/quality-coverage/continue"
+}

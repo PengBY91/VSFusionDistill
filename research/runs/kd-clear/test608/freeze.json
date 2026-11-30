@@ -1,0 +1,16 @@
+{
+  "weights": {
+    "epoch_50.pth": "efdd5ea2e23cf7947cdb036209698d8f44be21839d82007e58ad4c97fac9d21a",
+    "raw_epoch_50.pth": "59ec90e0687f03a52f5baedcd29fb75ef2d362b2c5cb82e5a27d10e37d6ed99d",
+    "resolved_config.py": "4f8818d6e49fc2cd417c02b3637c71430f6dba7d6c437471dc27b0683823f347"
+  },
+  "a_test608_freeze_sha256": "9f4d602c0462f88eb2aaf7845074f617408458a37a4425b003d2606d02fcefc8",
+  "a_metrics_sha256": "11bc6c8c83a036035cfcdc47aababfb50a9080cdf34b17c721f17d056410d88f",
+  "evaluation": {
+    "weights": "epoch50 actual raw",
+    "score": 0.01,
+    "nms": 0.65,
+    "maxDets": 100,
+    "geometry": "keep ratio, 640x640, right/bottom padding 114"
+  }
+}

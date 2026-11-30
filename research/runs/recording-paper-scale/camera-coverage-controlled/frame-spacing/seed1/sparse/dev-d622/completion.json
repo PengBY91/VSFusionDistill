@@ -1,0 +1,12 @@
+{
+  "status": "completed",
+  "source": "frozen D622 dev holdout",
+  "raw_sha256": "5df2824eac45bd26f563d0e7349f751d438702ff4cfcd4771829fe19bef9207b",
+  "dataset_sha256": "e5aa8abd7ed887d1dc38382758fe1e58f4c9622f89c739d0652ac819729711db",
+  "coco_sha256": "e85af443243c3d716e7c669d51607aca2311b9fca1ec66de96791e47dbd87b48",
+  "processed_once": 622,
+  "metrics_sha256": "2b83396d4ea0316c09f867ad032f84e01ff72675529e19fa6cabd1b74385804e",
+  "predictions_sha256": "525c4ca44acd8a8a9a59db9e51c691aef977018036189b3e8e4d5129548394b1",
+  "torch": "2.7.1+cu128",
+  "cuda": "12.8"
+}

@@ -2298,5 +2298,1050 @@
     "file": "research/复现/camera-baseline/weak-scene-coverage-resplit-5229.md",
     "original_target": "../../DataSet/paired_weak_scene_coverage_pan_split/index.html",
     "published_target": "../../ARTIFACTS.md#artifact-7b6b78ded1da"
+  },
+  {
+    "file": "research/DataSet/paired_scene_coverage_compact/recording-repartition/coverage-first-pairs/README.md",
+    "original_target": "review/candidates.json",
+    "published_target": "../../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/DataSet/paired_scene_coverage_compact/recording-repartition/coverage-first-pairs/README.md",
+    "original_target": "review/review-decisions.json",
+    "published_target": "../../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/DataSet/paired_scene_coverage_compact/recording-repartition/coverage-first-pairs/README.md",
+    "original_target": "review/sheets/",
+    "published_target": "../../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/DataSet/paired_scene_coverage_compact/recording-repartition/coverage-first-pairs/README.md",
+    "original_target": "../../../reviews/grenade_121739_inferred/README.md",
+    "published_target": "../../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/DataSet/paired_scene_coverage_compact/recording-repartition/coverage-first-pairs/README.md",
+    "original_target": "../../../reviews/grenade_123215_inferred/README.md",
+    "published_target": "../../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/DataSet/paired_scene_coverage_compact/recording-repartition/coverage-first-pairs/README.md",
+    "original_target": "review/independent-camera-decodes.json",
+    "published_target": "../../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/DataSet/paired_scene_coverage_compact/recording-repartition/recording-pairs-110-topup/README.md",
+    "original_target": "review/topup-110-counts.csv",
+    "published_target": "../../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/DataSet/paired_scene_coverage_compact/recording-repartition/recording-pairs-110-topup/README.md",
+    "original_target": "review/sheets/",
+    "published_target": "../../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/DataSet/paired_scene_coverage_compact/recording-repartition/recording-pairs-110-topup/README.md",
+    "original_target": "review/topup-110-decisions.json",
+    "published_target": "../../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/DataSet/paired_scene_coverage_compact/recording-repartition/recording-pairs-110-topup/README.md",
+    "original_target": "review/topup-110-extensions.json",
+    "published_target": "../../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/DataSet/paired_scene_coverage_compact/recording-repartition/span-reviewed-pairs/README.md",
+    "original_target": "review/spans/2023-09-20_175703.jpg",
+    "published_target": "../../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/DataSet/paired_scene_coverage_compact/recording-repartition/span-reviewed-pairs/README.md",
+    "original_target": "review/spans/2023-09-20_173615.jpg",
+    "published_target": "../../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/DataSet/paired_scene_coverage_compact/recording-repartition/span-reviewed-pairs/README.md",
+    "original_target": "review/spans/2023-09-21_125236.jpg",
+    "published_target": "../../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/DataSet/paired_scene_coverage_compact/recording-repartition/span-reviewed-pairs/README.md",
+    "original_target": "review/span-selection.json",
+    "published_target": "../../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/DataSet/paired_scene_coverage_compact/recording-repartition/span-reviewed-pairs/README.md",
+    "original_target": "review/span-topup-decisions.json",
+    "published_target": "../../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/DataSet/paired_scene_coverage_compact/recording-repartition/span-reviewed-pairs/README.md",
+    "original_target": "review/sheets/",
+    "published_target": "../../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/camera-teacher-experiment-index.md",
+    "original_target": "camera-teacher-historical-ledger.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/camera-teacher-experiment-index.md",
+    "original_target": "../../DataSet/sources/camera_temporal_all/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/camera-teacher-experiment-index.md",
+    "original_target": "../../复现/camera-baseline/weak-coverage-final-results.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/camera-teacher-experiment-index.md",
+    "original_target": "../../复现/camera-baseline/compact-shared-val-audit.json",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/camera-teacher-experiment-index.md",
+    "original_target": "../../复现/camera-baseline/compact-test518-camera-grenade-diagnosis.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/camera-teacher-experiment-index.md",
+    "original_target": "../../复现/camera-baseline/grenade-reannotation-round1-results.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/camera-teacher-experiment-index.md",
+    "original_target": "../../runs/camera_120912_supplemental/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/camera-teacher-experiment-index.md",
+    "original_target": "grenade-120912-box-review/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/camera-teacher-experiment-index.md",
+    "original_target": "grenade-120912-coverage/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/camera-teacher-experiment-index.md",
+    "original_target": "grenade-box-convention-control/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/camera-teacher-experiment-index.md",
+    "original_target": "grenade-125924-keyframe-pilot/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/camera-teacher-experiment-index.md",
+    "original_target": "paired-scene-stratified-main/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/camera-teacher-experiment-index.md",
+    "original_target": "../../DataSet/paired_scene_coverage_compact/bomb-val-test-swap-4787/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/camera-teacher-experiment-index.md",
+    "original_target": "../../DataSet/paired_scene_coverage_compact/recording-repartition/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/camera-teacher-experiment-index.md",
+    "original_target": "../../runs/sonar_s_baseline_4787/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/camera-teacher-experiment-index.md",
+    "original_target": "recording-paper-scale/old-split-audit.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/camera-teacher-experiment-index.md",
+    "original_target": "../../runs/cmhd50_camera_grenade_sweep_fill/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/camera-teacher-experiment-index.md",
+    "original_target": "../../runs/cmhd50_camera_grenade_recordings_4661/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/camera-teacher-experiment-index.md",
+    "original_target": "../../runs/cmhd50_camera_grenade_paired_4787/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/camera-teacher-experiment-index.md",
+    "original_target": "../../runs/cmhd50_camera_light_affine/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/camera-teacher-experiment-index.md",
+    "original_target": "../../runs/cmhd50_camera_scene_stratified/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/camera-teacher-experiment-index.md",
+    "original_target": "../../runs/cmhd50_camera_flyby_expanded/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/camera-teacher-experiment-index.md",
+    "original_target": "../../runs/camera_scale_4787/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/camera-teacher-experiment-index.md",
+    "original_target": "recording-paper-scale-directions/upstream-aris-coordinate-audit.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/camera-teacher-experiment-index.md",
+    "original_target": "../../DataSet/reviews/recording-camera-localization-followup/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/camera-test-iou-audit/README.md",
+    "original_target": "../../../runs/camera_scale_4787/README.md#test608",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/camera-test-iou-audit/README.md",
+    "original_target": "../../../runs/cmhd50_camera_flyby_expanded/README.md",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/camera-test-iou-audit/README.md",
+    "original_target": "../../../复现/camera-baseline/compact-test518-camera-grenade-diagnosis.md",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/camera-test-iou-audit/README.md",
+    "original_target": "../../../复现/camera-baseline/compact-test518-camera-grenade-diagnosis.md",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/camera-test-iou-audit/README.md",
+    "original_target": "../grenade-120912-coverage/README.md",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/camera-test-iou-audit/README.md",
+    "original_target": "../../../runs/camera_120912_supplemental/README.md",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/camera-test885-recording-audit/README.md",
+    "original_target": "frame-review.jpg",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/camera-test885-recording-audit/README.md",
+    "original_target": "../../../DataSet/paired_scene_coverage_compact/recording-repartition/README.md",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/camera-test885-recording-audit/README.md",
+    "original_target": "../../../related_work/cmold/evidence-existing/cmold_t3.png",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/camera-test885-recording-audit/README.md",
+    "original_target": "frame-review.jpg",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/grenade-val-reference-control/README.md",
+    "original_target": "val-123500.jpg",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/grenade-val-reference-control/README.md",
+    "original_target": "val-124915.jpg",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/grenade-val-reference-control/README.md",
+    "original_target": "example-comparison.jpg",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/recording-camera-diagnostics/position-and-holdout-check.md",
+    "original_target": "../../../DataSet/reviews/grenade_annotation_origin_pilot/results/paired/README.md",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/recording-repartition-kd-diagnostics/README.md",
+    "original_target": "train-review-epoch40.png",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/recording-repartition-kd-diagnostics/README.md",
+    "original_target": "train-review-epoch50.png",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/archive/sonar-2655-paper-code-audit/README.md",
+    "original_target": "entrypoint-diffs.patch",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/evaluation-2026-11-30.md",
+    "original_target": "../DataSet/paired_scene_coverage_compact/recording-repartition/README.md",
+    "published_target": "../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/plans/2026-11-23-meeting-task-plan.md",
+    "original_target": "../../../组会/2026_11_23/2026-11-23 17-16-41_转写.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/plans/2026-11-23-meeting-task-plan.md",
+    "original_target": "../../runs/camera_scale_4787/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/plans/2026-11-23-meeting-task-plan.md",
+    "original_target": "../../runs/sonar_s_baseline_4787/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/plans/2026-11-23-meeting-task-plan.md",
+    "original_target": "../../DataSet/paired_scene_coverage_compact/bomb-val-test-swap-4787/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/plans/2026-11-23-meeting-task-plan.md",
+    "original_target": "../../DataSet/paired_scene_coverage_compact/bomb-val-test-swap-4787/README.md#来源隔离草案",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/plans/2026-11-23-meeting-task-plan.md",
+    "original_target": "../../../声呐目标检测/code/VSFusionDistill/doc/experiments.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/plans/2026-11-23-meeting-task-plan.md",
+    "original_target": "../../related_work/cmold/paper.pdf",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/plans/2026-11-23-meeting-task-plan.md",
+    "original_target": "../../related_work/surveys/overlap-2026-11-20/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/plans/2026-11-23-meeting-task-plan.md",
+    "original_target": "../../related_work/surveys/distillation-feasibility-2026-11-22/fixed-pairs-methods.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/plans/2026-11-23-meeting-task-plan.md",
+    "original_target": "../../../声呐目标检测/code/VSFusionDistill/doc/experiments.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/plans/camera-first-paired-distribution.md",
+    "original_target": "../../related_work/cmold/paper.pdf",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/plans/camera-precision-next-experiments.md",
+    "original_target": "../archive/grenade-120912-coverage/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/plans/camera-precision-next-experiments.md",
+    "original_target": "../archive/grenade-box-convention-control/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/plans/camera-precision-next-experiments.md",
+    "original_target": "../../DataSet/reviews/uxo_capture_split/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/plans/cmold-rank-kd-4787.md",
+    "original_target": "../../related_work/cmold/paper.pdf",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/plans/cmold-rank-kd-4787.md",
+    "original_target": "../../runs/cmhd50_camera_grenade_paired_4787/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/plans/cmold-rank-kd-4787.md",
+    "original_target": "../../runs/cmhd50_camera_grenade_paired_4787/5090/train/raw_epoch_50.pth",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/plans/cmold-rank-kd-4787.md",
+    "original_target": "../archive/sonar-s-baseline-4787/plan.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/plans/cmold-rank-kd-4787.md",
+    "original_target": "../../runs/sonar_s_baseline_4787/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/plans/cmold-rank-kd-test608.md",
+    "original_target": "../archive/sonar-s-baseline-4787/test608.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/plans/cmold-topk-4787.md",
+    "original_target": "../../related_work/cmold/paper.pdf",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/plans/cmold-topk-4787.md",
+    "original_target": "../../runs/camera_scale_4787/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/plans/cmold-topk-4787.md",
+    "original_target": "../archive/sonar-s-baseline-4787/plan.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/plans/recording-camera-localization-followup.md",
+    "original_target": "../../runs/cmhd50_camera_light_affine/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/plans/recording-paper-scale.md",
+    "original_target": "../../DataSet/paired_scene_coverage_compact/recording-repartition/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/plans/recording-paper-scale.md",
+    "original_target": "../../DataSet/reviews/recording-paper-scale/",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/plans/recording-paper-scale.md",
+    "original_target": "../archive/recording-paper-scale/old-split-audit.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/plans/recording-repartition-kd-diagnostics.md",
+    "original_target": "../../related_work/cmold/paper.pdf",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/plans/sonar-110049-recording-holdout.md",
+    "original_target": "../archive/paired-recording-val-resplit/105856-clock-recheck.json",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/plans/sonar-label-budget-kd.md",
+    "original_target": "../../DataSet/reviews/recording-paper-scale/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/plans/sonar-label-budget-kd.md",
+    "original_target": "../../related_work/cmold/paper.pdf",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/results-2026-11-30.md",
+    "original_target": "../DataSet/reviews/grenade_annotation_origin_pilot/results/paired/README.md",
+    "published_target": "../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/results-2026-11-30.md",
+    "original_target": "../related_work/notes/paper-evidence-review.md",
+    "published_target": "../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/results-2026-11-30.md",
+    "original_target": "../DataSet/reviews/camera-first-new-source-pairs/README.md",
+    "published_target": "../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/results-2026-11-30.md",
+    "original_target": "../DataSet/reviews/recording-repartition-camera-teacher/val-blind-review/README.md",
+    "published_target": "../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/experiment/results-2026-11-30.md",
+    "original_target": "../DataSet/reviews/recording-repartition-camera-teacher/README.md",
+    "published_target": "../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/camera-teacher-train2655-val885/camera-cross-class-replacement/README.md",
+    "original_target": "../../../handoff.md#2026-11-14-用户纠正扩充目标为双模态配对camera-only队列已停止",
+    "published_target": "../../../handoff-2026-11-30.md#2026-11-14-用户纠正扩充目标为双模态配对camera-only队列已停止"
+  },
+  {
+    "file": "research/runs/camera-teacher-train2655-val885/camera-cross-class-replacement/README.md",
+    "original_target": "../../../DataSet/archive/camera_more_recordings_trainval_verified/verification.json",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/camera-teacher-train2655-val885/camera-cross-class-replacement/README.md",
+    "original_target": "../../../DataSet/reviews/uxo_unused_recording_admission/README.md",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/camera-teacher-train2655-val885/README.md",
+    "original_target": "train/raw_epoch_50.pth",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/camera-teacher-train2655-val885/README.md",
+    "original_target": "train/epoch_50.pth",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/cmold-topk-4787/README.md",
+    "original_target": "a-sonar/attempts/fingerprint-mismatch/train.log",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/cmold-topk-4787/README.md",
+    "original_target": "../../DataSet/paired_scene_coverage_compact/bomb-val-test-swap-4787/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/cmold-topk-4787/README.md",
+    "original_target": "b-cmold/train.log",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/kd-camera-blur/README.md",
+    "original_target": "attempts/teacher-path-missing/probe.log",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/kd-camera-blur/README.md",
+    "original_target": "5090-first-iterations.log",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/kd-camera-blur/test608/README.md",
+    "original_target": "../../sonar_s_baseline_4787/train/monitor_val_actual_raw_epoch050/metrics.json",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/kd-clear/README.md",
+    "original_target": "../sonar_s_baseline_4787/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/kd-clear/README.md",
+    "original_target": "attempts/preflight-wsl-interrupted/console.log",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/kd-clear/README.md",
+    "original_target": "train.log",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/README.md",
+    "original_target": "camera_scale_4787/README.md",
+    "published_target": "../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/README.md",
+    "original_target": "sonar_s_baseline_4787/README.md",
+    "published_target": "../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/README.md",
+    "original_target": "cmhd50_camera_grenade_paired_4787/README.md",
+    "published_target": "../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/README.md",
+    "original_target": "cmhd50_camera_grenade_recordings_4661/README.md",
+    "published_target": "../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/README.md",
+    "original_target": "cmhd50_camera_grenade_sweep_fill/README.md",
+    "published_target": "../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/README.md",
+    "original_target": "cmhd50_camera_flyby_expanded/README.md",
+    "published_target": "../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/README.md",
+    "original_target": "cmhd50_camera_scene_stratified/README.md",
+    "published_target": "../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/README.md",
+    "original_target": "cmhd50_camera_m_teacher/README.md",
+    "published_target": "../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/README.md",
+    "original_target": "cmhd50_camera_light_affine/README.md",
+    "published_target": "../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/README.md",
+    "original_target": "compact_camera_m_teacher",
+    "published_target": "../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/README.md",
+    "original_target": "compact_sonar_s_student/README.md",
+    "published_target": "../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/README.md",
+    "original_target": "cmhd50_camera_test518",
+    "published_target": "../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/README.md",
+    "original_target": "compact_test518",
+    "published_target": "../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/README.md",
+    "original_target": "archive/README.md",
+    "published_target": "../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-paper-scale/camera-coverage-controlled/box-calibration/README.md",
+    "original_target": "../a-matched/data/camera-val-coco.json",
+    "published_target": "../../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-paper-scale/camera-coverage-controlled/box-calibration/README.md",
+    "original_target": "../a-matched/data/camera-val-dataset.json",
+    "published_target": "../../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-paper-scale/camera-coverage-controlled/recording-coverage-budget/README.md",
+    "original_target": "attempts/input-id-mismatch/stage.log",
+    "published_target": "../../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-paper-scale/camera-first-paired-1800/README.md",
+    "original_target": "../../../DataSet/reviews/camera-first-paired-1800/README.md",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-paper-scale/camera-first-paired-1800/README.md",
+    "original_target": "../../camera_scale_4787/README.md",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-paper-scale/camera-first-paired-matched/README.md",
+    "original_target": "../../../DataSet/reviews/camera-first-paired-matched/manifest.json",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-paper-scale/camera-first-paired-matched/README.md",
+    "original_target": "../../../DataSet/reviews/camera-first-paired-matched/manifest.json",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-paper-scale/camera-first-paired-matched/README.md",
+    "original_target": "../../../DataSet/paired_scene_coverage_compact/recording-repartition/recordings.json",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-paper-scale/camera-first-paired-matched/README.md",
+    "original_target": "../../../DataSet/reviews/uxo_capture_split/README.md",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-paper-scale/camera-first-paired-matched/README.md",
+    "original_target": "../../../DataSet/paired_scene_coverage_compact/recording-repartition/test.txt",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-paper-scale/camera-first-paired-matched/README.md",
+    "original_target": "../../../DataSet/paired_scene_coverage_compact/scene-stratified-main/README.md",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-paper-scale/camera-first-paired-matched/README.md",
+    "original_target": "../../../DataSet/paired_scene_coverage_compact/recording-val-mother-test/README.md",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-paper-scale/camera-first-paired-matched/README.md",
+    "original_target": "../../../related_work/cmold/paper.pdf",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-paper-scale/camera-first-paired-matched/test973/README.md",
+    "original_target": "preflight-checksum-typo.log",
+    "published_target": "../../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-paper-scale/camera-first-paired-matched/test973/README.md",
+    "original_target": "eval.log",
+    "published_target": "../../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-paper-scale/camera-first-paired-reextracted/README.md",
+    "original_target": "../../../DataSet/reviews/camera-first-paired-reextracted/manifest.json",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-paper-scale/camera-first-paired-temporal/README.md",
+    "original_target": "../../../DataSet/reviews/camera-first-paired-temporal/manifest.json",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-paper-scale/camera-paired-sampling-contrasts.md",
+    "original_target": "../../DataSet/reviews/camera-first-paired-matched/manifest.json",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-paper-scale/camera-paired-sampling-contrasts.md",
+    "original_target": "../../DataSet/reviews/camera-first-new-source-pairs/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-paper-scale/camera-paired-sampling-contrasts.md",
+    "original_target": "../../DataSet/reviews/camera-first-paired-reextracted/manifest.json",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-paper-scale/camera-paired-sampling-contrasts.md",
+    "original_target": "../camera_scale_4787/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-paper-scale/camera-roi-refinement-holdouts/README.md",
+    "original_target": "../../camera_scale_4787/README.md#test608",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-paper-scale/camera-roi-refinement-holdouts/README.md",
+    "original_target": "../../../related_work/cmold/evidence-existing/cmold_t3.png",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-paper-scale/directions-1/README.md",
+    "original_target": "../../../experiment/archive/recording-paper-scale-directions/",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-paper-scale/local-benchmark.md",
+    "original_target": "local-benchmark-e6d8d5cd54/preflight.log",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-paper-scale/local-benchmark.md",
+    "original_target": "local-benchmark-34bbfd5fef/preflight.log",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-paper-scale/local-benchmark.md",
+    "original_target": "../cmhd50_camera_grenade_sweep_fill/train.log",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-paper-scale/local-benchmark.md",
+    "original_target": "../archive/scene_camera_m_baseline/after_pilot/train.log",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-paper-scale/official-polar/README.md",
+    "original_target": "polar-review.jpg",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-paper-scale/official-polar/README.md",
+    "original_target": "../../../experiment/archive/recording-paper-scale-polar/",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-paper-scale/README.md",
+    "original_target": "../../DataSet/reviews/recording-paper-scale/README.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-paper-scale/README.md",
+    "original_target": "../../experiment/archive/recording-paper-scale/old-split-audit.md",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-paper-scale/README.md",
+    "original_target": "../../related_work/cmold/evidence-existing/cmold_t3.png",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-paper-scale/README.md",
+    "original_target": "../../DataSet/reviews/recording-paper-scale/followup-manifest.json",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-repartition-5890/camera-diagnostics/README.md",
+    "original_target": "../../../related_work/cmold/evidence-existing/cmold_t3.png",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-repartition-5890/camera-diagnostics/README.md",
+    "original_target": "../../../experiment/archive/recording-camera-diagnostics/cmold-table4.png",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-repartition-5890/camera-diagnostics/README.md",
+    "original_target": "../../camera_scale_4787/README.md",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-repartition-5890/camera-diagnostics/README.md",
+    "original_target": "box-examples.jpg",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-repartition-5890/camera-diagnostics/README.md",
+    "original_target": "../../../DataSet/reviews/recording-repartition-camera-teacher/val-blind-review/README.md",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-repartition-5890/camera-diagnostics/README.md",
+    "original_target": "square-resize/failed-resource-sharer/square-resize.log",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-repartition-5890/camera-localization-followup/README.md",
+    "original_target": "control/first-launch/control.log",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-repartition-5890/camera-localization-followup/README.md",
+    "original_target": "../../../DataSet/reviews/recording-camera-localization-followup/README.md",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-repartition-5890/camera-localization-followup/README.md",
+    "original_target": "affine-trajectories.png",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-repartition-5890/camera-precision-cause-controls/README.md",
+    "original_target": "../../camera_120912_supplemental/README.md",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-repartition-5890/camera-precision-cause-controls/README.md",
+    "original_target": "../../../experiment/archive/grenade-120912-coverage/README.md",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-repartition-5890/camera-precision-cause-controls/README.md",
+    "original_target": "../../../experiment/archive/grenade-box-convention-control/README.md",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-repartition-5890/camera-precision-cause-controls/README.md",
+    "original_target": "outputs/first-attempt/p1-parent.log",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-repartition-5890/camera-precision-next/box-complementarity.md",
+    "original_target": "../../../DataSet/reviews/grenade_annotation_origin_pilot/results/paired/README.md",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-repartition-5890/camera-precision-next/box-complementarity.md",
+    "original_target": "../../../DataSet/reviews/recording-camera-localization-followup/README.md",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-repartition-5890/camera-precision-next/localization-recovery.md",
+    "original_target": "../../../DataSet/sources/camera_temporal_all/manifest-resolved.json",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-repartition-5890/camera-precision-next/localization-recovery.md",
+    "original_target": "../../../DataSet/paired_scene_coverage_compact/recording-repartition/README.md",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-repartition-5890/camera-precision-next/localization-recovery.md",
+    "original_target": "../../camera_scale_4787/README.md",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-repartition-5890/camera-precision-next/localization-recovery.md",
+    "original_target": "../../../related_work/cmold/paper.pdf",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-repartition-5890/camera-precision-next/README.md",
+    "original_target": "../../../DataSet/reviews/camera-precision-e1/E1-blind-review.zip",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-repartition-5890/evaluation/test-teacher-report.md",
+    "original_target": "../data/camera-test-coco.json",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-repartition-5890/sonar-label-budget/README.md",
+    "original_target": "schedule.json.gz",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-repartition-5890/sonar-label-budget/README.md",
+    "original_target": "schedule-seed1.json.gz",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-repartition-5890/sonar-label-budget/seed0-2/protocol.md",
+    "original_target": "../../runs/recording-repartition-5890/resume-ab/val-report.md",
+    "published_target": "../../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-repartition-5890/sonar-label-budget/seed0-2/protocol.md",
+    "original_target": "../../runs/recording-repartition-5890/half-ab/val-report.md",
+    "published_target": "../../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-repartition-5890/sonar-label-budget/seed0-2/protocol.md",
+    "original_target": "../../runs/recording-paper-scale/official-polar/joint-report.md",
+    "published_target": "../../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-repartition-5890/sonar-label-budget/seed0-2/protocol.md",
+    "original_target": "../../runs/recording-paper-scale/sonar-quality-coverage-1/val-report.md",
+    "published_target": "../../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-repartition-5890/sonar-label-budget/seed0-2/protocol.md",
+    "original_target": "../../DataSet/reviews/recording-paper-scale/README.md",
+    "published_target": "../../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-repartition-5890/sonar-label-budget/seed0-2/protocol.md",
+    "original_target": "../../related_work/cmold/paper.pdf",
+    "published_target": "../../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/recording-repartition-5890/sonar-label-budget/seed0-2/protocol.md",
+    "original_target": "../../runs/recording-paper-scale/directions-1/README.md",
+    "published_target": "../../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/sonar-teacher-cmold-2655/followup-diagnostics/README.md",
+    "original_target": "../../../experiment/archive/recording-paper-scale-directions/upstream-aris-coordinate-audit.md",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/sonar-teacher-cmold-2655/followup-diagnostics/README.md",
+    "original_target": "../../../../声呐目标检测/code/VSFusionDistill/doc/experiments.md",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/sonar-teacher-cmold-2655/kd-mechanisms/README.md",
+    "original_target": "../../../related_work/cmold/paper.pdf",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/sonar-teacher-cmold-2655/kd-mechanisms/README.md",
+    "original_target": "../../../related_work/uxo/sd-fhd-trace/prep_7_gopro_cut.bash",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/runs/sonar-teacher-cmold-2655/kd-mechanisms/README.md",
+    "original_target": "../../../experiment/archive/paired-recording-val-resplit/105856-clock-recheck.json",
+    "published_target": "../../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/tools/maintenance/README.md",
+    "original_target": "add_historical_baseline_release.py",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/tools/maintenance/README.md",
+    "original_target": "build_paired_4787_viewer.py",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/tools/maintenance/README.md",
+    "original_target": "prepare_github_research_release.py",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/tools/maintenance/README.md",
+    "original_target": "resolve_workspace_path.py",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/tools/maintenance/README.md",
+    "original_target": "verify_workflow.py",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/tools/maintenance/README.md",
+    "original_target": "verify_research_navigation.py",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/tools/README.md",
+    "original_target": "dependencies/README.md",
+    "published_target": "../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/tools/README.md",
+    "original_target": "sonar_llm_annotation/README.md",
+    "published_target": "../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/tools/README.md",
+    "original_target": "archive/README.md",
+    "published_target": "../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/复现/sonar-paper-alignment/README.md",
+    "original_target": "../../related_work/cmold/paper.pdf",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/复现/sonar-paper-alignment/README.md",
+    "original_target": "../../related_work/cmold/evidence-existing/cmold_numbered.txt",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/复现/sonar-paper-alignment/README.md",
+    "original_target": "../../related_work/cmold/evidence-existing/cmold-p12-recheck.png",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/复现/sonar-paper-alignment/README.md",
+    "original_target": "../../related_work/cmold/paper.pdf",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/复现/sonar-paper-alignment/README.md",
+    "original_target": "../../related_work/cmold/evidence-existing/cmold_t2.png",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/复现/sonar-paper-alignment/README.md",
+    "original_target": "../../../声呐目标检测/code/VSFusionDistill/configs/repro_cmold/r2_cmold_yoloxs.py",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/复现/sonar-paper-alignment/README.md",
+    "original_target": "../../related_work/cmhd/source/sections-indexed.txt",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
+  },
+  {
+    "file": "research/复现/sonar-paper-alignment/README.md",
+    "original_target": "../../experiment/archive/recording-paper-scale-directions/paper_scale_directions.py",
+    "published_target": "../../ARTIFACTS.md#workflow-local-artifacts"
   }
 ]

@@ -1,0 +1,117 @@
+{
+  "status": "preflight_passed",
+  "name": "recording_repartition_a",
+  "run_sha256": "366c84d369bc33f6d74eb65cf3c01b48f9291326e49c347dd7b437d9e765806e",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "counts": {
+    "train": 3872,
+    "val": 1045,
+    "test": 973
+  },
+  "epochs": 50,
+  "batch": 8,
+  "seed": 0,
+  "steps_per_epoch": 484,
+  "total_updates": 24200,
+  "distillation": false,
+  "augmentation": false,
+  "initialization_sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760",
+  "teacher_sha256": null,
+  "dataset_sha256": "11c51198662901ea62af9b35cb1284c2b860d57e84f9d83414ed5f6c4ff9e4a9",
+  "source_freeze_sha256": "82753b117cbc0b32f34f95d8696467005188fa0b4ddd159fb9c11afd43568599",
+  "test_content_read": false,
+  "checkpoint_selection": "epoch50 actual raw; no AP-based selection",
+  "checks": {
+    "initialization_strict_match": true,
+    "input_shape": [
+      8,
+      3,
+      640,
+      640
+    ],
+    "coverage": {
+      "train": [
+        [
+          [
+            0
+          ],
+          128,
+          603
+        ],
+        [
+          [
+            0
+          ],
+          128,
+          771
+        ],
+        [
+          [
+            0
+          ],
+          128,
+          780
+        ],
+        [
+          [
+            1
+          ],
+          128,
+          441
+        ],
+        [
+          [
+            2
+          ],
+          128,
+          441
+        ]
+      ],
+      "val": [
+        [
+          [
+            0
+          ],
+          128,
+          603
+        ],
+        [
+          [
+            0
+          ],
+          128,
+          780
+        ],
+        [
+          [
+            1
+          ],
+          128,
+          441
+        ],
+        [
+          [
+            2
+          ],
+          128,
+          441
+        ]
+      ]
+    },
+    "loss": 95.94577026367188,
+    "geometry_max_abs_error": 3.0517578125e-05,
+    "inference_passed": true,
+    "checkpoint_roundtrip": {
+      "raw_field": "ema_state_dict",
+      "ema_field": "state_dict",
+      "verified_against_live_models": true,
+      "raw_equals_ema": false
+    },
+    "formal_training": false,
+    "tail_loss": 95.18256378173828,
+    "learning_rate_endpoints": [
+      0.00125,
+      6.25e-05
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "source": "/root/wzl/camera-coverage/runs",
+  "verified": "train/status.json completed at epoch 50; dev-d622/metrics.json and test973/metrics.json images == 622/973",
+  "arms": {
+    "b-coverage": {
+      "status": "completed",
+      "updates": 11250,
+      "reports": {
+        "dev-d622": {
+          "mAP": 0.8233657013145792
+        },
+        "test973": {
+          "mAP": 0.7488822492217321
+        }
+      }
+    },
+    "c-frames": {
+      "status": "completed",
+      "updates": 15650,
+      "reports": {
+        "dev-d622": {
+          "mAP": 0.7613137254901713
+        },
+        "test973": {
+          "mAP": 0.7542316095952668
+        }
+      }
+    },
+    "d-coverage-frames": {
+      "status": "completed",
+      "updates": 19300,
+      "reports": {
+        "dev-d622": {
+          "mAP": 0.8327957036849832
+        },
+        "test973": {
+          "mAP": 0.7005718894140437
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,317 @@
+{
+  "launcher": {},
+  "concurrency": {
+    "reserved_mib": [
+      3922,
+      4660
+    ],
+    "free_mib": 23599,
+    "margin_mib": 1536,
+    "matched_hard_losses": true,
+    "sampler_sha256": "c132ea3561f4e59d73dba9a3c145b78a88720f32dac5ca96c5bd34dfd6cc5808"
+  },
+  "a": {
+    "status": "training",
+    "updates": 220,
+    "completed_epochs": 0,
+    "error": null,
+    "scored": false,
+    "log_tail": [
+      "11/29 02:03:33 - mmengine - INFO - Epoch(train)  [1][160/332]  base_lr: 1.2500e-03 lr: 1.2497e-03  eta: 1:16:53  time: 0.2517  data_time: 0.0194  memory: 3936  grad_norm: 27.0508  loss: 5.6753  uncoupled_sonar/loss_cls: 1.0864  uncoupled_sonar/loss_bbox: 2.9914  uncoupled_sonar/loss_obj: 1.5975",
+      "11/29 02:03:38 - mmengine - INFO - Epoch(train)  [1][180/332]  base_lr: 1.2500e-03 lr: 1.2497e-03  eta: 1:15:51  time: 0.2474  data_time: 0.0190  memory: 3936  grad_norm: 27.4549  loss: 5.5577  uncoupled_sonar/loss_cls: 1.0710  uncoupled_sonar/loss_bbox: 2.9176  uncoupled_sonar/loss_obj: 1.5691",
+      "11/29 02:03:43 - mmengine - INFO - Epoch(train)  [1][200/332]  base_lr: 1.2500e-03 lr: 1.2496e-03  eta: 1:14:58  time: 0.2370  data_time: 0.0178  memory: 3936  grad_norm: 27.6849  loss: 5.3374  uncoupled_sonar/loss_cls: 1.0170  uncoupled_sonar/loss_bbox: 2.8286  uncoupled_sonar/loss_obj: 1.4918",
+      "11/29 02:03:48 - mmengine - INFO - Epoch(train)  [1][220/332]  base_lr: 1.2500e-03 lr: 1.2495e-03  eta: 1:15:02  time: 0.2586  data_time: 0.0181  memory: 3936  grad_norm: 28.3943  loss: 5.0175  uncoupled_sonar/loss_cls: 0.9854  uncoupled_sonar/loss_bbox: 2.6658  uncoupled_sonar/loss_obj: 1.3663"
+    ]
+  },
+  "b": {
+    "status": "training",
+    "updates": 200,
+    "completed_epochs": 0,
+    "error": null,
+    "scored": false,
+    "log_tail": [
+      "11/29 02:03:33 - mmengine - INFO - Epoch(train)  [1][140/332]  base_lr: 1.2500e-03 lr: 1.2498e-03  eta: 1:26:54  time: 0.2785  data_time: 0.0206  memory: 4627  grad_norm: 28.5273  loss: 5.7495  uncoupled_sonar/loss_cls: 1.0284  uncoupled_sonar/loss_bbox: 2.8401  uncoupled_sonar/loss_obj: 1.7386  kd/loss_bbox: 0.0855  kd/loss_obj: 0.0045  kd/loss_cls: 0.0525",
+      "11/29 02:03:38 - mmengine - INFO - Epoch(train)  [1][160/332]  base_lr: 1.2500e-03 lr: 1.2497e-03  eta: 1:25:37  time: 0.2775  data_time: 0.0213  memory: 4627  grad_norm: 28.6862  loss: 5.4889  uncoupled_sonar/loss_cls: 1.0179  uncoupled_sonar/loss_bbox: 2.7656  uncoupled_sonar/loss_obj: 1.5812  kd/loss_bbox: 0.0699  kd/loss_obj: 0.0044  kd/loss_cls: 0.0499",
+      "11/29 02:03:44 - mmengine - INFO - Epoch(train)  [1][180/332]  base_lr: 1.2500e-03 lr: 1.2497e-03  eta: 1:24:29  time: 0.2750  data_time: 0.0213  memory: 4627  grad_norm: 27.9586  loss: 5.2567  uncoupled_sonar/loss_cls: 1.0056  uncoupled_sonar/loss_bbox: 2.6902  uncoupled_sonar/loss_obj: 1.4470  kd/loss_bbox: 0.0612  kd/loss_obj: 0.0040  kd/loss_cls: 0.0487",
+      "11/29 02:03:50 - mmengine - INFO - Epoch(train)  [1][200/332]  base_lr: 1.2500e-03 lr: 1.2496e-03  eta: 1:23:49  time: 0.2853  data_time: 0.0207  memory: 4627  grad_norm: 27.2387  loss: 5.0447  uncoupled_sonar/loss_cls: 0.9760  uncoupled_sonar/loss_bbox: 2.6407  uncoupled_sonar/loss_obj: 1.3227  kd/loss_bbox: 0.0547  kd/loss_obj: 0.0039  kd/loss_cls: 0.0467"
+    ]
+  },
+  "preflight": {
+    "a/preflight/status.json": {
+      "status": "preflight_passed",
+      "name": "sonar-only-student-2655",
+      "gpu": "NVIDIA GeForce RTX 5090 D v2",
+      "counts": {
+        "train": 2655,
+        "val": 885
+      },
+      "steps_per_epoch": 332,
+      "total_updates": 16600,
+      "dataset_sha256": "cc9703fefe1cfb3093a9461081324a18684afef2c2b512169a2751870b37b8e7",
+      "source_freeze_sha256": "a5c24647cffc5679ca00970dacd088b1adc254083c95ca84cadd97a30b439476",
+      "checkpoint_sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760",
+      "camera_config_sha256": "53801bbfc245c57bac095006ba888b4d6b2ead9119ae0c2e3c4c0e114dfb2566",
+      "torch": "2.7.1+cu128",
+      "cuda": "12.8",
+      "precision": "FP32",
+      "seed": 0,
+      "batch": 8,
+      "epochs": 50,
+      "c_reference_run_sha256": "7cc90f8b1b248aa13ffb1dd0f620e11545e61ebad4000a68436f7c18d7755937",
+      "run_sha256": "19628057e9f1a1c765ee4104b7459202398b74690799cfe1a783607fe38e2414",
+      "updates": 0,
+      "completed_epochs": 0,
+      "checks": {
+        "initialization_strict_match": true,
+        "input_shape": [
+          8,
+          3,
+          640,
+          640
+        ],
+        "coverage": {
+          "train": [
+            [
+              [
+                0
+              ],
+              128,
+              603
+            ],
+            [
+              [
+                0
+              ],
+              128,
+              771
+            ],
+            [
+              [
+                0
+              ],
+              128,
+              780
+            ],
+            [
+              [
+                1
+              ],
+              128,
+              441
+            ],
+            [
+              [
+                2
+              ],
+              128,
+              441
+            ]
+          ],
+          "val": [
+            [
+              [
+                0
+              ],
+              128,
+              603
+            ],
+            [
+              [
+                0
+              ],
+              128,
+              780
+            ],
+            [
+              [
+                1
+              ],
+              128,
+              441
+            ],
+            [
+              [
+                2
+              ],
+              128,
+              441
+            ]
+          ]
+        },
+        "loss": 95.00311279296875,
+        "geometry_max_abs_error": 3.0517578125e-05,
+        "inference_passed": true,
+        "checkpoint_roundtrip": {
+          "raw_field": "ema_state_dict",
+          "ema_field": "state_dict",
+          "verified_against_live_models": true,
+          "raw_equals_ema": false
+        },
+        "formal_training": false,
+        "first_epoch_sampler_sha256": "c132ea3561f4e59d73dba9a3c145b78a88720f32dac5ca96c5bd34dfd6cc5808",
+        "full_loss": 94.97171020507812,
+        "full_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.8572309613227844,
+          "uncoupled_sonar/loss_bbox": 4.80816650390625,
+          "uncoupled_sonar/loss_obj": 89.30631256103516
+        },
+        "full_kd_losses": {},
+        "tail_loss": 95.2496109008789,
+        "tail_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.8931674957275391,
+          "uncoupled_sonar/loss_bbox": 4.828469276428223,
+          "uncoupled_sonar/loss_obj": 89.5279769897461
+        },
+        "tail_kd_losses": {},
+        "peak_cuda_mib": 3902,
+        "reserved_cuda_mib": 3922,
+        "tail_batch": 7
+      }
+    },
+    "b/preflight/status.json": {
+      "status": "preflight_passed",
+      "name": "sonar-yolox-kd-2655",
+      "gpu": "NVIDIA GeForce RTX 5090 D v2",
+      "counts": {
+        "train": 2655,
+        "val": 885
+      },
+      "steps_per_epoch": 332,
+      "total_updates": 16600,
+      "dataset_sha256": "cc9703fefe1cfb3093a9461081324a18684afef2c2b512169a2751870b37b8e7",
+      "source_freeze_sha256": "a5c24647cffc5679ca00970dacd088b1adc254083c95ca84cadd97a30b439476",
+      "checkpoint_sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760",
+      "camera_config_sha256": "53801bbfc245c57bac095006ba888b4d6b2ead9119ae0c2e3c4c0e114dfb2566",
+      "torch": "2.7.1+cu128",
+      "cuda": "12.8",
+      "precision": "FP32",
+      "seed": 0,
+      "batch": 8,
+      "epochs": 50,
+      "c_reference_run_sha256": "7cc90f8b1b248aa13ffb1dd0f620e11545e61ebad4000a68436f7c18d7755937",
+      "teacher_sha256": "b0716e1d9a577f40c16d7bc65d474ebbafdfcb4009fc1cb27e33feb0c084197c",
+      "teacher_config_sha256": "8b5d48c7a6b6014592e2088c32ddf123b9064c0dbc057702edbcd805df0b4153",
+      "run_sha256": "672bc7de489c65cb6c9fb06e3c0e7cbb9a86bc75040b23c97c4c02459d5a64fe",
+      "updates": 0,
+      "completed_epochs": 0,
+      "checks": {
+        "initialization_strict_match": true,
+        "input_shape": [
+          8,
+          3,
+          640,
+          640
+        ],
+        "coverage": {
+          "train": [
+            [
+              [
+                0
+              ],
+              128,
+              603
+            ],
+            [
+              [
+                0
+              ],
+              128,
+              771
+            ],
+            [
+              [
+                0
+              ],
+              128,
+              780
+            ],
+            [
+              [
+                1
+              ],
+              128,
+              441
+            ],
+            [
+              [
+                2
+              ],
+              128,
+              441
+            ]
+          ],
+          "val": [
+            [
+              [
+                0
+              ],
+              128,
+              603
+            ],
+            [
+              [
+                0
+              ],
+              128,
+              780
+            ],
+            [
+              [
+                1
+              ],
+              128,
+              441
+            ],
+            [
+              [
+                2
+              ],
+              128,
+              441
+            ]
+          ]
+        },
+        "loss": 95.00311279296875,
+        "geometry_max_abs_error": 3.0517578125e-05,
+        "inference_passed": true,
+        "checkpoint_roundtrip": {
+          "raw_field": "ema_state_dict",
+          "ema_field": "state_dict",
+          "verified_against_live_models": true,
+          "raw_equals_ema": false
+        },
+        "formal_training": false,
+        "first_epoch_sampler_sha256": "c132ea3561f4e59d73dba9a3c145b78a88720f32dac5ca96c5bd34dfd6cc5808",
+        "full_loss": 95.76220703125,
+        "full_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.8572309613227844,
+          "uncoupled_sonar/loss_bbox": 4.80816650390625,
+          "uncoupled_sonar/loss_obj": 89.30631256103516
+        },
+        "full_kd_losses": {
+          "kd/loss_bbox": 0.6761237978935242,
+          "kd/loss_obj": 0.019195489585399628,
+          "kd/loss_cls": 0.0951775535941124
+        },
+        "tail_loss": 96.05331420898438,
+        "tail_hard_losses": {
+          "uncoupled_sonar/loss_cls": 0.8931674957275391,
+          "uncoupled_sonar/loss_bbox": 4.828469276428223,
+          "uncoupled_sonar/loss_obj": 89.5279769897461
+        },
+        "tail_kd_losses": {
+          "kd/loss_bbox": 0.6896702647209167,
+          "kd/loss_obj": 0.01705600880086422,
+          "kd/loss_cls": 0.09697645902633667
+        },
+        "peak_cuda_mib": 4594,
+        "reserved_cuda_mib": 4660,
+        "tail_batch": 7
+      }
+    },
+    "launcher-pids.json": {
+      "a": 151950,
+      "b": 151951
+    }
+  }
+}

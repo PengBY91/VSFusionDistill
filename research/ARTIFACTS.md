@@ -1,5 +1,11 @@
 # 数据与本地产物
 
+<a id="workflow-local-artifacts"></a>
+
+## 2026-11-30 本地证据定位
+
+近期报告里指向本节的链接引用工作区的图像、视频、权重、运行日志或本次未纳入快照的历史证据。原目标路径按报告逐项保留在 [publication-link-rewrites.json](publication-link-rewrites.json)。近期复制的原始文件和发布时调整过链接或主机地址的文件均登记在 [publication-manifest.json](publication-manifest.json)。
+
 GitHub包含研究记录、脚本、冻结清单和精选结果；全量图像、视频、权重、原论文文件及旧浏览页的依赖资源继续保存在本地。本次没有建立这些大文件的公开下载地址。
 
 原始UXO来源：[官方仓库](https://github.com/dfki-ric/uxo-dataset2024) / [Zenodo v1.1](https://zenodo.org/records/13778485)。我方新增标注、筛选和划分不能用原始数据下载代替。

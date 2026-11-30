@@ -1,0 +1,12 @@
+{
+  "status": "completed",
+  "source": "frozen Test973",
+  "raw_sha256": "6b3654b6178dbea9bb51c8f40822a68c5b95c7de3c6d43efc3da962f92fb0a22",
+  "dataset_sha256": "f5e53a47bff9abc652bc81118983ab7f86b3574093526814b5e63946a9f25862",
+  "coco_sha256": "72e5774a341cfbfecd0085c9bedb4732b29df3388e3f0f59231986c5b4aeee17",
+  "processed_once": 973,
+  "metrics_sha256": "6cf003e079c051f89b40ccbe0a60d531d5661151e3d2982a1af008b117406b94",
+  "predictions_sha256": "75ab5f32edc15fb9b5d06b840412891afa3739286acb880548b3bee85cbdd613",
+  "torch": "2.7.1+cu128",
+  "cuda": "12.8"
+}

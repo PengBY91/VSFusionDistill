@@ -1,0 +1,276 @@
+{
+  "pooled": {
+    "mAP": 1.3542593487908495e-07,
+    "AP50": 4.514197829302832e-07,
+    "AP75": 0.0,
+    "APsmall": -1.0,
+    "APmedium": 0.0,
+    "APlarge": 1.8833916870857718e-07,
+    "AR1": 0.0,
+    "AR10": 0.0003225806451612903,
+    "AR100": 0.0003225806451612903,
+    "ARsmall": -1.0,
+    "ARmedium": 0.0,
+    "ARlarge": 0.00045454545454545455
+  },
+  "per_class": {
+    "100lbs_aircraft_bomb": {
+      "mAP": 4.0627780463725485e-07,
+      "AP50": 1.3542593487908497e-06,
+      "AP75": 0.0,
+      "APsmall": -1.0,
+      "APmedium": 0.0,
+      "APlarge": 5.650175061257315e-07,
+      "AR1": 0.0,
+      "AR10": 0.000967741935483871,
+      "AR100": 0.000967741935483871,
+      "ARsmall": -1.0,
+      "ARmedium": 0.0,
+      "ARlarge": 0.0013636363636363635
+    },
+    "mortar_shell": {
+      "mAP": 0.0,
+      "AP50": 0.0,
+      "AP75": 0.0,
+      "APsmall": -1.0,
+      "APmedium": 0.0,
+      "APlarge": 0.0,
+      "AR1": 0.0,
+      "AR10": 0.0,
+      "AR100": 0.0,
+      "ARsmall": -1.0,
+      "ARmedium": 0.0,
+      "ARlarge": 0.0
+    },
+    "incindiary_grenade": {
+      "mAP": 0.0,
+      "AP50": 0.0,
+      "AP75": 0.0,
+      "APsmall": -1.0,
+      "APmedium": 0.0,
+      "APlarge": 0.0,
+      "AR1": 0.0,
+      "AR10": 0.0,
+      "AR100": 0.0,
+      "ARsmall": -1.0,
+      "ARmedium": 0.0,
+      "ARlarge": 0.0
+    }
+  },
+  "per_recording": {
+    "2023-09-20_171105": {
+      "metrics": {
+        "mAP": 0.0,
+        "AP50": 0.0,
+        "AP75": 0.0,
+        "APsmall": -1.0,
+        "APmedium": 0.0,
+        "APlarge": 0.0,
+        "AR1": 0.0,
+        "AR10": 0.0,
+        "AR100": 0.0,
+        "ARsmall": -1.0,
+        "ARmedium": 0.0,
+        "ARlarge": 0.0
+      },
+      "images": 176,
+      "gt": 176,
+      "predictions": 1226
+    },
+    "2023-09-20_172513": {
+      "metrics": {
+        "mAP": 0.0,
+        "AP50": 0.0,
+        "AP75": 0.0,
+        "APsmall": -1.0,
+        "APmedium": -1.0,
+        "APlarge": 0.0,
+        "AR1": 0.0,
+        "AR10": 0.0,
+        "AR100": 0.0,
+        "ARsmall": -1.0,
+        "ARmedium": -1.0,
+        "ARlarge": 0.0
+      },
+      "images": 4,
+      "gt": 4,
+      "predictions": 28
+    },
+    "2023-09-20_172851": {
+      "metrics": {
+        "mAP": 0.004826732673267327,
+        "AP50": 0.01608910891089109,
+        "AP75": 0.0,
+        "APsmall": -1.0,
+        "APmedium": -1.0,
+        "APlarge": 0.004826732673267327,
+        "AR1": 0.0,
+        "AR10": 0.075,
+        "AR100": 0.075,
+        "ARsmall": -1.0,
+        "ARmedium": -1.0,
+        "ARlarge": 0.075
+      },
+      "images": 4,
+      "gt": 4,
+      "predictions": 27
+    },
+    "2023-09-21_101416": {
+      "metrics": {
+        "mAP": 0.0,
+        "AP50": 0.0,
+        "AP75": 0.0,
+        "APsmall": -1.0,
+        "APmedium": -1.0,
+        "APlarge": 0.0,
+        "AR1": 0.0,
+        "AR10": 0.0,
+        "AR100": 0.0,
+        "ARsmall": -1.0,
+        "ARmedium": -1.0,
+        "ARlarge": 0.0
+      },
+      "images": 120,
+      "gt": 120,
+      "predictions": 1832
+    },
+    "2023-09-21_101622": {
+      "metrics": {
+        "mAP": 0.0,
+        "AP50": 0.0,
+        "AP75": 0.0,
+        "APsmall": -1.0,
+        "APmedium": 0.0,
+        "APlarge": 0.0,
+        "AR1": 0.0,
+        "AR10": 0.0,
+        "AR100": 0.0,
+        "ARsmall": -1.0,
+        "ARmedium": 0.0,
+        "ARlarge": 0.0
+      },
+      "images": 146,
+      "gt": 146,
+      "predictions": 1867
+    },
+    "2023-09-21_120653": {
+      "metrics": {
+        "mAP": 0.0,
+        "AP50": 0.0,
+        "AP75": 0.0,
+        "APsmall": -1.0,
+        "APmedium": 0.0,
+        "APlarge": 0.0,
+        "AR1": 0.0,
+        "AR10": 0.0,
+        "AR100": 0.0,
+        "ARsmall": -1.0,
+        "ARmedium": 0.0,
+        "ARlarge": 0.0
+      },
+      "images": 68,
+      "gt": 68,
+      "predictions": 1287
+    },
+    "2023-09-21_120912": {
+      "metrics": {
+        "mAP": 0.0,
+        "AP50": 0.0,
+        "AP75": 0.0,
+        "APsmall": -1.0,
+        "APmedium": 0.0,
+        "APlarge": 0.0,
+        "AR1": 0.0,
+        "AR10": 0.0,
+        "AR100": 0.0,
+        "ARsmall": -1.0,
+        "ARmedium": 0.0,
+        "ARlarge": 0.0
+      },
+      "images": 59,
+      "gt": 59,
+      "predictions": 1125
+    },
+    "2023-09-21_121124": {
+      "metrics": {
+        "mAP": 0.0,
+        "AP50": 0.0,
+        "AP75": 0.0,
+        "APsmall": -1.0,
+        "APmedium": 0.0,
+        "APlarge": 0.0,
+        "AR1": 0.0,
+        "AR10": 0.0,
+        "AR100": 0.0,
+        "ARsmall": -1.0,
+        "ARmedium": 0.0,
+        "ARlarge": 0.0
+      },
+      "images": 164,
+      "gt": 164,
+      "predictions": 2762
+    },
+    "2023-09-21_121327": {
+      "metrics": {
+        "mAP": 0.0,
+        "AP50": 0.0,
+        "AP75": 0.0,
+        "APsmall": -1.0,
+        "APmedium": 0.0,
+        "APlarge": 0.0,
+        "AR1": 0.0,
+        "AR10": 0.0,
+        "AR100": 0.0,
+        "ARsmall": -1.0,
+        "ARmedium": 0.0,
+        "ARlarge": 0.0
+      },
+      "images": 178,
+      "gt": 178,
+      "predictions": 3066
+    },
+    "2023-09-21_155609": {
+      "metrics": {
+        "mAP": 0.0,
+        "AP50": 0.0,
+        "AP75": 0.0,
+        "APsmall": -1.0,
+        "APmedium": 0.0,
+        "APlarge": 0.0,
+        "AR1": 0.0,
+        "AR10": 0.0,
+        "AR100": 0.0,
+        "ARsmall": -1.0,
+        "ARmedium": 0.0,
+        "ARlarge": 0.0
+      },
+      "images": 57,
+      "gt": 57,
+      "predictions": 779
+    },
+    "2023-09-21_160146": {
+      "metrics": {
+        "mAP": 0.0,
+        "AP50": 0.0,
+        "AP75": 0.0,
+        "APsmall": -1.0,
+        "APmedium": 0.0,
+        "APlarge": 0.0,
+        "AR1": 0.0,
+        "AR10": 0.0,
+        "AR100": 0.0,
+        "ARsmall": -1.0,
+        "ARmedium": 0.0,
+        "ARlarge": 0.0
+      },
+      "images": 69,
+      "gt": 69,
+      "predictions": 922
+    }
+  },
+  "counts": {
+    "images": 1045,
+    "gt": 1045,
+    "predictions": 14921
+  }
+}

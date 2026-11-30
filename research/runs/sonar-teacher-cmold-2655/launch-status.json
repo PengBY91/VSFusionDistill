@@ -1,0 +1,44 @@
+{
+  "t": {
+    "status": "completed",
+    "updates": 16600,
+    "completed_epochs": 50,
+    "error": null,
+    "tail": [
+      " Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = -1.000",
+      " Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.682",
+      " Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.723",
+      "11/29 01:19:26 - mmengine - INFO - Saving checkpoint at 50 epochs"
+    ]
+  },
+  "c": {
+    "status": "completed",
+    "updates": 16600,
+    "completed_epochs": 50,
+    "error": null,
+    "tail": [
+      " Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = -1.000",
+      " Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.649",
+      " Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.755",
+      "11/29 01:23:16 - mmengine - INFO - Saving checkpoint at 50 epochs"
+    ]
+  },
+  "exit": {
+    "exit_code": 0,
+    "phase": "completed"
+  },
+  "pids": {
+    "t": 141572,
+    "c": 141573
+  },
+  "memory": {
+    "reserved_mib": {
+      "t": 7284,
+      "c": 4830
+    },
+    "free_mib": 23648,
+    "margin_mib": 1536
+  },
+  "gpu": "436 MiB, 23599 MiB, 1 %",
+  "compute": []
+}

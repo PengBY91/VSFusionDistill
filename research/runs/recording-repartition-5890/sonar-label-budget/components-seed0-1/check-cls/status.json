@@ -1,0 +1,20 @@
+{
+  "status": "preflight_passed",
+  "steps": 0,
+  "group": "b",
+  "budget": 1800,
+  "seed": 0,
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "torch": "2.7.1+cu128",
+  "cuda": "12.8",
+  "batch": 8,
+  "total_updates": 450,
+  "schedule_sha256": "a101bd7b2b63d70aa8d4da4ecb6829f1dd3402a45021a3044e9660759ae7d38b",
+  "dataset_sha256": "11c51198662901ea62af9b35cb1284c2b860d57e84f9d83414ed5f6c4ff9e4a9",
+  "teacher_sha256": "51cffed4fd85670567ed5dd2fbd9ad4c8aa15ce72488b24b6f28216b1d986462",
+  "component": "cls",
+  "initialization_sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760",
+  "code_sha256": "96a0bb140ab71d9662953fca3c21c1afc919006ab9a84fa27d74bc6e2cb0c84f",
+  "test_content_read": false,
+  "initial_student_sha256": "3aa662352b75573dc37871a0fdbc2f50e487526398af012b0ae78bfc54036700"
+}

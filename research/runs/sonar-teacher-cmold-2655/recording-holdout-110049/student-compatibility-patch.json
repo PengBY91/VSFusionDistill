@@ -1,0 +1,12 @@
+{
+  "reason": "check the actual fold size at epoch end and count only active KD losses",
+  "original": {
+    "scripts/run_sonar_teacher_cmold_2655.py": "f962a01f977d72247b9e2d486e928a03d14adc778b1f642ed8897722473e4243",
+    "scripts/sonar_2655_combinations_runtime.py": "7ca068be194ad2119e0a8ce5f9f5666b6afd480610d4b4cfb69e73156a9865c7"
+  },
+  "installed": {
+    "scripts/run_sonar_teacher_cmold_2655.py": "b0c64f4d2b56da9682123aff06d834c82fe2b588eb8b8674797367a6e13d37d1",
+    "scripts/sonar_2655_combinations_runtime.py": "a4a3c7397248b850a7ab73247f61294eb473fa5d82d70b8169c3d1a27f8fb6bb"
+  },
+  "queue_phase": "camera-train"
+}

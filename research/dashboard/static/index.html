@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UXO · 训练监控</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<aside class="sidebar">
+  <a class="brand" href="/" aria-label="训练监控首页"><span class="brand-mark">U<span>×</span>O</span><span>研究工作台<small>UNDERWATER DETECTION</small></span></a>
+  <div class="nav-label">实验目录 <span id="run-count">—</span></div>
+  <label class="search"><span>⌕</span><input id="search" type="search" placeholder="搜索训练记录" aria-label="搜索训练记录"></label>
+  <button id="comparisons-nav" class="nav-run legacy-entry" data-id="comparisons"><span><strong>实验对比</strong></span></button>
+  <div class="nav-sub">运行与排队</div><div id="current-nav" class="run-nav"><p class="nav-empty">正在连接数据源…</p></div>
+  <button id="legacy-results-nav" class="nav-run legacy-entry" data-id="legacy-results"><span><strong>旧工具实验结果</strong><small>B0 / Bcam / B2 · 教师对比 · 评测归档</small></span></button>
+  <details class="history" open><summary title="按开始时间倒序，按北京时间分组">历史训练 <span id="history-count">0</span></summary><div id="history-nav" class="run-nav"></div><button id="history-toggle" class="nav-run" type="button" hidden>查看全部</button></details>
+  <div class="side-foot"><span class="foot-dot"></span>只读监控<small>UXO · Camera / Sonar</small></div>
+</aside>
+<div class="workspace">
+  <header class="topbar"><div><span class="breadcrumb">UXO</span><span class="slash">/</span><span id="page-label">训练监控</span></div><div class="refresh-controls"><span id="sync-status" role="status">连接中</span><button id="pause" class="icon-button" title="暂停自动刷新">暂停刷新</button><button id="refresh" class="outline-button">↻ 立即刷新</button></div></header>
+  <main>
+    <div id="network-error" role="alert" hidden></div>
+    <div id="monitor-view">
+      <section class="page-intro"><div><h1>运行与排队</h1></div><div class="intro-note"><span class="live-dot"></span>本地约每 5 秒 · 远端约每 60 秒</div></section>
+      <section id="sonar-combination-overview" class="detail-section comparison-section" aria-label="Train2655 组合队列" hidden></section>
+      <section id="current-cards" class="current-cards" aria-label="运行与排队概览"><div class="empty-panel">正在读取本地与远端的训练记录…</div></section>
+      <section class="detail-section" aria-label="选中实验详情">
+        <div id="detail-heading" class="detail-heading"><h2>训练详情</h2></div>
+        <nav class="tabs" aria-label="实验详情"><button class="active" data-panel="monitor" aria-selected="true">训练过程</button><button data-panel="validation" aria-selected="false">验证结果</button><button data-panel="recipe" aria-selected="false">数据与配方</button><button data-panel="logs" aria-selected="false">运行日志</button></nav>
+        <div id="detail-content" aria-live="polite"><div class="empty-panel">正在读取详情…</div></div>
+      </section>
+      <footer>进度来自训练迭代。验证页显示已落盘的 actual raw 指标与对应轮次。</footer>
+    </div>
+    <div id="comparison-view" hidden>
+      <section class="page-intro"><h1>实验对比</h1></section>
+      <div id="comparison-content"></div>
+    </div>
+  </main>
+</div>
+<script src="/legacy.js"></script><script src="/app.js"></script>
+</body></html>

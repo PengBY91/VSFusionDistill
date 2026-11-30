@@ -1,0 +1,179 @@
+{
+  "parent": "DataSet/paired_scene_coverage_compact/recording-repartition",
+  "parent_input_sha256": {
+    "freeze.json": "82753b117cbc0b32f34f95d8696467005188fa0b4ddd159fb9c11afd43568599",
+    "verification.json": "218750aa990633411c7ff34002469a28c88ec069e8ecdbcdb97cdb43e5acc07b",
+    "recordings.json": "540bbe56825ee704768b8bf368ffce1148c11520c7a26bcfb8872d17f52d015f",
+    "train.txt": "54809d3db6de00d11acb50a3e52425e0791472df147c3f30c7c5e11c109728f0",
+    "camera_train_coco.json": "ebac8fb41a626325df5c6d54bc91293bd85ce9e61e17ced96ed19d5c58b42531",
+    "sonar_train_coco.json": "e2070930dfcbbe562c78d1eb2826722941a67b9221a74df7f9f38d5ddab92380",
+    "val.txt": "789a186c5b88b70346855a6023a57fed0d7fb8d60d67875f234402c51385e38a",
+    "camera_val_coco.json": "7cb122fcb5a76ba2b6ee3b75bff356874080e4f067bda3b43834eab8f3f597c9",
+    "sonar_val_coco.json": "f95518bac67cc72a453a0d38f14083c5b8f19e37263ef595e59489db4330778e",
+    "test.txt": "0162e71eb4375d69dac28e46e3dd86e48be9a2b2046acdebbed1b03aeb0ac968",
+    "camera_test_coco.json": "eeb1736f9b26c5d88fe94d8501b0d5eaba91b3b8496ee6f35944d5a9671dbe1c",
+    "sonar_test_coco.json": "20a21b05684e9fccc117a627ed9d43ea964650cb4caad4901d370a7ab14420b2"
+  },
+  "maximum_pairs_per_recording": 90,
+  "roles": {
+    "train": {
+      "pairs": 2465,
+      "recordings": 32,
+      "scenes": {
+        "100lbs_aircraft_bomb|standard|L_to_R": [
+          "2023-09-20_175000",
+          "2023-09-20_175506",
+          "2023-09-20_175703",
+          "2023-09-20_175905",
+          "2023-09-20_180126",
+          "2023-09-20_180506",
+          "2023-09-20_180722",
+          "2023-09-20_181139"
+        ],
+        "100lbs_aircraft_bomb|standard|flyby": [
+          "2023-09-20_182317"
+        ],
+        "mortar_shell|standard|L_to_R": [
+          "2023-09-21_102909",
+          "2023-09-21_103140",
+          "2023-09-21_103407",
+          "2023-09-21_103728",
+          "2023-09-21_103927",
+          "2023-09-21_104749",
+          "2023-09-21_105017",
+          "2023-09-21_105230"
+        ],
+        "mortar_shell|standard|flyby": [
+          "2023-09-21_105856",
+          "2023-09-21_110049"
+        ],
+        "incindiary_grenade|standard|L_to_R": [
+          "2023-09-21_121539",
+          "2023-09-21_122337",
+          "2023-09-21_122608",
+          "2023-09-21_122855",
+          "2023-09-21_123500",
+          "2023-09-21_123841",
+          "2023-09-21_124039",
+          "2023-09-21_124241",
+          "2023-09-21_124440"
+        ],
+        "incindiary_grenade|standard|flyby": [
+          "2023-09-21_124735",
+          "2023-09-21_124915"
+        ],
+        "100lbs_aircraft_bomb|floor|ellipse": [
+          "2023-09-21_160551"
+        ],
+        "100lbs_aircraft_bomb|floor|flyby": [
+          "2023-09-21_161916"
+        ]
+      },
+      "new_pairs": 58,
+      "classes": {
+        "100lbs_aircraft_bomb": 916,
+        "mortar_shell": 640,
+        "incindiary_grenade": 909
+      }
+    },
+    "val": {
+      "pairs": 735,
+      "recordings": 11,
+      "scenes": {
+        "100lbs_aircraft_bomb|standard|L_to_R": [
+          "2023-09-20_171105",
+          "2023-09-20_172513",
+          "2023-09-20_172851"
+        ],
+        "mortar_shell|standard|L_to_R": [
+          "2023-09-21_101416",
+          "2023-09-21_101622"
+        ],
+        "incindiary_grenade|standard|L_to_R": [
+          "2023-09-21_120653",
+          "2023-09-21_120912",
+          "2023-09-21_121124",
+          "2023-09-21_121327"
+        ],
+        "100lbs_aircraft_bomb|floor|ellipse": [
+          "2023-09-21_155609",
+          "2023-09-21_160146"
+        ]
+      },
+      "new_pairs": 24,
+      "classes": {
+        "100lbs_aircraft_bomb": 248,
+        "mortar_shell": 180,
+        "incindiary_grenade": 307
+      }
+    },
+    "test": {
+      "pairs": 693,
+      "recordings": 13,
+      "scenes": {
+        "100lbs_aircraft_bomb|standard|L_to_R": [
+          "2023-09-20_173615",
+          "2023-09-20_174200",
+          "2023-09-20_174439",
+          "2023-09-20_174711"
+        ],
+        "mortar_shell|standard|L_to_R": [
+          "2023-09-21_101840",
+          "2023-09-21_102106",
+          "2023-09-21_102500",
+          "2023-09-21_102700"
+        ],
+        "incindiary_grenade|standard|flyby": [
+          "2023-09-21_125048",
+          "2023-09-21_125236"
+        ],
+        "incindiary_grenade|standard|L_to_R": [
+          "2023-09-21_125545",
+          "2023-09-21_125924"
+        ],
+        "100lbs_aircraft_bomb|floor|flyby": [
+          "2023-09-21_162055"
+        ]
+      },
+      "new_pairs": 72,
+      "classes": {
+        "100lbs_aircraft_bomb": 280,
+        "mortar_shell": 209,
+        "incindiary_grenade": 204
+      }
+    }
+  },
+  "builder_sha256": "e7da526d042226c311df1bd2d6fedbd9ebb54241c83e98e18bfb69081a84ef3f",
+  "manifest_sha256": {
+    "camera_test_coco.json": "0e3c81dcc3f14296c4fd5672d7c40e49a09ccce0656218abbe69551faf772cce",
+    "camera_train_coco.json": "6904bb29c3e7f1b62325d108c38ab3d02a2e21927901f7a8e9c17d094fedd97b",
+    "camera_val_coco.json": "03ab0c366b387c9f9baf3159489a1203b768ff3a42fba33686f17b4f4bb60ca3",
+    "pairs.jsonl": "7d1bd6ab41d15126ce7fdb1b4b8ff948a82e156a3efac8b092d0752a68956793",
+    "recordings.csv": "bf12d5176c89de6884ed223340f07d56b92a325705607fe8971e1693867512c6",
+    "recordings.json": "729b37a114d5af084f66199061aa5e01c16fa3edd8555f45a11664ba25eea1dd",
+    "review/candidates.json": "c4556a50ee88fac3b91cb991cdabb20ccf5260f34d3c82e8f0023414b40b8178",
+    "review/independent-camera-decodes.json": "b726a87de3ba58d1cfa3c1eb6375e05858bd6a8948614b69897ca901c2688ee4",
+    "review/review-decisions.json": "c839fde21ab257caf969499ded42e4be9f4d49c87db51aedc3c723235f1e91c8",
+    "review/sheets/2023-09-20_172513.jpg": "128b3d672a39ae43d7155cd9b6efcda06970dbb927c28d39110a74f34dd2fbd4",
+    "review/sheets/2023-09-20_172851.jpg": "888d8faf50c5f45960185bd5f5f0a2ecfe921a1b77c3204982dd9a151a01a4c7",
+    "review/sheets/2023-09-20_173615.jpg": "47f3a4662ce0539ff2c8cfd1a48650ce11d23197d25e2dcba3a69a3cc0dd9f1f",
+    "review/sheets/2023-09-20_174711.jpg": "fd9c25b8246a2bb2828980e8bc0acf5cc379c193db0f12834a454fe6e2991ff3",
+    "review/sheets/2023-09-20_175703.jpg": "a282b18859265d06427ebf3f3381ce66c767171fa0679623ed4f591eb501b392",
+    "review/sheets/2023-09-21_102106.jpg": "5683337abddcc5de21eeb791470c14dbb530a21354066bf7fe4a772b1efd37e0",
+    "review/sheets/2023-09-21_102700.jpg": "c4cf7ca9c8701503ac7993c532369dea827985015d7437dc374630cfdbfaa548",
+    "review/sheets/2023-09-21_102909.jpg": "d955de2eb0ff7fe49764a61957bceb516d3bbaa86404a9c98b8fd8978ca4f1e0",
+    "review/sheets/2023-09-21_103407.jpg": "188a634ad97cad4e2ebe8bea608b4b7c94bffc714ed84f1d8e51358dcf2ce507",
+    "review/sheets/2023-09-21_105856.jpg": "9544badf1aa4d4f68c440c8a91cb7a34d40b4609d042b450c70db46d1756b6d5",
+    "review/sheets/2023-09-21_110049.jpg": "7f7cb61d0ba2f57367b99cc0d5d052bdfa176dfe4ba6ad6417448e86b7344ce9",
+    "review/sheets/2023-09-21_122337.jpg": "489ddd47b98ff85d94b47dc9fd529deb193d34fa2f15c046da69db6a207fd5d4",
+    "review/sheets/2023-09-21_125236.jpg": "f9121c9492c4624e979d9e206934e39c35769e767a91bf29447327c4b9c4baa7",
+    "review/sheets/2023-09-21_125545.jpg": "e6993b0869668266d2318f85ff6feda90a8a7dff53784986aa1c42f60f75cbb3",
+    "review/sheets/2023-09-21_162055.jpg": "312a3bbbf045d703212faf12fd3bd9fa74e50454b808cc6ff87a3d98beafa205",
+    "sonar_test_coco.json": "aaa313b4be3f8e25d87ae8e592e32ffe0cd8670a1fb2b0b5b5cf53865ba7a22b",
+    "sonar_train_coco.json": "46393d8ce2bc367ab9d2343f4fb4a6c7df9d747575383475722e7c3670ff0ef5",
+    "sonar_val_coco.json": "9be520f5d6fe80f1904722bf26f27768b9f18a919d2649ee560609eb901861d4",
+    "test.txt": "8140c99106eb983385c0edb3aa5a2be3030b783431527887308d367595ac3ad7",
+    "train.txt": "2b1508f322948a55d6809efa51b352104dbf6161e26aecd8c1aaf68b7b26ef3c",
+    "val.txt": "f2cdb142b4faa2f765842633e38981f36d77d72ad1ab5fd6afcf7b447aa911bf"
+  }
+}

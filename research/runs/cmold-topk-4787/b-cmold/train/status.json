@@ -1,0 +1,35 @@
+{
+  "status": "completed",
+  "name": "cmold-topk-4787",
+  "run_sha256": "df3f077b277d49e6e08ceea18d7c4b35f46ece1a98b9b4df5b59a0d51f1b8770",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "counts": {
+    "train": 4787,
+    "val": 445
+  },
+  "epochs": 50,
+  "steps_per_epoch": 599,
+  "total_updates": 29950,
+  "distillation": true,
+  "augmentation": "无",
+  "initialization_sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760",
+  "dataset_sha256": "49d60997c86d87a2157d9e0728364714ecbddde84b2297e500c6563b7dabd735",
+  "checkpoint_selection": "第 50 轮 actual raw",
+  "training_started_at": "2026-11-27T15:45:27.617586+00:00",
+  "raw_sha256": "7ccc94b68cfdcbd4e7485657806130f9e6b1364cfba9cb5612473ff2acdf0456",
+  "val_pooled": {
+    "mAP": 0.4502817472880724,
+    "AP50": 0.7553468674164482,
+    "AP75": 0.49298341190346706,
+    "APsmall": 0.28316831683168314,
+    "APmedium": 0.3616654489391912,
+    "APlarge": 0.5970490669146525,
+    "AR1": 0.5616356140914446,
+    "AR10": 0.5649689474247778,
+    "AR100": 0.5649689474247778,
+    "ARsmall": 0.27999999999999997,
+    "ARmedium": 0.46445199718341806,
+    "ARlarge": 0.6555555555555554
+  },
+  "completed_at": "2026-11-27T18:00:35.138653+00:00"
+}

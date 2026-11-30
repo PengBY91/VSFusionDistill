@@ -1,5 +1,21 @@
 # 模型 baseline 结果
 
+## Train2655 / Val885 / Test885（2026-11-30）
+
+第 50 轮 actual raw。相机与声呐各用本模态图像和真值框。T/A/B/C 第一轮均为 seed 0。
+
+| 模型 | 模态 | Val885 mAP | Test885 mAP |
+|---|---|---:|---:|
+| 相机 YOLOX-M | 相机 | 89.53% | 77.43% |
+| T · 纯声呐 YOLOX-M | 声呐 | 59.12% | 49.84% |
+| A · 纯声呐 YOLOX-S | 声呐 | 58.88% | 50.11% |
+| B · 同模态 KD | 声呐 | 60.80% | 50.72% |
+| C · CMOLD 多候选 | 声呐 | 54.70% | 50.28% |
+
+[相机结果](runs/camera-teacher-train2655-val885/README.md) · [声呐首轮](runs/sonar-teacher-cmold-2655/test885/README.md) · [两 seed 的原图／镜像分块](runs/sonar-teacher-cmold-2655/combinations/test885/README.md)
+
+下列 4,787 版结果及 CSV 保留各自的冻结划分和权重口径。另有 [Train4787 同卡多候选 A/B](runs/cmold-topk-4787/README.md)，与历史单模型成绩分列。
+
 ## 当前 4,787 Train / Val445 / Test608（2026-11-20）
 
 单位为 %，mAP 为 pooled COCO AP@[.5:.95]。各模型采用 seed 0 和第 50 轮 actual raw。相机 S/L 使用 OpenMMLab COCO 初始化，M 使用转换后的 YOLOX 作者 COCO 权重。相机 M 的 Val445 / Test608 由存档预测重组复算。相机 S/L 和纯声呐 S 的 Test608 来自末轮权重补测。

@@ -1,0 +1,12 @@
+{
+  "remote": "/root/wzl/sonar-2655-kd-mechanisms",
+  "task": "UXOSonar2655KDMechanisms",
+  "payload_sha256": {
+    "scripts/run_sonar_teacher_cmold_2655.py": "c7296cef0084f580858dbe045af18e535c91eae70685b0641004b9b47c82bed0",
+    "scripts/sonar_2655_combinations_runtime.py": "7ca068be194ad2119e0a8ce5f9f5666b6afd480610d4b4cfb69e73156a9865c7",
+    "scripts/train_sonar_2655_fusion_teacher.py": "5759bfcf03b0f867bff8dd3d2cc2d0d41c4c7a65e7ee749adcaf6fc3257aca96",
+    "scripts/run_sonar_2655_kd_mechanisms.py": "1bf17c3286448b28a9acacc6eb06036fab7d8ca0dcd9f21c0fb44731da6aa616",
+    "protocol.md": "84f2d7024ef1f1db23ef1b7cd28a9170133c340854fd50b98ef2cfb2b83af330",
+    "run.sh": "28165ad0d20b2bda9da8904b60092d5a995889bda88e0588554820ff54f4a22a"
+  }
+}

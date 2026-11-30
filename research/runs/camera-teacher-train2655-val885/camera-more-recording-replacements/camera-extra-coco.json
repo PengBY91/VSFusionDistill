@@ -1,0 +1,140 @@
+{
+  "images": [
+    {
+      "id": 1256,
+      "file_name": "camera/2023-09-20_173329_0523.jpg",
+      "width": 640,
+      "height": 360,
+      "sample": "2023-09-20_173329_0523",
+      "recording": "2023-09-20_173329",
+      "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+      "scene_id": "100lbs_aircraft_bomb|standard|L_to_R",
+      "group_id": "2023-09-20_173329"
+    },
+    {
+      "id": 1257,
+      "file_name": "camera/2023-09-21_100927_0438.jpg",
+      "width": 640,
+      "height": 360,
+      "sample": "2023-09-21_100927_0438",
+      "recording": "2023-09-21_100927",
+      "scene": "mortar_shell|standard|L_to_R",
+      "scene_id": "mortar_shell|standard|L_to_R",
+      "group_id": "2023-09-21_100927"
+    },
+    {
+      "id": 1258,
+      "file_name": "camera/2023-09-21_101131_0493.jpg",
+      "width": 640,
+      "height": 360,
+      "sample": "2023-09-21_101131_0493",
+      "recording": "2023-09-21_101131",
+      "scene": "mortar_shell|standard|L_to_R",
+      "scene_id": "mortar_shell|standard|L_to_R",
+      "group_id": "2023-09-21_101131"
+    },
+    {
+      "id": 1259,
+      "file_name": "camera/2023-09-21_110229_0234.jpg",
+      "width": 640,
+      "height": 360,
+      "sample": "2023-09-21_110229_0234",
+      "recording": "2023-09-21_110229",
+      "scene": "mortar_shell|standard|flyby",
+      "scene_id": "mortar_shell|standard|flyby",
+      "group_id": "2023-09-21_110229"
+    },
+    {
+      "id": 1260,
+      "file_name": "camera/2023-09-21_110411_0331.jpg",
+      "width": 640,
+      "height": 360,
+      "sample": "2023-09-21_110411_0331",
+      "recording": "2023-09-21_110411",
+      "scene": "mortar_shell|standard|flyby",
+      "scene_id": "mortar_shell|standard|flyby",
+      "group_id": "2023-09-21_110411"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1256,
+      "image_id": 1256,
+      "category_id": 1,
+      "bbox": [
+        205,
+        155,
+        254,
+        107
+      ],
+      "area": 27178,
+      "iscrowd": 0
+    },
+    {
+      "id": 1257,
+      "image_id": 1257,
+      "category_id": 2,
+      "bbox": [
+        174,
+        238,
+        246,
+        58
+      ],
+      "area": 14268,
+      "iscrowd": 0
+    },
+    {
+      "id": 1258,
+      "image_id": 1258,
+      "category_id": 2,
+      "bbox": [
+        179,
+        239,
+        242,
+        51
+      ],
+      "area": 12342,
+      "iscrowd": 0
+    },
+    {
+      "id": 1259,
+      "image_id": 1259,
+      "category_id": 2,
+      "bbox": [
+        286,
+        150,
+        58,
+        200
+      ],
+      "area": 11600,
+      "iscrowd": 0
+    },
+    {
+      "id": 1260,
+      "image_id": 1260,
+      "category_id": 2,
+      "bbox": [
+        278,
+        70,
+        64,
+        246
+      ],
+      "area": 15744,
+      "iscrowd": 0
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "100lbs_aircraft_bomb"
+    },
+    {
+      "id": 2,
+      "name": "mortar_shell"
+    },
+    {
+      "id": 3,
+      "name": "incindiary_grenade"
+    }
+  ]
+}

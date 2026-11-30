@@ -1,0 +1,21 @@
+{
+  "status": "preflight_passed",
+  "name": "kd-clear",
+  "run_sha256": "d6783e56cbefac97e0cd283bb18e84cadcc9b4d8713e9b85fa7301a7c2816ead",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "counts": {
+    "train": 4787,
+    "val": 445
+  },
+  "steps": 29950,
+  "checks": {
+    "same_a_sampler_order": true,
+    "exact_a_detection_losses": true,
+    "strict_coco_backbone_neck": true,
+    "teacher_parameters_and_bn_unchanged": true,
+    "sonar_only_inference": true,
+    "correct_kl_and_batch_mean": true,
+    "padding_mask_and_cross_position": true,
+    "peak_cuda_mib": 4081.5
+  }
+}

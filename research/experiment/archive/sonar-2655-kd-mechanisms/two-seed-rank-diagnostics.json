@@ -1,0 +1,286 @@
+{
+  "device": "cuda",
+  "val_gt_sha256": "dc6bc34cd78022a463c62f06750899634e078d28cf8115c701eb42d1aff0ddf5",
+  "groups": {
+    "seed-0/a-flip": {
+      "original": {
+        "frames": 885,
+        "teacher_no_pair": 0,
+        "students_no_pair": 1,
+        "matched_ranks": 7923,
+        "rank_iou50": 7729,
+        "rank_iou75": 6183,
+        "rank_class_correct": 7708,
+        "rank_teacher_wrong_class": 34,
+        "rank_teacher_obj90_student_iou_below_50": 174,
+        "top1_iou50_class_correct": 862,
+        "any_rank_iou75_class_correct": 747
+      },
+      "mirror": {
+        "frames": 885,
+        "teacher_no_pair": 0,
+        "students_no_pair": 0,
+        "matched_ranks": 7952,
+        "rank_iou50": 7790,
+        "rank_iou75": 6323,
+        "rank_class_correct": 7740,
+        "rank_teacher_wrong_class": 33,
+        "rank_teacher_obj90_student_iou_below_50": 139,
+        "top1_iou50_class_correct": 859,
+        "any_rank_iou75_class_correct": 769
+      }
+    },
+    "seed-0/c-flip": {
+      "original": {
+        "frames": 885,
+        "teacher_no_pair": 0,
+        "students_no_pair": 13,
+        "matched_ranks": 7904,
+        "rank_iou50": 7686,
+        "rank_iou75": 6243,
+        "rank_class_correct": 7855,
+        "rank_teacher_wrong_class": 33,
+        "rank_teacher_obj90_student_iou_below_50": 200,
+        "top1_iou50_class_correct": 851,
+        "any_rank_iou75_class_correct": 743
+      },
+      "mirror": {
+        "frames": 885,
+        "teacher_no_pair": 0,
+        "students_no_pair": 8,
+        "matched_ranks": 7804,
+        "rank_iou50": 7650,
+        "rank_iou75": 6400,
+        "rank_class_correct": 7762,
+        "rank_teacher_wrong_class": 35,
+        "rank_teacher_obj90_student_iou_below_50": 144,
+        "top1_iou50_class_correct": 859,
+        "any_rank_iou75_class_correct": 765
+      }
+    },
+    "seed-0/f-flip": {
+      "original": {
+        "frames": 885,
+        "teacher_no_pair": 0,
+        "students_no_pair": 1,
+        "matched_ranks": 7988,
+        "rank_iou50": 7752,
+        "rank_iou75": 6659,
+        "rank_class_correct": 7746,
+        "rank_teacher_wrong_class": 33,
+        "rank_teacher_obj90_student_iou_below_50": 208,
+        "top1_iou50_class_correct": 846,
+        "any_rank_iou75_class_correct": 766
+      },
+      "mirror": {
+        "frames": 885,
+        "teacher_no_pair": 0,
+        "students_no_pair": 1,
+        "matched_ranks": 7977,
+        "rank_iou50": 7707,
+        "rank_iou75": 6515,
+        "rank_class_correct": 7606,
+        "rank_teacher_wrong_class": 33,
+        "rank_teacher_obj90_student_iou_below_50": 234,
+        "top1_iou50_class_correct": 820,
+        "any_rank_iou75_class_correct": 761
+      }
+    },
+    "seed-0/c-obj-flip": {
+      "original": {
+        "frames": 885,
+        "teacher_no_pair": 0,
+        "students_no_pair": 1,
+        "matched_ranks": 7952,
+        "rank_iou50": 7775,
+        "rank_iou75": 6410,
+        "rank_class_correct": 7629,
+        "rank_teacher_wrong_class": 35,
+        "rank_teacher_obj90_student_iou_below_50": 164,
+        "top1_iou50_class_correct": 852,
+        "any_rank_iou75_class_correct": 766
+      },
+      "mirror": {
+        "frames": 885,
+        "teacher_no_pair": 0,
+        "students_no_pair": 0,
+        "matched_ranks": 7909,
+        "rank_iou50": 7738,
+        "rank_iou75": 6380,
+        "rank_class_correct": 7608,
+        "rank_teacher_wrong_class": 36,
+        "rank_teacher_obj90_student_iou_below_50": 155,
+        "top1_iou50_class_correct": 853,
+        "any_rank_iou75_class_correct": 765
+      }
+    },
+    "seed-0/c-cls-flip": {
+      "original": {
+        "frames": 885,
+        "teacher_no_pair": 0,
+        "students_no_pair": 1,
+        "matched_ranks": 7785,
+        "rank_iou50": 7548,
+        "rank_iou75": 6155,
+        "rank_class_correct": 6982,
+        "rank_teacher_wrong_class": 34,
+        "rank_teacher_obj90_student_iou_below_50": 222,
+        "top1_iou50_class_correct": 782,
+        "any_rank_iou75_class_correct": 685
+      },
+      "mirror": {
+        "frames": 885,
+        "teacher_no_pair": 0,
+        "students_no_pair": 1,
+        "matched_ranks": 7804,
+        "rank_iou50": 7568,
+        "rank_iou75": 6219,
+        "rank_class_correct": 7121,
+        "rank_teacher_wrong_class": 33,
+        "rank_teacher_obj90_student_iou_below_50": 224,
+        "top1_iou50_class_correct": 790,
+        "any_rank_iou75_class_correct": 724
+      }
+    },
+    "seed-1/a-flip": {
+      "original": {
+        "frames": 885,
+        "teacher_no_pair": 0,
+        "students_no_pair": 2,
+        "matched_ranks": 7866,
+        "rank_iou50": 7625,
+        "rank_iou75": 5996,
+        "rank_class_correct": 7403,
+        "rank_teacher_wrong_class": 32,
+        "rank_teacher_obj90_student_iou_below_50": 223,
+        "top1_iou50_class_correct": 830,
+        "any_rank_iou75_class_correct": 726
+      },
+      "mirror": {
+        "frames": 885,
+        "teacher_no_pair": 0,
+        "students_no_pair": 3,
+        "matched_ranks": 7930,
+        "rank_iou50": 7692,
+        "rank_iou75": 5853,
+        "rank_class_correct": 7575,
+        "rank_teacher_wrong_class": 36,
+        "rank_teacher_obj90_student_iou_below_50": 218,
+        "top1_iou50_class_correct": 844,
+        "any_rank_iou75_class_correct": 710
+      }
+    },
+    "seed-1/c-flip": {
+      "original": {
+        "frames": 885,
+        "teacher_no_pair": 0,
+        "students_no_pair": 1,
+        "matched_ranks": 8055,
+        "rank_iou50": 7804,
+        "rank_iou75": 6366,
+        "rank_class_correct": 7978,
+        "rank_teacher_wrong_class": 33,
+        "rank_teacher_obj90_student_iou_below_50": 221,
+        "top1_iou50_class_correct": 854,
+        "any_rank_iou75_class_correct": 749
+      },
+      "mirror": {
+        "frames": 885,
+        "teacher_no_pair": 0,
+        "students_no_pair": 1,
+        "matched_ranks": 8109,
+        "rank_iou50": 7887,
+        "rank_iou75": 6594,
+        "rank_class_correct": 8028,
+        "rank_teacher_wrong_class": 36,
+        "rank_teacher_obj90_student_iou_below_50": 189,
+        "top1_iou50_class_correct": 864,
+        "any_rank_iou75_class_correct": 772
+      }
+    },
+    "seed-1/f-flip": {
+      "original": {
+        "frames": 885,
+        "teacher_no_pair": 0,
+        "students_no_pair": 14,
+        "matched_ranks": 7841,
+        "rank_iou50": 7648,
+        "rank_iou75": 6388,
+        "rank_class_correct": 7749,
+        "rank_teacher_wrong_class": 34,
+        "rank_teacher_obj90_student_iou_below_50": 178,
+        "top1_iou50_class_correct": 838,
+        "any_rank_iou75_class_correct": 755
+      },
+      "mirror": {
+        "frames": 885,
+        "teacher_no_pair": 0,
+        "students_no_pair": 16,
+        "matched_ranks": 7842,
+        "rank_iou50": 7643,
+        "rank_iou75": 6354,
+        "rank_class_correct": 7546,
+        "rank_teacher_wrong_class": 32,
+        "rank_teacher_obj90_student_iou_below_50": 180,
+        "top1_iou50_class_correct": 824,
+        "any_rank_iou75_class_correct": 743
+      }
+    },
+    "seed-1/c-obj-flip": {
+      "original": {
+        "frames": 885,
+        "teacher_no_pair": 0,
+        "students_no_pair": 2,
+        "matched_ranks": 7890,
+        "rank_iou50": 7639,
+        "rank_iou75": 6421,
+        "rank_class_correct": 7660,
+        "rank_teacher_wrong_class": 32,
+        "rank_teacher_obj90_student_iou_below_50": 239,
+        "top1_iou50_class_correct": 837,
+        "any_rank_iou75_class_correct": 758
+      },
+      "mirror": {
+        "frames": 885,
+        "teacher_no_pair": 0,
+        "students_no_pair": 2,
+        "matched_ranks": 7825,
+        "rank_iou50": 7574,
+        "rank_iou75": 6350,
+        "rank_class_correct": 7531,
+        "rank_teacher_wrong_class": 34,
+        "rank_teacher_obj90_student_iou_below_50": 238,
+        "top1_iou50_class_correct": 821,
+        "any_rank_iou75_class_correct": 753
+      }
+    },
+    "seed-1/c-cls-flip": {
+      "original": {
+        "frames": 885,
+        "teacher_no_pair": 0,
+        "students_no_pair": 0,
+        "matched_ranks": 8065,
+        "rank_iou50": 7792,
+        "rank_iou75": 6504,
+        "rank_class_correct": 7904,
+        "rank_teacher_wrong_class": 36,
+        "rank_teacher_obj90_student_iou_below_50": 217,
+        "top1_iou50_class_correct": 861,
+        "any_rank_iou75_class_correct": 791
+      },
+      "mirror": {
+        "frames": 885,
+        "teacher_no_pair": 0,
+        "students_no_pair": 1,
+        "matched_ranks": 7957,
+        "rank_iou50": 7711,
+        "rank_iou75": 6441,
+        "rank_class_correct": 7819,
+        "rank_teacher_wrong_class": 36,
+        "rank_teacher_obj90_student_iou_below_50": 212,
+        "top1_iou50_class_correct": 859,
+        "any_rank_iou75_class_correct": 775
+      }
+    }
+  }
+}

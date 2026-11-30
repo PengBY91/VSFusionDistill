@@ -1,0 +1,95 @@
+{
+  "status": "preflight_passed",
+  "stage": "preflight",
+  "name": "sonar_s_baseline_4787",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "run_sha256": "3e16eb1a87ec06ae6ab09f797777177f9c64ab810d08ef29e9213c318d89a304",
+  "epochs": 50,
+  "counts": {
+    "train": 4787,
+    "val": 445
+  },
+  "total_updates": 29950,
+  "checks": {
+    "initialization_strict_match": true,
+    "input_shape": [
+      8,
+      3,
+      640,
+      640
+    ],
+    "coverage": {
+      "train": [
+        [
+          [
+            0
+          ],
+          128,
+          603
+        ],
+        [
+          [
+            0
+          ],
+          128,
+          771
+        ],
+        [
+          [
+            0
+          ],
+          128,
+          780
+        ],
+        [
+          [
+            1
+          ],
+          128,
+          441
+        ],
+        [
+          [
+            2
+          ],
+          128,
+          441
+        ]
+      ],
+      "val": [
+        [
+          [
+            0
+          ],
+          128,
+          780
+        ],
+        [
+          [
+            1
+          ],
+          128,
+          441
+        ],
+        [
+          [
+            2
+          ],
+          128,
+          441
+        ]
+      ]
+    },
+    "loss": 95.79006958007812,
+    "geometry_max_abs_error": 3.0517578125e-05,
+    "inference_passed": true,
+    "checkpoint_roundtrip": {
+      "raw_field": "ema_state_dict",
+      "ema_field": "state_dict",
+      "verified_against_live_models": true,
+      "raw_equals_ema": false
+    },
+    "formal_training": false
+  },
+  "tail_loss": 95.03466796875
+}

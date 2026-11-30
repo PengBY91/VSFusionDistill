@@ -1,0 +1,129 @@
+{
+  "status": "preflight_passed",
+  "name": "recording_repartition_camera_m_square_resize",
+  "run_sha256": "c0b1f8aee88fa418732a8d77748e38e064602fa1c43c3b2c3c655acc19d725d2",
+  "gpu": "NVIDIA GeForce RTX 5090 D v2",
+  "counts": {
+    "train": 3872,
+    "val": 1045,
+    "test": 973
+  },
+  "epochs": 10,
+  "batch": 8,
+  "seed": 0,
+  "steps_per_epoch": 484,
+  "total_updates": 4840,
+  "schedule_updates": 24200,
+  "initialization_sha256": "eaab1cad97fa5f3b404db01e75e7cd7931b6d81a21b4c0fbee7be4eefea11488",
+  "torch": "2.7.1+cu128",
+  "dataset_sha256": "11c51198662901ea62af9b35cb1284c2b860d57e84f9d83414ed5f6c4ff9e4a9",
+  "source_freeze_sha256": "82753b117cbc0b32f34f95d8696467005188fa0b4ddd159fb9c11afd43568599",
+  "test_content_read": false,
+  "square_resize": true,
+  "checkpoint_selection": "epoch10 actual raw; no AP-based selection",
+  "checks": {
+    "initialization_strict_match": true,
+    "input_shape": [
+      8,
+      3,
+      640,
+      640
+    ],
+    "coverage": {
+      "train": [
+        [
+          [
+            0
+          ],
+          640,
+          360
+        ],
+        [
+          [
+            1
+          ],
+          640,
+          360
+        ],
+        [
+          [
+            2
+          ],
+          640,
+          360
+        ]
+      ],
+      "val": [
+        [
+          [
+            0
+          ],
+          640,
+          360
+        ],
+        [
+          [
+            1
+          ],
+          640,
+          360
+        ],
+        [
+          [
+            2
+          ],
+          640,
+          360
+        ]
+      ]
+    },
+    "loss": 93.34264373779297,
+    "geometry_max_abs_error": 3.0517578125e-05,
+    "inference_passed": true,
+    "checkpoint_roundtrip": {
+      "raw_field": "ema_state_dict",
+      "ema_field": "state_dict",
+      "verified_against_live_models": true,
+      "raw_equals_ema": false
+    },
+    "formal_training": false,
+    "camera_scale_xy": [
+      1.0,
+      1.7777777777777777
+    ],
+    "first_batch8": {
+      "indices": [
+        1836,
+        1215,
+        3055,
+        1190,
+        435,
+        3419,
+        3261,
+        1685
+      ],
+      "loss": 93.53763580322266,
+      "finite_gradients": true
+    },
+    "tail_batch8": {
+      "indices": [
+        3249,
+        1665,
+        1730,
+        350,
+        1132,
+        3220,
+        155,
+        1059
+      ],
+      "loss": 93.69715118408203,
+      "finite_gradients": true
+    },
+    "raw_ema_weights_strict_restore": true,
+    "learning_rate_endpoints": [
+      0.00125,
+      6.25e-05
+    ],
+    "peak_cuda_mib": 7470.2
+  }
+}

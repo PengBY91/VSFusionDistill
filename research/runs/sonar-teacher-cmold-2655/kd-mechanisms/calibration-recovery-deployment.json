@@ -1,0 +1,6 @@
+{
+  "remote": "/root/wzl/sonar-2655-kd-mechanisms/recovery",
+  "task": "UXOSonar2655KDMechanismsCalibrationRecovery",
+  "queue_sha256": "79da40be62e3aa62c8c8c65805f69fa418d033ad2fd6d65772a8bae1c3cb0c88",
+  "dependency": "/root/wzl/sonar-2655-combinations/scripts/evaluate_sonar_test885.py"
+}

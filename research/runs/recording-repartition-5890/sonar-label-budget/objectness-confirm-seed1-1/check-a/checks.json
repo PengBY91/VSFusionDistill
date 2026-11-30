@@ -1,0 +1,59 @@
+{
+  "batches": [
+    {
+      "samples": [
+        "2023-09-21_110049_0243",
+        "2023-09-21_103728_0304",
+        "2023-09-21_122855_0177",
+        "2023-09-20_182317_0191",
+        "2023-09-20_180722_0273",
+        "2023-09-21_124440_0263",
+        "2023-09-21_105230_0396",
+        "2023-09-21_124039_0105"
+      ],
+      "detection": {
+        "uncoupled_sonar/loss_cls": 0.6528387665748596,
+        "uncoupled_sonar/loss_bbox": 4.887204170227051,
+        "uncoupled_sonar/loss_obj": 88.87125396728516
+      },
+      "kd": {},
+      "gradient_norm": 81.0615005493164
+    },
+    {
+      "samples": [
+        "2023-09-21_124440_0733",
+        "2023-09-20_180722_0298",
+        "2023-09-20_180126_0553",
+        "2023-09-21_122608_0237",
+        "2023-09-21_103140_0189",
+        "2023-09-21_103728_0598",
+        "2023-09-21_124440_0705",
+        "2023-09-20_180506_0205"
+      ],
+      "detection": {
+        "uncoupled_sonar/loss_cls": 0.4641963839530945,
+        "uncoupled_sonar/loss_bbox": 4.950018405914307,
+        "uncoupled_sonar/loss_obj": 88.89585876464844
+      },
+      "kd": {},
+      "gradient_norm": 81.25812530517578
+    }
+  ],
+  "teacher_responses": [],
+  "group": "a",
+  "budget": 1800,
+  "seed": 1,
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "torch": "2.7.1+cu128",
+  "cuda": "12.8",
+  "batch": 8,
+  "total_updates": 2250,
+  "schedule_sha256": "fad5949692851121aad02e61f4e2c738b8fbefcb3bfab71a52db76632a081eed",
+  "dataset_sha256": "11c51198662901ea62af9b35cb1284c2b860d57e84f9d83414ed5f6c4ff9e4a9",
+  "teacher_sha256": null,
+  "component": "none",
+  "initialization_sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760",
+  "code_sha256": "cb4a95c273f5ea9870f795ad3d86bc232a6b1714d918f846db72206b1b62a130",
+  "test_content_read": false,
+  "initial_student_sha256": "ef19f4dbc0a961b187769c6592e1695a32e63b4300fc14c8d0c5064cefb846f7"
+}
