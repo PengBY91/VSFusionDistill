@@ -1,0 +1,80 @@
+{
+  "parent": "DataSet/paired_scene_coverage_compact/recording-repartition",
+  "parent_input_sha256": {
+    "freeze.json": "82753b117cbc0b32f34f95d8696467005188fa0b4ddd159fb9c11afd43568599",
+    "verification.json": "218750aa990633411c7ff34002469a28c88ec069e8ecdbcdb97cdb43e5acc07b",
+    "recordings.json": "540bbe56825ee704768b8bf368ffce1148c11520c7a26bcfb8872d17f52d015f",
+    "train.txt": "54809d3db6de00d11acb50a3e52425e0791472df147c3f30c7c5e11c109728f0",
+    "camera_train_coco.json": "ebac8fb41a626325df5c6d54bc91293bd85ce9e61e17ced96ed19d5c58b42531",
+    "sonar_train_coco.json": "e2070930dfcbbe562c78d1eb2826722941a67b9221a74df7f9f38d5ddab92380",
+    "val.txt": "789a186c5b88b70346855a6023a57fed0d7fb8d60d67875f234402c51385e38a",
+    "camera_val_coco.json": "7cb122fcb5a76ba2b6ee3b75bff356874080e4f067bda3b43834eab8f3f597c9",
+    "sonar_val_coco.json": "f95518bac67cc72a453a0d38f14083c5b8f19e37263ef595e59489db4330778e",
+    "test.txt": "0162e71eb4375d69dac28e46e3dd86e48be9a2b2046acdebbed1b03aeb0ac968",
+    "camera_test_coco.json": "eeb1736f9b26c5d88fe94d8501b0d5eaba91b3b8496ee6f35944d5a9671dbe1c",
+    "sonar_test_coco.json": "20a21b05684e9fccc117a627ed9d43ea964650cb4caad4901d370a7ab14420b2"
+  },
+  "pairs_per_recording": 68,
+  "roles": {
+    "train": {
+      "pairs": 1768,
+      "recordings": 26,
+      "classes": {
+        "100lbs_aircraft_bomb": 680,
+        "mortar_shell": 408,
+        "incindiary_grenade": 680
+      }
+    },
+    "val": {
+      "pairs": 476,
+      "recordings": 7,
+      "classes": {
+        "100lbs_aircraft_bomb": 136,
+        "mortar_shell": 136,
+        "incindiary_grenade": 204
+      }
+    },
+    "test": {
+      "pairs": 408,
+      "recordings": 6,
+      "classes": {
+        "100lbs_aircraft_bomb": 136,
+        "mortar_shell": 136,
+        "incindiary_grenade": 136
+      }
+    }
+  },
+  "source_groups_by_role": {
+    "train": [
+      "20230920-0010",
+      "20230921-0012",
+      "20230921-0014",
+      "20230921-0018"
+    ],
+    "val": [
+      "20230920-0010",
+      "20230921-0012",
+      "20230921-0014",
+      "20230921-0018"
+    ],
+    "test": [
+      "20230920-0010",
+      "20230921-0012",
+      "20230921-0014"
+    ]
+  },
+  "builder_sha256": "16f1d6f25906c73f4d70312217b92def00c630ac4ae9ca2257661acdcdd56c1e",
+  "manifest_sha256": {
+    "camera_test_coco.json": "6d75213bc28cf4bfdab0746c5373d18140c2c5473065809bf9eac688135ee911",
+    "camera_train_coco.json": "cf3c27952439895ec6b7e29aa0b0ad4119b871ad9ed56f9e684c4362f4085d9d",
+    "camera_val_coco.json": "ba6b7d6fc6887133a30be51a45b0d162140b9962f2a8dc9c66ae8a8152d143e4",
+    "pairs.jsonl": "56054c9c7ea89d7accd39c27b396fdee0b20080055e4a83d72fc5093d28051d5",
+    "recordings.json": "0bd22fa3cba3c1e25a9289b0b35af3ac40541af0d8ad3a0478368db283524ce0",
+    "sonar_test_coco.json": "2c18880f775ec868fea9727dee431eab0081b02c76fd1b6ba0d50790320f03d8",
+    "sonar_train_coco.json": "0b5eeef73b0e4cc57cfdc8cab4fc89d6ccf3a4f9b59c2b399799bec8c64db4d8",
+    "sonar_val_coco.json": "74309b1dd30c293822f0cf55e64a198bdd5d85a2a32a0a20f3b5d14490ecf08e",
+    "test.txt": "04a01003ad0c02b222ceb7ebadad4875a81457c89dfd89316a28685670f914ce",
+    "train.txt": "016b05d2eec1048eb02494f7c9466e8baa43775860887a7e8454cd50668e7468",
+    "val.txt": "f89f11d83267791313f412b215e73315bcbee2c92712655c4bca5c269b61274e"
+  }
+}

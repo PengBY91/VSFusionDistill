@@ -1,0 +1,19 @@
+{
+  "status": "preflight_passed",
+  "steps": 0,
+  "group": "b",
+  "budget": 1800,
+  "seed": 0,
+  "gpu": "NVIDIA GeForce RTX 5090 D v2",
+  "torch": "2.7.1+cu128",
+  "cuda": "12.8",
+  "batch": 8,
+  "total_updates": 11250,
+  "schedule_sha256": "a101bd7b2b63d70aa8d4da4ecb6829f1dd3402a45021a3044e9660759ae7d38b",
+  "dataset_sha256": "11c51198662901ea62af9b35cb1284c2b860d57e84f9d83414ed5f6c4ff9e4a9",
+  "teacher_sha256": "51cffed4fd85670567ed5dd2fbd9ad4c8aa15ce72488b24b6f28216b1d986462",
+  "initialization_sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760",
+  "code_sha256": "5b966a48c8de5b11b7e2d339ea8a3eb55ff2d1c549cb648caf1b871e92360dba",
+  "test_content_read": false,
+  "initial_student_sha256": "c2db886102f9022c93a54e5755dba0146a9a237410dcf876cc8919c1c9c7f071"
+}

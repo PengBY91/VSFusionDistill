@@ -1,0 +1,31 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "torch": "2.7.1+cu128",
+  "weight_identity": {
+    "kind": "raw",
+    "epoch": 50,
+    "parent_sha256": "efdd5ea2e23cf7947cdb036209698d8f44be21839d82007e58ad4c97fac9d21a",
+    "verified_against_live_models": true
+  },
+  "strict_weight_load": true,
+  "weights_compared_tensor_by_tensor": true,
+  "images_evaluated": 608,
+  "val_pooled_deltas": {
+    "mAP": 0.0,
+    "AP50": 0.0,
+    "AP75": 0.0,
+    "APsmall": 0.0,
+    "APmedium": 0.0,
+    "APlarge": 0.0,
+    "AR1": 0.0,
+    "AR10": 0.0,
+    "AR100": 0.0,
+    "ARsmall": 0.0,
+    "ARmedium": 0.0,
+    "ARlarge": 0.0
+  },
+  "freeze_sha256": "e74bb87c64451354f3f5fb33cb2877410301e7dd00ddfe9ecdc91edf3a3104ab",
+  "metrics_sha256": "28452aaf108e6f8b9c5f5fdb5ecd7ca7f160011661c4eb3f9c9420682fcaac06",
+  "predictions_sha256": "0456728ac788af62f853a7dde95b37de66d925f180cb026088adbb16624b4d26",
+  "script_sha256": "6b70805d847a60e005758fc693279f60fc8a47f3a785b91a8b7d480638189461"
+}

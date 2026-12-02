@@ -1,0 +1,2594 @@
+[
+  {
+    "sample_id": "2023-09-20_175905_0500",
+    "recording": "2023-09-20_175905",
+    "role": "train",
+    "scene_id": "100lbs_aircraft_bomb|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-20_175905_0500.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        202,
+        155,
+        232,
+        87
+      ]
+    ],
+    "labels_camera": [
+      0
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "e0c495e6864cb9e318d8912a97db92cffff431c6e8e0d68d0666c69a286ab815",
+    "coco_camera_image_id": 394
+  },
+  {
+    "sample_id": "2023-09-20_175905_0511",
+    "recording": "2023-09-20_175905",
+    "role": "train",
+    "scene_id": "100lbs_aircraft_bomb|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-20_175905_0511.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        205,
+        156,
+        228,
+        87
+      ]
+    ],
+    "labels_camera": [
+      0
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "a2af1dd638f6739e6c075eb2c79d80f8e90d15014852e6864f909d8f7b241a0f",
+    "coco_camera_image_id": 396
+  },
+  {
+    "sample_id": "2023-09-20_175905_0513",
+    "recording": "2023-09-20_175905",
+    "role": "train",
+    "scene_id": "100lbs_aircraft_bomb|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-20_175905_0513.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        201,
+        156,
+        231,
+        88
+      ]
+    ],
+    "labels_camera": [
+      0
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "b3305a2789b87d484ad8f97d75f2f5fed37d4f97e496c6021c173df5110d4294",
+    "coco_camera_image_id": 397
+  },
+  {
+    "sample_id": "2023-09-20_175905_0518",
+    "recording": "2023-09-20_175905",
+    "role": "train",
+    "scene_id": "100lbs_aircraft_bomb|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-20_175905_0518.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        200,
+        155,
+        231,
+        89
+      ]
+    ],
+    "labels_camera": [
+      0
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "e65af6ad250f007d7c309d61c920ac156862b5119b99776fd7a5547bcd948968",
+    "coco_camera_image_id": 399
+  },
+  {
+    "sample_id": "2023-09-20_175905_0527",
+    "recording": "2023-09-20_175905",
+    "role": "train",
+    "scene_id": "100lbs_aircraft_bomb|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-20_175905_0527.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        200,
+        154,
+        230,
+        91
+      ]
+    ],
+    "labels_camera": [
+      0
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "47bb6610a8ad1744b38769df1607ef6090f7ea172c259e47ead2f4c734e8a284",
+    "coco_camera_image_id": 401
+  },
+  {
+    "sample_id": "2023-09-20_175905_0532",
+    "recording": "2023-09-20_175905",
+    "role": "train",
+    "scene_id": "100lbs_aircraft_bomb|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-20_175905_0532.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        202,
+        154,
+        229,
+        91
+      ]
+    ],
+    "labels_camera": [
+      0
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "18782c282084e43f1f4249f7633fcee7703c8792e1e545d95cdfa452a0280eec",
+    "coco_camera_image_id": 402
+  },
+  {
+    "sample_id": "2023-09-20_175905_0541",
+    "recording": "2023-09-20_175905",
+    "role": "train",
+    "scene_id": "100lbs_aircraft_bomb|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-20_175905_0541.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        204,
+        153,
+        227,
+        93
+      ]
+    ],
+    "labels_camera": [
+      0
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "c812ecadba3805a5faf14a44c76088c028a4bad0ef69b547832a6618f26d2491",
+    "coco_camera_image_id": 404
+  },
+  {
+    "sample_id": "2023-09-20_175905_0546",
+    "recording": "2023-09-20_175905",
+    "role": "train",
+    "scene_id": "100lbs_aircraft_bomb|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-20_175905_0546.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        203,
+        152,
+        229,
+        95
+      ]
+    ],
+    "labels_camera": [
+      0
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "db09b03ea258d7703475b00506e625c66831f64bad55c6ab339bc33bfc71112a",
+    "coco_camera_image_id": 406
+  },
+  {
+    "sample_id": "2023-09-20_175905_0553",
+    "recording": "2023-09-20_175905",
+    "role": "train",
+    "scene_id": "100lbs_aircraft_bomb|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-20_175905_0553.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        206,
+        152,
+        226,
+        96
+      ]
+    ],
+    "labels_camera": [
+      0
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "3d430364a35342e80beee59d54959fafee92912bc2340974a6ceb0ff7271c983",
+    "coco_camera_image_id": 407
+  },
+  {
+    "sample_id": "2023-09-20_175905_0560",
+    "recording": "2023-09-20_175905",
+    "role": "train",
+    "scene_id": "100lbs_aircraft_bomb|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-20_175905_0560.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        206,
+        151,
+        225,
+        98
+      ]
+    ],
+    "labels_camera": [
+      0
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "91bd998cbd365bb2b598319d43fd6079218fc4ded6bb3ef5386ee7011e7fabf5",
+    "coco_camera_image_id": 409
+  },
+  {
+    "sample_id": "2023-09-20_175905_0567",
+    "recording": "2023-09-20_175905",
+    "role": "train",
+    "scene_id": "100lbs_aircraft_bomb|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-20_175905_0567.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        206,
+        150,
+        225,
+        99
+      ]
+    ],
+    "labels_camera": [
+      0
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "9de5ed78b1a3b57d041125395aabacc2132541acf5d0aa44979751534ed4a3a7",
+    "coco_camera_image_id": 410
+  },
+  {
+    "sample_id": "2023-09-20_175905_0574",
+    "recording": "2023-09-20_175905",
+    "role": "train",
+    "scene_id": "100lbs_aircraft_bomb|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-20_175905_0574.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        204,
+        150,
+        224,
+        100
+      ]
+    ],
+    "labels_camera": [
+      0
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "31e160012e2824cd2523a146e697bc871372fbef0dd045a8c12abe60b1d82287",
+    "coco_camera_image_id": 412
+  },
+  {
+    "sample_id": "2023-09-20_175905_0582",
+    "recording": "2023-09-20_175905",
+    "role": "train",
+    "scene_id": "100lbs_aircraft_bomb|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-20_175905_0582.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        201,
+        149,
+        225,
+        101
+      ]
+    ],
+    "labels_camera": [
+      0
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "ccb0ad32a28fb9938ded0e4c58cb1f6af92252be9bddc718fdd0e99d2337aa2c",
+    "coco_camera_image_id": 414
+  },
+  {
+    "sample_id": "2023-09-20_175905_0584",
+    "recording": "2023-09-20_175905",
+    "role": "train",
+    "scene_id": "100lbs_aircraft_bomb|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-20_175905_0584.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        202,
+        149,
+        223,
+        101
+      ]
+    ],
+    "labels_camera": [
+      0
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "590f7928a8447f993cfade087ba7176f79669fb597bd1b35c693263623789fe5",
+    "coco_camera_image_id": 415
+  },
+  {
+    "sample_id": "2023-09-20_175905_0599",
+    "recording": "2023-09-20_175905",
+    "role": "train",
+    "scene_id": "100lbs_aircraft_bomb|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-20_175905_0599.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        201,
+        147,
+        222,
+        104
+      ]
+    ],
+    "labels_camera": [
+      0
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "b1b1322716112fbe76e60a86cf575b69f22481c56ce5c5e040cb5316804e7da7",
+    "coco_camera_image_id": 417
+  },
+  {
+    "sample_id": "2023-09-20_175905_0606",
+    "recording": "2023-09-20_175905",
+    "role": "train",
+    "scene_id": "100lbs_aircraft_bomb|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-20_175905_0606.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        201,
+        146,
+        221,
+        106
+      ]
+    ],
+    "labels_camera": [
+      0
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "fafc6e1c518494a6888199d9ba2c4a353aa3ae059189fb9c20d17e4396b0e98a",
+    "coco_camera_image_id": 419
+  },
+  {
+    "sample_id": "2023-09-20_175905_0608",
+    "recording": "2023-09-20_175905",
+    "role": "train",
+    "scene_id": "100lbs_aircraft_bomb|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-20_175905_0608.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        201,
+        146,
+        220,
+        106
+      ]
+    ],
+    "labels_camera": [
+      0
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "cab8aa497971246c6ae94958231dd1bd039e04b57ec23802eb23d373da77a19d",
+    "coco_camera_image_id": 420
+  },
+  {
+    "sample_id": "2023-09-20_175905_0615",
+    "recording": "2023-09-20_175905",
+    "role": "train",
+    "scene_id": "100lbs_aircraft_bomb|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-20_175905_0615.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        201,
+        145,
+        218,
+        108
+      ]
+    ],
+    "labels_camera": [
+      0
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "4dfc9af8ba1c796596fd30d58e21cf0a38190dee183ff2a0b194a64e11cace59",
+    "coco_camera_image_id": 422
+  },
+  {
+    "sample_id": "2023-09-20_175905_0628",
+    "recording": "2023-09-20_175905",
+    "role": "train",
+    "scene_id": "100lbs_aircraft_bomb|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-20_175905_0628.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        200,
+        144,
+        215,
+        109
+      ]
+    ],
+    "labels_camera": [
+      0
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "3b3d1c79abc8ce81b5f7d6a32af7e8a2c6f9e2e98fa7de0d899c26d1087a603d",
+    "coco_camera_image_id": 424
+  },
+  {
+    "sample_id": "2023-09-20_175905_0633",
+    "recording": "2023-09-20_175905",
+    "role": "train",
+    "scene_id": "100lbs_aircraft_bomb|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-20_175905_0633.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        199,
+        144,
+        215,
+        110
+      ]
+    ],
+    "labels_camera": [
+      0
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "65f3e48410b7419707652eb8f06f61bbbb87a1bd1a498d1d10bc958f34ba24de",
+    "coco_camera_image_id": 425
+  },
+  {
+    "sample_id": "2023-09-20_175905_0642",
+    "recording": "2023-09-20_175905",
+    "role": "train",
+    "scene_id": "100lbs_aircraft_bomb|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-20_175905_0642.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        198,
+        143,
+        213,
+        111
+      ]
+    ],
+    "labels_camera": [
+      0
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "c8d93e171d66896a3a580a9119b905a4074dfb9555a5f5696b3b737244868afb",
+    "coco_camera_image_id": 427
+  },
+  {
+    "sample_id": "2023-09-20_175905_0649",
+    "recording": "2023-09-20_175905",
+    "role": "train",
+    "scene_id": "100lbs_aircraft_bomb|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-20_175905_0649.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        198,
+        143,
+        211,
+        112
+      ]
+    ],
+    "labels_camera": [
+      0
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "8c74b556a9570d5f005d90d0ed6c47fc1724bb51724a7c743490c83cfe73122f",
+    "coco_camera_image_id": 429
+  },
+  {
+    "sample_id": "2023-09-20_175905_0656",
+    "recording": "2023-09-20_175905",
+    "role": "train",
+    "scene_id": "100lbs_aircraft_bomb|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-20_175905_0656.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        199,
+        142,
+        210,
+        113
+      ]
+    ],
+    "labels_camera": [
+      0
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "11d00a169ab52cc034491466bee47d6dbfeaf82d1902122a669a8e7730654b6d",
+    "coco_camera_image_id": 430
+  },
+  {
+    "sample_id": "2023-09-20_175905_0663",
+    "recording": "2023-09-20_175905",
+    "role": "train",
+    "scene_id": "100lbs_aircraft_bomb|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-20_175905_0663.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        201,
+        141,
+        209,
+        115
+      ]
+    ],
+    "labels_camera": [
+      0
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "ab2d9a27c38b81585ae62e9fe30d3da7d6c8e8f72d126978920c1929a8eb0c3d",
+    "coco_camera_image_id": 432
+  },
+  {
+    "sample_id": "2023-09-20_175905_0670",
+    "recording": "2023-09-20_175905",
+    "role": "train",
+    "scene_id": "100lbs_aircraft_bomb|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-20_175905_0670.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        204,
+        140,
+        205,
+        117
+      ]
+    ],
+    "labels_camera": [
+      0
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "6a09cd91a7ac0a8203dd76d3f6369498f5cb0b9e3850fca2093a4d2bbd64287a",
+    "coco_camera_image_id": 433
+  },
+  {
+    "sample_id": "2023-09-20_175905_0678",
+    "recording": "2023-09-20_175905",
+    "role": "train",
+    "scene_id": "100lbs_aircraft_bomb|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-20_175905_0678.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        206,
+        139,
+        204,
+        119
+      ]
+    ],
+    "labels_camera": [
+      0
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "043989954530678d145c68bad555c7a8a9871bd14cfbd77c5881bf8907de2cc9",
+    "coco_camera_image_id": 435
+  },
+  {
+    "sample_id": "2023-09-20_175905_0691",
+    "recording": "2023-09-20_175905",
+    "role": "train",
+    "scene_id": "100lbs_aircraft_bomb|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-20_175905_0691.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        212,
+        137,
+        199,
+        123
+      ]
+    ],
+    "labels_camera": [
+      0
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "a8a2e1633d05a2c6bc665ba8030b06b3f7021586748a039b7eb3f405c7f9c52f",
+    "coco_camera_image_id": 437
+  },
+  {
+    "sample_id": "2023-09-20_175905_0693",
+    "recording": "2023-09-20_175905",
+    "role": "train",
+    "scene_id": "100lbs_aircraft_bomb|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-20_175905_0693.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        212,
+        137,
+        199,
+        123
+      ]
+    ],
+    "labels_camera": [
+      0
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "8483af5aeee84f00282a2a085616b6f2e7141ac4d37ae8d86baf63cd613db1c4",
+    "coco_camera_image_id": 438
+  },
+  {
+    "sample_id": "2023-09-20_175905_0705",
+    "recording": "2023-09-20_175905",
+    "role": "train",
+    "scene_id": "100lbs_aircraft_bomb|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-20_175905_0705.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        214,
+        135,
+        195,
+        126
+      ]
+    ],
+    "labels_camera": [
+      0
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "890ad3b1587d810d93eadbeee59bc86693590e0bcc6d3f272abe327425cb1c0f",
+    "coco_camera_image_id": 440
+  },
+  {
+    "sample_id": "2023-09-20_175905_0712",
+    "recording": "2023-09-20_175905",
+    "role": "train",
+    "scene_id": "100lbs_aircraft_bomb|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-20_175905_0712.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        213,
+        135,
+        194,
+        127
+      ]
+    ],
+    "labels_camera": [
+      0
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "e41470b05e1f9d556db5059c45e5b36b5235157372bee7d9c3562ea8b81c8b8e",
+    "coco_camera_image_id": 442
+  },
+  {
+    "sample_id": "2023-09-20_175905_0719",
+    "recording": "2023-09-20_175905",
+    "role": "train",
+    "scene_id": "100lbs_aircraft_bomb|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-20_175905_0719.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        211,
+        134,
+        192,
+        129
+      ]
+    ],
+    "labels_camera": [
+      0
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "2e81574edc03c2f56ee21e0d01cb248726c2f55dc42bd83b5c8a9c46b0583234",
+    "coco_camera_image_id": 443
+  },
+  {
+    "sample_id": "2023-09-20_175905_0723",
+    "recording": "2023-09-20_175905",
+    "role": "train",
+    "scene_id": "100lbs_aircraft_bomb|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-20_175905_0723.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        211,
+        134,
+        191,
+        129
+      ]
+    ],
+    "labels_camera": [
+      0
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "f0b2a3a549b7ad547dddc1904411a1defaa6c0d373c1fdc430730d86ce0178c6",
+    "coco_camera_image_id": 445
+  },
+  {
+    "sample_id": "2023-09-21_104749_0173",
+    "recording": "2023-09-21_104749",
+    "role": "train",
+    "scene_id": "mortar_shell|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_104749_0173.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        259,
+        179,
+        125,
+        110
+      ]
+    ],
+    "labels_camera": [
+      1
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "c39e01a21dd84ba4a92a0c74270909caeca6d8144e005bb2a58e462a90387ca6",
+    "coco_camera_image_id": 1739
+  },
+  {
+    "sample_id": "2023-09-21_104749_0175",
+    "recording": "2023-09-21_104749",
+    "role": "train",
+    "scene_id": "mortar_shell|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_104749_0175.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        257,
+        178,
+        124,
+        111
+      ]
+    ],
+    "labels_camera": [
+      1
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "307f1e4a071357a37b6b9946bd4063d76cb101ccc2edcd0e1a4acb99160f6299",
+    "coco_camera_image_id": 1740
+  },
+  {
+    "sample_id": "2023-09-21_104749_0177",
+    "recording": "2023-09-21_104749",
+    "role": "train",
+    "scene_id": "mortar_shell|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_104749_0177.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        255,
+        180,
+        127,
+        108
+      ]
+    ],
+    "labels_camera": [
+      1
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "81b7676ccac6eed07dc400a86674a1f5200bb502c54309498f630681a28ad0bc",
+    "coco_camera_image_id": 1742
+  },
+  {
+    "sample_id": "2023-09-21_104749_0179",
+    "recording": "2023-09-21_104749",
+    "role": "train",
+    "scene_id": "mortar_shell|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_104749_0179.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        256,
+        178,
+        124,
+        110
+      ]
+    ],
+    "labels_camera": [
+      1
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "0261bbc5bdf622d0625001d2ff9d1fa72cdf8a15fcccbab3c8b0272ee403392b",
+    "coco_camera_image_id": 1743
+  },
+  {
+    "sample_id": "2023-09-21_104749_0180",
+    "recording": "2023-09-21_104749",
+    "role": "train",
+    "scene_id": "mortar_shell|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_104749_0180.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        255,
+        179,
+        122,
+        109
+      ]
+    ],
+    "labels_camera": [
+      1
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "dcb6f9978105e143e95187364e5186468dd3eb2d617b316929820733cc29e43e",
+    "coco_camera_image_id": 1744
+  },
+  {
+    "sample_id": "2023-09-21_104749_0182",
+    "recording": "2023-09-21_104749",
+    "role": "train",
+    "scene_id": "mortar_shell|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_104749_0182.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        254,
+        182,
+        125,
+        107
+      ]
+    ],
+    "labels_camera": [
+      1
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "83fc1d86d5a1589f52b55bee8e2efe165872b0445f641fa5f2f344fb5421138a",
+    "coco_camera_image_id": 1745
+  },
+  {
+    "sample_id": "2023-09-21_104749_0184",
+    "recording": "2023-09-21_104749",
+    "role": "train",
+    "scene_id": "mortar_shell|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_104749_0184.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        253,
+        182,
+        126,
+        107
+      ]
+    ],
+    "labels_camera": [
+      1
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "d2a2f245bddc02fe3e4cdffbe2a92e8bec7740b331eb855ad59e4859b3f390ee",
+    "coco_camera_image_id": 1747
+  },
+  {
+    "sample_id": "2023-09-21_104749_0185",
+    "recording": "2023-09-21_104749",
+    "role": "train",
+    "scene_id": "mortar_shell|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_104749_0185.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        253,
+        182,
+        126,
+        107
+      ]
+    ],
+    "labels_camera": [
+      1
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "e9fda92f5f19aa2866e52b3ca7bf93bc87b114821567d773e0376f0fd160520d",
+    "coco_camera_image_id": 1748
+  },
+  {
+    "sample_id": "2023-09-21_104749_0186",
+    "recording": "2023-09-21_104749",
+    "role": "train",
+    "scene_id": "mortar_shell|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_104749_0186.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        253,
+        183,
+        126,
+        107
+      ]
+    ],
+    "labels_camera": [
+      1
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "3f2e440042f19c8fe0642aa5315f43ba74574c2ba44e2d9c2b1f62f6f116ccc5",
+    "coco_camera_image_id": 1749
+  },
+  {
+    "sample_id": "2023-09-21_104749_0187",
+    "recording": "2023-09-21_104749",
+    "role": "train",
+    "scene_id": "mortar_shell|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_104749_0187.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        254,
+        184,
+        125,
+        107
+      ]
+    ],
+    "labels_camera": [
+      1
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "8b1c960a1f89ddd170bd3dfc61db066a21e2921aab4e560cfd281481d039bd81",
+    "coco_camera_image_id": 1750
+  },
+  {
+    "sample_id": "2023-09-21_104749_0190",
+    "recording": "2023-09-21_104749",
+    "role": "train",
+    "scene_id": "mortar_shell|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_104749_0190.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        248,
+        183,
+        132,
+        105
+      ]
+    ],
+    "labels_camera": [
+      1
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "ec4b617676ab8fcc386c5caf7825c522179d8924b0186fce78ef3835a63c28e8",
+    "coco_camera_image_id": 1752
+  },
+  {
+    "sample_id": "2023-09-21_104749_0191",
+    "recording": "2023-09-21_104749",
+    "role": "train",
+    "scene_id": "mortar_shell|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_104749_0191.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        251,
+        182,
+        133,
+        106
+      ]
+    ],
+    "labels_camera": [
+      1
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "59f20a294acca7652c7c09e97efc9787e993071f38c23e0ee66cb4aa9798e7fa",
+    "coco_camera_image_id": 1753
+  },
+  {
+    "sample_id": "2023-09-21_104749_0192",
+    "recording": "2023-09-21_104749",
+    "role": "train",
+    "scene_id": "mortar_shell|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_104749_0192.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        251,
+        182,
+        129,
+        107
+      ]
+    ],
+    "labels_camera": [
+      1
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "2535c529a29d663fe3e5ae1e805918de54596c3387d18c3f5f957680d8f8f5fc",
+    "coco_camera_image_id": 1754
+  },
+  {
+    "sample_id": "2023-09-21_104749_0193",
+    "recording": "2023-09-21_104749",
+    "role": "train",
+    "scene_id": "mortar_shell|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_104749_0193.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        250,
+        184,
+        134,
+        105
+      ]
+    ],
+    "labels_camera": [
+      1
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "acdec25ceaa3ede11bfddac947b866d4bc9bb2ae835d82d6e2f8c66236c101ef",
+    "coco_camera_image_id": 1755
+  },
+  {
+    "sample_id": "2023-09-21_104749_0195",
+    "recording": "2023-09-21_104749",
+    "role": "train",
+    "scene_id": "mortar_shell|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_104749_0195.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        251,
+        184,
+        130,
+        108
+      ]
+    ],
+    "labels_camera": [
+      1
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "135334f2de073702589ce91a6b9ef08d49f43bc7103c50eeb41f0b85a71d2f1f",
+    "coco_camera_image_id": 1757
+  },
+  {
+    "sample_id": "2023-09-21_104749_0197",
+    "recording": "2023-09-21_104749",
+    "role": "train",
+    "scene_id": "mortar_shell|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_104749_0197.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        250,
+        184,
+        133,
+        108
+      ]
+    ],
+    "labels_camera": [
+      1
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "dc9fc47d192b2ba85943fd7331d17f28dc50b90e1cfdd7645d441a7765f66546",
+    "coco_camera_image_id": 1758
+  },
+  {
+    "sample_id": "2023-09-21_104749_0198",
+    "recording": "2023-09-21_104749",
+    "role": "train",
+    "scene_id": "mortar_shell|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_104749_0198.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        252,
+        184,
+        129,
+        106
+      ]
+    ],
+    "labels_camera": [
+      1
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "fbac4e1851f694777eb874f6a7ac5e68a146bd4dc4358e45db545a2e1959360b",
+    "coco_camera_image_id": 1759
+  },
+  {
+    "sample_id": "2023-09-21_104749_0199",
+    "recording": "2023-09-21_104749",
+    "role": "train",
+    "scene_id": "mortar_shell|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_104749_0199.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        250,
+        184,
+        130,
+        105
+      ]
+    ],
+    "labels_camera": [
+      1
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "3238c6da9d1438b6e229a7997aa1838f6e036c163ccdb8e227dca1cbe0e36a9b",
+    "coco_camera_image_id": 1760
+  },
+  {
+    "sample_id": "2023-09-21_104749_0201",
+    "recording": "2023-09-21_104749",
+    "role": "train",
+    "scene_id": "mortar_shell|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_104749_0201.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        253,
+        184,
+        132,
+        104
+      ]
+    ],
+    "labels_camera": [
+      1
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "30c94f4166d14cba943f1c7248054986c1b0306d78d85e71167378a4599e9324",
+    "coco_camera_image_id": 1762
+  },
+  {
+    "sample_id": "2023-09-21_104749_0202",
+    "recording": "2023-09-21_104749",
+    "role": "train",
+    "scene_id": "mortar_shell|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_104749_0202.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        249,
+        185,
+        135,
+        105
+      ]
+    ],
+    "labels_camera": [
+      1
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "530904fcea5c7eeadd8461ad0b2edec22f58512800fc8022290ddd4141da0c72",
+    "coco_camera_image_id": 1763
+  },
+  {
+    "sample_id": "2023-09-21_104749_0204",
+    "recording": "2023-09-21_104749",
+    "role": "train",
+    "scene_id": "mortar_shell|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_104749_0204.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        251,
+        183,
+        134,
+        107
+      ]
+    ],
+    "labels_camera": [
+      1
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "412874668c9c7cc2100f775d36210e0a6f229d54ace5ce3ee0deac6800a7dd0b",
+    "coco_camera_image_id": 1764
+  },
+  {
+    "sample_id": "2023-09-21_104749_0205",
+    "recording": "2023-09-21_104749",
+    "role": "train",
+    "scene_id": "mortar_shell|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_104749_0205.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        250,
+        185,
+        136,
+        104
+      ]
+    ],
+    "labels_camera": [
+      1
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "e3b96dbbd0f61695fef3901f02ff364c98c95c0bf69c0af4f385b80d41b9d22d",
+    "coco_camera_image_id": 1765
+  },
+  {
+    "sample_id": "2023-09-21_104749_0207",
+    "recording": "2023-09-21_104749",
+    "role": "train",
+    "scene_id": "mortar_shell|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_104749_0207.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        249,
+        184,
+        132,
+        106
+      ]
+    ],
+    "labels_camera": [
+      1
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "c370981d45f7c393c6b4a0f21a5f16b9d1225b7341d18e3aeeccb4086bcc621d",
+    "coco_camera_image_id": 1767
+  },
+  {
+    "sample_id": "2023-09-21_104749_0208",
+    "recording": "2023-09-21_104749",
+    "role": "train",
+    "scene_id": "mortar_shell|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_104749_0208.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        246,
+        185,
+        136,
+        107
+      ]
+    ],
+    "labels_camera": [
+      1
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "562ee6cac28c0a9c78c9450dba00a2726da53b08a5bd6e1891e5d9b8f85946d9",
+    "coco_camera_image_id": 1768
+  },
+  {
+    "sample_id": "2023-09-21_104749_0209",
+    "recording": "2023-09-21_104749",
+    "role": "train",
+    "scene_id": "mortar_shell|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_104749_0209.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        247,
+        185,
+        136,
+        105
+      ]
+    ],
+    "labels_camera": [
+      1
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "500ffffddf71a275236d1ccb079f143ec082b78329dd7dd81c7a8b0b80c9fec7",
+    "coco_camera_image_id": 1769
+  },
+  {
+    "sample_id": "2023-09-21_104749_0211",
+    "recording": "2023-09-21_104749",
+    "role": "train",
+    "scene_id": "mortar_shell|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_104749_0211.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        249,
+        187,
+        133,
+        103
+      ]
+    ],
+    "labels_camera": [
+      1
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "7fadc1a38edc39a27a2fcc150076c592a27dc448a987526ef38885cee80b0dae",
+    "coco_camera_image_id": 1770
+  },
+  {
+    "sample_id": "2023-09-21_104749_0213",
+    "recording": "2023-09-21_104749",
+    "role": "train",
+    "scene_id": "mortar_shell|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_104749_0213.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        246,
+        186,
+        138,
+        104
+      ]
+    ],
+    "labels_camera": [
+      1
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "f873bfd9beddfc0a1dc890ae7d389b25d1e5b0acb47677ec902a3e6bda99648d",
+    "coco_camera_image_id": 1772
+  },
+  {
+    "sample_id": "2023-09-21_104749_0214",
+    "recording": "2023-09-21_104749",
+    "role": "train",
+    "scene_id": "mortar_shell|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_104749_0214.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        248,
+        186,
+        136,
+        104
+      ]
+    ],
+    "labels_camera": [
+      1
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "8cecf5c8775fc093d76c2c5d3146239eb9b7f482fa748ded438510438479d889",
+    "coco_camera_image_id": 1773
+  },
+  {
+    "sample_id": "2023-09-21_104749_0216",
+    "recording": "2023-09-21_104749",
+    "role": "train",
+    "scene_id": "mortar_shell|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_104749_0216.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        246,
+        187,
+        137,
+        105
+      ]
+    ],
+    "labels_camera": [
+      1
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "cd0e6df288b87493c63e7f08b18b0f3594aaa77e2e76e09a161d3938077d2545",
+    "coco_camera_image_id": 1774
+  },
+  {
+    "sample_id": "2023-09-21_104749_0218",
+    "recording": "2023-09-21_104749",
+    "role": "train",
+    "scene_id": "mortar_shell|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_104749_0218.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        247,
+        187,
+        134,
+        103
+      ]
+    ],
+    "labels_camera": [
+      1
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "2bc84edf4c284bfa46cf7545e1b62a66d1b8d9e69585e5d73ae2f1f22bf038d2",
+    "coco_camera_image_id": 1775
+  },
+  {
+    "sample_id": "2023-09-21_104749_0232",
+    "recording": "2023-09-21_104749",
+    "role": "train",
+    "scene_id": "mortar_shell|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_104749_0232.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        243,
+        190,
+        146,
+        103
+      ]
+    ],
+    "labels_camera": [
+      1
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "655b4e823b0cea81ca6db74ec1084e66ea492b71b96aa17d65285bc285d3411a",
+    "coco_camera_image_id": 1777
+  },
+  {
+    "sample_id": "2023-09-21_104749_0239",
+    "recording": "2023-09-21_104749",
+    "role": "train",
+    "scene_id": "mortar_shell|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_104749_0239.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        241,
+        191,
+        147,
+        99
+      ]
+    ],
+    "labels_camera": [
+      1
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "1b4ada2c04ec05819b2ff345ae3446531ab570a8b7569337dbd8a7e987314f96",
+    "coco_camera_image_id": 1778
+  },
+  {
+    "sample_id": "2023-09-21_123500_0528",
+    "recording": "2023-09-21_123500",
+    "role": "train",
+    "scene_id": "incindiary_grenade|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_123500_0528.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        251,
+        198,
+        149,
+        97
+      ]
+    ],
+    "labels_camera": [
+      2
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "e899125201cec3a5069f958c5d484163a9cac118f4cad5e44ee0c26e0596658b",
+    "coco_camera_image_id": 2749
+  },
+  {
+    "sample_id": "2023-09-21_123500_0539",
+    "recording": "2023-09-21_123500",
+    "role": "train",
+    "scene_id": "incindiary_grenade|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_123500_0539.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        250,
+        196,
+        147,
+        99
+      ]
+    ],
+    "labels_camera": [
+      2
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "1ab9781bfe5c7d8605318bf0de6d8a0268e6db17630825419395ca546ea95a3f",
+    "coco_camera_image_id": 2751
+  },
+  {
+    "sample_id": "2023-09-21_123500_0546",
+    "recording": "2023-09-21_123500",
+    "role": "train",
+    "scene_id": "incindiary_grenade|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_123500_0546.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        252,
+        194,
+        146,
+        101
+      ]
+    ],
+    "labels_camera": [
+      2
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "300aac38d898747c7ccea1558e7d70f8ab9abdb61e85609340d348b8210a2ab2",
+    "coco_camera_image_id": 2753
+  },
+  {
+    "sample_id": "2023-09-21_123500_0557",
+    "recording": "2023-09-21_123500",
+    "role": "train",
+    "scene_id": "incindiary_grenade|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_123500_0557.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        256,
+        192,
+        144,
+        103
+      ]
+    ],
+    "labels_camera": [
+      2
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "597dddbd921c623ca082603f1f8ff407686e9a7adbeb252b74477fa8e7344148",
+    "coco_camera_image_id": 2755
+  },
+  {
+    "sample_id": "2023-09-21_123500_0558",
+    "recording": "2023-09-21_123500",
+    "role": "train",
+    "scene_id": "incindiary_grenade|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_123500_0558.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        256,
+        192,
+        144,
+        103
+      ]
+    ],
+    "labels_camera": [
+      2
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "ffc2f70ecb8c37ad8743dc54d963bb31f49f90ae40c41348fa9209db4dc0da1e",
+    "coco_camera_image_id": 2756
+  },
+  {
+    "sample_id": "2023-09-21_123500_0575",
+    "recording": "2023-09-21_123500",
+    "role": "train",
+    "scene_id": "incindiary_grenade|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_123500_0575.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        259,
+        189,
+        140,
+        107
+      ]
+    ],
+    "labels_camera": [
+      2
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "93191565b4db6410da409c9431ef331a472a90ef3ee80aa7a01d7b2a98b07cf7",
+    "coco_camera_image_id": 2758
+  },
+  {
+    "sample_id": "2023-09-21_123500_0581",
+    "recording": "2023-09-21_123500",
+    "role": "train",
+    "scene_id": "incindiary_grenade|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_123500_0581.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        260,
+        188,
+        139,
+        107
+      ]
+    ],
+    "labels_camera": [
+      2
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "816f0ae209e24316a72cd5dbf1b2002cd6eb08c486a28df53a1f03a5cf6c68fe",
+    "coco_camera_image_id": 2760
+  },
+  {
+    "sample_id": "2023-09-21_123500_0590",
+    "recording": "2023-09-21_123500",
+    "role": "train",
+    "scene_id": "incindiary_grenade|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_123500_0590.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        262,
+        186,
+        137,
+        110
+      ]
+    ],
+    "labels_camera": [
+      2
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "eaae62d25a2981f435e637f7148b4c14c49eea872bddeb23905c696c3a9fb8c4",
+    "coco_camera_image_id": 2762
+  },
+  {
+    "sample_id": "2023-09-21_123500_0601",
+    "recording": "2023-09-21_123500",
+    "role": "train",
+    "scene_id": "incindiary_grenade|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_123500_0601.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        264,
+        185,
+        133,
+        110
+      ]
+    ],
+    "labels_camera": [
+      2
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "479c808849f1dd271e0b5b2a69e5be1d9dbc2393ed9240e988ec25adab0c0a8e",
+    "coco_camera_image_id": 2764
+  },
+  {
+    "sample_id": "2023-09-21_123500_0612",
+    "recording": "2023-09-21_123500",
+    "role": "train",
+    "scene_id": "incindiary_grenade|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_123500_0612.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        267,
+        183,
+        131,
+        112
+      ]
+    ],
+    "labels_camera": [
+      2
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "e5f1d0feb1b17df34e73fc8df294e1cb417a4f751d8e708ca45acdc56956f74a",
+    "coco_camera_image_id": 2766
+  },
+  {
+    "sample_id": "2023-09-21_123500_0619",
+    "recording": "2023-09-21_123500",
+    "role": "train",
+    "scene_id": "incindiary_grenade|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_123500_0619.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        267,
+        181,
+        130,
+        113
+      ]
+    ],
+    "labels_camera": [
+      2
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "195777e20f03aa438b6b9bda8e7d51d68776a10f6b54abdb095dc3f83e6d16df",
+    "coco_camera_image_id": 2768
+  },
+  {
+    "sample_id": "2023-09-21_123500_0622",
+    "recording": "2023-09-21_123500",
+    "role": "train",
+    "scene_id": "incindiary_grenade|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_123500_0622.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        268,
+        181,
+        129,
+        114
+      ]
+    ],
+    "labels_camera": [
+      2
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "7c13754c0b1c27447d8fb0136a79552396ccc6c0a6abc07532624eca27247c8d",
+    "coco_camera_image_id": 2770
+  },
+  {
+    "sample_id": "2023-09-21_123500_0630",
+    "recording": "2023-09-21_123500",
+    "role": "train",
+    "scene_id": "incindiary_grenade|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_123500_0630.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        270,
+        180,
+        127,
+        115
+      ]
+    ],
+    "labels_camera": [
+      2
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "88f38bebbca7b6361c2ba0e2771684f7c6f4afdbc4c7006e5733ff535005740d",
+    "coco_camera_image_id": 2771
+  },
+  {
+    "sample_id": "2023-09-21_123500_0644",
+    "recording": "2023-09-21_123500",
+    "role": "train",
+    "scene_id": "incindiary_grenade|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_123500_0644.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        272,
+        178,
+        125,
+        118
+      ]
+    ],
+    "labels_camera": [
+      2
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "28085718290a04a868d30f65e4156bca67a0617d02ca97392b69f63e3f5a01e3",
+    "coco_camera_image_id": 2773
+  },
+  {
+    "sample_id": "2023-09-21_123500_0652",
+    "recording": "2023-09-21_123500",
+    "role": "train",
+    "scene_id": "incindiary_grenade|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_123500_0652.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        273,
+        177,
+        123,
+        119
+      ]
+    ],
+    "labels_camera": [
+      2
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "066227ed717e3d34cff80cf016cbbcaf4a1b81807a6f145bdf6d19b90e464cfa",
+    "coco_camera_image_id": 2775
+  },
+  {
+    "sample_id": "2023-09-21_123500_0659",
+    "recording": "2023-09-21_123500",
+    "role": "train",
+    "scene_id": "incindiary_grenade|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_123500_0659.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        276,
+        177,
+        119,
+        120
+      ]
+    ],
+    "labels_camera": [
+      2
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "83ae8e28cd66008435ab1dfda1654a32ff0fb6a30861be4c35f5ba6262c9c7cf",
+    "coco_camera_image_id": 2777
+  },
+  {
+    "sample_id": "2023-09-21_123500_0667",
+    "recording": "2023-09-21_123500",
+    "role": "train",
+    "scene_id": "incindiary_grenade|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_123500_0667.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        278,
+        177,
+        117,
+        119
+      ]
+    ],
+    "labels_camera": [
+      2
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "61fd41455b255ecde0dc3947b6ed1d8c39191fc2c4002ab9caa3ee36b1bfd783",
+    "coco_camera_image_id": 2779
+  },
+  {
+    "sample_id": "2023-09-21_123500_0681",
+    "recording": "2023-09-21_123500",
+    "role": "train",
+    "scene_id": "incindiary_grenade|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_123500_0681.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        280,
+        175,
+        115,
+        123
+      ]
+    ],
+    "labels_camera": [
+      2
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "00324af54f2cf724d4e049f32d05408f91e5f3c252b64181b5397bf96d27bc55",
+    "coco_camera_image_id": 2781
+  },
+  {
+    "sample_id": "2023-09-21_123500_0686",
+    "recording": "2023-09-21_123500",
+    "role": "train",
+    "scene_id": "incindiary_grenade|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_123500_0686.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        281,
+        175,
+        113,
+        123
+      ]
+    ],
+    "labels_camera": [
+      2
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "54c05ccc307a503701f51e68abb8294ad0c6eb503f3d42292673d77f2cd1b736",
+    "coco_camera_image_id": 2783
+  },
+  {
+    "sample_id": "2023-09-21_123500_0699",
+    "recording": "2023-09-21_123500",
+    "role": "train",
+    "scene_id": "incindiary_grenade|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_123500_0699.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        284,
+        175,
+        109,
+        125
+      ]
+    ],
+    "labels_camera": [
+      2
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "f5dfb7490686f04c987993006f18e22dbbebdd7ccc9a93970794b4d29f1bf7d2",
+    "coco_camera_image_id": 2785
+  },
+  {
+    "sample_id": "2023-09-21_123500_0700",
+    "recording": "2023-09-21_123500",
+    "role": "train",
+    "scene_id": "incindiary_grenade|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_123500_0700.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        284,
+        174,
+        109,
+        126
+      ]
+    ],
+    "labels_camera": [
+      2
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "7af5d7907124a13a5ad68e8dc3dbef392bbf52c6c28f169a4a7872b49ae0dc67",
+    "coco_camera_image_id": 2786
+  },
+  {
+    "sample_id": "2023-09-21_123500_0714",
+    "recording": "2023-09-21_123500",
+    "role": "train",
+    "scene_id": "incindiary_grenade|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_123500_0714.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        285,
+        175,
+        106,
+        127
+      ]
+    ],
+    "labels_camera": [
+      2
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "8318466191f283d0fc703feb32e05088d1b4f4f38a9ef16024c3987771f04dd6",
+    "coco_camera_image_id": 2788
+  },
+  {
+    "sample_id": "2023-09-21_123500_0720",
+    "recording": "2023-09-21_123500",
+    "role": "train",
+    "scene_id": "incindiary_grenade|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_123500_0720.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        286,
+        175,
+        103,
+        128
+      ]
+    ],
+    "labels_camera": [
+      2
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "0578a4174f0f69e6285aee8d044a5216ce33fc567160f0467e08c46e81594b5a",
+    "coco_camera_image_id": 2790
+  },
+  {
+    "sample_id": "2023-09-21_123500_0736",
+    "recording": "2023-09-21_123500",
+    "role": "train",
+    "scene_id": "incindiary_grenade|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_123500_0736.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        288,
+        174,
+        99,
+        130
+      ]
+    ],
+    "labels_camera": [
+      2
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "e16d7cfc9b4bd8e2b65dd9435b87cf710f4892d596fe50092310a572136e570a",
+    "coco_camera_image_id": 2792
+  },
+  {
+    "sample_id": "2023-09-21_123500_0745",
+    "recording": "2023-09-21_123500",
+    "role": "train",
+    "scene_id": "incindiary_grenade|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_123500_0745.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        288,
+        175,
+        97,
+        131
+      ]
+    ],
+    "labels_camera": [
+      2
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "80b69f07e1175681cbc4fa758ca5d8abc31bfd76612c308668a5b055fd6f2e73",
+    "coco_camera_image_id": 2794
+  },
+  {
+    "sample_id": "2023-09-21_123500_0755",
+    "recording": "2023-09-21_123500",
+    "role": "train",
+    "scene_id": "incindiary_grenade|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_123500_0755.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        289,
+        176,
+        93,
+        132
+      ]
+    ],
+    "labels_camera": [
+      2
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "9f3adf15ebf621e2c3a0e5a49a607482bcd7c55f1160b8081f74e03735020a1a",
+    "coco_camera_image_id": 2796
+  },
+  {
+    "sample_id": "2023-09-21_123500_0767",
+    "recording": "2023-09-21_123500",
+    "role": "train",
+    "scene_id": "incindiary_grenade|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_123500_0767.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        289,
+        176,
+        91,
+        134
+      ]
+    ],
+    "labels_camera": [
+      2
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "febb38cfc4701cd6cb6dc1b07db3ac956f96590dc7000198492244e4514ac37d",
+    "coco_camera_image_id": 2798
+  },
+  {
+    "sample_id": "2023-09-21_123500_0775",
+    "recording": "2023-09-21_123500",
+    "role": "train",
+    "scene_id": "incindiary_grenade|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_123500_0775.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        289,
+        177,
+        89,
+        135
+      ]
+    ],
+    "labels_camera": [
+      2
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "e909d02b85d69525635d1d8f139b2c2fc811d7ac804f639940372079d9211ba2",
+    "coco_camera_image_id": 2800
+  },
+  {
+    "sample_id": "2023-09-21_123500_0780",
+    "recording": "2023-09-21_123500",
+    "role": "train",
+    "scene_id": "incindiary_grenade|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_123500_0780.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        290,
+        178,
+        87,
+        135
+      ]
+    ],
+    "labels_camera": [
+      2
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "401a02d15a5e393fb9884af83f27269d7eee167c40b8b86751c8c4886c25fda1",
+    "coco_camera_image_id": 2801
+  },
+  {
+    "sample_id": "2023-09-21_123500_0788",
+    "recording": "2023-09-21_123500",
+    "role": "train",
+    "scene_id": "incindiary_grenade|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_123500_0788.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        297,
+        178,
+        86,
+        135
+      ]
+    ],
+    "labels_camera": [
+      2
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "23d2a4b3f1ba72338b887469866d34156831915d2032db4eff32714e050b3858",
+    "coco_camera_image_id": 2803
+  },
+  {
+    "sample_id": "2023-09-21_123500_0804",
+    "recording": "2023-09-21_123500",
+    "role": "train",
+    "scene_id": "incindiary_grenade|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_123500_0804.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        305,
+        178,
+        86,
+        136
+      ]
+    ],
+    "labels_camera": [
+      2
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "c277b9101ccb0111f7efcfbc81bcab1d6aa656e04d2fc2562e9704ad539cc083",
+    "coco_camera_image_id": 2805
+  },
+  {
+    "sample_id": "2023-09-21_123500_0806",
+    "recording": "2023-09-21_123500",
+    "role": "train",
+    "scene_id": "incindiary_grenade|standard|L_to_R",
+    "width": 640,
+    "height": 360,
+    "fp_camera": "camera/2023-09-21_123500_0806.jpg",
+    "fp_sonar": null,
+    "boxes_camera": [
+      [
+        305,
+        178,
+        86,
+        136
+      ]
+    ],
+    "labels_camera": [
+      2
+    ],
+    "boxes_sonar": [],
+    "labels_sonar": [],
+    "deg_level": "d0",
+    "deg_seed": 0,
+    "source_image_sha256": "699b8c8ead8a4f93170be1cba5f4cf8eb094bcb9f8da4b0182da04f15e916b3c",
+    "coco_camera_image_id": 2807
+  }
+]

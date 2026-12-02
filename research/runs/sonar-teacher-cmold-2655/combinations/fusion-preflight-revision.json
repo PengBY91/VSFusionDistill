@@ -1,0 +1,7 @@
+{
+  "files": "scripts/train_sonar_2655_fusion_teacher.py",
+  "initial_sha256": "4ca7b2d05d26e8bcc4adde9d0f4038ed5437545d52cb296188f5b8d77bd73ea0",
+  "current_sha256": "5c2ea95f4f09ac5260f575d2f62ef6b990fbe67b46e31bc3db4c39718ffee9ac",
+  "archived_remote": "deployment-history/initial/",
+  "reason": "One batch did not supply both IoU target classes; use fixed 256-sample train smoke."
+}

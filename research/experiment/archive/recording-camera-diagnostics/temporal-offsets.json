@@ -1,0 +1,2851 @@
+{
+  "pooled": {
+    "n": 381,
+    "earlier": {
+      "median": 0.9038883127940611,
+      "hits90": 203,
+      "hits95": 38
+    },
+    "same": {
+      "median": 0.9087770723420704,
+      "hits90": 215,
+      "hits95": 40
+    },
+    "later": {
+      "median": 0.9051982390644202,
+      "hits90": 209,
+      "hits95": 43
+    }
+  },
+  "by_recording": {
+    "2023-09-20_171105": {
+      "summary": {
+        "n": 23,
+        "earlier": {
+          "median": 0.9567632915099357,
+          "hits90": 23,
+          "hits95": 14
+        },
+        "same": {
+          "median": 0.957276987467345,
+          "hits90": 23,
+          "hits95": 12
+        },
+        "later": {
+          "median": 0.9561868445629,
+          "hits90": 23,
+          "hits95": 14
+        }
+      },
+      "observations": [
+        {
+          "image_id": 2,
+          "stride_aris_frames": 1,
+          "earlier": 0.9675328762633694,
+          "same": 0.9704196281186658,
+          "later": 0.9562584733495078
+        },
+        {
+          "image_id": 8,
+          "stride_aris_frames": 4,
+          "earlier": 0.9394177055051405,
+          "same": 0.9398946287941258,
+          "later": 0.9152449799776786
+        },
+        {
+          "image_id": 13,
+          "stride_aris_frames": 3,
+          "earlier": 0.9713059558745335,
+          "same": 0.9465855444150123,
+          "later": 0.9354321579285583
+        },
+        {
+          "image_id": 17,
+          "stride_aris_frames": 4,
+          "earlier": 0.9608330005725878,
+          "same": 0.9472530348046205,
+          "later": 0.9262660607275374
+        },
+        {
+          "image_id": 23,
+          "stride_aris_frames": 2,
+          "earlier": 0.9511074003482551,
+          "same": 0.964996601780914,
+          "later": 0.9625995749655928
+        },
+        {
+          "image_id": 26,
+          "stride_aris_frames": 3,
+          "earlier": 0.9517281409836591,
+          "same": 0.9879546361383419,
+          "later": 0.9919294849731081
+        },
+        {
+          "image_id": 37,
+          "stride_aris_frames": 1,
+          "earlier": 0.9689819045993876,
+          "same": 0.9689819045993876,
+          "later": 0.9754822949792888
+        },
+        {
+          "image_id": 46,
+          "stride_aris_frames": 2,
+          "earlier": 0.9806549718281633,
+          "same": 0.9848353819240153,
+          "later": 0.9858472211437449
+        },
+        {
+          "image_id": 50,
+          "stride_aris_frames": 2,
+          "earlier": 0.9696763437862918,
+          "same": 0.9760457847990119,
+          "later": 0.9549742397895413
+        },
+        {
+          "image_id": 55,
+          "stride_aris_frames": 1,
+          "earlier": 0.9617328419364651,
+          "same": 0.9617328419364651,
+          "later": 0.9643692521932341
+        },
+        {
+          "image_id": 60,
+          "stride_aris_frames": 2,
+          "earlier": 0.9680855132420363,
+          "same": 0.9464385179511585,
+          "later": 0.9561868445629
+        },
+        {
+          "image_id": 61,
+          "stride_aris_frames": 2,
+          "earlier": 0.9327384175979269,
+          "same": 0.9461886526344793,
+          "later": 0.9439278184638393
+        },
+        {
+          "image_id": 63,
+          "stride_aris_frames": 1,
+          "earlier": 0.9463214711747656,
+          "same": 0.9463214711747656,
+          "later": 0.9580839773634132
+        },
+        {
+          "image_id": 64,
+          "stride_aris_frames": 1,
+          "earlier": 0.9451147139165674,
+          "same": 0.9730929931086121,
+          "later": 0.9488193720805828
+        },
+        {
+          "image_id": 66,
+          "stride_aris_frames": 4,
+          "earlier": 0.9387545529908563,
+          "same": 0.946406450041868,
+          "later": 0.9501595010843953
+        },
+        {
+          "image_id": 69,
+          "stride_aris_frames": 1,
+          "earlier": 0.9573934818718464,
+          "same": 0.9573934818718464,
+          "later": 0.961067774031793
+        },
+        {
+          "image_id": 71,
+          "stride_aris_frames": 2,
+          "earlier": 0.9577101566991836,
+          "same": 0.957276987467345,
+          "later": 0.9609860341944908
+        },
+        {
+          "image_id": 77,
+          "stride_aris_frames": 1,
+          "earlier": 0.949434817615629,
+          "same": 0.9625875111186297,
+          "later": 0.9664723780766644
+        },
+        {
+          "image_id": 82,
+          "stride_aris_frames": 1,
+          "earlier": 0.9740497490608946,
+          "same": 0.9759747842537972,
+          "later": 0.969590907681
+        },
+        {
+          "image_id": 141,
+          "stride_aris_frames": 2,
+          "earlier": 0.9567632915099357,
+          "same": 0.9494173463140663,
+          "later": 0.9494173463140663
+        },
+        {
+          "image_id": 145,
+          "stride_aris_frames": 1,
+          "earlier": 0.9235778072138486,
+          "same": 0.9201744494119681,
+          "later": 0.9201744494119681
+        },
+        {
+          "image_id": 150,
+          "stride_aris_frames": 2,
+          "earlier": 0.901880988486851,
+          "same": 0.9051637344242692,
+          "later": 0.901880988486851
+        },
+        {
+          "image_id": 163,
+          "stride_aris_frames": 2,
+          "earlier": 0.9315876332026723,
+          "same": 0.9354892933301772,
+          "later": 0.9315876332026723
+        }
+      ]
+    },
+    "2023-09-20_172513": {
+      "summary": {
+        "n": 0
+      },
+      "observations": []
+    },
+    "2023-09-20_172851": {
+      "summary": {
+        "n": 0
+      },
+      "observations": []
+    },
+    "2023-09-21_101416": {
+      "summary": {
+        "n": 76,
+        "earlier": {
+          "median": 0.940260594922822,
+          "hits90": 72,
+          "hits95": 18
+        },
+        "same": {
+          "median": 0.9390191981369778,
+          "hits90": 75,
+          "hits95": 20
+        },
+        "later": {
+          "median": 0.940260594922822,
+          "hits90": 74,
+          "hits95": 24
+        }
+      },
+      "observations": [
+        {
+          "image_id": 186,
+          "stride_aris_frames": 1,
+          "earlier": 0.9399579432432561,
+          "same": 0.9455750959407258,
+          "later": 0.9461879354820629
+        },
+        {
+          "image_id": 187,
+          "stride_aris_frames": 1,
+          "earlier": 0.9389187995518802,
+          "same": 0.9383569971663315,
+          "later": 0.978577687473922
+        },
+        {
+          "image_id": 190,
+          "stride_aris_frames": 1,
+          "earlier": 0.9327546687329421,
+          "same": 0.9731787655725773,
+          "later": 0.9722492436916155
+        },
+        {
+          "image_id": 191,
+          "stride_aris_frames": 1,
+          "earlier": 0.9412285578345607,
+          "same": 0.968692691731238,
+          "later": 0.9708420985851095
+        },
+        {
+          "image_id": 192,
+          "stride_aris_frames": 1,
+          "earlier": 0.9484188363648485,
+          "same": 0.9527117661003515,
+          "later": 0.9680758158767481
+        },
+        {
+          "image_id": 193,
+          "stride_aris_frames": 1,
+          "earlier": 0.9345744522316101,
+          "same": 0.9805961446634026,
+          "later": 0.9391311489587385
+        },
+        {
+          "image_id": 196,
+          "stride_aris_frames": 1,
+          "earlier": 0.9611126405282703,
+          "same": 0.9673979306744884,
+          "later": 0.9599585243439441
+        },
+        {
+          "image_id": 197,
+          "stride_aris_frames": 1,
+          "earlier": 0.9439285655996688,
+          "same": 0.9365724374248906,
+          "later": 0.94394130704773
+        },
+        {
+          "image_id": 198,
+          "stride_aris_frames": 1,
+          "earlier": 0.9549887725724941,
+          "same": 0.9625076881071621,
+          "later": 0.9673923472347411
+        },
+        {
+          "image_id": 199,
+          "stride_aris_frames": 1,
+          "earlier": 0.9593323252977188,
+          "same": 0.9693663793961017,
+          "later": 0.9467631172401847
+        },
+        {
+          "image_id": 200,
+          "stride_aris_frames": 1,
+          "earlier": 0.9716485118312701,
+          "same": 0.9442919933873761,
+          "later": 0.9616210016461019
+        },
+        {
+          "image_id": 203,
+          "stride_aris_frames": 1,
+          "earlier": 0.926591759914528,
+          "same": 0.9432980595711786,
+          "later": 0.947645491203903
+        },
+        {
+          "image_id": 204,
+          "stride_aris_frames": 1,
+          "earlier": 0.9423582603366274,
+          "same": 0.9387162176921479,
+          "later": 0.9387162176921479
+        },
+        {
+          "image_id": 205,
+          "stride_aris_frames": 1,
+          "earlier": 0.9167409597744639,
+          "same": 0.9167409597744639,
+          "later": 0.9140081827770952
+        },
+        {
+          "image_id": 206,
+          "stride_aris_frames": 1,
+          "earlier": 0.9264031468184415,
+          "same": 0.9237976393195136,
+          "later": 0.9281739640122623
+        },
+        {
+          "image_id": 209,
+          "stride_aris_frames": 1,
+          "earlier": 0.8987903178363084,
+          "same": 0.8974027650619852,
+          "later": 0.92956203628133
+        },
+        {
+          "image_id": 210,
+          "stride_aris_frames": 1,
+          "earlier": 0.8781901933088775,
+          "same": 0.9094269473893845,
+          "later": 0.9206869412971632
+        },
+        {
+          "image_id": 211,
+          "stride_aris_frames": 1,
+          "earlier": 0.9046761190039366,
+          "same": 0.9361821877851938,
+          "later": 0.8978138754305844
+        },
+        {
+          "image_id": 212,
+          "stride_aris_frames": 1,
+          "earlier": 0.9479436348215496,
+          "same": 0.9090050877348294,
+          "later": 0.9522413320937065
+        },
+        {
+          "image_id": 213,
+          "stride_aris_frames": 1,
+          "earlier": 0.9005533928837375,
+          "same": 0.944730878528938,
+          "later": 0.938355070924298
+        },
+        {
+          "image_id": 216,
+          "stride_aris_frames": 1,
+          "earlier": 0.8992182133716387,
+          "same": 0.9141162233600176,
+          "later": 0.9289333060208775
+        },
+        {
+          "image_id": 217,
+          "stride_aris_frames": 1,
+          "earlier": 0.9072847831145818,
+          "same": 0.921838735549609,
+          "later": 0.9534115110968379
+        },
+        {
+          "image_id": 218,
+          "stride_aris_frames": 1,
+          "earlier": 0.90457244741148,
+          "same": 0.9354486997945097,
+          "later": 0.9700285535828489
+        },
+        {
+          "image_id": 219,
+          "stride_aris_frames": 1,
+          "earlier": 0.9241935096360115,
+          "same": 0.9523670795320904,
+          "later": 0.9215733496478392
+        },
+        {
+          "image_id": 222,
+          "stride_aris_frames": 1,
+          "earlier": 0.9519828136266958,
+          "same": 0.9453299647474056,
+          "later": 0.9442367032405093
+        },
+        {
+          "image_id": 223,
+          "stride_aris_frames": 1,
+          "earlier": 0.9496326308738581,
+          "same": 0.947232258778533,
+          "later": 0.9195033899030073
+        },
+        {
+          "image_id": 224,
+          "stride_aris_frames": 1,
+          "earlier": 0.9331126479598074,
+          "same": 0.9046702200724738,
+          "later": 0.9484588086721158
+        },
+        {
+          "image_id": 225,
+          "stride_aris_frames": 1,
+          "earlier": 0.9136721738275295,
+          "same": 0.951682791576385,
+          "later": 0.9291270939412896
+        },
+        {
+          "image_id": 228,
+          "stride_aris_frames": 1,
+          "earlier": 0.9241442893489399,
+          "same": 0.9370727203257416,
+          "later": 0.9441260688502642
+        },
+        {
+          "image_id": 229,
+          "stride_aris_frames": 1,
+          "earlier": 0.9310915768954491,
+          "same": 0.9381170266877527,
+          "later": 0.938363498421947
+        },
+        {
+          "image_id": 230,
+          "stride_aris_frames": 1,
+          "earlier": 0.9475341017649402,
+          "same": 0.9477940208194988,
+          "later": 0.9438637225150577
+        },
+        {
+          "image_id": 231,
+          "stride_aris_frames": 1,
+          "earlier": 0.930992812513404,
+          "same": 0.9380459878389237,
+          "later": 0.928904087857518
+        },
+        {
+          "image_id": 232,
+          "stride_aris_frames": 1,
+          "earlier": 0.9410511974028754,
+          "same": 0.9232111414316237,
+          "later": 0.9566265724035177
+        },
+        {
+          "image_id": 235,
+          "stride_aris_frames": 1,
+          "earlier": 0.9265006457726436,
+          "same": 0.9121566128868812,
+          "later": 0.9540831774195856
+        },
+        {
+          "image_id": 236,
+          "stride_aris_frames": 1,
+          "earlier": 0.9152269476298869,
+          "same": 0.9491358805923453,
+          "later": 0.9417500426389604
+        },
+        {
+          "image_id": 237,
+          "stride_aris_frames": 1,
+          "earlier": 0.9435374050652697,
+          "same": 0.93752815777711,
+          "later": 0.9360635109538392
+        },
+        {
+          "image_id": 238,
+          "stride_aris_frames": 1,
+          "earlier": 0.9373116051126574,
+          "same": 0.9334754095771469,
+          "later": 0.9228810130151885
+        },
+        {
+          "image_id": 244,
+          "stride_aris_frames": 1,
+          "earlier": 0.9563570424032538,
+          "same": 0.9224924965285061,
+          "later": 0.9481783647233913
+        },
+        {
+          "image_id": 245,
+          "stride_aris_frames": 1,
+          "earlier": 0.9234938761314136,
+          "same": 0.9490462011849052,
+          "later": 0.945650745493279
+        },
+        {
+          "image_id": 246,
+          "stride_aris_frames": 1,
+          "earlier": 0.9379544303130594,
+          "same": 0.9347870737741597,
+          "later": 0.9346076670853217
+        },
+        {
+          "image_id": 249,
+          "stride_aris_frames": 1,
+          "earlier": 0.9479655821643638,
+          "same": 0.9416033970491667,
+          "later": 0.9667656520262842
+        },
+        {
+          "image_id": 252,
+          "stride_aris_frames": 1,
+          "earlier": 0.9358215218992341,
+          "same": 0.9322517430298137,
+          "later": 0.9260468119252824
+        },
+        {
+          "image_id": 253,
+          "stride_aris_frames": 1,
+          "earlier": 0.9405570922025903,
+          "same": 0.9317372767996017,
+          "later": 0.9405570922025903
+        },
+        {
+          "image_id": 254,
+          "stride_aris_frames": 1,
+          "earlier": 0.9235802500473079,
+          "same": 0.9375039425764776,
+          "later": 0.9328115284265748
+        },
+        {
+          "image_id": 255,
+          "stride_aris_frames": 1,
+          "earlier": 0.9273950907591768,
+          "same": 0.9332507992974346,
+          "later": 0.9332507992974346
+        },
+        {
+          "image_id": 258,
+          "stride_aris_frames": 1,
+          "earlier": 0.893453863520034,
+          "same": 0.9385835383453792,
+          "later": 0.937967692875831
+        },
+        {
+          "image_id": 259,
+          "stride_aris_frames": 1,
+          "earlier": 0.9399640976430538,
+          "same": 0.9393221785818077,
+          "later": 0.9399640976430538
+        },
+        {
+          "image_id": 260,
+          "stride_aris_frames": 1,
+          "earlier": 0.9412410305342496,
+          "same": 0.9494542265376711,
+          "later": 0.9412410305342496
+        },
+        {
+          "image_id": 261,
+          "stride_aris_frames": 1,
+          "earlier": 0.9499801064445523,
+          "same": 0.9418177750204673,
+          "later": 0.9536888735236935
+        },
+        {
+          "image_id": 262,
+          "stride_aris_frames": 1,
+          "earlier": 0.9411619835717584,
+          "same": 0.9530709857444668,
+          "later": 0.9735095049235875
+        },
+        {
+          "image_id": 265,
+          "stride_aris_frames": 1,
+          "earlier": 0.9554382579644964,
+          "same": 0.9637712762349812,
+          "later": 0.9693518328363925
+        },
+        {
+          "image_id": 266,
+          "stride_aris_frames": 1,
+          "earlier": 0.9565033341343194,
+          "same": 0.9564554357056667,
+          "later": 0.9663692152944366
+        },
+        {
+          "image_id": 267,
+          "stride_aris_frames": 1,
+          "earlier": 0.9442517635266802,
+          "same": 0.9638101588139956,
+          "later": 0.9646787926066362
+        },
+        {
+          "image_id": 268,
+          "stride_aris_frames": 1,
+          "earlier": 0.9647274686530829,
+          "same": 0.9707318989123639,
+          "later": 0.9891532266038966
+        },
+        {
+          "image_id": 271,
+          "stride_aris_frames": 1,
+          "earlier": 0.9399214581030038,
+          "same": 0.9688246228321072,
+          "later": 0.9627433464415499
+        },
+        {
+          "image_id": 272,
+          "stride_aris_frames": 1,
+          "earlier": 0.9705911606931265,
+          "same": 0.9658820558497395,
+          "later": 0.96464121973919
+        },
+        {
+          "image_id": 273,
+          "stride_aris_frames": 1,
+          "earlier": 0.9627155237118955,
+          "same": 0.9579395624327594,
+          "later": 0.9329498347171221
+        },
+        {
+          "image_id": 274,
+          "stride_aris_frames": 1,
+          "earlier": 0.9577359309079518,
+          "same": 0.9327515153190488,
+          "later": 0.9434722185762772
+        },
+        {
+          "image_id": 275,
+          "stride_aris_frames": 1,
+          "earlier": 0.9341227175628507,
+          "same": 0.948761048211525,
+          "later": 0.9650008777086391
+        },
+        {
+          "image_id": 278,
+          "stride_aris_frames": 1,
+          "earlier": 0.9199508906123434,
+          "same": 0.9321717605679404,
+          "later": 0.9322834692272002
+        },
+        {
+          "image_id": 279,
+          "stride_aris_frames": 1,
+          "earlier": 0.9408110349156257,
+          "same": 0.9424259430071124,
+          "later": 0.9163974385254771
+        },
+        {
+          "image_id": 280,
+          "stride_aris_frames": 1,
+          "earlier": 0.9563764534678906,
+          "same": 0.9347774641976971,
+          "later": 0.9212927239537679
+        },
+        {
+          "image_id": 281,
+          "stride_aris_frames": 1,
+          "earlier": 0.9250620430902036,
+          "same": 0.9195273167825421,
+          "later": 0.9107320391950613
+        },
+        {
+          "image_id": 284,
+          "stride_aris_frames": 1,
+          "earlier": 0.9690303138017627,
+          "same": 0.9395588374989857,
+          "later": 0.9368649795550448
+        },
+        {
+          "image_id": 285,
+          "stride_aris_frames": 1,
+          "earlier": 0.9619938104862978,
+          "same": 0.9453582710190085,
+          "later": 0.920751010521858
+        },
+        {
+          "image_id": 286,
+          "stride_aris_frames": 1,
+          "earlier": 0.9620892168197371,
+          "same": 0.9369754981119777,
+          "later": 0.9502389713434455
+        },
+        {
+          "image_id": 287,
+          "stride_aris_frames": 1,
+          "earlier": 0.9312028434727773,
+          "same": 0.9528272281808632,
+          "later": 0.936334523443105
+        },
+        {
+          "image_id": 288,
+          "stride_aris_frames": 1,
+          "earlier": 0.9481023333382347,
+          "same": 0.9285571436564232,
+          "later": 0.897531561911704
+        },
+        {
+          "image_id": 291,
+          "stride_aris_frames": 1,
+          "earlier": 0.9483556246673922,
+          "same": 0.9520201062037811,
+          "later": 0.9580208207934205
+        },
+        {
+          "image_id": 292,
+          "stride_aris_frames": 1,
+          "earlier": 0.9538665369446842,
+          "same": 0.9560101457599821,
+          "later": 0.9300726134147453
+        },
+        {
+          "image_id": 293,
+          "stride_aris_frames": 1,
+          "earlier": 0.952004144067111,
+          "same": 0.9240835011063295,
+          "later": 0.9317190127122006
+        },
+        {
+          "image_id": 296,
+          "stride_aris_frames": 1,
+          "earlier": 0.9391050556314994,
+          "same": 0.9144387289062715,
+          "later": 0.9239951249354288
+        },
+        {
+          "image_id": 297,
+          "stride_aris_frames": 1,
+          "earlier": 0.9038883127940611,
+          "same": 0.930177997209866,
+          "later": 0.9166754151740588
+        },
+        {
+          "image_id": 300,
+          "stride_aris_frames": 1,
+          "earlier": 0.9426641654770884,
+          "same": 0.902023636709121,
+          "later": 0.9286075411801463
+        },
+        {
+          "image_id": 301,
+          "stride_aris_frames": 1,
+          "earlier": 0.9199374453103889,
+          "same": 0.9473416198041429,
+          "later": 0.931559110608038
+        },
+        {
+          "image_id": 302,
+          "stride_aris_frames": 1,
+          "earlier": 0.9490307210353375,
+          "same": 0.9330996245201916,
+          "later": 0.9011636513268977
+        }
+      ]
+    },
+    "2023-09-21_101622": {
+      "summary": {
+        "n": 144,
+        "earlier": {
+          "median": 0.9088002523377476,
+          "hits90": 87,
+          "hits95": 6
+        },
+        "same": {
+          "median": 0.9114108508225238,
+          "hits90": 92,
+          "hits95": 8
+        },
+        "later": {
+          "median": 0.9038478386581749,
+          "hits90": 80,
+          "hits95": 4
+        }
+      },
+      "observations": [
+        {
+          "image_id": 306,
+          "stride_aris_frames": 1,
+          "earlier": 0.9741437395092702,
+          "same": 0.9612755109636603,
+          "later": 0.9537486916418054
+        },
+        {
+          "image_id": 307,
+          "stride_aris_frames": 1,
+          "earlier": 0.9576637007456941,
+          "same": 0.951630221522312,
+          "later": 0.9339420686701062
+        },
+        {
+          "image_id": 308,
+          "stride_aris_frames": 1,
+          "earlier": 0.9596475267198488,
+          "same": 0.9574679159054946,
+          "later": 0.9413350168500079
+        },
+        {
+          "image_id": 309,
+          "stride_aris_frames": 1,
+          "earlier": 0.9580257171958328,
+          "same": 0.9429089922141562,
+          "later": 0.9469361716622006
+        },
+        {
+          "image_id": 310,
+          "stride_aris_frames": 1,
+          "earlier": 0.9359856853175607,
+          "same": 0.9632911473653119,
+          "later": 0.9667235793864013
+        },
+        {
+          "image_id": 311,
+          "stride_aris_frames": 1,
+          "earlier": 0.9366028965129818,
+          "same": 0.9523296909665738,
+          "later": 0.9446651965397773
+        },
+        {
+          "image_id": 312,
+          "stride_aris_frames": 1,
+          "earlier": 0.9522687048904461,
+          "same": 0.9445938969694228,
+          "later": 0.9147997043923931
+        },
+        {
+          "image_id": 313,
+          "stride_aris_frames": 1,
+          "earlier": 0.9644147660463156,
+          "same": 0.9346083221942975,
+          "later": 0.9644223590435237
+        },
+        {
+          "image_id": 314,
+          "stride_aris_frames": 1,
+          "earlier": 0.9325855384098874,
+          "same": 0.9451733136391584,
+          "later": 0.9252863939209381
+        },
+        {
+          "image_id": 315,
+          "stride_aris_frames": 1,
+          "earlier": 0.930654541579439,
+          "same": 0.9470490592305301,
+          "later": 0.9029040923662894
+        },
+        {
+          "image_id": 316,
+          "stride_aris_frames": 1,
+          "earlier": 0.9392196657742119,
+          "same": 0.9292011541723343,
+          "later": 0.9334039847504779
+        },
+        {
+          "image_id": 317,
+          "stride_aris_frames": 1,
+          "earlier": 0.9280353401546223,
+          "same": 0.9375671676856555,
+          "later": 0.9198474075202914
+        },
+        {
+          "image_id": 318,
+          "stride_aris_frames": 1,
+          "earlier": 0.9297782354351908,
+          "same": 0.9284500898970495,
+          "later": 0.8943677574601376
+        },
+        {
+          "image_id": 319,
+          "stride_aris_frames": 1,
+          "earlier": 0.933225535379243,
+          "same": 0.917961035100907,
+          "later": 0.9080963368572237
+        },
+        {
+          "image_id": 320,
+          "stride_aris_frames": 1,
+          "earlier": 0.9115671916989726,
+          "same": 0.935202372717149,
+          "later": 0.9289204137271672
+        },
+        {
+          "image_id": 321,
+          "stride_aris_frames": 1,
+          "earlier": 0.9282193633913184,
+          "same": 0.9280163215289795,
+          "later": 0.8974767308694621
+        },
+        {
+          "image_id": 322,
+          "stride_aris_frames": 1,
+          "earlier": 0.9243967241500775,
+          "same": 0.9170493555238906,
+          "later": 0.9161097126728455
+        },
+        {
+          "image_id": 323,
+          "stride_aris_frames": 1,
+          "earlier": 0.9399311198922591,
+          "same": 0.938957239604557,
+          "later": 0.9003352813202332
+        },
+        {
+          "image_id": 324,
+          "stride_aris_frames": 1,
+          "earlier": 0.9209420592213926,
+          "same": 0.9073270101365247,
+          "later": 0.8892196487515847
+        },
+        {
+          "image_id": 325,
+          "stride_aris_frames": 1,
+          "earlier": 0.9128603161087478,
+          "same": 0.8964432396513644,
+          "later": 0.9134887241461899
+        },
+        {
+          "image_id": 326,
+          "stride_aris_frames": 1,
+          "earlier": 0.8783576562322111,
+          "same": 0.9210703529376603,
+          "later": 0.8871586341952326
+        },
+        {
+          "image_id": 327,
+          "stride_aris_frames": 1,
+          "earlier": 0.9117118487336973,
+          "same": 0.9381598359491911,
+          "later": 0.9242232170889682
+        },
+        {
+          "image_id": 328,
+          "stride_aris_frames": 1,
+          "earlier": 0.9391453566288637,
+          "same": 0.9483912361678017,
+          "later": 0.8848524960728558
+        },
+        {
+          "image_id": 329,
+          "stride_aris_frames": 1,
+          "earlier": 0.9214108367680949,
+          "same": 0.8982794415413445,
+          "later": 0.9293100413933685
+        },
+        {
+          "image_id": 330,
+          "stride_aris_frames": 1,
+          "earlier": 0.8838484492969223,
+          "same": 0.9398892079049251,
+          "later": 0.9145381883801545
+        },
+        {
+          "image_id": 331,
+          "stride_aris_frames": 1,
+          "earlier": 0.9073132899490433,
+          "same": 0.9278669325078874,
+          "later": 0.9230161793239591
+        },
+        {
+          "image_id": 332,
+          "stride_aris_frames": 1,
+          "earlier": 0.9223450411470367,
+          "same": 0.9517729262481811,
+          "later": 0.9377762655680608
+        },
+        {
+          "image_id": 333,
+          "stride_aris_frames": 1,
+          "earlier": 0.9453827444763179,
+          "same": 0.9475710966034231,
+          "later": 0.9280695774313777
+        },
+        {
+          "image_id": 334,
+          "stride_aris_frames": 1,
+          "earlier": 0.9361451017545268,
+          "same": 0.9119699364212681,
+          "later": 0.949394600255642
+        },
+        {
+          "image_id": 335,
+          "stride_aris_frames": 1,
+          "earlier": 0.8992628662774169,
+          "same": 0.9510940964313319,
+          "later": 0.9372547579676719
+        },
+        {
+          "image_id": 336,
+          "stride_aris_frames": 1,
+          "earlier": 0.9094483221397177,
+          "same": 0.9410682539648035,
+          "later": 0.8963789941494429
+        },
+        {
+          "image_id": 337,
+          "stride_aris_frames": 1,
+          "earlier": 0.948552440028734,
+          "same": 0.9382083216353992,
+          "later": 0.905735071908651
+        },
+        {
+          "image_id": 338,
+          "stride_aris_frames": 1,
+          "earlier": 0.8990485397169717,
+          "same": 0.9217449906718084,
+          "later": 0.9298860713902346
+        },
+        {
+          "image_id": 339,
+          "stride_aris_frames": 1,
+          "earlier": 0.8968834056824959,
+          "same": 0.9406505471780809,
+          "later": 0.9164105206548872
+        },
+        {
+          "image_id": 340,
+          "stride_aris_frames": 1,
+          "earlier": 0.8947551371232668,
+          "same": 0.9264985505481992,
+          "later": 0.9217180602034917
+        },
+        {
+          "image_id": 341,
+          "stride_aris_frames": 1,
+          "earlier": 0.9052018184189836,
+          "same": 0.9179622262453125,
+          "later": 0.924950912151262
+        },
+        {
+          "image_id": 342,
+          "stride_aris_frames": 1,
+          "earlier": 0.8841705333291154,
+          "same": 0.9430541843837522,
+          "later": 0.9219581784051135
+        },
+        {
+          "image_id": 343,
+          "stride_aris_frames": 1,
+          "earlier": 0.9125581010278333,
+          "same": 0.9237058334654357,
+          "later": 0.8935808763211947
+        },
+        {
+          "image_id": 344,
+          "stride_aris_frames": 1,
+          "earlier": 0.8639954942335745,
+          "same": 0.8970704003457656,
+          "later": 0.9279802641084741
+        },
+        {
+          "image_id": 345,
+          "stride_aris_frames": 1,
+          "earlier": 0.8938964186031546,
+          "same": 0.940158026746444,
+          "later": 0.9202609629160039
+        },
+        {
+          "image_id": 346,
+          "stride_aris_frames": 1,
+          "earlier": 0.9296366706050829,
+          "same": 0.919543408545463,
+          "later": 0.8875261101916664
+        },
+        {
+          "image_id": 347,
+          "stride_aris_frames": 1,
+          "earlier": 0.8584924286364418,
+          "same": 0.8963418315623898,
+          "later": 0.9344815831724829
+        },
+        {
+          "image_id": 348,
+          "stride_aris_frames": 1,
+          "earlier": 0.8835898776753413,
+          "same": 0.9412871812440352,
+          "later": 0.9325110811932855
+        },
+        {
+          "image_id": 349,
+          "stride_aris_frames": 1,
+          "earlier": 0.9495628524385088,
+          "same": 0.9483161107096403,
+          "later": 0.9375554672157914
+        },
+        {
+          "image_id": 350,
+          "stride_aris_frames": 1,
+          "earlier": 0.918086583187746,
+          "same": 0.9456636228655786,
+          "later": 0.9515437764099184
+        },
+        {
+          "image_id": 351,
+          "stride_aris_frames": 1,
+          "earlier": 0.9496206847801986,
+          "same": 0.9600115339819437,
+          "later": 0.9481937099134364
+        },
+        {
+          "image_id": 352,
+          "stride_aris_frames": 1,
+          "earlier": 0.948579152636521,
+          "same": 0.9297530959468819,
+          "later": 0.9164198965409911
+        },
+        {
+          "image_id": 353,
+          "stride_aris_frames": 1,
+          "earlier": 0.9102806766088278,
+          "same": 0.9110953075305056,
+          "later": 0.9288070205035635
+        },
+        {
+          "image_id": 354,
+          "stride_aris_frames": 1,
+          "earlier": 0.9269193771094006,
+          "same": 0.9186095134209086,
+          "later": 0.9061946363024136
+        },
+        {
+          "image_id": 355,
+          "stride_aris_frames": 1,
+          "earlier": 0.9080337185153461,
+          "same": 0.9021346492243741,
+          "later": 0.9132665284665539
+        },
+        {
+          "image_id": 356,
+          "stride_aris_frames": 1,
+          "earlier": 0.9161345471201897,
+          "same": 0.9125836288167892,
+          "later": 0.9182392469040835
+        },
+        {
+          "image_id": 357,
+          "stride_aris_frames": 1,
+          "earlier": 0.903733867425994,
+          "same": 0.9105339626442879,
+          "later": 0.8905036571131929
+        },
+        {
+          "image_id": 358,
+          "stride_aris_frames": 1,
+          "earlier": 0.9260928810416694,
+          "same": 0.906135797162211,
+          "later": 0.9049807761543386
+        },
+        {
+          "image_id": 359,
+          "stride_aris_frames": 1,
+          "earlier": 0.8856801564448401,
+          "same": 0.9117263941145419,
+          "later": 0.897489225197438
+        },
+        {
+          "image_id": 360,
+          "stride_aris_frames": 1,
+          "earlier": 0.8951294970232141,
+          "same": 0.8811514988715002,
+          "later": 0.9166045518062276
+        },
+        {
+          "image_id": 361,
+          "stride_aris_frames": 1,
+          "earlier": 0.8796267330306708,
+          "same": 0.915018437146112,
+          "later": 0.9273005638192142
+        },
+        {
+          "image_id": 362,
+          "stride_aris_frames": 1,
+          "earlier": 0.90879385986433,
+          "same": 0.9209559669829231,
+          "later": 0.8776489792372615
+        },
+        {
+          "image_id": 363,
+          "stride_aris_frames": 1,
+          "earlier": 0.9236964519911258,
+          "same": 0.8755306525825145,
+          "later": 0.9062329129294063
+        },
+        {
+          "image_id": 364,
+          "stride_aris_frames": 1,
+          "earlier": 0.8760052074144311,
+          "same": 0.9067241089902226,
+          "later": 0.8899329217867
+        },
+        {
+          "image_id": 365,
+          "stride_aris_frames": 1,
+          "earlier": 0.9109531618382622,
+          "same": 0.8941365400583743,
+          "later": 0.9088590389822999
+        },
+        {
+          "image_id": 366,
+          "stride_aris_frames": 1,
+          "earlier": 0.8932603060756911,
+          "same": 0.9080180531035801,
+          "later": 0.9157220696991729
+        },
+        {
+          "image_id": 367,
+          "stride_aris_frames": 1,
+          "earlier": 0.9088066448111654,
+          "same": 0.9165026799138017,
+          "later": 0.9345144158694035
+        },
+        {
+          "image_id": 368,
+          "stride_aris_frames": 1,
+          "earlier": 0.8953870300332459,
+          "same": 0.9128622432018142,
+          "later": 0.9394793955481587
+        },
+        {
+          "image_id": 369,
+          "stride_aris_frames": 1,
+          "earlier": 0.9108766938740451,
+          "same": 0.9374250125123088,
+          "later": 0.8993310857075593
+        },
+        {
+          "image_id": 370,
+          "stride_aris_frames": 1,
+          "earlier": 0.9213033536383861,
+          "same": 0.8895978745881717,
+          "later": 0.8976032363109373
+        },
+        {
+          "image_id": 371,
+          "stride_aris_frames": 1,
+          "earlier": 0.8759067547749211,
+          "same": 0.8829713923991561,
+          "later": 0.924832017840792
+        },
+        {
+          "image_id": 372,
+          "stride_aris_frames": 1,
+          "earlier": 0.8819496667235153,
+          "same": 0.9253690462006249,
+          "later": 0.9047096581228318
+        },
+        {
+          "image_id": 373,
+          "stride_aris_frames": 1,
+          "earlier": 0.9356175379880707,
+          "same": 0.9271790181633279,
+          "later": 0.8954065284443353
+        },
+        {
+          "image_id": 374,
+          "stride_aris_frames": 1,
+          "earlier": 0.940553074459506,
+          "same": 0.9083222837459404,
+          "later": 0.9405102710294377
+        },
+        {
+          "image_id": 375,
+          "stride_aris_frames": 1,
+          "earlier": 0.9115026160471009,
+          "same": 0.9331422193304848,
+          "later": 0.8996638523318955
+        },
+        {
+          "image_id": 376,
+          "stride_aris_frames": 1,
+          "earlier": 0.9253669045124626,
+          "same": 0.8920126409066035,
+          "later": 0.9101670768267295
+        },
+        {
+          "image_id": 377,
+          "stride_aris_frames": 1,
+          "earlier": 0.8927273035516945,
+          "same": 0.8990994671306438,
+          "later": 0.8851117025725037
+        },
+        {
+          "image_id": 378,
+          "stride_aris_frames": 1,
+          "earlier": 0.908063698818097,
+          "same": 0.8939364729802289,
+          "later": 0.8884183466038078
+        },
+        {
+          "image_id": 379,
+          "stride_aris_frames": 1,
+          "earlier": 0.8832788385447534,
+          "same": 0.8778265000352179,
+          "later": 0.8721862596728421
+        },
+        {
+          "image_id": 380,
+          "stride_aris_frames": 1,
+          "earlier": 0.8839710796399722,
+          "same": 0.8782913589179864,
+          "later": 0.8921530832251054
+        },
+        {
+          "image_id": 381,
+          "stride_aris_frames": 1,
+          "earlier": 0.8867820456788318,
+          "same": 0.9007777751288478,
+          "later": 0.8857366539869986
+        },
+        {
+          "image_id": 382,
+          "stride_aris_frames": 1,
+          "earlier": 0.902746802213127,
+          "same": 0.895530978362691,
+          "later": 0.8904261555906723
+        },
+        {
+          "image_id": 383,
+          "stride_aris_frames": 1,
+          "earlier": 0.9054129966449815,
+          "same": 0.9110718278740126,
+          "later": 0.8943036347229572
+        },
+        {
+          "image_id": 384,
+          "stride_aris_frames": 1,
+          "earlier": 0.9191574615167447,
+          "same": 0.9022404530225715,
+          "later": 0.9310147245176774
+        },
+        {
+          "image_id": 385,
+          "stride_aris_frames": 1,
+          "earlier": 0.8945694734757013,
+          "same": 0.9206432689918848,
+          "later": 0.8975825413886855
+        },
+        {
+          "image_id": 386,
+          "stride_aris_frames": 1,
+          "earlier": 0.9236539167458424,
+          "same": 0.9158004875242133,
+          "later": 0.9294666930283292
+        },
+        {
+          "image_id": 387,
+          "stride_aris_frames": 1,
+          "earlier": 0.8985582905201702,
+          "same": 0.927314740666267,
+          "later": 0.9040709180693737
+        },
+        {
+          "image_id": 388,
+          "stride_aris_frames": 1,
+          "earlier": 0.9238816824410737,
+          "same": 0.9007239119609556,
+          "later": 0.8825472219942384
+        },
+        {
+          "image_id": 389,
+          "stride_aris_frames": 1,
+          "earlier": 0.9083977662619468,
+          "same": 0.896920951284944,
+          "later": 0.8973868842466505
+        },
+        {
+          "image_id": 390,
+          "stride_aris_frames": 1,
+          "earlier": 0.8814615502407832,
+          "same": 0.897088928114553,
+          "later": 0.9025664465412839
+        },
+        {
+          "image_id": 391,
+          "stride_aris_frames": 1,
+          "earlier": 0.899104177404384,
+          "same": 0.907111991463694,
+          "later": 0.9369287571552184
+        },
+        {
+          "image_id": 392,
+          "stride_aris_frames": 1,
+          "earlier": 0.8942524781141635,
+          "same": 0.9226898844604803,
+          "later": 0.9087580491336099
+        },
+        {
+          "image_id": 393,
+          "stride_aris_frames": 1,
+          "earlier": 0.9340582011548635,
+          "same": 0.9220144541427809,
+          "later": 0.9022540781073263
+        },
+        {
+          "image_id": 394,
+          "stride_aris_frames": 1,
+          "earlier": 0.9492708559939973,
+          "same": 0.9130133848615035,
+          "later": 0.903624759246976
+        },
+        {
+          "image_id": 395,
+          "stride_aris_frames": 1,
+          "earlier": 0.9117452681838749,
+          "same": 0.910739277469851,
+          "later": 0.9482128080450494
+        },
+        {
+          "image_id": 396,
+          "stride_aris_frames": 1,
+          "earlier": 0.9008855296833933,
+          "same": 0.946471214441462,
+          "later": 0.9098697474543788
+        },
+        {
+          "image_id": 397,
+          "stride_aris_frames": 1,
+          "earlier": 0.9465668046480925,
+          "same": 0.899622421440809,
+          "later": 0.8828070490774294
+        },
+        {
+          "image_id": 398,
+          "stride_aris_frames": 1,
+          "earlier": 0.8934829328944818,
+          "same": 0.8784316798855387,
+          "later": 0.9362558354711634
+        },
+        {
+          "image_id": 399,
+          "stride_aris_frames": 1,
+          "earlier": 0.8799891411354878,
+          "same": 0.9379158190728193,
+          "later": 0.8860752338349509
+        },
+        {
+          "image_id": 400,
+          "stride_aris_frames": 1,
+          "earlier": 0.9271567676893094,
+          "same": 0.8808902628415701,
+          "later": 0.9067987999839693
+        },
+        {
+          "image_id": 401,
+          "stride_aris_frames": 1,
+          "earlier": 0.8863976839263613,
+          "same": 0.9274792401930952,
+          "later": 0.9184745873756865
+        },
+        {
+          "image_id": 402,
+          "stride_aris_frames": 1,
+          "earlier": 0.9317177638035863,
+          "same": 0.9226719602715125,
+          "later": 0.9145570914083818
+        },
+        {
+          "image_id": 403,
+          "stride_aris_frames": 1,
+          "earlier": 0.9103946773922073,
+          "same": 0.9277533362853484,
+          "later": 0.8900616042805349
+        },
+        {
+          "image_id": 404,
+          "stride_aris_frames": 1,
+          "earlier": 0.9267424467750942,
+          "same": 0.8976135983646101,
+          "later": 0.9224879530615062
+        },
+        {
+          "image_id": 405,
+          "stride_aris_frames": 1,
+          "earlier": 0.9118191150318846,
+          "same": 0.9372567012058514,
+          "later": 0.903490396978359
+        },
+        {
+          "image_id": 406,
+          "stride_aris_frames": 1,
+          "earlier": 0.9204227116365666,
+          "same": 0.8968437491907673,
+          "later": 0.8889924102500668
+        },
+        {
+          "image_id": 407,
+          "stride_aris_frames": 1,
+          "earlier": 0.9094196563750614,
+          "same": 0.9083034397224485,
+          "later": 0.9259589728478469
+        },
+        {
+          "image_id": 408,
+          "stride_aris_frames": 1,
+          "earlier": 0.9246279921743745,
+          "same": 0.9427579528052445,
+          "later": 0.8965094494600816
+        },
+        {
+          "image_id": 409,
+          "stride_aris_frames": 1,
+          "earlier": 0.925738830857474,
+          "same": 0.8937295385058577,
+          "later": 0.8997832497108532
+        },
+        {
+          "image_id": 410,
+          "stride_aris_frames": 1,
+          "earlier": 0.8860941113270747,
+          "same": 0.8966428507476351,
+          "later": 0.9257908447117827
+        },
+        {
+          "image_id": 411,
+          "stride_aris_frames": 1,
+          "earlier": 0.8875755229598505,
+          "same": 0.9211087387289454,
+          "later": 0.898427649053934
+        },
+        {
+          "image_id": 412,
+          "stride_aris_frames": 1,
+          "earlier": 0.928562681577584,
+          "same": 0.9057755465399059,
+          "later": 0.8984796981336504
+        },
+        {
+          "image_id": 413,
+          "stride_aris_frames": 1,
+          "earlier": 0.9067387837166001,
+          "same": 0.9073437639735511,
+          "later": 0.9061570114147548
+        },
+        {
+          "image_id": 414,
+          "stride_aris_frames": 1,
+          "earlier": 0.9280328538508417,
+          "same": 0.923619948883369,
+          "later": 0.9354049776035136
+        },
+        {
+          "image_id": 415,
+          "stride_aris_frames": 1,
+          "earlier": 0.9220148828075784,
+          "same": 0.9307330320590734,
+          "later": 0.9067595455990957
+        },
+        {
+          "image_id": 416,
+          "stride_aris_frames": 1,
+          "earlier": 0.9099522339236809,
+          "same": 0.9092545951821505,
+          "later": 0.8900344784061642
+        },
+        {
+          "image_id": 417,
+          "stride_aris_frames": 1,
+          "earlier": 0.9155785019786157,
+          "same": 0.8961693085887181,
+          "later": 0.8723303220548311
+        },
+        {
+          "image_id": 418,
+          "stride_aris_frames": 1,
+          "earlier": 0.8827582192255308,
+          "same": 0.8592759808816004,
+          "later": 0.8931926831405725
+        },
+        {
+          "image_id": 419,
+          "stride_aris_frames": 1,
+          "earlier": 0.8733169824802524,
+          "same": 0.9131517924749162,
+          "later": 0.8929665046902567
+        },
+        {
+          "image_id": 420,
+          "stride_aris_frames": 1,
+          "earlier": 0.9160222913665872,
+          "same": 0.8941308153477563,
+          "later": 0.8744349594104227
+        },
+        {
+          "image_id": 421,
+          "stride_aris_frames": 1,
+          "earlier": 0.9156631320096961,
+          "same": 0.891400860428364,
+          "later": 0.923123131501034
+        },
+        {
+          "image_id": 422,
+          "stride_aris_frames": 1,
+          "earlier": 0.8818484159313481,
+          "same": 0.9132307442833039,
+          "later": 0.9092178590243472
+        },
+        {
+          "image_id": 423,
+          "stride_aris_frames": 1,
+          "earlier": 0.9020564915428395,
+          "same": 0.9074868759012653,
+          "later": 0.8943998383824565
+        },
+        {
+          "image_id": 424,
+          "stride_aris_frames": 1,
+          "earlier": 0.9041814679484269,
+          "same": 0.8902008469314092,
+          "later": 0.9024074072866415
+        },
+        {
+          "image_id": 425,
+          "stride_aris_frames": 1,
+          "earlier": 0.896218989893314,
+          "same": 0.9118507164612207,
+          "later": 0.8756162544934678
+        },
+        {
+          "image_id": 426,
+          "stride_aris_frames": 1,
+          "earlier": 0.9227211803611499,
+          "same": 0.8860547557885065,
+          "later": 0.8860547557885065
+        },
+        {
+          "image_id": 427,
+          "stride_aris_frames": 1,
+          "earlier": 0.8979180328778316,
+          "same": 0.9029583020228535,
+          "later": 0.8964573325379556
+        },
+        {
+          "image_id": 428,
+          "stride_aris_frames": 1,
+          "earlier": 0.900616450798425,
+          "same": 0.893798570274455,
+          "later": 0.8972905674469953
+        },
+        {
+          "image_id": 429,
+          "stride_aris_frames": 1,
+          "earlier": 0.8811732091533329,
+          "same": 0.8846365383922394,
+          "later": 0.8538540439285491
+        },
+        {
+          "image_id": 430,
+          "stride_aris_frames": 1,
+          "earlier": 0.8825164779444488,
+          "same": 0.8525433043059084,
+          "later": 0.881102561942634
+        },
+        {
+          "image_id": 431,
+          "stride_aris_frames": 1,
+          "earlier": 0.8468693550030804,
+          "same": 0.8734631374890588,
+          "later": 0.8519272201138917
+        },
+        {
+          "image_id": 432,
+          "stride_aris_frames": 1,
+          "earlier": 0.9159738715373144,
+          "same": 0.8933120287778021,
+          "later": 0.8983589893923659
+        },
+        {
+          "image_id": 433,
+          "stride_aris_frames": 1,
+          "earlier": 0.8749121625774098,
+          "same": 0.8798551691456438,
+          "later": 0.8924978861788339
+        },
+        {
+          "image_id": 434,
+          "stride_aris_frames": 1,
+          "earlier": 0.8782058298685546,
+          "same": 0.8917703506299841,
+          "later": 0.8823420279822723
+        },
+        {
+          "image_id": 435,
+          "stride_aris_frames": 1,
+          "earlier": 0.8802440689205926,
+          "same": 0.8752709385877079,
+          "later": 0.8619849006802346
+        },
+        {
+          "image_id": 436,
+          "stride_aris_frames": 1,
+          "earlier": 0.884720314953295,
+          "same": 0.8712908417196153,
+          "later": 0.8453530430772285
+        },
+        {
+          "image_id": 437,
+          "stride_aris_frames": 1,
+          "earlier": 0.8649402168773492,
+          "same": 0.8391914724755497,
+          "later": 0.8666563602489781
+        },
+        {
+          "image_id": 438,
+          "stride_aris_frames": 1,
+          "earlier": 0.8403903354266834,
+          "same": 0.8663821605757546,
+          "later": 0.8506895644300027
+        },
+        {
+          "image_id": 439,
+          "stride_aris_frames": 1,
+          "earlier": 0.8720429503582019,
+          "same": 0.8573365624523858,
+          "later": 0.8709289372871823
+        },
+        {
+          "image_id": 440,
+          "stride_aris_frames": 1,
+          "earlier": 0.847286198290821,
+          "same": 0.8662199680850293,
+          "later": 0.849502287327947
+        },
+        {
+          "image_id": 441,
+          "stride_aris_frames": 1,
+          "earlier": 0.8669653506904587,
+          "same": 0.8621488765199561,
+          "later": 0.825333824065678
+        },
+        {
+          "image_id": 442,
+          "stride_aris_frames": 1,
+          "earlier": 0.8668204346086986,
+          "same": 0.8298058996047541,
+          "later": 0.9029226147111613
+        },
+        {
+          "image_id": 443,
+          "stride_aris_frames": 1,
+          "earlier": 0.8184064698208451,
+          "same": 0.8961015872661958,
+          "later": 0.8184064698208451
+        },
+        {
+          "image_id": 444,
+          "stride_aris_frames": 1,
+          "earlier": 0.9043712357106927,
+          "same": 0.8336013258645122,
+          "later": 0.8576475179567576
+        },
+        {
+          "image_id": 445,
+          "stride_aris_frames": 1,
+          "earlier": 0.8333079391777771,
+          "same": 0.8573456681925207,
+          "later": 0.8562085446472497
+        },
+        {
+          "image_id": 446,
+          "stride_aris_frames": 1,
+          "earlier": 0.8578706446884571,
+          "same": 0.8567328248509478,
+          "later": 0.8370597665154217
+        },
+        {
+          "image_id": 447,
+          "stride_aris_frames": 1,
+          "earlier": 0.8595703155072296,
+          "same": 0.8398321001967537,
+          "later": 0.8582966428579127
+        },
+        {
+          "image_id": 448,
+          "stride_aris_frames": 1,
+          "earlier": 0.8778116566318943,
+          "same": 0.8997957358600268,
+          "later": 0.8826614447900816
+        },
+        {
+          "image_id": 449,
+          "stride_aris_frames": 1,
+          "earlier": 0.8620575112881396,
+          "same": 0.8423268867709596,
+          "later": 0.8285932962257809
+        }
+      ]
+    },
+    "2023-09-21_120653": {
+      "summary": {
+        "n": 1,
+        "earlier": {
+          "median": 0.8312735078719607,
+          "hits90": 0,
+          "hits95": 0
+        },
+        "same": {
+          "median": 0.8199273419676465,
+          "hits90": 0,
+          "hits95": 0
+        },
+        "later": {
+          "median": 0.8243119801599869,
+          "hits90": 0,
+          "hits95": 0
+        }
+      },
+      "observations": [
+        {
+          "image_id": 503,
+          "stride_aris_frames": 4,
+          "earlier": 0.8312735078719607,
+          "same": 0.8199273419676465,
+          "later": 0.8243119801599869
+        }
+      ]
+    },
+    "2023-09-21_120912": {
+      "summary": {
+        "n": 0
+      },
+      "observations": []
+    },
+    "2023-09-21_121124": {
+      "summary": {
+        "n": 25,
+        "earlier": {
+          "median": 0.8846148621989558,
+          "hits90": 7,
+          "hits95": 0
+        },
+        "same": {
+          "median": 0.8942727296121252,
+          "hits90": 10,
+          "hits95": 0
+        },
+        "later": {
+          "median": 0.9020294413480792,
+          "hits90": 13,
+          "hits95": 1
+        }
+      },
+      "observations": [
+        {
+          "image_id": 584,
+          "stride_aris_frames": 3,
+          "earlier": 0.8673820469885769,
+          "same": 0.8590552236609794,
+          "later": 0.8575274201377798
+        },
+        {
+          "image_id": 592,
+          "stride_aris_frames": 3,
+          "earlier": 0.8654676154971896,
+          "same": 0.8576100728257863,
+          "later": 0.8705817366256863
+        },
+        {
+          "image_id": 593,
+          "stride_aris_frames": 3,
+          "earlier": 0.841935089672743,
+          "same": 0.8644134972854891,
+          "later": 0.8644134972854891
+        },
+        {
+          "image_id": 600,
+          "stride_aris_frames": 3,
+          "earlier": 0.8452946559789759,
+          "same": 0.9020133009083156,
+          "later": 0.9494151688833872
+        },
+        {
+          "image_id": 601,
+          "stride_aris_frames": 3,
+          "earlier": 0.8740983653151476,
+          "same": 0.9200082768620749,
+          "later": 0.921207111613794
+        },
+        {
+          "image_id": 608,
+          "stride_aris_frames": 3,
+          "earlier": 0.8967531683326183,
+          "same": 0.9291491413130646,
+          "later": 0.92177607950961
+        },
+        {
+          "image_id": 609,
+          "stride_aris_frames": 3,
+          "earlier": 0.9138518134574822,
+          "same": 0.9066042306522241,
+          "later": 0.9210974429033111
+        },
+        {
+          "image_id": 618,
+          "stride_aris_frames": 2,
+          "earlier": 0.8910507470133076,
+          "same": 0.9002265110131064,
+          "later": 0.913728395361317
+        },
+        {
+          "image_id": 625,
+          "stride_aris_frames": 3,
+          "earlier": 0.9207900735294782,
+          "same": 0.9143639674582547,
+          "later": 0.9392799273384899
+        },
+        {
+          "image_id": 626,
+          "stride_aris_frames": 3,
+          "earlier": 0.9168498113967121,
+          "same": 0.9419558908461183,
+          "later": 0.951210930650558
+        },
+        {
+          "image_id": 642,
+          "stride_aris_frames": 3,
+          "earlier": 0.9206079795607903,
+          "same": 0.9357603226084737,
+          "later": 0.9317994198090234
+        },
+        {
+          "image_id": 650,
+          "stride_aris_frames": 3,
+          "earlier": 0.8867845686139011,
+          "same": 0.9110107992047396,
+          "later": 0.9182611136627608
+        },
+        {
+          "image_id": 651,
+          "stride_aris_frames": 3,
+          "earlier": 0.9106014781447531,
+          "same": 0.9214998902516212,
+          "later": 0.9188151593346794
+        },
+        {
+          "image_id": 658,
+          "stride_aris_frames": 3,
+          "earlier": 0.8947704687036735,
+          "same": 0.8991179669347469,
+          "later": 0.9058791677876507
+        },
+        {
+          "image_id": 660,
+          "stride_aris_frames": 2,
+          "earlier": 0.8740727667128564,
+          "same": 0.8692373219966159,
+          "later": 0.8740727667128564
+        },
+        {
+          "image_id": 666,
+          "stride_aris_frames": 2,
+          "earlier": 0.8991929231253916,
+          "same": 0.8942727296121252,
+          "later": 0.8845921275171522
+        },
+        {
+          "image_id": 675,
+          "stride_aris_frames": 3,
+          "earlier": 0.903030473399425,
+          "same": 0.8935943642549983,
+          "later": 0.9044552032912875
+        },
+        {
+          "image_id": 683,
+          "stride_aris_frames": 3,
+          "earlier": 0.8846148621989558,
+          "same": 0.8800895429742567,
+          "later": 0.8800895429742567
+        },
+        {
+          "image_id": 684,
+          "stride_aris_frames": 3,
+          "earlier": 0.8705515705671265,
+          "same": 0.8705515705671265,
+          "later": 0.8913346360467597
+        },
+        {
+          "image_id": 702,
+          "stride_aris_frames": 3,
+          "earlier": 0.857467437453899,
+          "same": 0.8809098313119526,
+          "later": 0.8941328635644497
+        },
+        {
+          "image_id": 718,
+          "stride_aris_frames": 3,
+          "earlier": 0.8471444677354315,
+          "same": 0.860047122137977,
+          "later": 0.8529388895393674
+        },
+        {
+          "image_id": 719,
+          "stride_aris_frames": 3,
+          "earlier": 0.9033206979139758,
+          "same": 0.8958548120728036,
+          "later": 0.9020294413480792
+        },
+        {
+          "image_id": 726,
+          "stride_aris_frames": 3,
+          "earlier": 0.8766582053871109,
+          "same": 0.876607121056047,
+          "later": 0.8825609337536499
+        },
+        {
+          "image_id": 727,
+          "stride_aris_frames": 3,
+          "earlier": 0.8761204281695616,
+          "same": 0.8831709743783979,
+          "later": 0.8763246877553096
+        },
+        {
+          "image_id": 735,
+          "stride_aris_frames": 3,
+          "earlier": 0.8658404022321848,
+          "same": 0.8666238736705322,
+          "later": 0.8811889807910452
+        }
+      ]
+    },
+    "2023-09-21_121327": {
+      "summary": {
+        "n": 112,
+        "earlier": {
+          "median": 0.8714736907781555,
+          "hits90": 14,
+          "hits95": 0
+        },
+        "same": {
+          "median": 0.8731589072993263,
+          "hits90": 15,
+          "hits95": 0
+        },
+        "later": {
+          "median": 0.8720836841600391,
+          "hits90": 19,
+          "hits95": 0
+        }
+      },
+      "observations": [
+        {
+          "image_id": 743,
+          "stride_aris_frames": 1,
+          "earlier": 0.8687390082321355,
+          "same": 0.8813526598826222,
+          "later": 0.8813526598826222
+        },
+        {
+          "image_id": 744,
+          "stride_aris_frames": 1,
+          "earlier": 0.8827921761088882,
+          "same": 0.8827921761088882,
+          "later": 0.8915502881138311
+        },
+        {
+          "image_id": 745,
+          "stride_aris_frames": 1,
+          "earlier": 0.8799849375506118,
+          "same": 0.888676473541848,
+          "later": 0.8713017591107561
+        },
+        {
+          "image_id": 746,
+          "stride_aris_frames": 1,
+          "earlier": 0.8873880534772299,
+          "same": 0.8700415106001742,
+          "later": 0.871098747853946
+        },
+        {
+          "image_id": 747,
+          "stride_aris_frames": 1,
+          "earlier": 0.8532400557814511,
+          "same": 0.8543561135889834,
+          "later": 0.9045643941917887
+        },
+        {
+          "image_id": 748,
+          "stride_aris_frames": 1,
+          "earlier": 0.8487112618078475,
+          "same": 0.8981220905099389,
+          "later": 0.8643294640729017
+        },
+        {
+          "image_id": 749,
+          "stride_aris_frames": 1,
+          "earlier": 0.9042456327911187,
+          "same": 0.8703195244456647,
+          "later": 0.8449094519854837
+        },
+        {
+          "image_id": 750,
+          "stride_aris_frames": 1,
+          "earlier": 0.8705930804496316,
+          "same": 0.8451405073349596,
+          "later": 0.8620769879730761
+        },
+        {
+          "image_id": 751,
+          "stride_aris_frames": 1,
+          "earlier": 0.8442828564520589,
+          "same": 0.8612029127067697,
+          "later": 0.8442162668911252
+        },
+        {
+          "image_id": 752,
+          "stride_aris_frames": 1,
+          "earlier": 0.8652337269414542,
+          "same": 0.8481594861546602,
+          "later": 0.8652337269414542
+        },
+        {
+          "image_id": 753,
+          "stride_aris_frames": 1,
+          "earlier": 0.8523841753745744,
+          "same": 0.8695775033282606,
+          "later": 0.8695775033282606
+        },
+        {
+          "image_id": 754,
+          "stride_aris_frames": 1,
+          "earlier": 0.8714598981341722,
+          "same": 0.8714598981341722,
+          "later": 0.8458508327763248
+        },
+        {
+          "image_id": 755,
+          "stride_aris_frames": 1,
+          "earlier": 0.8797865026193302,
+          "same": 0.8540029735763404,
+          "later": 0.9051303161890102
+        },
+        {
+          "image_id": 756,
+          "stride_aris_frames": 1,
+          "earlier": 0.8513765382986181,
+          "same": 0.9031549894882563,
+          "later": 0.9067515070556713
+        },
+        {
+          "image_id": 757,
+          "stride_aris_frames": 1,
+          "earlier": 0.8955555025499685,
+          "same": 0.9110317062220064,
+          "later": 0.8948328874295558
+        },
+        {
+          "image_id": 758,
+          "stride_aris_frames": 1,
+          "earlier": 0.91109237250164,
+          "same": 0.8853543481562949,
+          "later": 0.87732740223954
+        },
+        {
+          "image_id": 759,
+          "stride_aris_frames": 1,
+          "earlier": 0.889885778573261,
+          "same": 0.8818700138837026,
+          "later": 0.864715116813262
+        },
+        {
+          "image_id": 760,
+          "stride_aris_frames": 1,
+          "earlier": 0.8856749840840101,
+          "same": 0.8684467839425118,
+          "later": 0.8856749840840101
+        },
+        {
+          "image_id": 761,
+          "stride_aris_frames": 1,
+          "earlier": 0.8555762974039088,
+          "same": 0.8725503716655265,
+          "later": 0.8725503716655265
+        },
+        {
+          "image_id": 762,
+          "stride_aris_frames": 1,
+          "earlier": 0.8797506622723371,
+          "same": 0.8797506622723371,
+          "later": 0.8702896037427139
+        },
+        {
+          "image_id": 763,
+          "stride_aris_frames": 1,
+          "earlier": 0.8651417837712838,
+          "same": 0.8556914973211416,
+          "later": 0.8726371517785355
+        },
+        {
+          "image_id": 764,
+          "stride_aris_frames": 1,
+          "earlier": 0.8573514243719171,
+          "same": 0.8744183345508828,
+          "later": 0.8744183345508828
+        },
+        {
+          "image_id": 765,
+          "stride_aris_frames": 1,
+          "earlier": 0.8767872845993974,
+          "same": 0.8767872845993974,
+          "later": 0.8767872845993974
+        },
+        {
+          "image_id": 766,
+          "stride_aris_frames": 1,
+          "earlier": 0.8771752185982759,
+          "same": 0.8771752185982759,
+          "later": 0.8941661723566288
+        },
+        {
+          "image_id": 767,
+          "stride_aris_frames": 1,
+          "earlier": 0.8616467592965613,
+          "same": 0.8783626698627125,
+          "later": 0.8867156838555864
+        },
+        {
+          "image_id": 768,
+          "stride_aris_frames": 1,
+          "earlier": 0.8655249419949983,
+          "same": 0.8737674429331261,
+          "later": 0.8490308438091161
+        },
+        {
+          "image_id": 769,
+          "stride_aris_frames": 1,
+          "earlier": 0.8757575539606519,
+          "same": 0.8509669615164014,
+          "later": 0.851970417423214
+        },
+        {
+          "image_id": 770,
+          "stride_aris_frames": 1,
+          "earlier": 0.852925314110809,
+          "same": 0.8538133397354603,
+          "later": 0.8693887627489064
+        },
+        {
+          "image_id": 771,
+          "stride_aris_frames": 1,
+          "earlier": 0.8490087875580709,
+          "same": 0.8644563251764991,
+          "later": 0.8480012191567379
+        },
+        {
+          "image_id": 772,
+          "stride_aris_frames": 1,
+          "earlier": 0.8655625457583738,
+          "same": 0.8490521702198044,
+          "later": 0.8738134076613688
+        },
+        {
+          "image_id": 773,
+          "stride_aris_frames": 1,
+          "earlier": 0.8493883988219574,
+          "same": 0.8740445326374139,
+          "later": 0.8493883988219574
+        },
+        {
+          "image_id": 774,
+          "stride_aris_frames": 1,
+          "earlier": 0.8754454284909816,
+          "same": 0.8507752866132169,
+          "later": 0.8754454284909816
+        },
+        {
+          "image_id": 775,
+          "stride_aris_frames": 1,
+          "earlier": 0.8446494101280699,
+          "same": 0.8691533914965462,
+          "later": 0.8691533914965462
+        },
+        {
+          "image_id": 776,
+          "stride_aris_frames": 1,
+          "earlier": 0.8657900269786849,
+          "same": 0.8657900269786849,
+          "later": 0.8657900269786849
+        },
+        {
+          "image_id": 777,
+          "stride_aris_frames": 1,
+          "earlier": 0.8713649437825279,
+          "same": 0.8713649437825279,
+          "later": 0.8713649437825279
+        },
+        {
+          "image_id": 778,
+          "stride_aris_frames": 1,
+          "earlier": 0.8687957404126582,
+          "same": 0.8687957404126582,
+          "later": 0.8769220569799606
+        },
+        {
+          "image_id": 779,
+          "stride_aris_frames": 1,
+          "earlier": 0.8615005058336844,
+          "same": 0.8695537064448118,
+          "later": 0.8526029940957374
+        },
+        {
+          "image_id": 780,
+          "stride_aris_frames": 1,
+          "earlier": 0.8664817406294331,
+          "same": 0.8495638805435761,
+          "later": 0.8740703295855469
+        },
+        {
+          "image_id": 781,
+          "stride_aris_frames": 1,
+          "earlier": 0.8534094536977548,
+          "same": 0.8780770761706579,
+          "later": 0.8704367395275726
+        },
+        {
+          "image_id": 782,
+          "stride_aris_frames": 1,
+          "earlier": 0.8742979745761632,
+          "same": 0.8667229473554814,
+          "later": 0.8672621766831675
+        },
+        {
+          "image_id": 783,
+          "stride_aris_frames": 1,
+          "earlier": 0.8572939480681088,
+          "same": 0.85775164096763,
+          "later": 0.849301347023858
+        },
+        {
+          "image_id": 784,
+          "stride_aris_frames": 1,
+          "earlier": 0.853116930204814,
+          "same": 0.8447175434564205,
+          "later": 0.8932552614799245
+        },
+        {
+          "image_id": 785,
+          "stride_aris_frames": 1,
+          "earlier": 0.8410183277966123,
+          "same": 0.8894295323397261,
+          "later": 0.8573765210032013
+        },
+        {
+          "image_id": 786,
+          "stride_aris_frames": 1,
+          "earlier": 0.8874333430449717,
+          "same": 0.8554411825839815,
+          "later": 0.895229799994424
+        },
+        {
+          "image_id": 787,
+          "stride_aris_frames": 1,
+          "earlier": 0.8538501829910136,
+          "same": 0.8935200720542166,
+          "later": 0.8610756278048135
+        },
+        {
+          "image_id": 788,
+          "stride_aris_frames": 1,
+          "earlier": 0.8913954636126662,
+          "same": 0.8593185318720274,
+          "later": 0.8444644905032876
+        },
+        {
+          "image_id": 789,
+          "stride_aris_frames": 1,
+          "earlier": 0.8614823131950436,
+          "same": 0.8534354895729857,
+          "later": 0.8541770833174428
+        },
+        {
+          "image_id": 790,
+          "stride_aris_frames": 1,
+          "earlier": 0.856030522146896,
+          "same": 0.8567161498146334,
+          "later": 0.8552133593467817
+        },
+        {
+          "image_id": 791,
+          "stride_aris_frames": 1,
+          "earlier": 0.8584004521186617,
+          "same": 0.8591148982634401,
+          "later": 0.8665372659374954
+        },
+        {
+          "image_id": 792,
+          "stride_aris_frames": 1,
+          "earlier": 0.8618187332911412,
+          "same": 0.8693080637556687,
+          "later": 0.861296334690654
+        },
+        {
+          "image_id": 793,
+          "stride_aris_frames": 1,
+          "earlier": 0.8595106189081028,
+          "same": 0.8515818039015619,
+          "later": 0.8595106189081028
+        },
+        {
+          "image_id": 794,
+          "stride_aris_frames": 1,
+          "earlier": 0.8496914972572901,
+          "same": 0.8576009654386983,
+          "later": 0.8661465408690642
+        },
+        {
+          "image_id": 795,
+          "stride_aris_frames": 1,
+          "earlier": 0.8592959607702244,
+          "same": 0.867858980644437,
+          "later": 0.8592959607702244
+        },
+        {
+          "image_id": 796,
+          "stride_aris_frames": 1,
+          "earlier": 0.865192487646884,
+          "same": 0.8565943522833196,
+          "later": 0.8644388228357336
+        },
+        {
+          "image_id": 797,
+          "stride_aris_frames": 1,
+          "earlier": 0.8538288453963881,
+          "same": 0.8616933904005131,
+          "later": 0.8616933904005131
+        },
+        {
+          "image_id": 798,
+          "stride_aris_frames": 1,
+          "earlier": 0.8624115601787621,
+          "same": 0.8624115601787621,
+          "later": 0.8624115601787621
+        },
+        {
+          "image_id": 799,
+          "stride_aris_frames": 1,
+          "earlier": 0.8710839618985619,
+          "same": 0.8710839618985619,
+          "later": 0.8798734855651659
+        },
+        {
+          "image_id": 800,
+          "stride_aris_frames": 1,
+          "earlier": 0.8570029316952236,
+          "same": 0.8656442662628391,
+          "later": 0.8548086908283753
+        },
+        {
+          "image_id": 801,
+          "stride_aris_frames": 1,
+          "earlier": 0.8599861961134434,
+          "same": 0.8589088762444823,
+          "later": 0.8512367878222878
+        },
+        {
+          "image_id": 802,
+          "stride_aris_frames": 1,
+          "earlier": 0.8683877178929681,
+          "same": 0.8606522386693412,
+          "later": 0.8632971032468436
+        },
+        {
+          "image_id": 803,
+          "stride_aris_frames": 1,
+          "earlier": 0.8527973954045353,
+          "same": 0.8524698884451353,
+          "later": 0.8689207482249278
+        },
+        {
+          "image_id": 804,
+          "stride_aris_frames": 1,
+          "earlier": 0.8506868532644001,
+          "same": 0.8671045317759385,
+          "later": 0.8717551792709
+        },
+        {
+          "image_id": 805,
+          "stride_aris_frames": 1,
+          "earlier": 0.8714874834221387,
+          "same": 0.8793590702299204,
+          "later": 0.8717094858472536
+        },
+        {
+          "image_id": 806,
+          "stride_aris_frames": 1,
+          "earlier": 0.8847556162905692,
+          "same": 0.8769742095254622,
+          "later": 0.8773989822957068
+        },
+        {
+          "image_id": 807,
+          "stride_aris_frames": 1,
+          "earlier": 0.8638967208091234,
+          "same": 0.8680575868738699,
+          "later": 0.8680575868738699
+        },
+        {
+          "image_id": 808,
+          "stride_aris_frames": 1,
+          "earlier": 0.8788555954360567,
+          "same": 0.8788555954360567,
+          "later": 0.886731209588025
+        },
+        {
+          "image_id": 809,
+          "stride_aris_frames": 1,
+          "earlier": 0.8794210869172244,
+          "same": 0.8872890775946489,
+          "later": 0.8721792458581641
+        },
+        {
+          "image_id": 810,
+          "stride_aris_frames": 1,
+          "earlier": 0.8895818419165661,
+          "same": 0.8744120657128454,
+          "later": 0.8744120657128454
+        },
+        {
+          "image_id": 811,
+          "stride_aris_frames": 1,
+          "earlier": 0.8690475176987758,
+          "same": 0.8690475176987758,
+          "later": 0.8690475176987758
+        },
+        {
+          "image_id": 812,
+          "stride_aris_frames": 1,
+          "earlier": 0.8643143399660852,
+          "same": 0.8643143399660852,
+          "later": 0.8719881224619142
+        },
+        {
+          "image_id": 813,
+          "stride_aris_frames": 1,
+          "earlier": 0.8765483706980766,
+          "same": 0.8843979991263562,
+          "later": 0.9000257161691305
+        },
+        {
+          "image_id": 814,
+          "stride_aris_frames": 1,
+          "earlier": 0.8693560730378119,
+          "same": 0.8847279811559211,
+          "later": 0.8847279811559211
+        },
+        {
+          "image_id": 815,
+          "stride_aris_frames": 1,
+          "earlier": 0.8907031881309839,
+          "same": 0.8907031881309839,
+          "later": 0.9067117413691013
+        },
+        {
+          "image_id": 816,
+          "stride_aris_frames": 1,
+          "earlier": 0.879607831585049,
+          "same": 0.8952054834577314,
+          "later": 0.8952054834577314
+        },
+        {
+          "image_id": 817,
+          "stride_aris_frames": 1,
+          "earlier": 0.891876996791193,
+          "same": 0.891876996791193,
+          "later": 0.8946023962409902
+        },
+        {
+          "image_id": 818,
+          "stride_aris_frames": 1,
+          "earlier": 0.8873284319006327,
+          "same": 0.8949407899267333,
+          "later": 0.8949407899267333
+        },
+        {
+          "image_id": 819,
+          "stride_aris_frames": 1,
+          "earlier": 0.8893814487764875,
+          "same": 0.8893814487764875,
+          "later": 0.8907717648659875
+        },
+        {
+          "image_id": 820,
+          "stride_aris_frames": 1,
+          "earlier": 0.8910895215655752,
+          "same": 0.892447431889108,
+          "later": 0.892447431889108
+        },
+        {
+          "image_id": 821,
+          "stride_aris_frames": 1,
+          "earlier": 0.8867072611931667,
+          "same": 0.8867072611931667,
+          "later": 0.8867072611931667
+        },
+        {
+          "image_id": 822,
+          "stride_aris_frames": 1,
+          "earlier": 0.8910070096727007,
+          "same": 0.8910070096727007,
+          "later": 0.8986219396003129
+        },
+        {
+          "image_id": 823,
+          "stride_aris_frames": 1,
+          "earlier": 0.9067724998811121,
+          "same": 0.9145905154575877,
+          "later": 0.9145905154575877
+        },
+        {
+          "image_id": 824,
+          "stride_aris_frames": 1,
+          "earlier": 0.8896664302338183,
+          "same": 0.8896664302338183,
+          "later": 0.8976881040965734
+        },
+        {
+          "image_id": 825,
+          "stride_aris_frames": 1,
+          "earlier": 0.9130723691043572,
+          "same": 0.9215220609379049,
+          "later": 0.9215220609379049
+        },
+        {
+          "image_id": 826,
+          "stride_aris_frames": 1,
+          "earlier": 0.8933998563560328,
+          "same": 0.8933998563560328,
+          "later": 0.8933998563560328
+        },
+        {
+          "image_id": 827,
+          "stride_aris_frames": 1,
+          "earlier": 0.8948017063648038,
+          "same": 0.8948017063648038,
+          "later": 0.9098989083108052
+        },
+        {
+          "image_id": 828,
+          "stride_aris_frames": 1,
+          "earlier": 0.8724203144478192,
+          "same": 0.887167837012941,
+          "later": 0.8962290181738907
+        },
+        {
+          "image_id": 829,
+          "stride_aris_frames": 1,
+          "earlier": 0.9023330244409138,
+          "same": 0.9115097329729457,
+          "later": 0.9267027593595761
+        },
+        {
+          "image_id": 830,
+          "stride_aris_frames": 1,
+          "earlier": 0.9116471428303827,
+          "same": 0.9253309165171001,
+          "later": 0.9254065868825136
+        },
+        {
+          "image_id": 831,
+          "stride_aris_frames": 1,
+          "earlier": 0.9025477667253227,
+          "same": 0.9122376040303334,
+          "later": 0.9122376040303334
+        },
+        {
+          "image_id": 832,
+          "stride_aris_frames": 1,
+          "earlier": 0.9124610271949731,
+          "same": 0.9124610271949731,
+          "later": 0.9051982390644202
+        },
+        {
+          "image_id": 834,
+          "stride_aris_frames": 2,
+          "earlier": 0.8902037063125808,
+          "same": 0.8984065574883461,
+          "later": 0.8984065574883461
+        },
+        {
+          "image_id": 837,
+          "stride_aris_frames": 2,
+          "earlier": 0.8889743767779265,
+          "same": 0.8960838056344926,
+          "later": 0.9061455350819313
+        },
+        {
+          "image_id": 838,
+          "stride_aris_frames": 2,
+          "earlier": 0.8981747241620924,
+          "same": 0.9115945611053268,
+          "later": 0.9157398250160904
+        },
+        {
+          "image_id": 839,
+          "stride_aris_frames": 2,
+          "earlier": 0.9035778747122204,
+          "same": 0.9045530815098183,
+          "later": 0.9192356962138853
+        },
+        {
+          "image_id": 844,
+          "stride_aris_frames": 2,
+          "earlier": 0.9158827493248195,
+          "same": 0.9087770723420704,
+          "later": 0.8949319132263811
+        },
+        {
+          "image_id": 845,
+          "stride_aris_frames": 2,
+          "earlier": 0.9048384524600613,
+          "same": 0.9028787304004059,
+          "later": 0.9169734650934731
+        },
+        {
+          "image_id": 850,
+          "stride_aris_frames": 2,
+          "earlier": 0.9134736950943773,
+          "same": 0.9134736950943773,
+          "later": 0.9361091724409865
+        },
+        {
+          "image_id": 851,
+          "stride_aris_frames": 2,
+          "earlier": 0.9077480767940236,
+          "same": 0.9301938670177178,
+          "later": 0.9435948002982033
+        },
+        {
+          "image_id": 861,
+          "stride_aris_frames": 2,
+          "earlier": 0.9150794630582524,
+          "same": 0.9150794630582524,
+          "later": 0.9150794630582524
+        },
+        {
+          "image_id": 875,
+          "stride_aris_frames": 2,
+          "earlier": 0.8658309222570781,
+          "same": 0.8764498955380452,
+          "later": 0.8691363374522353
+        },
+        {
+          "image_id": 876,
+          "stride_aris_frames": 2,
+          "earlier": 0.8817011063076529,
+          "same": 0.8627016321433602,
+          "later": 0.8707678989803777
+        },
+        {
+          "image_id": 877,
+          "stride_aris_frames": 2,
+          "earlier": 0.8789314815718327,
+          "same": 0.8871423823201916,
+          "later": 0.8673649303827204
+        },
+        {
+          "image_id": 878,
+          "stride_aris_frames": 2,
+          "earlier": 0.8861226174922219,
+          "same": 0.866294999596443,
+          "later": 0.860512131823153
+        },
+        {
+          "image_id": 879,
+          "stride_aris_frames": 2,
+          "earlier": 0.8639116509608563,
+          "same": 0.8581373916813593,
+          "later": 0.8581373916813593
+        },
+        {
+          "image_id": 882,
+          "stride_aris_frames": 2,
+          "earlier": 0.8910199277153918,
+          "same": 0.8973980425629773,
+          "later": 0.8780168243435685
+        },
+        {
+          "image_id": 883,
+          "stride_aris_frames": 2,
+          "earlier": 0.8857571228538756,
+          "same": 0.866657878705546,
+          "later": 0.8601529675437257
+        },
+        {
+          "image_id": 884,
+          "stride_aris_frames": 2,
+          "earlier": 0.8637418908963445,
+          "same": 0.8695047673353768,
+          "later": 0.8695047673353768
+        },
+        {
+          "image_id": 885,
+          "stride_aris_frames": 2,
+          "earlier": 0.8693709940714592,
+          "same": 0.8693709940714592,
+          "later": 0.8693709940714592
+        },
+        {
+          "image_id": 888,
+          "stride_aris_frames": 2,
+          "earlier": 0.8494664390798746,
+          "same": 0.849027261807832,
+          "later": 0.8550194708753175
+        },
+        {
+          "image_id": 889,
+          "stride_aris_frames": 2,
+          "earlier": 0.89567276490711,
+          "same": 0.8928215699201495,
+          "later": 0.8797045103788829
+        },
+        {
+          "image_id": 894,
+          "stride_aris_frames": 2,
+          "earlier": 0.8396831552849876,
+          "same": 0.8458037866757465,
+          "later": 0.8393961822312332
+        },
+        {
+          "image_id": 895,
+          "stride_aris_frames": 2,
+          "earlier": 0.8601302475494926,
+          "same": 0.8536141093104813,
+          "later": 0.8601302475494926
+        }
+      ]
+    },
+    "2023-09-21_155609": {
+      "summary": {
+        "n": 0
+      },
+      "observations": []
+    },
+    "2023-09-21_160146": {
+      "summary": {
+        "n": 0
+      },
+      "observations": []
+    }
+  }
+}

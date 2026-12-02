@@ -1,0 +1,1 @@
+Three short pilot processes were stopped before epoch 1 completed. The same 5090, data, preflights, optimizer, schedule and runner are reused serially because observed throughput was approximately 2 seconds per update under overlapping GPU loads.

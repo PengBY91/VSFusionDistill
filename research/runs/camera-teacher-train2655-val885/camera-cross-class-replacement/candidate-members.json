@@ -1,0 +1,3332 @@
+[
+  {
+    "sample": "2023-09-20_173329_0154",
+    "image_id": 886,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0154.jpg",
+    "file_sha256": "8b1c98e51743905f361486e11f3fbe0f484486d93b14cd7ea5fc53afcdae066a",
+    "pixel_sha256": "a47a00cc337a41c35ec3e26af0b3c1b9be8b62b0cb54404d82197dbbeed0dd55"
+  },
+  {
+    "sample": "2023-09-20_173329_0162",
+    "image_id": 887,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0162.jpg",
+    "file_sha256": "cf86255de671a977f49a78b5e93327145c57688d220533574ed920d9a0794547",
+    "pixel_sha256": "64e077e7e08d344fac441ed295c47db1d5914826c19b49d2fc6c72ef9ee51ccc"
+  },
+  {
+    "sample": "2023-09-20_173329_0177",
+    "image_id": 888,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0177.jpg",
+    "file_sha256": "40bd014cfa0ca8bf6d3d3085783b99ce4afc4503b2b31d7fbf1f04278314f088",
+    "pixel_sha256": "6488c2aa53277532face5728cc87b9acf3d858fe24d52261c85ede14d2431d85"
+  },
+  {
+    "sample": "2023-09-20_173329_0185",
+    "image_id": 889,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0185.jpg",
+    "file_sha256": "eae29f8cd62eca4c1ef4c0450310ed0a1f1fd7a8c1470731b2db8aeb60cf64fd",
+    "pixel_sha256": "af3c7b4e9f01076aecd07117f325653d0c45e0d484c2831a878702575b80bc6c"
+  },
+  {
+    "sample": "2023-09-20_173329_0192",
+    "image_id": 890,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0192.jpg",
+    "file_sha256": "32f399d31ac8ca4b9bc061b54670791477a74bc37b80caf6e9155fc5eda4608a",
+    "pixel_sha256": "5c56eeed032c6150b92910975333bc14f81acfa4bf12fb7835c2d899b6157c62"
+  },
+  {
+    "sample": "2023-09-20_173329_0208",
+    "image_id": 891,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0208.jpg",
+    "file_sha256": "8654b8d1ba413744c96c3452bde6ad2e827347891a8b9e47ef34c7c2bdf2d163",
+    "pixel_sha256": "ce1aa2f6ee38d9c3f1353b7eea42970a44bbab8c9ff91ebb87eda85261ee60fa"
+  },
+  {
+    "sample": "2023-09-20_173329_0216",
+    "image_id": 892,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0216.jpg",
+    "file_sha256": "5bb0b767d1dbfa5e72e11fba4653f95d44745afcbedf37b479a5cead4d3dd039",
+    "pixel_sha256": "c0849179e69f839d865938360b082e8d22aa5c5dd55f012dbb19b3e94662f696"
+  },
+  {
+    "sample": "2023-09-20_173329_0223",
+    "image_id": 893,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0223.jpg",
+    "file_sha256": "0a1831a070dd55335184b0bbc49f9f602ace9a93d4cdb52cf1ac66ce2907629d",
+    "pixel_sha256": "764a23c753e8974df4c416b57c2f94dab48e23a19d5b53ad200a301fbcf19b30"
+  },
+  {
+    "sample": "2023-09-20_173329_0239",
+    "image_id": 894,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0239.jpg",
+    "file_sha256": "d9a4a990c18777853201e9d0afdf9b1957c9cd4126f910af83bddbc74a95dd5d",
+    "pixel_sha256": "8c3661b1fcdeb21f5edb37ccc377c1cc84306c98c70f6825d3b7b19cef9cd484"
+  },
+  {
+    "sample": "2023-09-20_173329_0246",
+    "image_id": 895,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0246.jpg",
+    "file_sha256": "d1f0bd93cb9c00dbf1d3e436f382169629868841854356d142cecf585345d89f",
+    "pixel_sha256": "3f0fc5c4d43457e7be8826665d8adb806ac81b45a030fcaf6cb78c2432e8e89e"
+  },
+  {
+    "sample": "2023-09-20_173329_0262",
+    "image_id": 896,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0262.jpg",
+    "file_sha256": "beaaee9fd375ef4b72660133a8f9496059facac89797334106fd45412eef8cff",
+    "pixel_sha256": "b282b53356367059bb282d8b26f2b690de26d8997fd28200a9c835462839283a"
+  },
+  {
+    "sample": "2023-09-20_173329_0269",
+    "image_id": 897,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0269.jpg",
+    "file_sha256": "da629f8796c8be9cb90f5604e161795b7c3abe456162243fa582b4d50c610065",
+    "pixel_sha256": "3a2d1267c9c3a344d627e418842ac905fc72f41d0cf21644ddaef82e234964e8"
+  },
+  {
+    "sample": "2023-09-20_173329_0277",
+    "image_id": 898,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0277.jpg",
+    "file_sha256": "fee0d643306616d1c0730f5a78da25588a8cc6b00598ffd3243ace045f362c01",
+    "pixel_sha256": "8281e8fe8abdfbcfa54f9e776a008bf0d4aa5d40bbb909a6ea5728786aa314d3"
+  },
+  {
+    "sample": "2023-09-20_173329_0293",
+    "image_id": 899,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0293.jpg",
+    "file_sha256": "9ca99bbdeec024d1e4803a9ffa52922259036320ee454caae0c568a7ce90ba21",
+    "pixel_sha256": "34e11dabfd261d933758cfb21c15edf8b3bf0a9576287bbbaa28023345dfe9a4"
+  },
+  {
+    "sample": "2023-09-20_173329_0300",
+    "image_id": 900,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0300.jpg",
+    "file_sha256": "535bac963bab1904d1a8b109f82f1f4ffecdd593d49c5aaba0ae350334a44783",
+    "pixel_sha256": "9882d023e67ea1b9d3f879f165f994131744f7141996674e1065159c589af448"
+  },
+  {
+    "sample": "2023-09-20_173329_0308",
+    "image_id": 901,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0308.jpg",
+    "file_sha256": "3efb4b86d8e2091aa2bbb11a025fb34c4d6989e6885ecb994df170875beaac85",
+    "pixel_sha256": "a1c4d7e5291a1bdae755cfc037dac3948f7cb64bbd9be125ff7bbf13f0f5359f"
+  },
+  {
+    "sample": "2023-09-20_173329_0323",
+    "image_id": 902,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0323.jpg",
+    "file_sha256": "b21a0d83bdbcb1c7eddadc9c64e3be5fd1d1422e65f25863ea15bd2e054517de",
+    "pixel_sha256": "138277771323608d138fe3c8a0f2bcbf79d35d3fc6d502b34200b15e0dc38d00"
+  },
+  {
+    "sample": "2023-09-20_173329_0331",
+    "image_id": 903,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0331.jpg",
+    "file_sha256": "2c3ee13e1ad38cf7d14c25df3826c16001497bb7637157631d2d701968218116",
+    "pixel_sha256": "e3120cf7262ab3c9d33804dd0160d2389a217f09020ac0ab4225b91402a763bd"
+  },
+  {
+    "sample": "2023-09-20_173329_0339",
+    "image_id": 904,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0339.jpg",
+    "file_sha256": "84a49ac470c7416b486026026b6a7222190dfc42c5f9d20d888f1ca61bcb60c0",
+    "pixel_sha256": "e272ad962e071623f79e004cd50fbd15ccf57db117e50bbe6e87802dd295db20"
+  },
+  {
+    "sample": "2023-09-20_173329_0354",
+    "image_id": 905,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0354.jpg",
+    "file_sha256": "6aea8df7caa4fa6eecf2f1f8e4eb0ec0bab65a34e9f4843eadbb2f6169ac8558",
+    "pixel_sha256": "a220dd7a97c685c982014c2e65917ea82c2fd6b676bd6648644984b850ea68bc"
+  },
+  {
+    "sample": "2023-09-20_173329_0362",
+    "image_id": 906,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0362.jpg",
+    "file_sha256": "e6ff4e71ec31669bfc5fcdf51498023c0e76c1fb5ea9529164083460dff63836",
+    "pixel_sha256": "2e0c29d32a7ef7102ef712dc471faa498c2fd2c23617271c7af72ae2404c4770"
+  },
+  {
+    "sample": "2023-09-20_173329_0370",
+    "image_id": 907,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0370.jpg",
+    "file_sha256": "8a4c9d5f7d11720b88030b852bff82aeb1c7ad06618e4485ca5fa251336175ad",
+    "pixel_sha256": "1f010ce6fea302375f986573ac074ec5d14dc45c3fd0c298b2cca88a97915f5d"
+  },
+  {
+    "sample": "2023-09-20_173329_0385",
+    "image_id": 908,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0385.jpg",
+    "file_sha256": "4ef1e3e461a82f58ef98315a7018f946914e9405cddce7aa6065f864ab37d92e",
+    "pixel_sha256": "aeb06c232347efa57cd498c3dac0bb5e5c3d5ee1070e463487fabf31d0baff5e"
+  },
+  {
+    "sample": "2023-09-20_173329_0393",
+    "image_id": 909,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0393.jpg",
+    "file_sha256": "37096d2208616344c5ea6d7c42cd3da3cb2e99226bea90e377605d3cd90dc7c7",
+    "pixel_sha256": "b3127095a447244e64305a164fe894e6276199f78be16a64b2dc2e3656bb6bac"
+  },
+  {
+    "sample": "2023-09-20_173329_0408",
+    "image_id": 910,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0408.jpg",
+    "file_sha256": "19d5cd230524631db6dd20ae1f0cce1892600400fa5388d5c00f2321a63ebfca",
+    "pixel_sha256": "c84b097983edb82481f9ec3feeae543eb14a07f595d84f2444f3c515aaacfa95"
+  },
+  {
+    "sample": "2023-09-20_173329_0416",
+    "image_id": 911,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0416.jpg",
+    "file_sha256": "7be5b88d4f78d918fb0bb48dbf867dd450fe2c463f4a5c3b1aaa6191127ae1dd",
+    "pixel_sha256": "73a9b8036e7b54133b61ece5ae3aa4bd705d1fa9c9ad3fb7373fcbedf029de7b"
+  },
+  {
+    "sample": "2023-09-20_173329_0423",
+    "image_id": 912,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0423.jpg",
+    "file_sha256": "b7ace3c13d3826cc39eb5b5d544728ebbf618bc74d816217da53afe685a00ed9",
+    "pixel_sha256": "ea6c094f96c09635ad99e55f911c2c417761039c37c89462d79c6da23279a378"
+  },
+  {
+    "sample": "2023-09-20_173329_0439",
+    "image_id": 913,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0439.jpg",
+    "file_sha256": "c9304e0881a58f857f12d9889ad0eb1e31dce96451f03e3e77ad3691317f158f",
+    "pixel_sha256": "a00641676bd172c720e97c29811e3999d9822240534692a1b7cdffca2675ac57"
+  },
+  {
+    "sample": "2023-09-20_173329_0446",
+    "image_id": 914,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0446.jpg",
+    "file_sha256": "d2e697319347cfd70fcb6d89a6e330db95a9b5723882e652d957fba5b52f7621",
+    "pixel_sha256": "74cb57c83c40ffb1355fae68c602c93d490f62e10026ebeb0fb99e4cd4900f03"
+  },
+  {
+    "sample": "2023-09-20_173329_0454",
+    "image_id": 915,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0454.jpg",
+    "file_sha256": "e4fd6535247a25de9799f6f4dfa6946e4ecc0aa7585133dc28706fbb7860e701",
+    "pixel_sha256": "ba211533cc5b286f3cbb46ed8321f6c4639d3b638d94ed80c2438b20a28adf59"
+  },
+  {
+    "sample": "2023-09-20_173329_0470",
+    "image_id": 916,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0470.jpg",
+    "file_sha256": "27f471fa170fe49180635bfe497aaba93a18b26f9a044a84fbe9998093def75f",
+    "pixel_sha256": "a5ec2fbb27916d47b26e6c764d806b50d34a456a892215f7a76681d526fd5f93"
+  },
+  {
+    "sample": "2023-09-20_173329_0477",
+    "image_id": 917,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0477.jpg",
+    "file_sha256": "5863655a32b5bb9b76cf09f49437b792d5d5e495ae2eba7837b4017873af3872",
+    "pixel_sha256": "f1aec9091924b1ea9e53de540b70507749d4be1e5d96e4006794b2f4e1cac32e"
+  },
+  {
+    "sample": "2023-09-20_173329_0485",
+    "image_id": 918,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0485.jpg",
+    "file_sha256": "256cec0354316877e71778a4c11a37d9b4384262ba22a17f130600e6bf3ac298",
+    "pixel_sha256": "b6d5f78ccd1d8f79b9b3919d5205b6b4f2a53abc3ed8924b21643f043493a76b"
+  },
+  {
+    "sample": "2023-09-20_173329_0500",
+    "image_id": 919,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0500.jpg",
+    "file_sha256": "354f54f737c072146ee3f11ef23d9d5c06fb494a4d71d8fb8bcebfecaa80985d",
+    "pixel_sha256": "50ef12953d20659e8d60c85f3bae2656cccfb5862f8ad246a570d2a020176fdf"
+  },
+  {
+    "sample": "2023-09-20_173329_0508",
+    "image_id": 920,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0508.jpg",
+    "file_sha256": "5466bc26fbdccb89974e0c292490cc53979468122dca84d69ef47b9c5d310dae",
+    "pixel_sha256": "23f9d6f974b37591dd69f1bf5129862b10a33377e0334c26b37a877c00a92c41"
+  },
+  {
+    "sample": "2023-09-20_173329_0516",
+    "image_id": 921,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0516.jpg",
+    "file_sha256": "d26e69f7b194ebf5d7a75b7f25b91050f39a83bb56812175af0c68b1d9ed6401",
+    "pixel_sha256": "9de64c054582f86bae002c5083588e5c952b43bebdc85e4d7c05427b8bf841a2"
+  },
+  {
+    "sample": "2023-09-20_173329_0531",
+    "image_id": 922,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0531.jpg",
+    "file_sha256": "a70874605d16bfd9d077d018ac1bc99c521ac4357b2ed8ea504b9b853a92abe3",
+    "pixel_sha256": "5d2d1552241ee5265f5a11ba4c0e549071198ae647251c65c721cacfd57917e9"
+  },
+  {
+    "sample": "2023-09-20_173329_0539",
+    "image_id": 923,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0539.jpg",
+    "file_sha256": "d2a8f76f48fd172b2dd0ff6d0ac22c7ecb63715a9ee159805353009a072477ca",
+    "pixel_sha256": "87add7f307a665f780b1993239535d1b51f2ec76c35c0344378bbd0947796387"
+  },
+  {
+    "sample": "2023-09-20_173329_0554",
+    "image_id": 924,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0554.jpg",
+    "file_sha256": "1f741d95b73b31aa3b47c639ff3e7ef7947e6fed2a96796d47a6e95132f3aa84",
+    "pixel_sha256": "89354c8ba583f4b84a5c7cb178ba6657e5768f8015100a2ccea4b8c1630d9be9"
+  },
+  {
+    "sample": "2023-09-20_173329_0562",
+    "image_id": 925,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0562.jpg",
+    "file_sha256": "308ad852c8a304c6274d7369c5d25456e2ecb89e10b6a920a0d527e942e59cac",
+    "pixel_sha256": "6d2b10337a93da0197b69ffbb1c85016e03f4060d270bfb05558e299318ad9ec"
+  },
+  {
+    "sample": "2023-09-20_173329_0570",
+    "image_id": 926,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0570.jpg",
+    "file_sha256": "1ffb576151eb91aaf23076174d9df7dbc78fc2f8df519f50b4788958ffe2181d",
+    "pixel_sha256": "3b11ad3796c6a428d52181541f07ed19a6701ca5341f0e2fc6917d30d4c4b2b6"
+  },
+  {
+    "sample": "2023-09-20_173329_0585",
+    "image_id": 927,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0585.jpg",
+    "file_sha256": "29c63c911ada22b3c9a91c61067020cf618726bfafad7e10d6567139086232c3",
+    "pixel_sha256": "4ebef34560f05fd54f8035e20de8d1b6916135d8b37ab15d8adc0da947b78099"
+  },
+  {
+    "sample": "2023-09-20_173329_0593",
+    "image_id": 928,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0593.jpg",
+    "file_sha256": "167a5db3ce0ffa1498374fd214bdefc24894f3f45995399c05956af27b644e2e",
+    "pixel_sha256": "10e0c98f0efb03ce8adce7751b6ed0050689fb4abbdf34b2f56d5221e45b1764"
+  },
+  {
+    "sample": "2023-09-20_173329_0600",
+    "image_id": 929,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0600.jpg",
+    "file_sha256": "fd500dc812a0e7c6e0c22028fcf8e60b4e031f35a3972e711fd768b2000603c3",
+    "pixel_sha256": "22e8763ab50f42a973288780054c030ddd23a7990e859f56156adab2d737f28d"
+  },
+  {
+    "sample": "2023-09-20_173329_0616",
+    "image_id": 930,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0616.jpg",
+    "file_sha256": "92dbb38a7f8d5085df0011ea2fb0a1a101925d7e11008e851bb69756aefefcef",
+    "pixel_sha256": "cad4abb448ec080c1be78a65f126381e1bfb8516ea17915855d8525815358311"
+  },
+  {
+    "sample": "2023-09-20_173329_0624",
+    "image_id": 931,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0624.jpg",
+    "file_sha256": "bec0e5bb1e4f2685cbf06681815a241dcb413617b54531cddd69fd24631caa38",
+    "pixel_sha256": "78d93c36d576c5d4cc00a0087f2b526906f78ae2244c954a0ef6372321178aab"
+  },
+  {
+    "sample": "2023-09-20_173329_0631",
+    "image_id": 932,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0631.jpg",
+    "file_sha256": "236874bf6084e531c0f7ad0b92e795036154ecbf78ac5e44e2cb8fb08d27cee1",
+    "pixel_sha256": "e517fa989f016cd4589b055e00590512174c39e3398b81c77efda47a837f587f"
+  },
+  {
+    "sample": "2023-09-20_173329_0647",
+    "image_id": 933,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0647.jpg",
+    "file_sha256": "fb169d3a60c36286e0fefe07c96318252a7a45f97470241f1b368ff81e8d3d15",
+    "pixel_sha256": "829bcda26da4aaedd4f82e1900cb18162c35bf21e54d07e5b58bc2a813c91249"
+  },
+  {
+    "sample": "2023-09-20_173329_0654",
+    "image_id": 934,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0654.jpg",
+    "file_sha256": "096db624ab18b46071f3737ba3bbef131e42001691875592e2763a27f2d8c9b9",
+    "pixel_sha256": "75cd8af39fbe0054b1b2d4d34ee92384ff420ef015e8bcb8f831d74dca63a029"
+  },
+  {
+    "sample": "2023-09-20_173329_0662",
+    "image_id": 935,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0662.jpg",
+    "file_sha256": "8c82f013de3ba1797ac9578b64c30badec3da2a7f68e7896e6ca92c78a9abaf2",
+    "pixel_sha256": "3857c3666beae7f8f266e7e59baa929d510ea0598f06abc84e0fc8fb5dc46100"
+  },
+  {
+    "sample": "2023-09-20_173329_0677",
+    "image_id": 936,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0677.jpg",
+    "file_sha256": "2c79fb1f2b0bde0cfa908985a18f0134cd53283c39c1d540bf41318792579cae",
+    "pixel_sha256": "7a3ab5420909a24b117b93a12a1eec603e9b6e71725d1ee968a4699b03262ac2"
+  },
+  {
+    "sample": "2023-09-20_173329_0685",
+    "image_id": 937,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0685.jpg",
+    "file_sha256": "294752861bffac444a51394e96e49fef176b869ae26a1f349739057343e37ecd",
+    "pixel_sha256": "e360eb78bd8df6f1a12e150b3a4542a6fc76ad263f1c8b0c22c554c12e43467c"
+  },
+  {
+    "sample": "2023-09-20_173329_0700",
+    "image_id": 938,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0700.jpg",
+    "file_sha256": "5f5d725324a56172a02db9885d464120cbe65a0cd3732308b6f52b507932d682",
+    "pixel_sha256": "3408345ca7913960cfe8fc078ed8788b5d0768349b054bb2672fa5556a3ed5c5"
+  },
+  {
+    "sample": "2023-09-20_173329_0708",
+    "image_id": 939,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0708.jpg",
+    "file_sha256": "317060c190665d35e5539e307a1f488be7a51858f35968b2f9952d91dd8bcffd",
+    "pixel_sha256": "63a2b93df40249f3f3371664e5e8c353fe5fccd2c23607683808f5de583426b2"
+  },
+  {
+    "sample": "2023-09-20_173329_0716",
+    "image_id": 940,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0716.jpg",
+    "file_sha256": "33617191f1f0ad30975f01a9c4500b431bd223c980923981f7d3ad064539ba52",
+    "pixel_sha256": "ff4a8386ef50fb8d00e8624cbef5dfcd0fa82543acb41ca6e05b421db688882b"
+  },
+  {
+    "sample": "2023-09-20_173329_0731",
+    "image_id": 941,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0731.jpg",
+    "file_sha256": "7f6bac07cac2a7d275f5161dfde3609e1e2135da1a539211f8805adc71156717",
+    "pixel_sha256": "374dfce0131d265120202653ba69838f42f2b3e39a7d0da8071f8bdae06d55bc"
+  },
+  {
+    "sample": "2023-09-20_173329_0739",
+    "image_id": 942,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0739.jpg",
+    "file_sha256": "6be802c32089dc6d4524413a604381a2b7fd6d3a9429bf6b3f309510394080e0",
+    "pixel_sha256": "92b0cf054b9e3fc8db7d5fff3afa786939a8c7cd132d9e158c7c9e6217b72680"
+  },
+  {
+    "sample": "2023-09-20_173329_0747",
+    "image_id": 943,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0747.jpg",
+    "file_sha256": "f0bd61262e7f358900e479a64594b6765cc09ae9adafc21c7412ecbf4251df94",
+    "pixel_sha256": "aa4643f43cb0628c692fc384e0065d736eb523626bce8a33d55bea77735a1df0"
+  },
+  {
+    "sample": "2023-09-20_173329_0762",
+    "image_id": 944,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0762.jpg",
+    "file_sha256": "f97e37bf98799768c512bfab0d1f8c676f40a24819a5e1b72f251a6a4c9932f5",
+    "pixel_sha256": "61d1bb799515898df1166521b2e187f171d2fb21409816bc553ec1ef15c9aab5"
+  },
+  {
+    "sample": "2023-09-20_173329_0770",
+    "image_id": 945,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0770.jpg",
+    "file_sha256": "4fb83fdf813dbb2cdd574bb7759ebd579261a5b4085eb57121763579dc7dd36d",
+    "pixel_sha256": "d2523ca3e8827de1e13f1c1151edc56a83f37d9342679a9dc673199844404672"
+  },
+  {
+    "sample": "2023-09-20_173329_0777",
+    "image_id": 946,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0777.jpg",
+    "file_sha256": "b80e4a67381e1f9f62e946055b95c7379ff801e7e973b2e78aaf6e3441415493",
+    "pixel_sha256": "aa151382fae8acf01a1caca86ce4ae8400d581ffcc33b6546723df182316eece"
+  },
+  {
+    "sample": "2023-09-20_173329_0793",
+    "image_id": 947,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0793.jpg",
+    "file_sha256": "ec32f4aebb6f99cae5b494c98da59376bcf72369a5d0769291662924f8d02039",
+    "pixel_sha256": "1c110fdf39e06132827845a80f42f753445c8b7c7599be8b42f699f36de0d49d"
+  },
+  {
+    "sample": "2023-09-20_173329_0801",
+    "image_id": 948,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0801.jpg",
+    "file_sha256": "66e08cd412514957e8e72765caab160b1f8d4eef1cdab59cc7185e9bc2d88536",
+    "pixel_sha256": "57c05b2baaad421c8dd4592fc2c985a250ecb748f8ed4db93c85f29b4267b6e5"
+  },
+  {
+    "sample": "2023-09-20_173329_0808",
+    "image_id": 949,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0808.jpg",
+    "file_sha256": "2807bbccf026cbe3647da92238acbcacf7fff46fc44c4bb45be82b5faae73b27",
+    "pixel_sha256": "56730082809d4d2437fbca7e0355bed861f936fc7a6406b3cc8590ae09968727"
+  },
+  {
+    "sample": "2023-09-20_173329_0824",
+    "image_id": 950,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0824.jpg",
+    "file_sha256": "0cbe5255123e93811e3539f819131ff3f329587bfee277421a4bc33d466d52b0",
+    "pixel_sha256": "71539d4356045b1115e0dc1499dfa2baf5949d0ec91e708090efdcbce770d7d2"
+  },
+  {
+    "sample": "2023-09-20_173329_0831",
+    "image_id": 951,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0831.jpg",
+    "file_sha256": "21fb1e6400fb4d18b482b087efa6819390bae01ed0d89dbad9cd5bcfa9716566",
+    "pixel_sha256": "b3b5b9bc1b9c24036b8c9437f0be7632a67a6ba459f05233b8522c3bdb3158a4"
+  },
+  {
+    "sample": "2023-09-20_173329_0847",
+    "image_id": 952,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0847.jpg",
+    "file_sha256": "105bc8de123c6ad2726ba584d227bac6763895d2055492777effe315b44e1485",
+    "pixel_sha256": "c1265a9512b53c88096bcd0ae96c5a9ff9ea6d25f1e3278055d9f80b9083b5c0"
+  },
+  {
+    "sample": "2023-09-20_173329_0854",
+    "image_id": 953,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0854.jpg",
+    "file_sha256": "e7c452308d769b3f652c804bc941a2a98a13b8d8ab73b9dae970da521006c0a2",
+    "pixel_sha256": "42004a121f4070407e9264e5e69c79c97e17f5b10c5f007987f7531820b94a73"
+  },
+  {
+    "sample": "2023-09-20_173329_0862",
+    "image_id": 954,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0862.jpg",
+    "file_sha256": "d77c80ffd69864f9f8560891350bf16baccc236846a826786cb7ff3ce078a1c2",
+    "pixel_sha256": "b119a44b621206f0c58058c2b8c66522be3a556d1f916276d820a9eca6f4a6ff"
+  },
+  {
+    "sample": "2023-09-20_173329_0878",
+    "image_id": 955,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0878.jpg",
+    "file_sha256": "a8be42b1089dafac96f2049967f14c008fcbc7e676827590f0c5bc2760107869",
+    "pixel_sha256": "8eaa30f23c823ec2df0e9dd19dfe79c4984c69699c3db1fdccd3ec7e61637dfc"
+  },
+  {
+    "sample": "2023-09-20_173329_0885",
+    "image_id": 956,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0885.jpg",
+    "file_sha256": "30d8d80e1e5e2ae494429583f3c1594bbe20b0fd610c9bddb900237ea54acc7c",
+    "pixel_sha256": "97fb818758b15544d0c31375f7cb8ab7d634507505bcb8e845e587c06c5735d8"
+  },
+  {
+    "sample": "2023-09-20_173329_0893",
+    "image_id": 957,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0893.jpg",
+    "file_sha256": "865a84f56f2aa266d956a52a2152b36c0b245ddd4644d65cd803dfb26fccdf0e",
+    "pixel_sha256": "0847cb17a1a4ee23aafd48ef294c61c8f5bf89c7df0213a9b138862aaf160bba"
+  },
+  {
+    "sample": "2023-09-20_173329_0908",
+    "image_id": 958,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0908.jpg",
+    "file_sha256": "c895b58fefd47e6df9bd446b4866ae21752387e8c873635eb2a90fa3a97f267f",
+    "pixel_sha256": "a4fab81d21e108b3391f2574917d83d808e5340271f0b3ff4cbcb1cffc129159"
+  },
+  {
+    "sample": "2023-09-20_173329_0916",
+    "image_id": 959,
+    "recording": "2023-09-20_173329",
+    "class_id": 1,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-20_173329_0916.jpg",
+    "file_sha256": "cf18e0abb9c3efe2a4c5414aeafcc46ee26ff19ba9adf71f1355df0a831b8f64",
+    "pixel_sha256": "13fa55f2ddf5653aad851759c874acea20f7170e1c3866b04d4f812b02b83084"
+  },
+  {
+    "sample": "2023-09-21_100927_0087",
+    "image_id": 960,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0087.jpg",
+    "file_sha256": "639927394bae7a70b9609e22d4b4ffbb2496622dc3d3dc3df13291359d566a4d",
+    "pixel_sha256": "49c5fbc70bd8e6a0649b4f33e2811ad4b75b6d03c285369095d6aae2ef709fe5"
+  },
+  {
+    "sample": "2023-09-21_100927_0094",
+    "image_id": 961,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0094.jpg",
+    "file_sha256": "39c615564155f621cd9d39fdebee70886f6a680fd1b061e3b0e6255e3dae07d1",
+    "pixel_sha256": "ae54939373d85c6aa0b1f84ee0f40529ac0d7edb39fe6930471e3d786243a958"
+  },
+  {
+    "sample": "2023-09-21_100927_0109",
+    "image_id": 962,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0109.jpg",
+    "file_sha256": "c56e22a3dbfea0c4beafafcce79093f264458d07e7e4358c45ef4dac69244616",
+    "pixel_sha256": "e0366e9294313d4e93433a3d5415bbfcc38a11e2b538e3d4198685c5942346dd"
+  },
+  {
+    "sample": "2023-09-21_100927_0116",
+    "image_id": 963,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0116.jpg",
+    "file_sha256": "cf2f94369bc5512a02334e2e3805de1ecfe06c418b0d2ce1c90b1077e2ed579f",
+    "pixel_sha256": "4e6cd1e176d436634a3e39d29c513cad0f37185c7b6f9a567bb8583efbe72b69"
+  },
+  {
+    "sample": "2023-09-21_100927_0124",
+    "image_id": 964,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0124.jpg",
+    "file_sha256": "a775b10b5f16e115ab3b87bbae4f8c639883b61d3d1d8cbf08fb9825e5630183",
+    "pixel_sha256": "9d3b80adb1277a3b8dc62ae5b3446f541d7afe2955b13f2a076d5001534c9c7c"
+  },
+  {
+    "sample": "2023-09-21_100927_0138",
+    "image_id": 965,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0138.jpg",
+    "file_sha256": "f84f6a402279aa106023c838eb55930bc90b69b80388ce7edab5cd30888feca1",
+    "pixel_sha256": "cb14fa2f0a083fed822dd6dc3cd801bc66d58f1b54c6682139d0439e016abed2"
+  },
+  {
+    "sample": "2023-09-21_100927_0146",
+    "image_id": 966,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0146.jpg",
+    "file_sha256": "1bd8f4f3649b14b0ceccb1fe6160cf2b1304c68ed0b6e1e9908df9372176b6d2",
+    "pixel_sha256": "e7c9c8afde82625f8ad7612c72e312c1652f6dfa47660ccbe32f9652962a1cb1"
+  },
+  {
+    "sample": "2023-09-21_100927_0153",
+    "image_id": 967,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0153.jpg",
+    "file_sha256": "7077e9cd4d7727e125ba9c6d2a30c4cd4ad1eb181e33ebbe1ea5ac1888a7b9d2",
+    "pixel_sha256": "ef02c72a90f44d3485b4822d04c47215f39dd4dd9557c8dcd906af23cc4e4a23"
+  },
+  {
+    "sample": "2023-09-21_100927_0167",
+    "image_id": 968,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0167.jpg",
+    "file_sha256": "2dbea0abd3f8a4eb33b6d009afaa3ca402728d46d9e86af617ab3806fba39de9",
+    "pixel_sha256": "6453710c7b0f3f04038eb421db936449d524de4b672f3dfb1355c7fd3a7db390"
+  },
+  {
+    "sample": "2023-09-21_100927_0175",
+    "image_id": 969,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0175.jpg",
+    "file_sha256": "a12fb8fa173a5f1a5680bd06b78d7a36eebf41a3de37abe5cebf4f36f0cc995f",
+    "pixel_sha256": "95d0ede6f4dcf0e70902b9e29526530c4c6432b65777be47673222eb3149fcd2"
+  },
+  {
+    "sample": "2023-09-21_100927_0189",
+    "image_id": 970,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0189.jpg",
+    "file_sha256": "212a5a1013a1fb90046f8c865c1cb6a7b333a602c65a17f54648443bc3db71c3",
+    "pixel_sha256": "7f8a3d7d170a1bfa3b4ad89d67b144a3a946826849e78ad035edd29f9dc93895"
+  },
+  {
+    "sample": "2023-09-21_100927_0197",
+    "image_id": 971,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0197.jpg",
+    "file_sha256": "447ae73565275c99bbf5c8c273d297b6f6fdfd36b83178f54e947f9c180e6473",
+    "pixel_sha256": "ae75614ae762ccfed0d06de9638229fd82db57c9f2c23836a7dfdf2c66adf9ad"
+  },
+  {
+    "sample": "2023-09-21_100927_0204",
+    "image_id": 972,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0204.jpg",
+    "file_sha256": "beb001d0b8344832416994a4af37e942470c97452870ba319b1c6a70e254ab5a",
+    "pixel_sha256": "50447b5920937611cb1a263c3998377febf4e8d7ff600646b9600e10cbebe6d0"
+  },
+  {
+    "sample": "2023-09-21_100927_0219",
+    "image_id": 973,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0219.jpg",
+    "file_sha256": "ce31d7820eb0e99c2eae91be8803a47c2f1f51195c5b0c972909b2dd889242e7",
+    "pixel_sha256": "8ee02da40f81a459cc37e6d4865957289f307b31591c84184233cbafa68c83e9"
+  },
+  {
+    "sample": "2023-09-21_100927_0226",
+    "image_id": 974,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0226.jpg",
+    "file_sha256": "39fddc9f73c8174014d7bf27f80d73f9fed063146094b07ecefb72112e5acbe2",
+    "pixel_sha256": "13b46850260b0f3a4d17f15a54877fb75cffe6a994bf3c4e6c01ad13cf20e61a"
+  },
+  {
+    "sample": "2023-09-21_100927_0233",
+    "image_id": 975,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0233.jpg",
+    "file_sha256": "dfaa33ecfb3b4c9c1c68a54bb143841a089e416f28ec36f4ff7925e450416b6a",
+    "pixel_sha256": "064b70808eee639cb801f9e0115bc2750b40be4ba389b66756644cca82c9bef0"
+  },
+  {
+    "sample": "2023-09-21_100927_0248",
+    "image_id": 976,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0248.jpg",
+    "file_sha256": "463b1c57f9be736dc4083f2bed682a799dfb35c74f814b349bd39084f471d60a",
+    "pixel_sha256": "939c0c35993d8336bf33696b8f3404193a906a93e6cad2029794cfabb1ee1c55"
+  },
+  {
+    "sample": "2023-09-21_100927_0255",
+    "image_id": 977,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0255.jpg",
+    "file_sha256": "eb7b4a115f9db0603a48733b944082f626162b2f20c5ce44d8152715277eb909",
+    "pixel_sha256": "af6a800d80998612c4a350d1a515c2e8dede0c3763e7c16790bb07f06e14d00b"
+  },
+  {
+    "sample": "2023-09-21_100927_0263",
+    "image_id": 978,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0263.jpg",
+    "file_sha256": "a5afedfbd49572524ca0989bcce6e7c480cd9774062faab41b339a3fb9dbc42c",
+    "pixel_sha256": "8222079499b4276d7b4693114c5487ed883aeab9007c367e568f10d58b178a24"
+  },
+  {
+    "sample": "2023-09-21_100927_0277",
+    "image_id": 979,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0277.jpg",
+    "file_sha256": "73b1d03184af311eb3f4840d460b0ddd16dc111b4483eab125c8b05d594e563f",
+    "pixel_sha256": "c871339ee44268b024be7f72830b21b7806404f98865422fdcdcfab8d73b1c82"
+  },
+  {
+    "sample": "2023-09-21_100927_0284",
+    "image_id": 980,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0284.jpg",
+    "file_sha256": "7fedcc99396ddd941c80c38910d5e2380e6abf30fe1f1ce336850356329b4ccc",
+    "pixel_sha256": "22a02b170d1b4ed3406e5f6a3f15948c582f1ea69d5ba33baeae95f141d12aae"
+  },
+  {
+    "sample": "2023-09-21_100927_0292",
+    "image_id": 981,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0292.jpg",
+    "file_sha256": "3e302718045d95599e880e8d2d2da7714af3c0c4288ecfd03e18fbcc09144b16",
+    "pixel_sha256": "c679f6814d48a3541586ffbfab476ab261bf01f5c11f394c911f1ac8a9cf6150"
+  },
+  {
+    "sample": "2023-09-21_100927_0306",
+    "image_id": 982,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0306.jpg",
+    "file_sha256": "5c18217217adfdc87525086b216437c864dc45ca270bb92b9836cf70a11c5d0f",
+    "pixel_sha256": "b90cac0640f77df2d1f522676dfaa89f091e87950476ababbe795db5b80eef7c"
+  },
+  {
+    "sample": "2023-09-21_100927_0314",
+    "image_id": 983,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0314.jpg",
+    "file_sha256": "6ddb132cf9be961ad43aca9b189f737bc14a8774ed53d4a1fcf1857e9bc6ff5b",
+    "pixel_sha256": "3fffef969debe19b34e8a5496fae6de3aa6bcdaffa79d1bdd29369638a25592c"
+  },
+  {
+    "sample": "2023-09-21_100927_0328",
+    "image_id": 984,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0328.jpg",
+    "file_sha256": "92d2ed54f1fbe7dd5cf14c781b653923c97e34f14d7787de2c50b2203a3df92c",
+    "pixel_sha256": "944c2661e1a87e49a556790417ec7d0f32f123e9f6a001cd9ec3e36003e630ab"
+  },
+  {
+    "sample": "2023-09-21_100927_0336",
+    "image_id": 985,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0336.jpg",
+    "file_sha256": "3fc556c9d14f79ee4b7faa6aa483e561f8456903cb5365f11033769bfac24729",
+    "pixel_sha256": "54a8fac6b0f77872b76a68bfe7e967478bb0b5d021e8ec8afe0fb35f7eb4c109"
+  },
+  {
+    "sample": "2023-09-21_100927_0343",
+    "image_id": 986,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0343.jpg",
+    "file_sha256": "70005f38639893f8cce2bb888121901fa53aba15374d424cf5548c6015cdbba5",
+    "pixel_sha256": "3db0f82c1a00873986f8b1bab2a871046eba8bf0db3538a8d33fd3dc2dca456d"
+  },
+  {
+    "sample": "2023-09-21_100927_0358",
+    "image_id": 987,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0358.jpg",
+    "file_sha256": "c6bc5c2161b2a7ac50280382f325cfc7f8ae4a5c5ccd30fdf29c3b1acae677d8",
+    "pixel_sha256": "57bbbf2ea91d341b0b2468396c86c4f7c6d096cc284b813603b2e0ac31e33a35"
+  },
+  {
+    "sample": "2023-09-21_100927_0365",
+    "image_id": 988,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0365.jpg",
+    "file_sha256": "df91ec69097cd594a1f8e8990f9dada96f72ae750f0d450c1332cc1b521c772c",
+    "pixel_sha256": "bbee669b7b6a780443dbfba9b96f5197a3b441332a2fa46821631e9fc6d7077d"
+  },
+  {
+    "sample": "2023-09-21_100927_0372",
+    "image_id": 989,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0372.jpg",
+    "file_sha256": "2779da8298da5989798578255144e30c348b032f4746ae1ab1d14d8dcd0560d7",
+    "pixel_sha256": "93fe37c29f3f203e7567c8632a5c1a2d24fd3839a9a730c620c94c43f278d265"
+  },
+  {
+    "sample": "2023-09-21_100927_0387",
+    "image_id": 990,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0387.jpg",
+    "file_sha256": "275fdd4efc1db5ad7427d33db449dbb4ea4921ff6fd6d2f7af4583b4593298c7",
+    "pixel_sha256": "8fd3875a46ba907054ff761bf013c7c91b04fdb9e20989db31c25368f1c1730b"
+  },
+  {
+    "sample": "2023-09-21_100927_0394",
+    "image_id": 991,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0394.jpg",
+    "file_sha256": "53220e46e363fd12eaedceb61c637ab9ba2631b3041323d783f27f1fb5f57de8",
+    "pixel_sha256": "c3210969ed87fffea6c92329eb4639d1f3b8939cd5163fed96189f4af2659e15"
+  },
+  {
+    "sample": "2023-09-21_100927_0401",
+    "image_id": 992,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0401.jpg",
+    "file_sha256": "f7156d94829977d3c68909b53d3aad1f2400ecf6b06678f1eed67f99b06c6c92",
+    "pixel_sha256": "14910305ad57e7d1a1ff8048f09a7941cfec3d2e8f4a572625c9fde638a323d3"
+  },
+  {
+    "sample": "2023-09-21_100927_0416",
+    "image_id": 993,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0416.jpg",
+    "file_sha256": "4c82809c2bb7f96cbab08420d99f1822ba1bb7ab7f9279a784dc4c81317a4631",
+    "pixel_sha256": "2b048b0a0fb46e70e5a07b2a5001d918245793f44e4a1f46f2145b39054e9f64"
+  },
+  {
+    "sample": "2023-09-21_100927_0423",
+    "image_id": 994,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0423.jpg",
+    "file_sha256": "fa7ac98f01ab0915e2b4d5775dbd7df45ce1794c33d6682a7ac2180d06f2e82c",
+    "pixel_sha256": "28232711a0e94ed0c0fb9b7d1b999a1d08a056677371d5676cc93eda26826fe2"
+  },
+  {
+    "sample": "2023-09-21_100927_0431",
+    "image_id": 995,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0431.jpg",
+    "file_sha256": "8e935efa1dba56cffc1f9ff427f8d8d41592debde9928071cd3c0a375154580e",
+    "pixel_sha256": "98b7fabe6c510dbdc2229b9459135f26b242012986300158571c51cccffd0400"
+  },
+  {
+    "sample": "2023-09-21_100927_0445",
+    "image_id": 996,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0445.jpg",
+    "file_sha256": "06771fd022f5ad4eb9e13af9e0f3ef8eb0fddbbb46bc31e3c353725a5de39777",
+    "pixel_sha256": "ed4aa6864997496b06665301de5edbc5a32d8dfb20d0f0c546a969cb1876cc3a"
+  },
+  {
+    "sample": "2023-09-21_100927_0453",
+    "image_id": 997,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0453.jpg",
+    "file_sha256": "bba8adb22e22df12c3244cc991e77bbeb7534ceb5e5af2b1e976ce8761113ff9",
+    "pixel_sha256": "97c05d0b7d84380aa4b619974ad525901df3b28b2d66c477e4964d0af9b06ea8"
+  },
+  {
+    "sample": "2023-09-21_100927_0467",
+    "image_id": 998,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0467.jpg",
+    "file_sha256": "a9a6d8de0e98de235a784e63ea37c7ffd1d73b363c443c78ea9a44a1248fecdc",
+    "pixel_sha256": "dbd3d8dbc88eceeb837da9929ae26a008dedfbde67eab806a7dda51c345a8feb"
+  },
+  {
+    "sample": "2023-09-21_100927_0475",
+    "image_id": 999,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0475.jpg",
+    "file_sha256": "8bc3ec59554ca926dee2bccd57eea53ff8d02efd3829c3b782bf1cee7031a3af",
+    "pixel_sha256": "30bb30648b4ec94cbfe6eda53c9f288f39c579264284aac06d1faec595278258"
+  },
+  {
+    "sample": "2023-09-21_100927_0482",
+    "image_id": 1000,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0482.jpg",
+    "file_sha256": "479f0825b183fe3df081abcb1115581c99f63ba1a284e4c203c131d3b3e7b2f1",
+    "pixel_sha256": "f89ba4df7a2fe65ed6de1ebe66e15a503c8b993d661b9953425eb8c5ce8d3cbc"
+  },
+  {
+    "sample": "2023-09-21_100927_0497",
+    "image_id": 1001,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0497.jpg",
+    "file_sha256": "1fa38894fb464e247c2a2bdf77282b17a7dee83e9b71fdbe2e6937abd9f4528f",
+    "pixel_sha256": "bcda71faa71a5d001d6c304b6ae2d130528417bb4951e2dcbc3720ba55f807d3"
+  },
+  {
+    "sample": "2023-09-21_100927_0504",
+    "image_id": 1002,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0504.jpg",
+    "file_sha256": "65ccc1ab18193d7954849208e8a8232296ba55f62a93fa42f4cd44a6c7f56c5e",
+    "pixel_sha256": "e2bab7f72070606f1aa620bb5d476563dadcb2fa1b302117f3792a098896e5aa"
+  },
+  {
+    "sample": "2023-09-21_100927_0511",
+    "image_id": 1003,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0511.jpg",
+    "file_sha256": "aac49d2dc68a61e3b2cfd50d2d8e741648cf1b41f07ac6cca332ea8db687e83d",
+    "pixel_sha256": "b751f5bd44064d711f27edc77f52525eabd5193a9316b47a2319a5ce91e4d7c5"
+  },
+  {
+    "sample": "2023-09-21_100927_0526",
+    "image_id": 1004,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0526.jpg",
+    "file_sha256": "ffedbd4255f236493b9209a42e76bf81d930e887f7c0a136ccf73a4d0d865fdf",
+    "pixel_sha256": "69db0c4b615979b36b31aa2d66ec9d0252d3f6e0dfc8f46512a95f2b9450ac5d"
+  },
+  {
+    "sample": "2023-09-21_100927_0533",
+    "image_id": 1005,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0533.jpg",
+    "file_sha256": "891cad5fa39608fa9c8a238bb5c58262df1f7fa3c3ff20e3000cb5f8af0aaeae",
+    "pixel_sha256": "bca30259b859f1505f7cbb9ca7a383e5dd9a009589a3d8376c4b16d7d5dd0694"
+  },
+  {
+    "sample": "2023-09-21_100927_0540",
+    "image_id": 1006,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0540.jpg",
+    "file_sha256": "50ac6867a8455492137989c73391dd2efaa22b6e3ec389e8ed1dc1b3a557df10",
+    "pixel_sha256": "449fe7536b9b4abd470a507c7d27f9008737ee8fb5d5923b28cfc446d13949e1"
+  },
+  {
+    "sample": "2023-09-21_100927_0555",
+    "image_id": 1007,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0555.jpg",
+    "file_sha256": "6b01a3113f8691c5421de57984428d1e8eb18c837cdc234675412fa72f2e6062",
+    "pixel_sha256": "d63402d80a5e1c3975e92e875c5d34f97c0c54d2f0e7a6b9a300ed248c10acf6"
+  },
+  {
+    "sample": "2023-09-21_100927_0562",
+    "image_id": 1008,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0562.jpg",
+    "file_sha256": "df8c269b5e7f2e2bc017eb700829cd5976bc45c5b7dbb6f9db2cbd5c92d170d3",
+    "pixel_sha256": "6c55c5726562d2ed9bac2f41145983ed8092cd9efad2bf2176bffe1364ea4f9b"
+  },
+  {
+    "sample": "2023-09-21_100927_0570",
+    "image_id": 1009,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0570.jpg",
+    "file_sha256": "3a8ace566bb7d2a93fc34f75498fc154023cea8a2cb002359a394a0905998ba0",
+    "pixel_sha256": "c65ddd291be4153ae46252ce775388976a18821022818ec527fd891dfbba918c"
+  },
+  {
+    "sample": "2023-09-21_100927_0584",
+    "image_id": 1010,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0584.jpg",
+    "file_sha256": "5c1abfbc7668c655a3b73aeeda7eb2b5b84766e465e83763bd237b32acce9faa",
+    "pixel_sha256": "a09cd5d31daaea7a627ab15527746cc77fa9a41ee7513cdb1e6525603af371a0"
+  },
+  {
+    "sample": "2023-09-21_100927_0592",
+    "image_id": 1011,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0592.jpg",
+    "file_sha256": "532881896f3adfc8a24b70199fa9e4f71fc8d49e47392180bc8c8195f7e389ac",
+    "pixel_sha256": "715521a91459000af4c28b1600aacbbfd412764c0cc3648b5b8a9df141eff7c0"
+  },
+  {
+    "sample": "2023-09-21_100927_0606",
+    "image_id": 1012,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0606.jpg",
+    "file_sha256": "a853aae26e2ccb975cb3e33cee88fcc07ea153eaebe8486f77eec68f4e689665",
+    "pixel_sha256": "d31e0a34075aa446cbc4a8feec4b2565ae1e2f7656cef408e519500e7221f7ca"
+  },
+  {
+    "sample": "2023-09-21_100927_0614",
+    "image_id": 1013,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0614.jpg",
+    "file_sha256": "030535489dcd7ad8ca3f70a67e9c7f190a60e1421bfbb28b55c0c0bfb22b620f",
+    "pixel_sha256": "1ce86619a746c5cb83a521def13c100a7b4193353d680e2e899d11044058d818"
+  },
+  {
+    "sample": "2023-09-21_100927_0621",
+    "image_id": 1014,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0621.jpg",
+    "file_sha256": "a26982652be2b94282028251a6a403bf539aa43304d290dd4fff1e6e8fee3220",
+    "pixel_sha256": "fbc85bb31214112e58ff30af57b5c49f28e2fb9d7dee18ce847a466d7fa9f658"
+  },
+  {
+    "sample": "2023-09-21_100927_0635",
+    "image_id": 1015,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0635.jpg",
+    "file_sha256": "1ec121ae1217ad9c533e921d7c22a70799db1d1022511d936131732a24deca99",
+    "pixel_sha256": "511365a57e92cba34a14666eac31551646faf992ee2f1fae654e4eea7f57f01e"
+  },
+  {
+    "sample": "2023-09-21_100927_0643",
+    "image_id": 1016,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0643.jpg",
+    "file_sha256": "fe93344a98ab8862fb58aa1b8b85d218110f88c18ad6b2d7086e86a6931cb5ad",
+    "pixel_sha256": "35c0089e8d787b6d17eafad6976866f34cbe9bd4d98d2dd0380bb31cb51ff388"
+  },
+  {
+    "sample": "2023-09-21_100927_0650",
+    "image_id": 1017,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0650.jpg",
+    "file_sha256": "65312f8cd3d406f00c51730626b0610a9010fc76af9c4641191030aca95773a2",
+    "pixel_sha256": "4a1d2d9175f2aff3a0c511cf9b3c178ac7d33bf883c4074996d158d8cf25e09f"
+  },
+  {
+    "sample": "2023-09-21_100927_0665",
+    "image_id": 1018,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0665.jpg",
+    "file_sha256": "efac4cdd35ad395f4c7263f0b24b7228bf0573474f007cca4515962082045757",
+    "pixel_sha256": "1cacabfc1073652028f5d95d95204f731b72078fa76107a895939514de217455"
+  },
+  {
+    "sample": "2023-09-21_100927_0672",
+    "image_id": 1019,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0672.jpg",
+    "file_sha256": "d09d94c05d7cbf9d7615df2b7919314670039f4abc186ba9e8f4220e0930d09b",
+    "pixel_sha256": "526c790a462648ac517a1b86db4c250ac30947a1294136af1c6c4378299e524a"
+  },
+  {
+    "sample": "2023-09-21_100927_0679",
+    "image_id": 1020,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0679.jpg",
+    "file_sha256": "27d32cf3f5c053d8266c6fb1f17a87d8d72d4e8e2985733506c2cf34064663aa",
+    "pixel_sha256": "76554cb28f86d934f706e9f1359b718b595ae3c3abc99b1a569ceead8403575f"
+  },
+  {
+    "sample": "2023-09-21_100927_0694",
+    "image_id": 1021,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0694.jpg",
+    "file_sha256": "793a8c49d8097684010701b8c5097cc4d6a7de666d33d19a5b10f7dd70896d65",
+    "pixel_sha256": "1439eef0cbd4436d687a30923e9fcae0deeaae4cca2129b4e14a0ae4522d0ec3"
+  },
+  {
+    "sample": "2023-09-21_100927_0701",
+    "image_id": 1022,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0701.jpg",
+    "file_sha256": "8e15488533b5dfa5bd7fde9f7807a6a6ce09a913dae0a27aa7b5ea22bd86d49b",
+    "pixel_sha256": "20f2befdd27d4c51f65aa3ac9d1bc8e7d28519aef4ce829651b53f9687c9e729"
+  },
+  {
+    "sample": "2023-09-21_100927_0709",
+    "image_id": 1023,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0709.jpg",
+    "file_sha256": "1ac62954a00437ca82595abd0a99f029e4f7088b5e5caa3f270be698ea600112",
+    "pixel_sha256": "973e0c096bb7a697a06b605e84f8f2f31b04fe605bb094e4d9128d1e86d4c5ed"
+  },
+  {
+    "sample": "2023-09-21_100927_0723",
+    "image_id": 1024,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0723.jpg",
+    "file_sha256": "77cfb1b3ad6b1a32c1fb474ec5b7debf347451b9af799de0d6686a69ea8d0bf2",
+    "pixel_sha256": "b5482d039dad4e46f55f2ebfb7c0139523ae7216265db5032a3defe318d5238d"
+  },
+  {
+    "sample": "2023-09-21_100927_0731",
+    "image_id": 1025,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0731.jpg",
+    "file_sha256": "8c1e10ea49ab133946b2ce4dd578bf357ba1d429d70249916a9b3c3cae5e374d",
+    "pixel_sha256": "3b25e9304cf825ed18f347e07d3b4cc2217b777099f352682a74821a01281b4c"
+  },
+  {
+    "sample": "2023-09-21_100927_0745",
+    "image_id": 1026,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0745.jpg",
+    "file_sha256": "65397337de971e6c061f561e43abf5e0bd69c01511a5a4f3f7834e92521c2053",
+    "pixel_sha256": "ffc77d2e8d816467591d5eb99b99e3a3e7e6ed12abfc136929251d8f8bb85287"
+  },
+  {
+    "sample": "2023-09-21_100927_0752",
+    "image_id": 1027,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0752.jpg",
+    "file_sha256": "39f85de069c6490482ee8cd945d32418a9eca2e2b9a3d886367cde0b370811d7",
+    "pixel_sha256": "e3dfba4e397842ee6ada6115470c9640bc4e6d1c2a6a9be29f66180b79ebe7f4"
+  },
+  {
+    "sample": "2023-09-21_100927_0760",
+    "image_id": 1028,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0760.jpg",
+    "file_sha256": "276074137c0b1a3e77b286681c82c2d6e98733165031d187f1cc358edd41a7be",
+    "pixel_sha256": "1a05aa264bffcc6841b90ef918f5bac1a553b1492b94f03298ad1f2dfe70baa1"
+  },
+  {
+    "sample": "2023-09-21_100927_0774",
+    "image_id": 1029,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0774.jpg",
+    "file_sha256": "7b4790f49362d5be057b2e1ac06eb11fd359d5044dfdc2013f53f0daefea31bf",
+    "pixel_sha256": "45f547ec8b93ee9d919d7854254f635bc3ee51504cfb6508319b534c5accf3b6"
+  },
+  {
+    "sample": "2023-09-21_100927_0782",
+    "image_id": 1030,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0782.jpg",
+    "file_sha256": "05a83ec6d4c07ae49dcc3e6b394fa004088d59bc803a7275c41c1e6b3edf11f7",
+    "pixel_sha256": "6e0dfef99bde6ca21800b2d0971675f9d7f22837cb901746df782dd18ca32775"
+  },
+  {
+    "sample": "2023-09-21_100927_0789",
+    "image_id": 1031,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0789.jpg",
+    "file_sha256": "e057c26da309fe1afa9539cd7fc14bd74eaec576039e470f37724c5bb8ad4e83",
+    "pixel_sha256": "4796906e29a8829646ecebbcaeea6bd80981e3779b78961946bdea5bf00b12b4"
+  },
+  {
+    "sample": "2023-09-21_100927_0804",
+    "image_id": 1032,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0804.jpg",
+    "file_sha256": "8e2012ee73811c256ceb87abf16f82dfefb54eaed4e50ccddcf8c91d6181bf42",
+    "pixel_sha256": "5ee6dd263c40af3db027a3793d548f171a52c4d2eafff9a0349ebbae98a79774"
+  },
+  {
+    "sample": "2023-09-21_100927_0811",
+    "image_id": 1033,
+    "recording": "2023-09-21_100927",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_100927_0811.jpg",
+    "file_sha256": "eddf8cccfbf868000d2f443749669b3a57a7a8f3c603aac925e0bdc57718673f",
+    "pixel_sha256": "43d1875339187d302bf0a1f7929da1af45f5e7809aafcc43aa6859bb3d8b42b1"
+  },
+  {
+    "sample": "2023-09-21_101131_0092",
+    "image_id": 1034,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0092.jpg",
+    "file_sha256": "04bf43bb5952e37e4f5efd9412f16024b4422b6b05bc083697b12e34d5dd8ecb",
+    "pixel_sha256": "0f6e795c1f60692223702ea636c5b853eea1a3b33e20582ece6cac6775a336ae"
+  },
+  {
+    "sample": "2023-09-21_101131_0100",
+    "image_id": 1035,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0100.jpg",
+    "file_sha256": "d2543dedb4f6a3da84fe5a07b7512be55f44b14159252c3ccc046c8c69771c82",
+    "pixel_sha256": "6b78077b59a8f8141cab9243074ab4d6839a974aade636dbedfb6bec860466cb"
+  },
+  {
+    "sample": "2023-09-21_101131_0117",
+    "image_id": 1036,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0117.jpg",
+    "file_sha256": "677ea4dede340b47595dd5e1b490870970d712ef474132128b15c2bca7757517",
+    "pixel_sha256": "e0d453a993f8c67f8d11509bd988c827feafc46c50d5b494844c0391835298fb"
+  },
+  {
+    "sample": "2023-09-21_101131_0125",
+    "image_id": 1037,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0125.jpg",
+    "file_sha256": "92b591b2df3fe7079b6819abf624f7922b27c4b76937126525cb7323c1b34f6f",
+    "pixel_sha256": "60b4591908cb7203ed7e459dfc7d6b517ef3a92e4490d77adb3cfdcac2262547"
+  },
+  {
+    "sample": "2023-09-21_101131_0134",
+    "image_id": 1038,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0134.jpg",
+    "file_sha256": "6658096cd7e1f7ff3bc903af4176f35d51135c7319c7ad7b39ba9b1faa817e5b",
+    "pixel_sha256": "6e2e1086cd65984deb2e940636c44ca563f462494a6034a6334dbd149a6000fa"
+  },
+  {
+    "sample": "2023-09-21_101131_0150",
+    "image_id": 1039,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0150.jpg",
+    "file_sha256": "0a1010a12ebc6520d4f9346ce14dfa3b5cf867154503841968936db3b50724aa",
+    "pixel_sha256": "b0bf206644528573f741c8e8934270ca18f7ef997c6a37b5d6e92e16bbd45467"
+  },
+  {
+    "sample": "2023-09-21_101131_0159",
+    "image_id": 1040,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0159.jpg",
+    "file_sha256": "fa37b9ffed3c9a92eecc9af6d64f4bfd2c9ca6f93815c61575067ad60bdc0f33",
+    "pixel_sha256": "de987d62be27af691247c74bc2d57d6b6162a4676c89f9d94023d397d797b41a"
+  },
+  {
+    "sample": "2023-09-21_101131_0167",
+    "image_id": 1041,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0167.jpg",
+    "file_sha256": "7e9b4b6c30adef6a0bcd9f4c25817ac70931bc6022ad2da840eeee9fa20c36df",
+    "pixel_sha256": "a2b4a492b03b5cf6f94b7a8f0c4c64657ec77b8ec4259eededfff07f4642aba5"
+  },
+  {
+    "sample": "2023-09-21_101131_0184",
+    "image_id": 1042,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0184.jpg",
+    "file_sha256": "70c8f5cfd393dccbec3c5e1cad1efa6f8faa75856b76ada7ca870a09b07285bb",
+    "pixel_sha256": "29b930c602c0b6f5b7535b9daed4f5ea60ee80a08a6befe14c20631195ecc5c5"
+  },
+  {
+    "sample": "2023-09-21_101131_0192",
+    "image_id": 1043,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0192.jpg",
+    "file_sha256": "c76a33df4fa46f545d25b85b60002c3f6e7894585105c91b08b0ee2ab5633098",
+    "pixel_sha256": "df90bd927122b65161bc9a6360e59549aeb6e03b33d56977e70686300ae6bffe"
+  },
+  {
+    "sample": "2023-09-21_101131_0209",
+    "image_id": 1044,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0209.jpg",
+    "file_sha256": "edf4f2e39a64af93286dada58b4b581843906c4817391f686ee5e4ef59227e4f",
+    "pixel_sha256": "9a51161ad83390772e9f6a05f904c3bc41ddbafef6c3a580644c523e954474e5"
+  },
+  {
+    "sample": "2023-09-21_101131_0217",
+    "image_id": 1045,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0217.jpg",
+    "file_sha256": "dd7a42d9ba0f041df1bbb92841c356e35770d565e4d65d8fda9409d011cb89fd",
+    "pixel_sha256": "c9c7d62def8ca250950a61e8b2e3acdda40fef3e5b6ad5d76f7fe26836c3341c"
+  },
+  {
+    "sample": "2023-09-21_101131_0226",
+    "image_id": 1046,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0226.jpg",
+    "file_sha256": "2d4fcefab04ff2b6b0ec107049d902fdd165aa81bed71f967a50b9debec15a35",
+    "pixel_sha256": "d32141824eb39f26a071c257c6b5d7ce6ecd5bbff6965ba6aef0811a8990a3d1"
+  },
+  {
+    "sample": "2023-09-21_101131_0242",
+    "image_id": 1047,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0242.jpg",
+    "file_sha256": "745e7d0bccc6785ab4464cbd8f1ed483b57c56c996f13012a42d5757e4f50f11",
+    "pixel_sha256": "16dd6b64e38b0cfbcd96b62814f265e0d86207d29b2a10cf5c2b6db9b8ce3a16"
+  },
+  {
+    "sample": "2023-09-21_101131_0251",
+    "image_id": 1048,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0251.jpg",
+    "file_sha256": "3d51692a62678c83581945b8d69962d4172170ecd6d036ea7bdc030994eb4e35",
+    "pixel_sha256": "7b49eecd5deb4493264d2dc243c0cba7dd2f0c7cf27d3727e15c77c8d7cd3f32"
+  },
+  {
+    "sample": "2023-09-21_101131_0259",
+    "image_id": 1049,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0259.jpg",
+    "file_sha256": "00052de172add0fc717168639b21b1ce6f28f48fc4d904af09f90f4f880e803e",
+    "pixel_sha256": "df6ba7046105718abbca033bf8b9a7fed019ae4a9087a898d6b47a03adac2e40"
+  },
+  {
+    "sample": "2023-09-21_101131_0276",
+    "image_id": 1050,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0276.jpg",
+    "file_sha256": "05ec5f7582f8fa24216b2c13cfd7feb328c44ac11de0dc571959f70e7c305ddd",
+    "pixel_sha256": "82fbf1cde45aa50b88bc45740b8f71b2f4785ec672a44d849a5a68fa0a5af166"
+  },
+  {
+    "sample": "2023-09-21_101131_0284",
+    "image_id": 1051,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0284.jpg",
+    "file_sha256": "e2d0c3ee14648440de6c553d61a5f2d7fb4af776a8660d4dac2df8ac4529cecb",
+    "pixel_sha256": "47f2824203d534f02eb5f19fad4c831fd114dc76f5d875e4255aad33ca38168b"
+  },
+  {
+    "sample": "2023-09-21_101131_0292",
+    "image_id": 1052,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0292.jpg",
+    "file_sha256": "9b6ad5bdba190933fb8a0b26f43afb662e657c8334a16aead7fc38f45b390807",
+    "pixel_sha256": "a02257a515d657cbac088951ce1212ef8e40788a5f2939db72fbda5d02305037"
+  },
+  {
+    "sample": "2023-09-21_101131_0309",
+    "image_id": 1053,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0309.jpg",
+    "file_sha256": "3c3c1c6d485d0999871b5e68f6916ac9f2dead757cb243376e0db0a54b6dd94a",
+    "pixel_sha256": "13a1e1def83d7d08a9b71788908f291c60967afbb6ea20a3f66290f25f84bb36"
+  },
+  {
+    "sample": "2023-09-21_101131_0318",
+    "image_id": 1054,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0318.jpg",
+    "file_sha256": "ae27d7e78a15b12fe741a041e383f5da9821401e474c75f4bea19768813b5d84",
+    "pixel_sha256": "daf3b99167319b4578e2216f04e529703141c1cd7b8889932ca7e99f90b0dc8b"
+  },
+  {
+    "sample": "2023-09-21_101131_0326",
+    "image_id": 1055,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0326.jpg",
+    "file_sha256": "39729ea77794dca8f4238642f6964f64598a469f0e5dae8156391fd00291a93a",
+    "pixel_sha256": "3b46cc01ea465047506a35f1aa1695ed6e9c84de3a06541bfeed251425a5c567"
+  },
+  {
+    "sample": "2023-09-21_101131_0343",
+    "image_id": 1056,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0343.jpg",
+    "file_sha256": "2061a8ccbea75605d351832882f0f1dda033329e1eecf500ae307cea4f211fa6",
+    "pixel_sha256": "fda799d1c5493dceaf0b2ef1973772e57541eb5d45ba2e865074f9bdbd63ae7b"
+  },
+  {
+    "sample": "2023-09-21_101131_0351",
+    "image_id": 1057,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0351.jpg",
+    "file_sha256": "9037b16babfbef5789ab9d5aeab43d01bec268e15c73d3154d7e249a7c485356",
+    "pixel_sha256": "c184150afd25109a1176079a3b939282114dd76a8eaa78c2d01adddff5e03802"
+  },
+  {
+    "sample": "2023-09-21_101131_0368",
+    "image_id": 1058,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0368.jpg",
+    "file_sha256": "1fcbb884f0865ff9e790dd655db3a0cbd8c083904530c6ac71df1920e24cc5ee",
+    "pixel_sha256": "1b9c6cb97d2caa08807a6d51d0a48794b017e35498fc1268db6af80346567b86"
+  },
+  {
+    "sample": "2023-09-21_101131_0376",
+    "image_id": 1059,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0376.jpg",
+    "file_sha256": "5157ff0dd1b871e543b419bf7d8563ca598c90773183814625e4881234c6f211",
+    "pixel_sha256": "42422b71d37d34f58aceb6b96020e0ee17dcc11fb81b911ae1246baaa41cc0f3"
+  },
+  {
+    "sample": "2023-09-21_101131_0384",
+    "image_id": 1060,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0384.jpg",
+    "file_sha256": "73a2980cf7ea2a5e633a39ef28b8361499f23c368ffc90cd0e9934978bdd38c4",
+    "pixel_sha256": "c7f9528ada11a7e4cdb8abd06ab0257e41ba8a505947f31b840e25019fd3b891"
+  },
+  {
+    "sample": "2023-09-21_101131_0401",
+    "image_id": 1061,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0401.jpg",
+    "file_sha256": "4b96fdbac4cdcae505909ace8c7398f25d46d3ca2bc2ec787630c818d9e00c97",
+    "pixel_sha256": "98ec140bc0bf382eeb1090e317c327583e0f620fa4b744d719647f1e8fc21e9a"
+  },
+  {
+    "sample": "2023-09-21_101131_0409",
+    "image_id": 1062,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0409.jpg",
+    "file_sha256": "6e3223f7e77194ec35f5d90800b6a3dd91ed8a2ed98642e24e28254cea7dd016",
+    "pixel_sha256": "31c6cfac7a4396533fef436a11a6e70ad87c33197c081c4f4e14300ef5272a75"
+  },
+  {
+    "sample": "2023-09-21_101131_0418",
+    "image_id": 1063,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0418.jpg",
+    "file_sha256": "16570013c6df6e45003751d53d5836acff6d2b83c733afd5c67d2406ba0a039d",
+    "pixel_sha256": "a19db7c799c9a95bafc495af2537aa3cfe016ed93cf73eec8aa8b7aad7f8577a"
+  },
+  {
+    "sample": "2023-09-21_101131_0434",
+    "image_id": 1064,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0434.jpg",
+    "file_sha256": "8efcd318bb4d98edd8a6dfcb9bf93bce5ad941325ad47690290acea6304dca96",
+    "pixel_sha256": "4b4e84995ff953f5cbf75c6ba1ec208e7a3bd508d5a0a014c800161810635a0b"
+  },
+  {
+    "sample": "2023-09-21_101131_0443",
+    "image_id": 1065,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0443.jpg",
+    "file_sha256": "baa72b9e0ac97de35d317a457d7e0ffe6b5367b267770fe4ba1446d56936171e",
+    "pixel_sha256": "48d73eb5fdc930ceeb4c5d4b320359360d6d46b24a452cfadb10c2e3e29b3041"
+  },
+  {
+    "sample": "2023-09-21_101131_0451",
+    "image_id": 1066,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0451.jpg",
+    "file_sha256": "c47d1048b4123f0dc3ee3b2ffdcd5e288f16f05991382aa0107cd8981b17dcbd",
+    "pixel_sha256": "3efe1c61ce2899b8a448953c06ed7fa0f88f4416dee80a01ff285df869bf69af"
+  },
+  {
+    "sample": "2023-09-21_101131_0468",
+    "image_id": 1067,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0468.jpg",
+    "file_sha256": "41e22a16b32569be7200990b5d89909f1e550275c45d798965c164d9efb2608b",
+    "pixel_sha256": "7d66aa5677bf67e786743c18914df5f75777035c91af1720907efb9793914fa4"
+  },
+  {
+    "sample": "2023-09-21_101131_0476",
+    "image_id": 1068,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0476.jpg",
+    "file_sha256": "996f7c1b9c5cfd503368e24f76377e0f388ec91771e75011ec380027a1256ce7",
+    "pixel_sha256": "ebd82adddf6248af8884e794603826e11caf1533119cd8e897deda00afeee5a1"
+  },
+  {
+    "sample": "2023-09-21_101131_0485",
+    "image_id": 1069,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0485.jpg",
+    "file_sha256": "6523e2ea5e1054fa7dd2a905d01b8aadfb3792bfa7b934540346a2ac89792d95",
+    "pixel_sha256": "53fbfa5544e591ea45a194ddf6e81ca9ccdd8cd5c0faf9242ae6f947d12a059b"
+  },
+  {
+    "sample": "2023-09-21_101131_0501",
+    "image_id": 1070,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0501.jpg",
+    "file_sha256": "49f8f5dcb7c39241063e6e6de5f2f010ed7425aa62319fc19deecbb300ff140f",
+    "pixel_sha256": "a513efb2610bb26c62c0f41d230687c18566d9d425a8747d16750947a11ec068"
+  },
+  {
+    "sample": "2023-09-21_101131_0510",
+    "image_id": 1071,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0510.jpg",
+    "file_sha256": "07c0cb1525778b81b4c6173078c950eced56948eb09e5419aa4caf9f22e65f5f",
+    "pixel_sha256": "c2268c6d7def62d603dc45c8be32fbc2d7f939d266244f2814019c834a93fe98"
+  },
+  {
+    "sample": "2023-09-21_101131_0526",
+    "image_id": 1072,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0526.jpg",
+    "file_sha256": "b8bf8a2d46c6cb9c53f389509214315a00d49dbd69198965a24b37251fde5386",
+    "pixel_sha256": "c6107ac62dda7db25ac3e24ca2f06780edc80033a06f80f622d3c8a8c1b05318"
+  },
+  {
+    "sample": "2023-09-21_101131_0535",
+    "image_id": 1073,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0535.jpg",
+    "file_sha256": "f90c96d44c57770ff5b3cd1018488edcea006e90aba3ecfe63cecb88de73b346",
+    "pixel_sha256": "bcfcef5376b3852a2790bae9a5092ecb5cf1dd3de3c54574a065146956b60845"
+  },
+  {
+    "sample": "2023-09-21_101131_0543",
+    "image_id": 1074,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0543.jpg",
+    "file_sha256": "e55b95440df1c504dd2f06071b0872878fb73d7f5ce86063a4de2f5f15a7cb0d",
+    "pixel_sha256": "bdb9656fce77a15db760fa86ca716f320f182ec841305a999d34216972d9e595"
+  },
+  {
+    "sample": "2023-09-21_101131_0560",
+    "image_id": 1075,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0560.jpg",
+    "file_sha256": "3342177e85e8d91a5a116de813c4214ec601886a0ac9e8fe997c04c59352d507",
+    "pixel_sha256": "1b35e38dae0ce6f80a8d6db5cbc1edb36b3ba92f57b67b62a595c42c30059fbd"
+  },
+  {
+    "sample": "2023-09-21_101131_0568",
+    "image_id": 1076,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0568.jpg",
+    "file_sha256": "b0e71e78f88c63b79d56e798f3358bc7c844c7d5de643680fdc0e3c28caf6b53",
+    "pixel_sha256": "3ee64747beaa6892e70d2d5a1d47e370f3953b162ba4065d4c93f6bc9ffa0a6e"
+  },
+  {
+    "sample": "2023-09-21_101131_0577",
+    "image_id": 1077,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0577.jpg",
+    "file_sha256": "8d10823f51be2cc6db216a32f1c24d740612e4323dee925b8b1e07a42ea2ab91",
+    "pixel_sha256": "3045eca69abf3db32a517767c1e2142471edc8bb335ce7490e85ad20f7a20423"
+  },
+  {
+    "sample": "2023-09-21_101131_0593",
+    "image_id": 1078,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0593.jpg",
+    "file_sha256": "84dfe93366fdc15e4331e340138c22286e79d5e0a38dfe470781ac5f68e6f4e5",
+    "pixel_sha256": "1edc4ac9810a1df24647a9054fb9a023023c55abcf220ecf7f83bed1f6fb949c"
+  },
+  {
+    "sample": "2023-09-21_101131_0602",
+    "image_id": 1079,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0602.jpg",
+    "file_sha256": "14465f3c68ff292f3144ef9a96ebdfd9cf29780391e559c9d58ed10123a91d55",
+    "pixel_sha256": "7dd2d6f20b38399b0862ab4e2f9d72a0eb6b90b4a81e4eaab65fe8643c9bf6b4"
+  },
+  {
+    "sample": "2023-09-21_101131_0610",
+    "image_id": 1080,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0610.jpg",
+    "file_sha256": "efaf08f6f5fbaaceb665fec63f8a6409f8dc1ec2e93997caef080a349c3d3739",
+    "pixel_sha256": "71f6fa1f1070ee027dd5e6be23d9cff265e481c7713f73e6d62c0decc545a03e"
+  },
+  {
+    "sample": "2023-09-21_101131_0627",
+    "image_id": 1081,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0627.jpg",
+    "file_sha256": "3fa1491a5158aef54927fde44d58aa22bc01c2a4b713a55083b87cc8090baa68",
+    "pixel_sha256": "c21ce0e46b00437c8dc61b2779f6bc6c5b15206f5df20c9c60150782b0dfc518"
+  },
+  {
+    "sample": "2023-09-21_101131_0635",
+    "image_id": 1082,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0635.jpg",
+    "file_sha256": "f1956ea99df873c5a91d91e8d945a42b92b77c1a5064fba19f7d08252a18de3d",
+    "pixel_sha256": "c776034b9c2eb3ad14b6cf8173895271144e2ceb2e0ec60a0f31e8406b8e008f"
+  },
+  {
+    "sample": "2023-09-21_101131_0643",
+    "image_id": 1083,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0643.jpg",
+    "file_sha256": "b840d59aabab6b9bdc97e94181db42ca21d55a30ae10fddd028bbde84f4ac41b",
+    "pixel_sha256": "100b851b6d15b8ad04fec978c3fd73c542a532ff4911750e08efab709368edc7"
+  },
+  {
+    "sample": "2023-09-21_101131_0660",
+    "image_id": 1084,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0660.jpg",
+    "file_sha256": "b7f14b10f9f597e4d0b6b768a3e8f602f4aab6273b6f2bc4464539c88d011f87",
+    "pixel_sha256": "f8b79ed6de712c3b2fbd4ddf6eed9d02eace6cd179fcd8d52c08db87087dbfeb"
+  },
+  {
+    "sample": "2023-09-21_101131_0668",
+    "image_id": 1085,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0668.jpg",
+    "file_sha256": "8786cd7d91d4e8e82973c4fcd6638fa3eb42fc4c9d73ee04011ce2c841409df6",
+    "pixel_sha256": "5a82e084f1daa3e383eb10d28608beee769c9859a72147a9cc4a22b7831d7d4b"
+  },
+  {
+    "sample": "2023-09-21_101131_0685",
+    "image_id": 1086,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0685.jpg",
+    "file_sha256": "4cc262f93581f2f0087c6caf90bca286edbadb0bf7cd72ac6e4c4b02b5af1436",
+    "pixel_sha256": "840c57890da117540819243712f32e8616a57de66487cf529f6f8ffc392ca4d2"
+  },
+  {
+    "sample": "2023-09-21_101131_0693",
+    "image_id": 1087,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0693.jpg",
+    "file_sha256": "3e1552876fa656469addb5d710869e5873e2a3b209e0397f481d0f36bb9886f8",
+    "pixel_sha256": "340524d7fd9896b9ebae5cacbae247dcf1ec8d0df2b3c81e4f48381b5e2a586b"
+  },
+  {
+    "sample": "2023-09-21_101131_0702",
+    "image_id": 1088,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0702.jpg",
+    "file_sha256": "5b5cfac94bd0ff331c662a707326a734de5698d7dc5d0f455b9c5682af97ea5f",
+    "pixel_sha256": "43f7eabb10ee048f6b50a4c60043366e462b98b48a4098207e03914c10ae2c06"
+  },
+  {
+    "sample": "2023-09-21_101131_0719",
+    "image_id": 1089,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0719.jpg",
+    "file_sha256": "b088ebd924fe176d8966bab95ca00ae480fc6797ebbb02d6e1a8846042d74533",
+    "pixel_sha256": "aeecd423e9fad861b5b545d9312b2de9285e8243951a28f532057126aa32ccac"
+  },
+  {
+    "sample": "2023-09-21_101131_0727",
+    "image_id": 1090,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0727.jpg",
+    "file_sha256": "8733402ca7370616da9d0aaa36387bdc720a1e934539eed2efe094fb748d2cee",
+    "pixel_sha256": "afd585535a9c3fb8af04a7ee979edf4d3461cdf9558b8fb08f088394e6c7bff9"
+  },
+  {
+    "sample": "2023-09-21_101131_0735",
+    "image_id": 1091,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0735.jpg",
+    "file_sha256": "018619ca563b05be826ceb945818a764041fdffd0b2c13a7a2da8671891df563",
+    "pixel_sha256": "7bff19b3b3ec3469c7f2af32ced9ce78c7058e9f3688a83cf3f6d04b04e0c78a"
+  },
+  {
+    "sample": "2023-09-21_101131_0752",
+    "image_id": 1092,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0752.jpg",
+    "file_sha256": "30abf920001f924a9af4d4148b2fabea67734a9965ad49ed9b515355c3df30f8",
+    "pixel_sha256": "5974e98913de7d8f56710ac01cd5e46655afe5dc4ddf333ba52fc998d85e77b6"
+  },
+  {
+    "sample": "2023-09-21_101131_0760",
+    "image_id": 1093,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0760.jpg",
+    "file_sha256": "cba232bbcfa055b3250bc182dd2a131ccfa1a7ff86a7897772bb3454bf28e0b0",
+    "pixel_sha256": "cf5f20e51b9ee190079f8d493bd689d52b6a8e5568c7651ca29fa324995c18a9"
+  },
+  {
+    "sample": "2023-09-21_101131_0769",
+    "image_id": 1094,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0769.jpg",
+    "file_sha256": "88fa3ce1543881dadc06678ade0dee5d4ae7f50a598f13918cdeba54fca34f75",
+    "pixel_sha256": "800863ef0cbc488fcd7977a973db7268efc79a0158e83b99b445b85bfc6591ce"
+  },
+  {
+    "sample": "2023-09-21_101131_0785",
+    "image_id": 1095,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0785.jpg",
+    "file_sha256": "bb8801d9c055886c0d154d5e60dbb1356269a9ae4ca2c2409d0e9e6670b43eef",
+    "pixel_sha256": "5ef8182359e8351019d73aa69f3ffcd1f125a26776d00ef7337b7290890b76bb"
+  },
+  {
+    "sample": "2023-09-21_101131_0794",
+    "image_id": 1096,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0794.jpg",
+    "file_sha256": "8fb7db3daf56e80ec4b8f6c05212a921edc6da1b2673d1f5ae7c5a4773da1a09",
+    "pixel_sha256": "aec3e47caa2b58ac7f7ccb13d26594c1f615de2e212db9bb3060971f0f8117ef"
+  },
+  {
+    "sample": "2023-09-21_101131_0802",
+    "image_id": 1097,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0802.jpg",
+    "file_sha256": "7214465d8b317027fc978e7fe8777126668eb0c9e172c0cf0ceaddcd13046772",
+    "pixel_sha256": "622c1a29750f49d7e8adb99a012a7998a5272212b962dee7334ea8feb4ea0adb"
+  },
+  {
+    "sample": "2023-09-21_101131_0819",
+    "image_id": 1098,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0819.jpg",
+    "file_sha256": "b5c2b37a3665ae5cf5a2072fce8b2f98afd9d9ab96431927ad21f8b41a776506",
+    "pixel_sha256": "97a7ae02bd45e2d9c28e0786a5a54521b6a6d61b6b1ed59f20f214b64f0d92cc"
+  },
+  {
+    "sample": "2023-09-21_101131_0827",
+    "image_id": 1099,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0827.jpg",
+    "file_sha256": "b393c0311036b88da6d0c4e6ebd1ca51803136a2d12ec27a099055856c73ccc6",
+    "pixel_sha256": "898c140265334846edf067d1abd04b5e0b4ab95113b64d24c98bd58f6b191716"
+  },
+  {
+    "sample": "2023-09-21_101131_0844",
+    "image_id": 1100,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0844.jpg",
+    "file_sha256": "ffbcadc6ea55847c32a5afdbaef533c9866a1c4a1222ad8a8df24e761e40d35d",
+    "pixel_sha256": "8e7e56fc0c6166bb0252e7b44aad80ef36bd6fe425e735cd6cc40eab58fb1dad"
+  },
+  {
+    "sample": "2023-09-21_101131_0852",
+    "image_id": 1101,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0852.jpg",
+    "file_sha256": "f762243caeb36da95187e1038b6f7605339894c6f33e8d60aaf61a75533fb359",
+    "pixel_sha256": "3ab1bf80820e97b7bf279cf843ae729b10e95bb7ea0cfca34c08201e24146eca"
+  },
+  {
+    "sample": "2023-09-21_101131_0861",
+    "image_id": 1102,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0861.jpg",
+    "file_sha256": "5d6e46aa4bc359deb5de7c96e2814692f8a5cc43a38764401fc0266406767a9b",
+    "pixel_sha256": "d39757c0ad3e6d8268708e493d119d13fa6417abeef4e1472c1369d97978b198"
+  },
+  {
+    "sample": "2023-09-21_101131_0877",
+    "image_id": 1103,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0877.jpg",
+    "file_sha256": "373b58ff9819ea2779b5e29493f333ab467666f9ea8f5240ac32fe3d6ad2c0f3",
+    "pixel_sha256": "37abbaf80a57a29993bc85813e91197c7d2afff7bb07a2eb849efff8db6431c4"
+  },
+  {
+    "sample": "2023-09-21_101131_0886",
+    "image_id": 1104,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0886.jpg",
+    "file_sha256": "6e89dc7065f7e83d6b237739b89f895bcf1f470bdfdba60f2bf423e9c698fafd",
+    "pixel_sha256": "67f81f589ee6740649f8e7de3233524847ab90dc9a7941f8ea7378ab7e87bc0f"
+  },
+  {
+    "sample": "2023-09-21_101131_0894",
+    "image_id": 1105,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0894.jpg",
+    "file_sha256": "f1bde11218930a021d8a561ec512b46f7fe48fa08f7e9e9494d25189d81fe07a",
+    "pixel_sha256": "6ffbec339115872bf9e71d0f279a781bd1bae96e0b420081bb282143481d4224"
+  },
+  {
+    "sample": "2023-09-21_101131_0911",
+    "image_id": 1106,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0911.jpg",
+    "file_sha256": "f9203e1a259ac403178469f7779babd8aa039b3111f40e48e0c52009e7d6dac8",
+    "pixel_sha256": "ce0b247b3ab28f45a3a09267b7b2c07263855a323d2927bcf6347ba54ed0436c"
+  },
+  {
+    "sample": "2023-09-21_101131_0919",
+    "image_id": 1107,
+    "recording": "2023-09-21_101131",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_101131_0919.jpg",
+    "file_sha256": "f5a216d8902113408c95645c7bc5b698a3a58538e8670fdaba3966c9070ee1f0",
+    "pixel_sha256": "1cf32618bdcd440025725f40c41e7aad89eb0d97bf05cd3014a2beb7e9f03c18"
+  },
+  {
+    "sample": "2023-09-21_110229_0125",
+    "image_id": 1108,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0125.jpg",
+    "file_sha256": "2d361624472d9ef4dc8bd1e4a5901a9a3cf3ac9c56d7cf382c2094b06850b01b",
+    "pixel_sha256": "65fde21d8b905cbc173e13a2b22c873768f7d6926566baac84944b0da6dd58ec"
+  },
+  {
+    "sample": "2023-09-21_110229_0127",
+    "image_id": 1109,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0127.jpg",
+    "file_sha256": "31fc4d7fcc5761ce587d10d623e1233a6f10c61cd1387105e97b939e262ad634",
+    "pixel_sha256": "7bec0481b320b21a4d1afd6e054cebf2fe9303a8d51113bc14f3f184aca90715"
+  },
+  {
+    "sample": "2023-09-21_110229_0132",
+    "image_id": 1110,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0132.jpg",
+    "file_sha256": "4d0c76fab49baa75fe4d5374fd8819fc62c17ac07290ce3ba294065e032b8de9",
+    "pixel_sha256": "e73d5d8a91868ab517aa551b8472794e560b231049dc12aa8d3a6de449de5a09"
+  },
+  {
+    "sample": "2023-09-21_110229_0134",
+    "image_id": 1111,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0134.jpg",
+    "file_sha256": "01f3a6dcce7d6b6ee45197214640d57c90086ad80a2a8fb4efd3b8e04976cf5f",
+    "pixel_sha256": "81aee7ae2c24f0348cf52f0fc828cade8c4fe68fab836a51821581a7445e3b1c"
+  },
+  {
+    "sample": "2023-09-21_110229_0136",
+    "image_id": 1112,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0136.jpg",
+    "file_sha256": "994d6e20e949e8332489e6c2fdb7049dd193a3f1703d35188377c30c429a9977",
+    "pixel_sha256": "6aacf40183b362c9428dde55fe37c9232613137787cc8122e8f1205e69edcdef"
+  },
+  {
+    "sample": "2023-09-21_110229_0141",
+    "image_id": 1113,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0141.jpg",
+    "file_sha256": "89718d8c9cad8dca425d381a6fdab029ba1dfa2cdb17346adfe5749a0aec5c9e",
+    "pixel_sha256": "2f95703bfd5c5af4c11372befdd98db46f7e72f391dde8738130ccbdf3d4bb04"
+  },
+  {
+    "sample": "2023-09-21_110229_0143",
+    "image_id": 1114,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0143.jpg",
+    "file_sha256": "c5420430c9d2d1dcb8ba64f25d477a14c3b14fa5716d66dc6cc7c185e41f306a",
+    "pixel_sha256": "86e401a40587a95a3df154c49f5c729a1e819858ad57146f35afd0eba9119933"
+  },
+  {
+    "sample": "2023-09-21_110229_0145",
+    "image_id": 1115,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0145.jpg",
+    "file_sha256": "fd044c64624ac2814ac63131d7e33267129be7437279f012092b662f86339d2a",
+    "pixel_sha256": "c73a6168d5fb89bcd5519b4133bce531cc3690c4daf45af77682c151c2261fa8"
+  },
+  {
+    "sample": "2023-09-21_110229_0150",
+    "image_id": 1116,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0150.jpg",
+    "file_sha256": "ed683943922606224ac582b36adba3d229a4919365b75db73620089f83223a7f",
+    "pixel_sha256": "03726192cae98573a8636f2a5b55b450322589a728e49498d46b3fcd9e771278"
+  },
+  {
+    "sample": "2023-09-21_110229_0152",
+    "image_id": 1117,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0152.jpg",
+    "file_sha256": "f4f8a0856f33f0696df4eb1b15a6dfed6b215f2334675121e29497b6fd29358a",
+    "pixel_sha256": "2ea3e8147f3573c63a53e41cfe34ca027d371b38478030ab899dcce4354391d1"
+  },
+  {
+    "sample": "2023-09-21_110229_0157",
+    "image_id": 1118,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0157.jpg",
+    "file_sha256": "4224136569b669d82fc075e46df03e38f6d9c670499fb94a001bad05d61f4281",
+    "pixel_sha256": "6b9100e7b884e901efe14cd94e3820bab9d66123202c2028a8bfca2263472a78"
+  },
+  {
+    "sample": "2023-09-21_110229_0159",
+    "image_id": 1119,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0159.jpg",
+    "file_sha256": "a481ef0600c5a222a89a0847418a36417fb46299f62c5121bd877fdf857957b4",
+    "pixel_sha256": "e772286e0692d07c9b9883ae5b8b71eae9b661b89eab8a50c6bfab030b1db0a9"
+  },
+  {
+    "sample": "2023-09-21_110229_0161",
+    "image_id": 1120,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0161.jpg",
+    "file_sha256": "f496f255c584dbcfa796d86abac2283d738dd188e86b55e5b6610ae8172dcc29",
+    "pixel_sha256": "892619a31e889387d8bdb84dac5619c0e72b405c011fdb3d1c0d3162579cdc50"
+  },
+  {
+    "sample": "2023-09-21_110229_0166",
+    "image_id": 1121,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0166.jpg",
+    "file_sha256": "16470c943d14c313021599ba3c786d5f67667086ef6afa1b4f344729da195d41",
+    "pixel_sha256": "f007ae26c913383e54f229d7a152ed67bec642009ec609706d25666c0f8f6c79"
+  },
+  {
+    "sample": "2023-09-21_110229_0168",
+    "image_id": 1122,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0168.jpg",
+    "file_sha256": "e9216c5fcf6ef92e380365bed53433ed4b631f1362b9273352d378730fa5b47b",
+    "pixel_sha256": "a0999bfcbffdbf51011440b3107fe4dfb1d251801a7651f22ea5169d076dfbe6"
+  },
+  {
+    "sample": "2023-09-21_110229_0170",
+    "image_id": 1123,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0170.jpg",
+    "file_sha256": "cb40bcb866b98e5021de2e7a8319dde88a0cd0f90c18887776877b3aa2f43a2f",
+    "pixel_sha256": "0785b43126283724cb745e43c2d74c9922b2d0920d32feaceeec2f38ae0f2461"
+  },
+  {
+    "sample": "2023-09-21_110229_0175",
+    "image_id": 1124,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0175.jpg",
+    "file_sha256": "ac534731a9a9e157fa078a3d1bce9e1ab37ef9595ebcf3a754f7410ab66544de",
+    "pixel_sha256": "009c31f786db7b78aa359cdc176ec896467a0647fb8fd89b6216d7516e340442"
+  },
+  {
+    "sample": "2023-09-21_110229_0177",
+    "image_id": 1125,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0177.jpg",
+    "file_sha256": "c8abee10003de99745503c90ad3669b7b751a5cde04ce7e42603b7ffebf0f706",
+    "pixel_sha256": "d81eb5aef6bbc41c118180b42b7fdbe34a118658aefd5861b16a246e91e5b08f"
+  },
+  {
+    "sample": "2023-09-21_110229_0180",
+    "image_id": 1126,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0180.jpg",
+    "file_sha256": "ae5f53d652d33f5cf92cc5f6430ee9e317d5e3ce5fa4bd6694835a56a1770609",
+    "pixel_sha256": "fd837fab368faf0613d79d5ff7ab653b24de6159c39655d22092e73cdf40434e"
+  },
+  {
+    "sample": "2023-09-21_110229_0184",
+    "image_id": 1127,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0184.jpg",
+    "file_sha256": "e10d88461a1b102423352da0fe51f5599278293ff708ae15fb4974aa806797ca",
+    "pixel_sha256": "a2e04d5a2c70310724fad993cd91fe86093cf005a4f7d69780c8c4f0f5f62b16"
+  },
+  {
+    "sample": "2023-09-21_110229_0186",
+    "image_id": 1128,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0186.jpg",
+    "file_sha256": "51cbe9f323015ef73a1909dc6d399be49630ac398a6282f1abcd39993509e403",
+    "pixel_sha256": "63609b9b2ea7f211955392ac8f10837d35e7902a628b04b3621fb8429f3bd365"
+  },
+  {
+    "sample": "2023-09-21_110229_0189",
+    "image_id": 1129,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0189.jpg",
+    "file_sha256": "8e21179bc5b7d5c81cf5fbde41a15190decb1eb9681fe8b7dcf9c2ff16c9b199",
+    "pixel_sha256": "b4ef248950e88535ca14a24cf952e644e58124bfd4fa5668150a946c45658d12"
+  },
+  {
+    "sample": "2023-09-21_110229_0193",
+    "image_id": 1130,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0193.jpg",
+    "file_sha256": "ddcf4651a413d8933fc1da29c35bd48ff1ee823e8b057094d352e6c4436d5c55",
+    "pixel_sha256": "0bc82f1238cc287fe243e0b1f4d0c289767b31cb42a156b07dcb0a092c1421df"
+  },
+  {
+    "sample": "2023-09-21_110229_0195",
+    "image_id": 1131,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0195.jpg",
+    "file_sha256": "92255ab93b434519f8c2534eb3566422c98cd7b81c87404ba52539cc4761e62c",
+    "pixel_sha256": "32d32a80e12d301f974d2315405b5bef1bb002d2ed1067f259c66966fe9a1768"
+  },
+  {
+    "sample": "2023-09-21_110229_0200",
+    "image_id": 1132,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0200.jpg",
+    "file_sha256": "466ca6f9f78ea1cc544be8bd317e448bac2507932fd09921a9de92327ebb49a7",
+    "pixel_sha256": "4e1a6ea6b55baacc6eed2b1ec830916caa0d0f641bbf42a1948391995c826150"
+  },
+  {
+    "sample": "2023-09-21_110229_0202",
+    "image_id": 1133,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0202.jpg",
+    "file_sha256": "dc86506112c490048cbd00f9e51b4962dac3593dc0d246d2f5a3689d5f447299",
+    "pixel_sha256": "1dd7afcc701cbc7049e6c014d1e9eb7074d2190286c89e2933f45705ab6837d7"
+  },
+  {
+    "sample": "2023-09-21_110229_0205",
+    "image_id": 1134,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0205.jpg",
+    "file_sha256": "2a824db3b4a852d0da66c1bd82466a6f06fda31897e46f05a52c53795f0ed05c",
+    "pixel_sha256": "fd184565a2dcb2caa4a75e5dca37c6958e243bfb0204cda5314bca9daa5dcc28"
+  },
+  {
+    "sample": "2023-09-21_110229_0209",
+    "image_id": 1135,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0209.jpg",
+    "file_sha256": "b6952b002f3555774d466852fe54b6b3342015e8ed477654f51c4eadb258d700",
+    "pixel_sha256": "323dc425834774a49b506ecd7201c8e2decfd0dc25127e2e073a73e20c2b4458"
+  },
+  {
+    "sample": "2023-09-21_110229_0211",
+    "image_id": 1136,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0211.jpg",
+    "file_sha256": "3f78cdb84f91fe9ae52098588bbcd5ab71e2cd4fac061550fa078ee050f2be1f",
+    "pixel_sha256": "0be48103eaac193d51d18f7ca83f954f921b72918cf5b0306dc852901bde7684"
+  },
+  {
+    "sample": "2023-09-21_110229_0214",
+    "image_id": 1137,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0214.jpg",
+    "file_sha256": "8293bbda8979c596b1a534541b77e78af90c66d093d2f82ef028e89c88ee6c45",
+    "pixel_sha256": "d314c66afe69c227614639099a6b20cff7d7564530d1debbe4c8bfaf3800e2ab"
+  },
+  {
+    "sample": "2023-09-21_110229_0218",
+    "image_id": 1138,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0218.jpg",
+    "file_sha256": "a53608196c89de0c25f7814f90f3d4234ea8074aaea9cfd5dadeb8a086ab04e9",
+    "pixel_sha256": "92dce30bc2379cb9158f7ffdd82f6f090272b4cc50e83d1a65b5e1ce7bf09eaa"
+  },
+  {
+    "sample": "2023-09-21_110229_0220",
+    "image_id": 1139,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0220.jpg",
+    "file_sha256": "eb7f6c4a82ef9ea58332a93aa72534048105c70acfffe943625db16ca9f9ecd8",
+    "pixel_sha256": "378c6b3a3db8cbdd0ca55ffe8c1fa846d1eedbf6d76c3736c6b188c5c9c59c57"
+  },
+  {
+    "sample": "2023-09-21_110229_0223",
+    "image_id": 1140,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0223.jpg",
+    "file_sha256": "8ebcd0178008dff91cbe23a347d88a1d5962eb31017d8373b986b2058f1e3ae6",
+    "pixel_sha256": "240ff7ddf00d59e72810eae795dce9939c86fa32b9d4ac831459341a15ea9b5c"
+  },
+  {
+    "sample": "2023-09-21_110229_0227",
+    "image_id": 1141,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0227.jpg",
+    "file_sha256": "ed187934542372ad54e58ccecec99786b360e97098a5f16a6b26f041a774a801",
+    "pixel_sha256": "a4cbcfdceb8ddd850efc421ef23390f50fb5c01b904f0ddb0b32b5d846c4d157"
+  },
+  {
+    "sample": "2023-09-21_110229_0230",
+    "image_id": 1142,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0230.jpg",
+    "file_sha256": "abba10f4fff258de4d1657fa7952aad53841484d8df178f31e03446e5b14cda9",
+    "pixel_sha256": "09d2a1e0da2a3216bfc10e84e16474415a5a421c0dba7f46297ef4f0c272d679"
+  },
+  {
+    "sample": "2023-09-21_110229_0232",
+    "image_id": 1143,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0232.jpg",
+    "file_sha256": "67b1eeae00a1fc0024c4751db565d631c3f30cb7f69c688e17d889bc1136d634",
+    "pixel_sha256": "4d13bad2064b995c7659929e684915c995aed811dfe043ae756a44a25ee99c96"
+  },
+  {
+    "sample": "2023-09-21_110229_0236",
+    "image_id": 1144,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0236.jpg",
+    "file_sha256": "e0c2f2358b2870709462986a86d7152996215fdc53f31211abaa592b613d72cd",
+    "pixel_sha256": "e5d28dfd6cf46678d0c830c5c7639e1a3c19db311d7ccf3cbcef5c52c9d5514b"
+  },
+  {
+    "sample": "2023-09-21_110229_0239",
+    "image_id": 1145,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0239.jpg",
+    "file_sha256": "ff5b8df150c2e506eecbf11f84e75e020a6146260106eb5191c98b701a62b9c9",
+    "pixel_sha256": "b2e7f1f814d9029075f46eb77da695df6bbf42d56699923c6f7456cd04f91215"
+  },
+  {
+    "sample": "2023-09-21_110229_0243",
+    "image_id": 1146,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0243.jpg",
+    "file_sha256": "106a1841a23cd7991900594a17f1c0a0e979c11dc62424de074bd01db8eb63a0",
+    "pixel_sha256": "4d7cff3fbdf8d82d2c1ec3b6dbb15f4f07c86a3ac8d9b85e10c64c7034f66b84"
+  },
+  {
+    "sample": "2023-09-21_110229_0245",
+    "image_id": 1147,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0245.jpg",
+    "file_sha256": "a9a7fb7f0311c71101c67b5302c2b6cfba3ed89f826fa3512e8ba7d628ba718f",
+    "pixel_sha256": "f13c9fc9f9a054484d4da7661a6e422981392d8f7f8727b0f6b3e9b6f4f1c924"
+  },
+  {
+    "sample": "2023-09-21_110229_0248",
+    "image_id": 1148,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0248.jpg",
+    "file_sha256": "7ccfa7d86983a5bd0ca62955f8712b613c04a7549174b0e00d19cc7a6f4b7e76",
+    "pixel_sha256": "d9bec36decafce5135a60c10f0bee28989d87b61651cc3073324a1fefa7a3a9a"
+  },
+  {
+    "sample": "2023-09-21_110229_0252",
+    "image_id": 1149,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0252.jpg",
+    "file_sha256": "38f7ea68a62b383a491879d81676f2d01dc837f6725315a9683a94ffc949e748",
+    "pixel_sha256": "2e1bea9c849a5476fe6b77356793ab4400b5281db40c601cc122b062e0066332"
+  },
+  {
+    "sample": "2023-09-21_110229_0255",
+    "image_id": 1150,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0255.jpg",
+    "file_sha256": "5ca27838769c62069885e0a8dcc7fcc2c4ff19cc355bc395f077b2946e96ca79",
+    "pixel_sha256": "fb1bbad5f1da6e4f3dbfac7df328de4c3375a258c05a8d7b2e61e65dd3d8c67e"
+  },
+  {
+    "sample": "2023-09-21_110229_0257",
+    "image_id": 1151,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0257.jpg",
+    "file_sha256": "ed787e7e6d1a0ebda672c479a637c71cb6e4a10c2fa91b7cff153ab0d1098037",
+    "pixel_sha256": "07d30e7ebf05399f09f3da18a510eff39e9142c96b607c09d3f8e648f6c68b7c"
+  },
+  {
+    "sample": "2023-09-21_110229_0261",
+    "image_id": 1152,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0261.jpg",
+    "file_sha256": "6ee6d571e1e6664db6f10017e391a6c438a77e77c515b8a111ecc3e0a88bef66",
+    "pixel_sha256": "aca574dcf200bb1828d4d2985226ede8a2411b847fc4485389ac5480f8333a86"
+  },
+  {
+    "sample": "2023-09-21_110229_0264",
+    "image_id": 1153,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0264.jpg",
+    "file_sha256": "03f4fdba827d5c56c9fa4d2bd67381e232934f18d2303ab4c3b0ed33e47b3dd8",
+    "pixel_sha256": "7bdd801929189d4be96e25db7260bdab44604587635254854ab320fc43bd664d"
+  },
+  {
+    "sample": "2023-09-21_110229_0266",
+    "image_id": 1154,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0266.jpg",
+    "file_sha256": "b9a8fd5145336eb3ad338c2ccc41df1f21c254f77b7e4f58506265635ed192b1",
+    "pixel_sha256": "28b023f7ff0b75027bb6313e70df90a26eb841c013994739f2f0c1303b8010e0"
+  },
+  {
+    "sample": "2023-09-21_110229_0270",
+    "image_id": 1155,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0270.jpg",
+    "file_sha256": "8eaa767cdcf4f63bc81d59437231bc05e840a602c2db782d7f5defd26eef594b",
+    "pixel_sha256": "4931d13bd3d1a653ea9d1ed6f1e19a843ddd7470e9e209a41dedb4866719eecd"
+  },
+  {
+    "sample": "2023-09-21_110229_0273",
+    "image_id": 1156,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0273.jpg",
+    "file_sha256": "b515be2ecc2da58af5c0de19019b557725823aaf8e9ba2480fa1045fe8908b0a",
+    "pixel_sha256": "dd3cec332e143f7557d46792d312b6bcb2adc9c26d1ec36bf13549e9cef9e025"
+  },
+  {
+    "sample": "2023-09-21_110229_0275",
+    "image_id": 1157,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0275.jpg",
+    "file_sha256": "21b230227f229b84d326c63497d85d70c3381eadbfb05f172ccbb22175d8cd73",
+    "pixel_sha256": "8c01f24c02719ec308d00a5b6d012aa2d7cb25bd99ef510b309b5133a7c11b9a"
+  },
+  {
+    "sample": "2023-09-21_110229_0280",
+    "image_id": 1158,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0280.jpg",
+    "file_sha256": "fabbbe04032246afa04cd98c9e1d3747a07f0aab4dfb5bbd115e600246a344c0",
+    "pixel_sha256": "2ea7d58cdbb6cea3e0764f9a77f7916a601624e21021c83e5bdfe60aaad9702b"
+  },
+  {
+    "sample": "2023-09-21_110229_0282",
+    "image_id": 1159,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0282.jpg",
+    "file_sha256": "38d3a7c6cd6cfd23d3ab89dfb8a00da77144aa35dd4c7059577ee7b5b1c40a5e",
+    "pixel_sha256": "203845f1764aa7cd6140988e1480315e3ee796c75f8d8a289c7928156f3835f1"
+  },
+  {
+    "sample": "2023-09-21_110229_0286",
+    "image_id": 1160,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0286.jpg",
+    "file_sha256": "6b149a5574ed5431d298f645be59927d874128a66d0a93701c8e1a694f38eca1",
+    "pixel_sha256": "cdb42f6fe4f7ee61ce95dbb3aa1207d625c38f2c15b65ce771734b802958d099"
+  },
+  {
+    "sample": "2023-09-21_110229_0289",
+    "image_id": 1161,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0289.jpg",
+    "file_sha256": "1bd66ebaec44a6a3b16e111601192b76eb3f856beec01139d25cff8fa3803e3f",
+    "pixel_sha256": "a24deec30376d2a32cba0cd5bcf9b90a3b01f2ed8ddb81baaf2e4dc950abaf07"
+  },
+  {
+    "sample": "2023-09-21_110229_0291",
+    "image_id": 1162,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0291.jpg",
+    "file_sha256": "5393b0c54894195002eb4ba32d3ca54625fb9cd80fcc935f7a28bc85532d3e58",
+    "pixel_sha256": "a54fe38ad2fdbf9c86cc606e3ac75638f78a10b173fbfa1bdb8bf1f116d59486"
+  },
+  {
+    "sample": "2023-09-21_110229_0295",
+    "image_id": 1163,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0295.jpg",
+    "file_sha256": "5ddd522f5df4c010aae6580535a819d4aebe3f8864afca89a23368e6a2f7afe7",
+    "pixel_sha256": "7bb9c7cb165e63fc46f6a17b8075d06117c7eedb3fe7cb5832a963ade3958a58"
+  },
+  {
+    "sample": "2023-09-21_110229_0298",
+    "image_id": 1164,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0298.jpg",
+    "file_sha256": "4fcac6d0024f2e76ae615b2c117a8018b5ca65f9d06f0af03223af86b6b51fb3",
+    "pixel_sha256": "ebc72d5ea2219b84c8fc7fbccb2796871a1236a008675ac2fe3fbc9f2cd0556d"
+  },
+  {
+    "sample": "2023-09-21_110229_0300",
+    "image_id": 1165,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0300.jpg",
+    "file_sha256": "8053a4d1c24e21905e033bf25468ac22f3bc55feb255a920176d099da625a1c8",
+    "pixel_sha256": "d99cd952848097d241a49d8c1b68ce5f7c04e8a8c82fdc66851471155d35b8dc"
+  },
+  {
+    "sample": "2023-09-21_110229_0305",
+    "image_id": 1166,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0305.jpg",
+    "file_sha256": "9f14eefa92bd97ff7bbe2f001b042304c4eb959c84952123e33bf588f0a49a8a",
+    "pixel_sha256": "fa459547ed8757e7c7a777ff9f583e3ca026a75d8dee98fc193592fff9f46015"
+  },
+  {
+    "sample": "2023-09-21_110229_0307",
+    "image_id": 1167,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0307.jpg",
+    "file_sha256": "1a1dc89f50014133f299315de125fd7b178ffebff4cd417f2e05fa791f7ccee8",
+    "pixel_sha256": "da09e77326620182f85afb183d0169992dc61a54a0715208fae33e857007872c"
+  },
+  {
+    "sample": "2023-09-21_110229_0309",
+    "image_id": 1168,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0309.jpg",
+    "file_sha256": "160911f29f2cf8a15530d0588ff9eb94c6ca433eb3be38e2212edb53e8246728",
+    "pixel_sha256": "9033ae674d1d6490f6383e1bd75992cb9171d76153f481443a214857c93c7fdf"
+  },
+  {
+    "sample": "2023-09-21_110229_0314",
+    "image_id": 1169,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0314.jpg",
+    "file_sha256": "22e1fd3a89d8200af570f36906cce69b33267844780c56aa6d3f04eb2aaf0a51",
+    "pixel_sha256": "d12bb1fb123635afde4bd00d344f6d60252c254e35df98dd7ef293103a290288"
+  },
+  {
+    "sample": "2023-09-21_110229_0316",
+    "image_id": 1170,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0316.jpg",
+    "file_sha256": "afd2f8547c2d949f77975014cbb39d4c8a5f02d5506900424dc9eca09e94e528",
+    "pixel_sha256": "e69383dc8d3c66796f0f21c0b90c63062f4d020e9f9a7d1bea77034ff75391fe"
+  },
+  {
+    "sample": "2023-09-21_110229_0318",
+    "image_id": 1171,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0318.jpg",
+    "file_sha256": "47c2e3d8a1352a41537b8a6961ed95742472ead496bef87f6d75902c81142e8d",
+    "pixel_sha256": "95d4d78f4f419a4a7b77346ee0db682a48966b4347f4ba03e1d2f25d7996bc48"
+  },
+  {
+    "sample": "2023-09-21_110229_0323",
+    "image_id": 1172,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0323.jpg",
+    "file_sha256": "2d9f9ac54a3199c5e7e82f5b651638ddca62040fe57ec017a2d941408d13ae2d",
+    "pixel_sha256": "19eb738ea2d10227540e10080f11114f5dead608c5d279296b7e0c5ce03a3ac2"
+  },
+  {
+    "sample": "2023-09-21_110229_0325",
+    "image_id": 1173,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0325.jpg",
+    "file_sha256": "bbbef949194f16ad99bf244c48ed3493e66ec81006e75bff76fe501c676be2b7",
+    "pixel_sha256": "f22cbeb2769fd93561267efc210ebcbe6617218d5dfdebbd71ba3e970763a41f"
+  },
+  {
+    "sample": "2023-09-21_110229_0330",
+    "image_id": 1174,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0330.jpg",
+    "file_sha256": "b4254b7234f6404930654771b126d819b725ba1d7b3d9163d2aa16c0523690b3",
+    "pixel_sha256": "f5baa6ae0ba1e868cd4fc737f3c76c2793cab1bf2352bedd0897b482076e8dd9"
+  },
+  {
+    "sample": "2023-09-21_110229_0332",
+    "image_id": 1175,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0332.jpg",
+    "file_sha256": "37e7bc0811352d340d326a9c11ff1caa3f6e212e05a223d8e34a94dab5b139f7",
+    "pixel_sha256": "45b55749c69c53593bf5095ae32354632ae03fe7ad6e2d2f2e71d9907ba5c2d0"
+  },
+  {
+    "sample": "2023-09-21_110229_0334",
+    "image_id": 1176,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0334.jpg",
+    "file_sha256": "e38abd18528f6b3e34484a9d64510febca3a219b5011ff26a3a8e613891424de",
+    "pixel_sha256": "d36d5352a8f301fde46730ae39ac401fbf60c35cf5ccbee9362cad673af11494"
+  },
+  {
+    "sample": "2023-09-21_110229_0339",
+    "image_id": 1177,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0339.jpg",
+    "file_sha256": "51f2cf7930267ce51e5f4503098312fc33a2f51142bc6114a819f5e9b1f6def2",
+    "pixel_sha256": "4fc826317de43529b0f9f4973a4e95c570a23854053912be78a1fae92aeff341"
+  },
+  {
+    "sample": "2023-09-21_110229_0341",
+    "image_id": 1178,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0341.jpg",
+    "file_sha256": "44818f06e62c5480b04b928c0f55ab595a8ae5d6bfa67756033c6894318e4377",
+    "pixel_sha256": "bd16d7e594016bfc63a34e63df681b016e168fdc32189944510f053e087e9d8e"
+  },
+  {
+    "sample": "2023-09-21_110229_0343",
+    "image_id": 1179,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0343.jpg",
+    "file_sha256": "cfa596f6ca6b2c63e334df4c3ed0ea54857d1424a2eafc25d6f13542fadb0184",
+    "pixel_sha256": "8b332471a7bb1133fb6de03ccea4401aefe8ecc6893976ead8c2d405f0f7b385"
+  },
+  {
+    "sample": "2023-09-21_110229_0348",
+    "image_id": 1180,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0348.jpg",
+    "file_sha256": "a2916d181dc905d4aa2d4aae337db94b1aa7731cfca8b26096b56a6c2107f77e",
+    "pixel_sha256": "f26c8605616387b086ac82a17627b38c1d69bc641a06b000d197e57f18630a0b"
+  },
+  {
+    "sample": "2023-09-21_110229_0350",
+    "image_id": 1181,
+    "recording": "2023-09-21_110229",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110229_0350.jpg",
+    "file_sha256": "373c3b9373e201c7606d1d1a70ff597fc4a9a615519fe564daffbab8ea4528e0",
+    "pixel_sha256": "e1b142eede318a9caea0b041076988f35d20c30689ba55349b1784d21b93c178"
+  },
+  {
+    "sample": "2023-09-21_110411_0190",
+    "image_id": 1182,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0190.jpg",
+    "file_sha256": "f6e9021fc345924f22387f8619ce69f95b0525b4b4018f95b3a02d5d93b93061",
+    "pixel_sha256": "0eb9375d0cb81b767bfdd9db8fa9701097d07828174b6d4ee3cd4932ddbfb81c"
+  },
+  {
+    "sample": "2023-09-21_110411_0193",
+    "image_id": 1183,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0193.jpg",
+    "file_sha256": "8269d3484f2820e84b78afa7a85138fbc46752718bde1c751289b9a51237a214",
+    "pixel_sha256": "113b46a8b1b7160edb93a5506f40a500c3c582f850d5c481ea135e01e97a27ce"
+  },
+  {
+    "sample": "2023-09-21_110411_0199",
+    "image_id": 1184,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0199.jpg",
+    "file_sha256": "e90dd6a8d55955338b5605fe084a7db567e6e826d91c8cf960a8d21903bbd94d",
+    "pixel_sha256": "727f223b76467b761670947e7acdc206d4a2c60c4d55280727d2457a84b3ad58"
+  },
+  {
+    "sample": "2023-09-21_110411_0202",
+    "image_id": 1185,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0202.jpg",
+    "file_sha256": "a1b53dade61ba41dcb1ab3eff1a963a937d0c8c8e2449753be34e10c15c65c3e",
+    "pixel_sha256": "113820b1fc177d1cfbde6e983c57f8707a9ec5b640f20e57aaae4401c92556be"
+  },
+  {
+    "sample": "2023-09-21_110411_0205",
+    "image_id": 1186,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0205.jpg",
+    "file_sha256": "b8870e11986115743e1c3f0459fd4446a9205221cce3624f776e002681b0e18f",
+    "pixel_sha256": "fb9dbfe497aff608668747fc19da0f618b3696a3a2fdf640c20186305638b929"
+  },
+  {
+    "sample": "2023-09-21_110411_0211",
+    "image_id": 1187,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0211.jpg",
+    "file_sha256": "5c9bd21ec43c521ac2ed70a3901d154282a917b091ca7768b0cd23e1d82ffbf6",
+    "pixel_sha256": "a028299644bba11f539b325b2317479082a1db55ac11eb3a6e874c8bf6ec5c50"
+  },
+  {
+    "sample": "2023-09-21_110411_0213",
+    "image_id": 1188,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0213.jpg",
+    "file_sha256": "0782fc96d904da05cf20d4c65450b25f9c4d08773fd63a122ce312bfeaea81fc",
+    "pixel_sha256": "b330f3fdfa298b43b659aa6581ab94ab15681ba94f228595905308a8e300ac93"
+  },
+  {
+    "sample": "2023-09-21_110411_0216",
+    "image_id": 1189,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0216.jpg",
+    "file_sha256": "244467a449984c0cf78cdbd32eb618bf083387256cf99a5ca9daaca09fea76a6",
+    "pixel_sha256": "99d2e62394493f00820c352421e04f7c678b39ee9c7583ba83cf983a69b6c81f"
+  },
+  {
+    "sample": "2023-09-21_110411_0222",
+    "image_id": 1190,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0222.jpg",
+    "file_sha256": "b69ac51ceeb45495e0a5969552f00c42f1c184df46595c32e61a98194fb0928e",
+    "pixel_sha256": "303b1fdca7a6603c54f9297b88979298d3ca72b76c42afc5f47db3c7a417f684"
+  },
+  {
+    "sample": "2023-09-21_110411_0225",
+    "image_id": 1191,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0225.jpg",
+    "file_sha256": "b08c1868f367bd15e39bd0bb4a40ae60e512f5c9dd4980053e182cd5fadf2f23",
+    "pixel_sha256": "db394b41002686a6db4542e5a1a6213487fc53011b9d507a5732d3d197fe89bd"
+  },
+  {
+    "sample": "2023-09-21_110411_0231",
+    "image_id": 1192,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0231.jpg",
+    "file_sha256": "a434105a766745cc8be06c052ae315f6ea02117f5015bd7dd6fc8e384c5be7a5",
+    "pixel_sha256": "eb4b550fac8eded7a9a724061942c7a1f603d7fbef914374eb1cfa1cdccd2ecf"
+  },
+  {
+    "sample": "2023-09-21_110411_0234",
+    "image_id": 1193,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0234.jpg",
+    "file_sha256": "ce535a45884d6e4d3aa716f114f05e001e9f78285d64eab5375534062e40cdda",
+    "pixel_sha256": "4d12dfe3dfc4ceac7cb337e414eb4b5cc277e32d417d71e2e18964b46047ccb9"
+  },
+  {
+    "sample": "2023-09-21_110411_0237",
+    "image_id": 1194,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0237.jpg",
+    "file_sha256": "7004129573b5c415045edea4f4d4765ff2d56dfff5b36a31b210b8c4552cbe24",
+    "pixel_sha256": "237ae5e147de8410cedd875a9a01db78a2baac63c8727aed83c18582be9ad7e1"
+  },
+  {
+    "sample": "2023-09-21_110411_0243",
+    "image_id": 1195,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0243.jpg",
+    "file_sha256": "ce010cfbb450d66e20c65748ae718ad71a572b1c20b7230f22e1621c975dc659",
+    "pixel_sha256": "6052a0a2d821a51e2af56cad6f2159d6d04e7c601747d6c1bef480796038bbb1"
+  },
+  {
+    "sample": "2023-09-21_110411_0246",
+    "image_id": 1196,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0246.jpg",
+    "file_sha256": "78bba4fe9bfbf40773bca77ddee4cf681c3a54c07367d6567e87684d888422ef",
+    "pixel_sha256": "b8895fd844b52b001f4d179437089981082032a295b2b41417fab3eff2ce969c"
+  },
+  {
+    "sample": "2023-09-21_110411_0249",
+    "image_id": 1197,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0249.jpg",
+    "file_sha256": "22ae136da23964fe6fee6843a90d38878bb9b6c70803171d2419ab27fba5ef2a",
+    "pixel_sha256": "7320bf69e0a527caaed62640aa65358ee0554549835ea2848b7e0f4c0c269117"
+  },
+  {
+    "sample": "2023-09-21_110411_0254",
+    "image_id": 1198,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0254.jpg",
+    "file_sha256": "957540257cf402aa88d80e61d4008f2c5682a7819654e4926f3eba4350d2c5c8",
+    "pixel_sha256": "b2c36aee7ddab6517814dbe4c2195d7291a5ce66fccbf6d489a2c7b7ed61bde1"
+  },
+  {
+    "sample": "2023-09-21_110411_0257",
+    "image_id": 1199,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0257.jpg",
+    "file_sha256": "5617fe494ce901569f21c0e06d9042dc771eea34527a16cb622153547765adb0",
+    "pixel_sha256": "7f2c866db345ded560d761f4120331b7a10a9dfadee01cc34bb39738d726df50"
+  },
+  {
+    "sample": "2023-09-21_110411_0260",
+    "image_id": 1200,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0260.jpg",
+    "file_sha256": "ef4d91b83e94906a4c7a49f3c567ade88045426030c591e29d389c4d17ca97ee",
+    "pixel_sha256": "7cee5a3facd22c7809175387c25b610e4e4796e5ae615b795aeb6dc3e5be74f4"
+  },
+  {
+    "sample": "2023-09-21_110411_0266",
+    "image_id": 1201,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0266.jpg",
+    "file_sha256": "7abf99cd010a9438c823b761fbeb2b9c2bb6f16fc5ccab2e643e2b2a51d967b9",
+    "pixel_sha256": "f17c9a53d02064042cab4032d1a202add44db61d819542fcf81dd8ea224a7692"
+  },
+  {
+    "sample": "2023-09-21_110411_0269",
+    "image_id": 1202,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0269.jpg",
+    "file_sha256": "638d50ca32b260e64a04b21120889ff5e120816d7af031c8a04e0e221cb4d805",
+    "pixel_sha256": "299940dfaa3bde51bc8bd6fe00b068d95f7f19e4bd0f1ef59e612d38cedfac94"
+  },
+  {
+    "sample": "2023-09-21_110411_0272",
+    "image_id": 1203,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0272.jpg",
+    "file_sha256": "52a955bb3370b9dd911788f78bbed719acffed0ac346417941a6bb2141634744",
+    "pixel_sha256": "14325d06ef956e193149fa6b56de0caf237f2cc9dff0c65c541398cb7e3dfb64"
+  },
+  {
+    "sample": "2023-09-21_110411_0278",
+    "image_id": 1204,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0278.jpg",
+    "file_sha256": "ab8734773c9f8528e70e80c1362ac1957988d491952badac7e3d3d97a16275be",
+    "pixel_sha256": "02308685e31794515ed06cae1df98296c02c94d0116259321cadf01cae95ae7c"
+  },
+  {
+    "sample": "2023-09-21_110411_0281",
+    "image_id": 1205,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0281.jpg",
+    "file_sha256": "3572322cc8ecdb75807cd2b5ab9d814164669e975131a4e937a595a25e36c0db",
+    "pixel_sha256": "9f6d0c7972715a69e78aa43e521b32e39b45c8eea463e973e2fb2b6680cbd950"
+  },
+  {
+    "sample": "2023-09-21_110411_0287",
+    "image_id": 1206,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0287.jpg",
+    "file_sha256": "a4ff57865dd646bc4dff37beec653e95f65a941919fae259a69e85579fde6ac5",
+    "pixel_sha256": "60c9709e4c95bcea0c2789a3adfa153eafcce3c7cb9084903d3ccbfdd2a675a2"
+  },
+  {
+    "sample": "2023-09-21_110411_0290",
+    "image_id": 1207,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0290.jpg",
+    "file_sha256": "c2a119124fdfda541f1f7b8ab56da7030a1a01e4a5391eda5336d09832d8f6c4",
+    "pixel_sha256": "8165960925df3acfbb06ddd234ada86d2c8fe31dfdfa67856755d34e71b11765"
+  },
+  {
+    "sample": "2023-09-21_110411_0293",
+    "image_id": 1208,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0293.jpg",
+    "file_sha256": "b54c540c450fcd49365fe4bb7bdb88515c1b81534df457bb0f3ebac73d18deaa",
+    "pixel_sha256": "60a3bb0a3c198b7cbb2cb9335adc78b8bf8fccfac2678314d1af37b306f9c8e9"
+  },
+  {
+    "sample": "2023-09-21_110411_0298",
+    "image_id": 1209,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0298.jpg",
+    "file_sha256": "4d97572d08d65933e7157f7c5d0833874e3de7b96ac8bde7a1d2d0189275c581",
+    "pixel_sha256": "e0f5358b250b1506983ca221a5924c2503bbb0eb2591bb9a5cbe05e8bf6bdcce"
+  },
+  {
+    "sample": "2023-09-21_110411_0301",
+    "image_id": 1210,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0301.jpg",
+    "file_sha256": "67d840749e6bdd02f1f671ae4c960c762e45fb16d4f395149285cfe59d60c44c",
+    "pixel_sha256": "7d1e94e6a37f4c8e034530c63bd8ed6f75979fbed261eaf735407fd756738d58"
+  },
+  {
+    "sample": "2023-09-21_110411_0304",
+    "image_id": 1211,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0304.jpg",
+    "file_sha256": "4040920c5abcac07e41824b2abde81aa9890d5e0bd83649953fbdedbf9320863",
+    "pixel_sha256": "eb3680fa565f0995bb8c16550202b727c62544da85c41368d7ceef3be50825b7"
+  },
+  {
+    "sample": "2023-09-21_110411_0310",
+    "image_id": 1212,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0310.jpg",
+    "file_sha256": "67bc989b3ba9700481e87e1891d30c4d7372f7e22adbf25a500b1ff1ff9657fb",
+    "pixel_sha256": "f5d975cdc0f95fceb43aaa381bd48687060d4aaf4ab46de2035a925810b5af2b"
+  },
+  {
+    "sample": "2023-09-21_110411_0313",
+    "image_id": 1213,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0313.jpg",
+    "file_sha256": "03405b94267e2e4ac05127c504fe0c0eaaed57ffb3aafcf88e7fa34105bd77e0",
+    "pixel_sha256": "96b8a44c655f367f5b9e8da833a8a9aaf59b12e652bbeccf13c8fb4c194b584e"
+  },
+  {
+    "sample": "2023-09-21_110411_0316",
+    "image_id": 1214,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0316.jpg",
+    "file_sha256": "56fe98daab192fd67e557182d2b07f32d8e2d3c2a7c96f0f1758674c03c5a848",
+    "pixel_sha256": "f0230601bdea0d363ea20b97364d989b11e981e76311a63102da2487923f23f1"
+  },
+  {
+    "sample": "2023-09-21_110411_0322",
+    "image_id": 1215,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0322.jpg",
+    "file_sha256": "547ea9e2fa70759ba011f96a7b7ec4d77eb0348060bf470ac7f122247c95116d",
+    "pixel_sha256": "220a120832ebfbd3b37a397bf2f2de7463bfc0b780c18c39448222e70443223c"
+  },
+  {
+    "sample": "2023-09-21_110411_0325",
+    "image_id": 1216,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0325.jpg",
+    "file_sha256": "d7f186cab30ae05ae287fcc5f72dd3b59086b3a0ac7f2a348a37c4a0fe6d68f2",
+    "pixel_sha256": "4f6cedda2a3d6183063c76255e4c769f088b19a867695a0dfcca95110457732d"
+  },
+  {
+    "sample": "2023-09-21_110411_0328",
+    "image_id": 1217,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0328.jpg",
+    "file_sha256": "52f7be68d4447466bf7e01d6297096d27497b817b279a7dfd06294908d15fb74",
+    "pixel_sha256": "5acac0d94821b01d35e3baac144e21d998d533aae94ba692807ce6427a35654b"
+  },
+  {
+    "sample": "2023-09-21_110411_0334",
+    "image_id": 1218,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0334.jpg",
+    "file_sha256": "1c68b147ec3868dcab9353b743aadb89a60ecd4e9ad54d3dbbf6b9b09155596c",
+    "pixel_sha256": "b32cdb1f9d52d0ffe35c4f0837cb36e7d5375fcfdb05aa83718e458f72e785a1"
+  },
+  {
+    "sample": "2023-09-21_110411_0336",
+    "image_id": 1219,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0336.jpg",
+    "file_sha256": "93abbbdc0e190b469ffeeeb4d440983c8e8326fdb3559a281e9fc9878b20d6f6",
+    "pixel_sha256": "79910853825afc654e86167f30adf5986a55950bd2dd0b85eee40199596fb68d"
+  },
+  {
+    "sample": "2023-09-21_110411_0342",
+    "image_id": 1220,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0342.jpg",
+    "file_sha256": "c3a251e6bf61c9c09607fc2c7165556cda1b99c18e6e6c3ecae539191d40d234",
+    "pixel_sha256": "79d9fa220d5a7b0c661a6438b70f0100e81ff236d99f73594d8f8e4c125516b4"
+  },
+  {
+    "sample": "2023-09-21_110411_0345",
+    "image_id": 1221,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0345.jpg",
+    "file_sha256": "756dc61801baa344f61c9958a1ed8b434c10c183df802a9e5c2d79ab8b45426e",
+    "pixel_sha256": "259239f3f4d42124fb5537adfb8e41731dfd10d38ff143db9b95e8fd0a790502"
+  },
+  {
+    "sample": "2023-09-21_110411_0348",
+    "image_id": 1222,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0348.jpg",
+    "file_sha256": "b5f537afba3c9c19a070b17983cf97f06cd5322ad90c734e04b8369b8d9888b5",
+    "pixel_sha256": "cad3fce471577de498e864fb738fbad0a26d45a570c20e7516db57be3cc7cb29"
+  },
+  {
+    "sample": "2023-09-21_110411_0354",
+    "image_id": 1223,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0354.jpg",
+    "file_sha256": "b2a9b1674abcecf6411d359484b9b85233b5196a54324c1b6606205512cbbf30",
+    "pixel_sha256": "feba4479de68bfd75877137750b3b7e5c960a2e9a17dbfd92093f359fa9e58a4"
+  },
+  {
+    "sample": "2023-09-21_110411_0357",
+    "image_id": 1224,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0357.jpg",
+    "file_sha256": "1f1bd0029d8e473654ee256ab365dea1717ffd5849bd9ba1abaaa933c9452f34",
+    "pixel_sha256": "0f462c49cd8279d85e0546cc5a878ed020e5e73a8de53d2a3717bfd4625485cf"
+  },
+  {
+    "sample": "2023-09-21_110411_0360",
+    "image_id": 1225,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0360.jpg",
+    "file_sha256": "e796485b42b69f9115df245f9a3b96b2bef8d79cd88b6ca5dbbe2dbd230a9b06",
+    "pixel_sha256": "bd47f60d7a54671974b1ac1b223e086ce36c9832b8b0168abc88921d3143516d"
+  },
+  {
+    "sample": "2023-09-21_110411_0366",
+    "image_id": 1226,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0366.jpg",
+    "file_sha256": "534c7154c2e836bba237212d9441b3332d1bf342f3acb8bc5f0891b9d4774899",
+    "pixel_sha256": "f1d82a74eb80d25cecc6c9991d70483aee34448e2bb446d2aec52cda5cf15645"
+  },
+  {
+    "sample": "2023-09-21_110411_0369",
+    "image_id": 1227,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0369.jpg",
+    "file_sha256": "40c538eebd777a851e9ec32928d0a8a39ab8fda6fb97fc8f78736300cc7a0288",
+    "pixel_sha256": "eb167d40e8c93f58414177466845322f97e210021d1c5bbb39e378f16f75b44d"
+  },
+  {
+    "sample": "2023-09-21_110411_0372",
+    "image_id": 1228,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0372.jpg",
+    "file_sha256": "431648c2916557815aae93f70b1f7d735a74ef60e1b44e0cbdfc5786c52b5f45",
+    "pixel_sha256": "bdcc48d5b3407e41af01ba1a9651119e8c37637b16c5b6045d347dc9edf7e266"
+  },
+  {
+    "sample": "2023-09-21_110411_0377",
+    "image_id": 1229,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0377.jpg",
+    "file_sha256": "db85edb41fb7f0545b2db7ea67c0798fad2037c3d3cdb87c988091f22c193201",
+    "pixel_sha256": "0b938877bdb3aac96d1e816cc7b2d62cc1b4375b3586962d02dc9e6b27acab28"
+  },
+  {
+    "sample": "2023-09-21_110411_0380",
+    "image_id": 1230,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0380.jpg",
+    "file_sha256": "51b27ecae271c4e3ecdd5c626dfc5b2232fcd8de032f279f0b8ac29564606827",
+    "pixel_sha256": "b448a0694aa3368afd0cff00af0d427c33db6c98c80ff25705e0b7fded8cc8be"
+  },
+  {
+    "sample": "2023-09-21_110411_0383",
+    "image_id": 1231,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0383.jpg",
+    "file_sha256": "56b782250b2ac29f66a5bd3ea53a8aae9aa22faf13f2cd2cd0e8510d21539bd2",
+    "pixel_sha256": "a0fbb40a9f94b575625805054a8ff9c9ccd0345ef3b0f2ae1f4a15a90b92adfd"
+  },
+  {
+    "sample": "2023-09-21_110411_0389",
+    "image_id": 1232,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0389.jpg",
+    "file_sha256": "a38d81dc04feed95bde0612594b4f5f69e83152680db419391dcc074e648f614",
+    "pixel_sha256": "79ed9e611259c49016e6c88105fc0b6f3897899d8888adc6c3950a91d8803fbe"
+  },
+  {
+    "sample": "2023-09-21_110411_0392",
+    "image_id": 1233,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0392.jpg",
+    "file_sha256": "63d3102fb03934dec374e21aa63b8274d036a9e0d67779383e156cbd23c7c792",
+    "pixel_sha256": "cce8c8d74f92ddf5380848e440df23f3d7313e3229adebe891dbe77f32284c95"
+  },
+  {
+    "sample": "2023-09-21_110411_0398",
+    "image_id": 1234,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0398.jpg",
+    "file_sha256": "d2588f22fadd4e29155b0b3dfe2fa1241695685f61fe604d735b1cae66e707c5",
+    "pixel_sha256": "eabfc561e7018bc484ae77a6bac9ff1646dae9d21c8d41520d9170222e9517ed"
+  },
+  {
+    "sample": "2023-09-21_110411_0401",
+    "image_id": 1235,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0401.jpg",
+    "file_sha256": "d871de95f3313cd24cc26280f5fcd0c72f89688269a0b4ab763ffa380970eed2",
+    "pixel_sha256": "b6c9a76cdd07bf1a3020631e95f9fe672c8e39ccd4b4c7d6aafdaecf9504bc97"
+  },
+  {
+    "sample": "2023-09-21_110411_0404",
+    "image_id": 1236,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0404.jpg",
+    "file_sha256": "6b0c95dac982c71cb9e9405e4628b59332aec53f5d9d88ee84efe842d3d88a9b",
+    "pixel_sha256": "2fb400b2dc701e1d51ebbff2abba091a22b8647652d9508fbc4fbd4aecee9546"
+  },
+  {
+    "sample": "2023-09-21_110411_0410",
+    "image_id": 1237,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0410.jpg",
+    "file_sha256": "c919e01ddee732affc47ac7cf56eccfa897226a24d143a442d17ccc15386ca75",
+    "pixel_sha256": "b2d15ed1895a6aa8371b3f5f024bccc72a8bf6e6722c8629a417e3a763bccbc3"
+  },
+  {
+    "sample": "2023-09-21_110411_0413",
+    "image_id": 1238,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0413.jpg",
+    "file_sha256": "44a92e1c0e38d7e142d48c1939ec89f27298b93189a50e77459555cfa3ab3578",
+    "pixel_sha256": "3b1764987a661f8efadc3e2fb62c87d4ad9003eef6db3a2785ddd1d7c31f5333"
+  },
+  {
+    "sample": "2023-09-21_110411_0416",
+    "image_id": 1239,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0416.jpg",
+    "file_sha256": "a8e2254c1e61c1631e82b08a8a7197844b67ab4985cafbcac29e350444aa97f0",
+    "pixel_sha256": "510b710f51fc22a3100e54e0a0104e5d59821811c47598fcf3a6c197a4a7de4e"
+  },
+  {
+    "sample": "2023-09-21_110411_0421",
+    "image_id": 1240,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0421.jpg",
+    "file_sha256": "13d5b3a87b6923c20e26dc85f4de8756bf466d3878d303681a83e1fb8c6471aa",
+    "pixel_sha256": "351400d00c637c81d2fed4313319ebdccaa6064319a1b1387b079cfea2faa84b"
+  },
+  {
+    "sample": "2023-09-21_110411_0424",
+    "image_id": 1241,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0424.jpg",
+    "file_sha256": "88900c606548d93817e214d463e53dd94827a42b27187c4601dc2a36d40d2876",
+    "pixel_sha256": "cf4265262cab8bf7ed9f9c270e6b24da97f3c66080d5eb3eb66a1ccc5a46c3c1"
+  },
+  {
+    "sample": "2023-09-21_110411_0427",
+    "image_id": 1242,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0427.jpg",
+    "file_sha256": "e41a1135819da508d91bfa9e6be21574a70c700dfff80caf1e6ea92607e1d4bf",
+    "pixel_sha256": "2c1e2c6bd4245216f10e3eb85556e2bb1174aa229fb58597e1108427d13a78f5"
+  },
+  {
+    "sample": "2023-09-21_110411_0433",
+    "image_id": 1243,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0433.jpg",
+    "file_sha256": "11f661193971d2182c7677cc41390d7af559f755b599059ac8cd0be1f673c18e",
+    "pixel_sha256": "bc50b0fab41d108b726c52d625e9859458d1fee752e247bd106499425fe6fc9e"
+  },
+  {
+    "sample": "2023-09-21_110411_0436",
+    "image_id": 1244,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0436.jpg",
+    "file_sha256": "cc93ae41da28fbbf9135a576453015359cdec41be5b573a0377da40cc9fc6920",
+    "pixel_sha256": "36de42db31b7665df8df18db5169e520cd27abbe51c7b593ed82ade1480991f6"
+  },
+  {
+    "sample": "2023-09-21_110411_0439",
+    "image_id": 1245,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0439.jpg",
+    "file_sha256": "f9c0f8cb35b149d45c84e59837cd50195f7cf081cfd84a46f783514e412b7070",
+    "pixel_sha256": "a680ea1a91793d14b1a2e41557ab8bf978d9c7cee432a9caa5fbb34328fab62d"
+  },
+  {
+    "sample": "2023-09-21_110411_0445",
+    "image_id": 1246,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0445.jpg",
+    "file_sha256": "6482c4dfc74fb38cf5072b5f15e3dbdbd827ff12f8c342c6d06a31887368740e",
+    "pixel_sha256": "24d138e18ec65301e94477fdb253f1b9e03b106f6ff90c66dc67c9e33f9e68f8"
+  },
+  {
+    "sample": "2023-09-21_110411_0448",
+    "image_id": 1247,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0448.jpg",
+    "file_sha256": "7bd7bf8fef145a05d70a6bbbd953b017d6d146444da58141eb538ff1b24803d7",
+    "pixel_sha256": "376381849a995ed7666fa5f16d7c0c2dfa0d402c19971f9808866d4aceea3888"
+  },
+  {
+    "sample": "2023-09-21_110411_0454",
+    "image_id": 1248,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0454.jpg",
+    "file_sha256": "fc20760b609436debd841fd8a55b2dc179404065e0bc7461a4d3ab8f2735622e",
+    "pixel_sha256": "baf418b8a92352a0b5793c32a24672317fc4e4f142536d2e2dc40bc4e28bebee"
+  },
+  {
+    "sample": "2023-09-21_110411_0457",
+    "image_id": 1249,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0457.jpg",
+    "file_sha256": "0cc5c22da1119c2f5041a821d10b62018f11c7d7509cc54132f05b3031fb9feb",
+    "pixel_sha256": "75c584042b3b5a240575c3cce667f09f0c28712c10a9c76d559c8d7066c5bfe0"
+  },
+  {
+    "sample": "2023-09-21_110411_0459",
+    "image_id": 1250,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0459.jpg",
+    "file_sha256": "9775a56e81d3e8a2bce8376317275b161f0e5637ed6eb7c548d505bb58cf9483",
+    "pixel_sha256": "d72da860be27f449cc35f046d26a5eecf3b5e34394c4d672ca51f9af9c9f253d"
+  },
+  {
+    "sample": "2023-09-21_110411_0465",
+    "image_id": 1251,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0465.jpg",
+    "file_sha256": "781f3ff1181e86064ef18b3292247c12f00118b147c47cbd09c07107384fbef4",
+    "pixel_sha256": "9e5af2db91d47a9ba65c9829c9b9bff8fe2263da1c39215822d79db60b2bcb29"
+  },
+  {
+    "sample": "2023-09-21_110411_0468",
+    "image_id": 1252,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0468.jpg",
+    "file_sha256": "578ab83116b4814bf4f562222fe56a39b45cb98538151e83d1f663e8607c1baa",
+    "pixel_sha256": "e793a72aa1274422fa092105200f70d436c9b1de09f9fac01af346c84017b73b"
+  },
+  {
+    "sample": "2023-09-21_110411_0471",
+    "image_id": 1253,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0471.jpg",
+    "file_sha256": "db7b8c122b33c537c2366592b09de97009924789187d9df0c1356f9320808af0",
+    "pixel_sha256": "de5a2f6878fc6c27b79daee6a5cfe549cc6072970bdddd0eedd221d04b2c5a37"
+  },
+  {
+    "sample": "2023-09-21_110411_0477",
+    "image_id": 1254,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0477.jpg",
+    "file_sha256": "bf8db5b4ba8a96d25bd46b733522caeb06f31f7c7411439d0f8d81ebf122c3d4",
+    "pixel_sha256": "b12fbbf57fb36f73d3342c6730429d179d95115a5ccb3c65f8cb91911064c6d2"
+  },
+  {
+    "sample": "2023-09-21_110411_0480",
+    "image_id": 1255,
+    "recording": "2023-09-21_110411",
+    "class_id": 2,
+    "source": "DataSet/archive/camera_more_recordings_trainval_verified/camera/images/2023-09-21_110411_0480.jpg",
+    "file_sha256": "d0ce932a65d47d22814a36160a8e85bcb81c865f24320303172ab2c31e3e199b",
+    "pixel_sha256": "8af7a5ee8de42cf364aedeee93967e3362a9b7ea5fc4a98d75c3fd3e23bb0d76"
+  }
+]

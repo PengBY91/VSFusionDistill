@@ -1,0 +1,53 @@
+{
+  "status": "preflight_passed",
+  "name": "cmold-topk-4787",
+  "run_sha256": "df3f077b277d49e6e08ceea18d7c4b35f46ece1a98b9b4df5b59a0d51f1b8770",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "counts": {
+    "train": 4787,
+    "val": 445
+  },
+  "epochs": 50,
+  "steps_per_epoch": 599,
+  "total_updates": 29950,
+  "distillation": true,
+  "augmentation": "无",
+  "initialization_sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760",
+  "dataset_sha256": "49d60997c86d87a2157d9e0728364714ecbddde84b2297e500c6563b7dabd735",
+  "checkpoint_selection": "第 50 轮 actual raw",
+  "checks": {
+    "same_a_sampler_order": true,
+    "exact_a_detection_losses": true,
+    "strict_coco_backbone_neck": true,
+    "teacher_parameters_and_bn_unchanged": true,
+    "sonar_only_inference": true,
+    "correct_kl_and_batch_mean": true,
+    "padding_mask_and_cross_position": true,
+    "cmold": {
+      "candidate_counts_with_shift": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "checked_zero_matches": true,
+      "initial_batch": {
+        "kd/loss_obj": 0.0,
+        "kd/loss_cls": 0.0,
+        "kd/mean_pairs": 0.0,
+        "kd/active_fraction": 0.0,
+        "kd/teacher_candidates": 9.0,
+        "kd/student_candidates": 0.0
+      },
+      "gradient_norms_with_shift": {
+        "obj": 0.686470402404666,
+        "cls": 3.165616560727358
+      }
+    },
+    "peak_cuda_mib": 4738.0
+  }
+}

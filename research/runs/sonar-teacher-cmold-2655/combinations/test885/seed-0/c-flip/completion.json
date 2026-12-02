@@ -1,0 +1,41 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5090 D v2",
+  "train": "/root/wzl/sonar-2655-combinations/seed-0/c-flip/train",
+  "weights": {
+    "raw_epoch_50.pth": "596a2ced8d99141f44ff7420b5b7e66f29abdba77f68c809da72c76008dd50fa",
+    "epoch_50.pth": "1f43b3bcf2f1cbb0fe368260818090edc570c047847bd6c8c594ed6a4f685256",
+    "resolved_config.py": "f1bebe11d29120ad967d5f9de16664e4c452a817001e92abdfc2a04cf26d2f71"
+  },
+  "weight_identity": {
+    "kind": "raw",
+    "epoch": 50,
+    "parent_sha256": "1f43b3bcf2f1cbb0fe368260818090edc570c047847bd6c8c594ed6a4f685256",
+    "verified_against_live_models": true
+  },
+  "val_pooled_deltas": {
+    "mAP": 0.0,
+    "AP50": 0.0,
+    "AP75": 0.0,
+    "APsmall": 0.0,
+    "APmedium": 0.0,
+    "APlarge": 0.0,
+    "AR1": 0.0,
+    "AR10": 0.0,
+    "AR100": 0.0,
+    "ARsmall": 0.0,
+    "ARmedium": 0.0,
+    "ARlarge": 0.0
+  },
+  "test_count": {
+    "images": 885,
+    "gt": 885,
+    "predictions": 1275
+  },
+  "test_ledger_sha256": "a715c39183d73663251991560c243c5d3674605c51771ef2cd5be59e245f8b80",
+  "source_freeze_sha256": "a5c24647cffc5679ca00970dacd088b1adc254083c95ca84cadd97a30b439476",
+  "test_gt_sha256": "f6cce6c3e9e0f03c26286fb0db22024e93b9e5af2d608d0ebcbd269b15b63347",
+  "protocol_sha256": "15c2a3ecbd597e5a86d8f3e16bc7404f142f90d238114343474824a0ab80aee0",
+  "evaluator_sha256": "c8f032ed19a8674b12c2970ecbbd95f9edfe143e3a666ba83096abd23bebdb28",
+  "metrics_sha256": "3df174a0c28c7270c5794d4cf178bc8883e4a226ab4fe7d044ddcc52d0a28bd9",
+  "predictions_sha256": "fb51e31de6d20508541291e574fe279f1099acffd4dbe80ba9402c2862dcb81a"
+}

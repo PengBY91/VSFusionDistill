@@ -1,0 +1,30 @@
+{
+  "status": "completed",
+  "group": "a",
+  "gpu": "NVIDIA GeForce RTX 5090 D v2",
+  "torch": "2.7.1+cu128",
+  "cuda": "12.8",
+  "seed": 0,
+  "epochs": 20,
+  "name": "recording_paper_scale_uniform_a",
+  "counts": {
+    "train": 1800,
+    "val": 1045
+  },
+  "steps_per_epoch": 225,
+  "total_updates": 4500,
+  "dataloader_workers": 0,
+  "dataset_sha256": "11c51198662901ea62af9b35cb1284c2b860d57e84f9d83414ed5f6c4ff9e4a9",
+  "source_freeze_sha256": "82753b117cbc0b32f34f95d8696467005188fa0b4ddd159fb9c11afd43568599",
+  "manifest_sha256": "67b4334bc5ebc71e3d07b200102d6ba868e1ced7fbd84d19938be11da30cf2f8",
+  "test_content_read": false,
+  "schedule_updates": 11250,
+  "plan_sha256": "7d9609d4a14ac5e5ccfb39bccf39e465b9fa5a9d6e0e0ec5d621ccdba8ab4c8a",
+  "reference_training_contract_sha256": "7e10d6d5434869b1e5cb23e1b841eafb2b2d6f629acee20c7d0e7a59fd30be42",
+  "completed_epochs": 20,
+  "raw_sha256": "2f8b43ca3f82d9a08337dc7517bf44e27fa36c0ffed801802d4426fed0753dfa",
+  "checkpoint_sha256": "113d826fd791b90657a47a0ffbc4270252a8b77e3553e17d82f1be3680cfd6a3",
+  "updates": 4500,
+  "first_lr": 0.00125,
+  "last_lr": 0.0008398234609299326
+}

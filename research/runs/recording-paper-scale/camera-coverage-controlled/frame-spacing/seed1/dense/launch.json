@@ -1,0 +1,10 @@
+{
+  "arm": "camera-sampling-dense-seed1",
+  "task": "CameraSamplingDenseSeed1",
+  "source_sha256": "7d3ff1ba7103adbaaba619e189cbbb9d82ce58636122699f35330b699ff58bd0",
+  "manifest_sha256": "59d1cf75580d32621242621d07494e6e8e2f4dc6fe453570d006ac4f10a829fd",
+  "dev_sha256": {
+    "camera-dev-coco.json": "e85af443243c3d716e7c669d51607aca2311b9fca1ec66de96791e47dbd87b48",
+    "camera-dev-dataset.json": "e5aa8abd7ed887d1dc38382758fe1e58f4c9622f89c739d0652ac819729711db"
+  }
+}

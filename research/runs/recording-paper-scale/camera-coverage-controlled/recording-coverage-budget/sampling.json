@@ -1,0 +1,54 @@
+{
+  "sparse_manifest_sha256": "75ff5e825ba0323d745f58fa1ce74fab2eea08d383c9504987fa19620963afb6",
+  "pool_manifest_sha256": "fac9c84856c6e09963a8049b1e4cb78bb540bc07e074fb5e1c0786d1247e5505",
+  "candidate_manifest_sha256": "6bec56610aa6fc296e8355763b24f5e562f9995a38588370e63f5fd6600f565a",
+  "train_images_shared": 1652,
+  "dev_sha256": {
+    "camera-dev-coco.json": "e85af443243c3d716e7c669d51607aca2311b9fca1ec66de96791e47dbd87b48",
+    "camera-dev-dataset.json": "e5aa8abd7ed887d1dc38382758fe1e58f4c9622f89c739d0652ac819729711db"
+  },
+  "inputs_sha256": {
+    "matches.csv": "44991a4eef8e9044b84c714bb28600d5bcac6316ab329fa3985a2b685ffc6da3",
+    "recordings.json": "540bbe56825ee704768b8bf368ffce1148c11520c7a26bcfb8872d17f52d015f"
+  },
+  "substitutions": [
+    {
+      "condition": [
+        "incindiary_grenade|standard|L_to_R",
+        250,
+        -42,
+        90
+      ],
+      "retained": "2023-09-21_124241",
+      "removed": "2023-09-21_124440",
+      "frames": 192,
+      "many_gap": {
+        "median": 7.0,
+        "under_3_fraction": 0.0
+      },
+      "fewer_gap": {
+        "median": 4,
+        "under_3_fraction": 0.0
+      }
+    },
+    {
+      "condition": [
+        "incindiary_grenade|standard|L_to_R",
+        250,
+        -42,
+        0
+      ],
+      "retained": "2023-09-21_123841",
+      "removed": "2023-09-21_124039",
+      "frames": 109,
+      "many_gap": {
+        "median": 15,
+        "under_3_fraction": 0.0
+      },
+      "fewer_gap": {
+        "median": 7.0,
+        "under_3_fraction": 0.0
+      }
+    }
+  ]
+}

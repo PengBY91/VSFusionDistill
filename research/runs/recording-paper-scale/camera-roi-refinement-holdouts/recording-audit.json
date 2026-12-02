@@ -1,0 +1,851 @@
+{
+  "Val600": {
+    "2023-09-20_175506": {
+      "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+      "pose": [
+        500,
+        -34,
+        0
+      ],
+      "source": "20230920-0010",
+      "original_research_held_out_recording": false,
+      "images": 100,
+      "train_same_scene_frames": 600,
+      "train_exact_pose_frames": 112,
+      "matched1800_metrics": {
+        "mAP": 0.8948408401547739,
+        "AP50": 1.0,
+        "AP75": 1.0,
+        "APsmall": -1.0,
+        "APmedium": -1.0,
+        "APlarge": 0.8948408401547739,
+        "AR1": 0.9269999999999999,
+        "AR10": 0.9269999999999999,
+        "AR100": 0.9269999999999999,
+        "ARsmall": -1.0,
+        "ARmedium": -1.0,
+        "ARlarge": 0.9269999999999999
+      }
+    },
+    "2023-09-20_181139": {
+      "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+      "pose": [
+        250,
+        -42,
+        90
+      ],
+      "source": "20230920-0010",
+      "original_research_held_out_recording": false,
+      "images": 100,
+      "train_same_scene_frames": 600,
+      "train_exact_pose_frames": 0,
+      "matched1800_metrics": {
+        "mAP": 0.906722209836922,
+        "AP50": 1.0,
+        "AP75": 1.0,
+        "APsmall": -1.0,
+        "APmedium": -1.0,
+        "APlarge": 0.906722209836922,
+        "AR1": 0.9289999999999999,
+        "AR10": 0.9289999999999999,
+        "AR100": 0.9289999999999999,
+        "ARsmall": -1.0,
+        "ARmedium": -1.0,
+        "ARlarge": 0.9289999999999999
+      }
+    },
+    "2023-09-21_104749": {
+      "scene": "mortar_shell|standard|L_to_R",
+      "pose": [
+        250,
+        -42,
+        0
+      ],
+      "source": "20230921-0012",
+      "original_research_held_out_recording": false,
+      "images": 100,
+      "train_same_scene_frames": 558,
+      "train_exact_pose_frames": 271,
+      "matched1800_metrics": {
+        "mAP": 0.9600911841277138,
+        "AP50": 1.0,
+        "AP75": 1.0,
+        "APsmall": -1.0,
+        "APmedium": -1.0,
+        "APlarge": 0.9600911841277138,
+        "AR1": 0.974,
+        "AR10": 0.974,
+        "AR100": 0.974,
+        "ARsmall": -1.0,
+        "ARmedium": -1.0,
+        "ARlarge": 0.974
+      }
+    },
+    "2023-09-21_105230": {
+      "scene": "mortar_shell|standard|L_to_R",
+      "pose": [
+        250,
+        -42,
+        90
+      ],
+      "source": "20230921-0012",
+      "original_research_held_out_recording": false,
+      "images": 100,
+      "train_same_scene_frames": 558,
+      "train_exact_pose_frames": 107,
+      "matched1800_metrics": {
+        "mAP": 0.8961161453937625,
+        "AP50": 1.0,
+        "AP75": 1.0,
+        "APsmall": -1.0,
+        "APmedium": 0.8854597408270239,
+        "APlarge": 0.900900673847142,
+        "AR1": 0.9189999999999999,
+        "AR10": 0.9189999999999999,
+        "AR100": 0.9189999999999999,
+        "ARsmall": -1.0,
+        "ARmedium": 0.9028571428571428,
+        "ARlarge": 0.9276923076923078
+      }
+    },
+    "2023-09-21_121124": {
+      "scene": "incindiary_grenade|standard|L_to_R",
+      "pose": [
+        750,
+        -22,
+        0
+      ],
+      "source": "20230921-0014",
+      "original_research_held_out_recording": false,
+      "images": 100,
+      "train_same_scene_frames": 524,
+      "train_exact_pose_frames": 90,
+      "matched1800_metrics": {
+        "mAP": 0.9641263156347011,
+        "AP50": 1.0,
+        "AP75": 1.0,
+        "APsmall": -1.0,
+        "APmedium": -1.0,
+        "APlarge": 0.9641263156347011,
+        "AR1": 0.9770000000000001,
+        "AR10": 0.9770000000000001,
+        "AR100": 0.9770000000000001,
+        "ARsmall": -1.0,
+        "ARmedium": -1.0,
+        "ARlarge": 0.9770000000000001
+      }
+    },
+    "2023-09-21_123500": {
+      "scene": "incindiary_grenade|standard|L_to_R",
+      "pose": [
+        250,
+        -42,
+        0
+      ],
+      "source": "20230921-0014",
+      "original_research_held_out_recording": false,
+      "images": 100,
+      "train_same_scene_frames": 524,
+      "train_exact_pose_frames": 154,
+      "matched1800_metrics": {
+        "mAP": 1.0,
+        "AP50": 1.0,
+        "AP75": 1.0,
+        "APsmall": -1.0,
+        "APmedium": -1.0,
+        "APlarge": 1.0,
+        "AR1": 1.0,
+        "AR10": 1.0,
+        "AR100": 1.0,
+        "ARsmall": -1.0,
+        "ARmedium": -1.0,
+        "ARlarge": 1.0
+      }
+    }
+  },
+  "Test973_archived": {
+    "2023-09-20_173615": {
+      "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+      "pose": [
+        750,
+        -22,
+        90
+      ],
+      "source": "20230920-0010",
+      "original_research_held_out_recording": false,
+      "images": 12,
+      "train_same_scene_frames": 600,
+      "train_exact_pose_frames": 0,
+      "matched1800_metrics": {
+        "mAP": 0.48439843984398445,
+        "AP50": 1.0,
+        "AP75": 0.13651365136513652,
+        "APsmall": -1.0,
+        "APmedium": -1.0,
+        "APlarge": 0.48439843984398445,
+        "AR1": 0.5,
+        "AR10": 0.5,
+        "AR100": 0.5,
+        "ARsmall": -1.0,
+        "ARmedium": -1.0,
+        "ARlarge": 0.5
+      },
+      "non_test_same_scene_recordings": [
+        "2023-09-20_171105",
+        "2023-09-20_175000",
+        "2023-09-20_175506",
+        "2023-09-20_175905",
+        "2023-09-20_180126",
+        "2023-09-20_180506",
+        "2023-09-20_180722",
+        "2023-09-20_181139"
+      ],
+      "non_test_exact_pose_recordings": [],
+      "full3872_metrics": {
+        "mAP": 0.6263983541211264,
+        "AP50": 1.0,
+        "AP75": 0.8836633663366337,
+        "APsmall": -1.0,
+        "APmedium": -1.0,
+        "APlarge": 0.6263983541211264,
+        "AR1": 0.65,
+        "AR10": 0.65,
+        "AR100": 0.65,
+        "ARsmall": -1.0,
+        "ARmedium": -1.0,
+        "ARlarge": 0.65
+      }
+    },
+    "2023-09-20_174200": {
+      "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+      "pose": [
+        725,
+        -26,
+        0
+      ],
+      "source": "20230920-0010",
+      "original_research_held_out_recording": false,
+      "images": 116,
+      "train_same_scene_frames": 600,
+      "train_exact_pose_frames": 0,
+      "matched1800_metrics": {
+        "mAP": 0.8612969385741046,
+        "AP50": 1.0,
+        "AP75": 1.0,
+        "APsmall": -1.0,
+        "APmedium": -1.0,
+        "APlarge": 0.8612969385741046,
+        "AR1": 0.9008620689655172,
+        "AR10": 0.9008620689655172,
+        "AR100": 0.9008620689655172,
+        "ARsmall": -1.0,
+        "ARmedium": -1.0,
+        "ARlarge": 0.9008620689655172
+      },
+      "non_test_same_scene_recordings": [
+        "2023-09-20_171105",
+        "2023-09-20_175000",
+        "2023-09-20_175506",
+        "2023-09-20_175905",
+        "2023-09-20_180126",
+        "2023-09-20_180506",
+        "2023-09-20_180722",
+        "2023-09-20_181139"
+      ],
+      "non_test_exact_pose_recordings": [],
+      "full3872_metrics": {
+        "mAP": 0.9188090147744971,
+        "AP50": 1.0,
+        "AP75": 1.0,
+        "APsmall": -1.0,
+        "APmedium": -1.0,
+        "APlarge": 0.9188090147744971,
+        "AR1": 0.9301724137931036,
+        "AR10": 0.9301724137931036,
+        "AR100": 0.9301724137931036,
+        "ARsmall": -1.0,
+        "ARmedium": -1.0,
+        "ARlarge": 0.9301724137931036
+      }
+    },
+    "2023-09-20_174439": {
+      "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+      "pose": [
+        725,
+        -26,
+        0
+      ],
+      "source": "20230920-0010",
+      "original_research_held_out_recording": false,
+      "images": 125,
+      "train_same_scene_frames": 600,
+      "train_exact_pose_frames": 0,
+      "matched1800_metrics": {
+        "mAP": 0.8667006780889529,
+        "AP50": 1.0,
+        "AP75": 1.0,
+        "APsmall": -1.0,
+        "APmedium": -1.0,
+        "APlarge": 0.8667006780889529,
+        "AR1": 0.9056000000000001,
+        "AR10": 0.9056000000000001,
+        "AR100": 0.9056000000000001,
+        "ARsmall": -1.0,
+        "ARmedium": -1.0,
+        "ARlarge": 0.9056000000000001
+      },
+      "non_test_same_scene_recordings": [
+        "2023-09-20_171105",
+        "2023-09-20_175000",
+        "2023-09-20_175506",
+        "2023-09-20_175905",
+        "2023-09-20_180126",
+        "2023-09-20_180506",
+        "2023-09-20_180722",
+        "2023-09-20_181139"
+      ],
+      "non_test_exact_pose_recordings": [],
+      "full3872_metrics": {
+        "mAP": 0.9172432433913734,
+        "AP50": 1.0,
+        "AP75": 1.0,
+        "APsmall": -1.0,
+        "APmedium": -1.0,
+        "APlarge": 0.9172432433913734,
+        "AR1": 0.9319999999999998,
+        "AR10": 0.9319999999999998,
+        "AR100": 0.9319999999999998,
+        "ARsmall": -1.0,
+        "ARmedium": -1.0,
+        "ARlarge": 0.9319999999999998
+      }
+    },
+    "2023-09-20_174711": {
+      "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+      "pose": [
+        725,
+        -26,
+        0
+      ],
+      "source": "20230920-0010",
+      "original_research_held_out_recording": false,
+      "images": 30,
+      "train_same_scene_frames": 600,
+      "train_exact_pose_frames": 0,
+      "matched1800_metrics": {
+        "mAP": 0.8157755775577559,
+        "AP50": 1.0,
+        "AP75": 1.0,
+        "APsmall": -1.0,
+        "APmedium": -1.0,
+        "APlarge": 0.8157755775577559,
+        "AR1": 0.8666666666666668,
+        "AR10": 0.8666666666666668,
+        "AR100": 0.8666666666666668,
+        "ARsmall": -1.0,
+        "ARmedium": -1.0,
+        "ARlarge": 0.8666666666666668
+      },
+      "non_test_same_scene_recordings": [
+        "2023-09-20_171105",
+        "2023-09-20_175000",
+        "2023-09-20_175506",
+        "2023-09-20_175905",
+        "2023-09-20_180126",
+        "2023-09-20_180506",
+        "2023-09-20_180722",
+        "2023-09-20_181139"
+      ],
+      "non_test_exact_pose_recordings": [],
+      "full3872_metrics": {
+        "mAP": 0.9160932777488275,
+        "AP50": 1.0,
+        "AP75": 1.0,
+        "APsmall": -1.0,
+        "APmedium": -1.0,
+        "APlarge": 0.9160932777488275,
+        "AR1": 0.93,
+        "AR10": 0.93,
+        "AR100": 0.93,
+        "ARsmall": -1.0,
+        "ARmedium": -1.0,
+        "ARlarge": 0.93
+      }
+    },
+    "2023-09-21_101840": {
+      "scene": "mortar_shell|standard|L_to_R",
+      "pose": [
+        750,
+        -22,
+        90
+      ],
+      "source": "20230921-0012",
+      "original_research_held_out_recording": false,
+      "images": 157,
+      "train_same_scene_frames": 558,
+      "train_exact_pose_frames": 0,
+      "matched1800_metrics": {
+        "mAP": 0.6946786356209662,
+        "AP50": 1.0,
+        "AP75": 0.7739179726020354,
+        "APsmall": -1.0,
+        "APmedium": 0.8504950495049505,
+        "APlarge": 0.6947090073116061,
+        "AR1": 0.7229299363057324,
+        "AR10": 0.7229299363057324,
+        "AR100": 0.7229299363057324,
+        "ARsmall": -1.0,
+        "ARmedium": 0.85,
+        "ARlarge": 0.7212903225806451
+      },
+      "non_test_same_scene_recordings": [
+        "2023-09-21_101416",
+        "2023-09-21_101622",
+        "2023-09-21_103140",
+        "2023-09-21_103728",
+        "2023-09-21_103927",
+        "2023-09-21_104749",
+        "2023-09-21_105017",
+        "2023-09-21_105230"
+      ],
+      "non_test_exact_pose_recordings": [
+        "2023-09-21_101622"
+      ],
+      "full3872_metrics": {
+        "mAP": 0.7985682555761116,
+        "AP50": 1.0,
+        "AP75": 0.9878287191776506,
+        "APsmall": -1.0,
+        "APmedium": 0.900990099009901,
+        "APlarge": 0.7977783572324779,
+        "AR1": 0.8312101910828027,
+        "AR10": 0.8312101910828027,
+        "AR100": 0.8312101910828027,
+        "ARsmall": -1.0,
+        "ARmedium": 0.9,
+        "ARlarge": 0.8303225806451613
+      }
+    },
+    "2023-09-21_102106": {
+      "scene": "mortar_shell|standard|L_to_R",
+      "pose": [
+        750,
+        -22,
+        90
+      ],
+      "source": "20230921-0012",
+      "original_research_held_out_recording": true,
+      "images": 4,
+      "train_same_scene_frames": 558,
+      "train_exact_pose_frames": 0,
+      "matched1800_metrics": {
+        "mAP": 0.6064356435643564,
+        "AP50": 1.0,
+        "AP75": 1.0,
+        "APsmall": -1.0,
+        "APmedium": 0.5999999999999999,
+        "APlarge": 0.6084158415841584,
+        "AR1": 0.625,
+        "AR10": 0.625,
+        "AR100": 0.625,
+        "ARsmall": -1.0,
+        "ARmedium": 0.6,
+        "ARlarge": 0.6333333333333334
+      },
+      "non_test_same_scene_recordings": [
+        "2023-09-21_101416",
+        "2023-09-21_101622",
+        "2023-09-21_103140",
+        "2023-09-21_103728",
+        "2023-09-21_103927",
+        "2023-09-21_104749",
+        "2023-09-21_105017",
+        "2023-09-21_105230"
+      ],
+      "non_test_exact_pose_recordings": [
+        "2023-09-21_101622"
+      ],
+      "full3872_metrics": {
+        "mAP": 0.7504950495049505,
+        "AP50": 1.0,
+        "AP75": 1.0,
+        "APsmall": -1.0,
+        "APmedium": 0.6999999999999998,
+        "APlarge": 0.7663366336633664,
+        "AR1": 0.75,
+        "AR10": 0.75,
+        "AR100": 0.75,
+        "ARsmall": -1.0,
+        "ARmedium": 0.7,
+        "ARlarge": 0.7666666666666666
+      }
+    },
+    "2023-09-21_102500": {
+      "scene": "mortar_shell|standard|L_to_R",
+      "pose": [
+        500,
+        -34,
+        0
+      ],
+      "source": "20230921-0012",
+      "original_research_held_out_recording": false,
+      "images": 185,
+      "train_same_scene_frames": 558,
+      "train_exact_pose_frames": 0,
+      "matched1800_metrics": {
+        "mAP": 0.8096432334348053,
+        "AP50": 1.0,
+        "AP75": 1.0,
+        "APsmall": -1.0,
+        "APmedium": -1.0,
+        "APlarge": 0.8096432334348053,
+        "AR1": 0.8340540540540541,
+        "AR10": 0.8340540540540541,
+        "AR100": 0.8340540540540541,
+        "ARsmall": -1.0,
+        "ARmedium": -1.0,
+        "ARlarge": 0.8340540540540541
+      },
+      "non_test_same_scene_recordings": [
+        "2023-09-21_101416",
+        "2023-09-21_101622",
+        "2023-09-21_103140",
+        "2023-09-21_103728",
+        "2023-09-21_103927",
+        "2023-09-21_104749",
+        "2023-09-21_105017",
+        "2023-09-21_105230"
+      ],
+      "non_test_exact_pose_recordings": [],
+      "full3872_metrics": {
+        "mAP": 0.8307244138101736,
+        "AP50": 1.0,
+        "AP75": 1.0,
+        "APsmall": -1.0,
+        "APmedium": -1.0,
+        "APlarge": 0.8307244138101736,
+        "AR1": 0.8572972972972973,
+        "AR10": 0.8572972972972973,
+        "AR100": 0.8572972972972973,
+        "ARsmall": -1.0,
+        "ARmedium": -1.0,
+        "ARlarge": 0.8572972972972973
+      }
+    },
+    "2023-09-21_102700": {
+      "scene": "mortar_shell|standard|L_to_R",
+      "pose": [
+        500,
+        -34,
+        0
+      ],
+      "source": "20230921-0012",
+      "original_research_held_out_recording": true,
+      "images": 4,
+      "train_same_scene_frames": 558,
+      "train_exact_pose_frames": 0,
+      "matched1800_metrics": {
+        "mAP": 0.8071782178217822,
+        "AP50": 1.0,
+        "AP75": 1.0,
+        "APsmall": -1.0,
+        "APmedium": -1.0,
+        "APlarge": 0.8071782178217822,
+        "AR1": 0.825,
+        "AR10": 0.825,
+        "AR100": 0.825,
+        "ARsmall": -1.0,
+        "ARmedium": -1.0,
+        "ARlarge": 0.825
+      },
+      "non_test_same_scene_recordings": [
+        "2023-09-21_101416",
+        "2023-09-21_101622",
+        "2023-09-21_103140",
+        "2023-09-21_103728",
+        "2023-09-21_103927",
+        "2023-09-21_104749",
+        "2023-09-21_105017",
+        "2023-09-21_105230"
+      ],
+      "non_test_exact_pose_recordings": [],
+      "full3872_metrics": {
+        "mAP": 0.8252475247524752,
+        "AP50": 1.0,
+        "AP75": 1.0,
+        "APsmall": -1.0,
+        "APmedium": -1.0,
+        "APlarge": 0.8252475247524752,
+        "AR1": 0.85,
+        "AR10": 0.85,
+        "AR100": 0.85,
+        "ARsmall": -1.0,
+        "ARmedium": -1.0,
+        "ARlarge": 0.85
+      }
+    },
+    "2023-09-21_125048": {
+      "scene": "incindiary_grenade|standard|flyby",
+      "pose": [
+        250,
+        -90,
+        0
+      ],
+      "source": "20230921-0014",
+      "original_research_held_out_recording": false,
+      "images": 110,
+      "train_same_scene_frames": 76,
+      "train_exact_pose_frames": 0,
+      "matched1800_metrics": {
+        "mAP": 0.7425413107348471,
+        "AP50": 1.0,
+        "AP75": 1.0,
+        "APsmall": -1.0,
+        "APmedium": 0.7999999999999999,
+        "APlarge": 0.7422550160503328,
+        "AR1": 0.800909090909091,
+        "AR10": 0.800909090909091,
+        "AR100": 0.800909090909091,
+        "ARsmall": -1.0,
+        "ARmedium": 0.8,
+        "ARlarge": 0.8009174311926606
+      },
+      "non_test_same_scene_recordings": [
+        "2023-09-21_124735",
+        "2023-09-21_124915"
+      ],
+      "non_test_exact_pose_recordings": [],
+      "full3872_metrics": {
+        "mAP": 0.7169190393430539,
+        "AP50": 0.8217821782178217,
+        "AP75": 0.8217821782178217,
+        "APsmall": -1.0,
+        "APmedium": 0.9999999999999998,
+        "APlarge": 0.7142668188489331,
+        "AR1": 0.7427272727272727,
+        "AR10": 0.7427272727272727,
+        "AR100": 0.7427272727272727,
+        "ARsmall": -1.0,
+        "ARmedium": 1.0,
+        "ARlarge": 0.7403669724770643
+      }
+    },
+    "2023-09-21_125236": {
+      "scene": "incindiary_grenade|standard|flyby",
+      "pose": [
+        250,
+        -90,
+        0
+      ],
+      "source": "20230921-0014",
+      "original_research_held_out_recording": true,
+      "images": 2,
+      "train_same_scene_frames": 76,
+      "train_exact_pose_frames": 0,
+      "matched1800_metrics": {
+        "mAP": 0.7252475247524752,
+        "AP50": 1.0,
+        "AP75": 1.0,
+        "APsmall": -1.0,
+        "APmedium": -1.0,
+        "APlarge": 0.7252475247524752,
+        "AR1": 0.75,
+        "AR10": 0.75,
+        "AR100": 0.75,
+        "ARsmall": -1.0,
+        "ARmedium": -1.0,
+        "ARlarge": 0.75
+      },
+      "non_test_same_scene_recordings": [
+        "2023-09-21_124735",
+        "2023-09-21_124915"
+      ],
+      "non_test_exact_pose_recordings": [],
+      "full3872_metrics": {
+        "mAP": 0.45445544554455436,
+        "AP50": 0.5049504950495048,
+        "AP75": 0.5049504950495048,
+        "APsmall": -1.0,
+        "APmedium": -1.0,
+        "APlarge": 0.45445544554455436,
+        "AR1": 0.45,
+        "AR10": 0.45,
+        "AR100": 0.45,
+        "ARsmall": -1.0,
+        "ARmedium": -1.0,
+        "ARlarge": 0.45
+      }
+    },
+    "2023-09-21_125545": {
+      "scene": "incindiary_grenade|standard|L_to_R",
+      "pose": [
+        250,
+        -42,
+        0
+      ],
+      "source": "20230921-0014",
+      "original_research_held_out_recording": true,
+      "images": 4,
+      "train_same_scene_frames": 524,
+      "train_exact_pose_frames": 154,
+      "matched1800_metrics": {
+        "mAP": 0.6504950495049505,
+        "AP50": 1.0,
+        "AP75": 0.7524752475247525,
+        "APsmall": -1.0,
+        "APmedium": -1.0,
+        "APlarge": 0.6504950495049505,
+        "AR1": 0.65,
+        "AR10": 0.65,
+        "AR100": 0.65,
+        "ARsmall": -1.0,
+        "ARmedium": -1.0,
+        "ARlarge": 0.65
+      },
+      "non_test_same_scene_recordings": [
+        "2023-09-21_120653",
+        "2023-09-21_120912",
+        "2023-09-21_121124",
+        "2023-09-21_121327",
+        "2023-09-21_121539",
+        "2023-09-21_122608",
+        "2023-09-21_122855",
+        "2023-09-21_123500",
+        "2023-09-21_123841",
+        "2023-09-21_124039",
+        "2023-09-21_124241",
+        "2023-09-21_124440"
+      ],
+      "non_test_exact_pose_recordings": [
+        "2023-09-21_123500",
+        "2023-09-21_123841",
+        "2023-09-21_124039"
+      ],
+      "full3872_metrics": {
+        "mAP": 0.7508250825082508,
+        "AP50": 1.0,
+        "AP75": 1.0,
+        "APsmall": -1.0,
+        "APmedium": -1.0,
+        "APlarge": 0.7508250825082508,
+        "AR1": 0.775,
+        "AR10": 0.775,
+        "AR100": 0.775,
+        "ARsmall": -1.0,
+        "ARmedium": -1.0,
+        "ARlarge": 0.775
+      }
+    },
+    "2023-09-21_125924": {
+      "scene": "incindiary_grenade|standard|L_to_R",
+      "pose": [
+        750,
+        -22,
+        0
+      ],
+      "source": "20230921-0014",
+      "original_research_held_out_recording": false,
+      "images": 199,
+      "train_same_scene_frames": 524,
+      "train_exact_pose_frames": 90,
+      "matched1800_metrics": {
+        "mAP": 0.6414726109390954,
+        "AP50": 1.0,
+        "AP75": 0.8392239663664859,
+        "APsmall": -1.0,
+        "APmedium": -1.0,
+        "APlarge": 0.6414726109390954,
+        "AR1": 0.6829145728643216,
+        "AR10": 0.6829145728643216,
+        "AR100": 0.6829145728643216,
+        "ARsmall": -1.0,
+        "ARmedium": -1.0,
+        "ARlarge": 0.6829145728643216
+      },
+      "non_test_same_scene_recordings": [
+        "2023-09-21_120653",
+        "2023-09-21_120912",
+        "2023-09-21_121124",
+        "2023-09-21_121327",
+        "2023-09-21_121539",
+        "2023-09-21_122608",
+        "2023-09-21_122855",
+        "2023-09-21_123500",
+        "2023-09-21_123841",
+        "2023-09-21_124039",
+        "2023-09-21_124241",
+        "2023-09-21_124440"
+      ],
+      "non_test_exact_pose_recordings": [
+        "2023-09-21_120653",
+        "2023-09-21_120912",
+        "2023-09-21_121124",
+        "2023-09-21_121327"
+      ],
+      "full3872_metrics": {
+        "mAP": 0.7356423802189164,
+        "AP50": 1.0,
+        "AP75": 1.0,
+        "APsmall": -1.0,
+        "APmedium": -1.0,
+        "APlarge": 0.7356423802189164,
+        "AR1": 0.8015075376884422,
+        "AR10": 0.8015075376884422,
+        "AR100": 0.8015075376884422,
+        "ARsmall": -1.0,
+        "ARmedium": -1.0,
+        "ARlarge": 0.8015075376884422
+      }
+    },
+    "2023-09-21_162055": {
+      "scene": "100lbs_aircraft_bomb|floor|flyby",
+      "pose": null,
+      "source": "20230921-0018",
+      "original_research_held_out_recording": false,
+      "images": 25,
+      "train_same_scene_frames": 0,
+      "train_exact_pose_frames": 0,
+      "matched1800_metrics": {
+        "mAP": 0.0,
+        "AP50": 0.0,
+        "AP75": 0.0,
+        "APsmall": -1.0,
+        "APmedium": 0.0,
+        "APlarge": 0.0,
+        "AR1": 0.0,
+        "AR10": 0.0,
+        "AR100": 0.0,
+        "ARsmall": -1.0,
+        "ARmedium": 0.0,
+        "ARlarge": 0.0
+      },
+      "non_test_same_scene_recordings": [
+        "2023-09-21_161916"
+      ],
+      "non_test_exact_pose_recordings": null,
+      "full3872_metrics": {
+        "mAP": 0.9042192362093353,
+        "AP50": 1.0,
+        "AP75": 1.0,
+        "APsmall": -1.0,
+        "APmedium": 0.9025137513751376,
+        "APlarge": 0.9168316831683169,
+        "AR1": 0.9279999999999999,
+        "AR10": 0.9279999999999999,
+        "AR100": 0.9279999999999999,
+        "ARsmall": -1.0,
+        "ARmedium": 0.9315789473684211,
+        "ARlarge": 0.9166666666666667
+      }
+    }
+  },
+  "inputs": {
+    "DataSet/reviews/camera-first-paired-matched/manifest.json": "beb8ba3deea947478084a8442727cbdb5a5d8369448a28503dd609bcdf7f0d9b",
+    "DataSet/paired_scene_coverage_compact/recording-repartition/recordings.json": "540bbe56825ee704768b8bf368ffce1148c11520c7a26bcfb8872d17f52d015f",
+    "related_work/uxo/sd-fhd-trace/matches.csv": "44991a4eef8e9044b84c714bb28600d5bcac6316ab329fa3985a2b685ffc6da3",
+    "runs/recording-paper-scale/camera-first-paired-matched/monitor_val_actual_raw_epoch050/metrics.json": "bb96f42c41eedcab1155c116b792c3f5e81cfd076be22204d8c083d68979eebb",
+    "runs/recording-paper-scale/camera-first-paired-matched/test973/metrics.json": "de53519eb55c4b73d6ba43ee179362eb19d9a3610447a46fde153479fb462036",
+    "runs/recording-repartition-5890/evaluation/test-teacher/metrics.json": "4186cfd9f01a6095475dd32487126f9d7b85985c8f85ec44b846ed6a0d0750a6"
+  },
+  "scope": "published recording metadata and archived metric summaries; no per-frame Test access"
+}

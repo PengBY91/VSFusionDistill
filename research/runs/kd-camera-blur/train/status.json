@@ -1,0 +1,35 @@
+{
+  "status": "completed",
+  "name": "kd-camera-blur",
+  "run_sha256": "700b34787af6aaeaaa4808d4cd8a005d307d0cca9491dc0f995d8fdd90e8a5f6",
+  "gpu": "NVIDIA GeForce RTX 5090 D v2",
+  "counts": {
+    "train": 4787,
+    "val": 445
+  },
+  "epochs": 50,
+  "steps_per_epoch": 599,
+  "total_updates": 29950,
+  "distillation": true,
+  "augmentation": "相机高斯模糊 σ=4，p=0.5",
+  "initialization_sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760",
+  "dataset_sha256": "49d60997c86d87a2157d9e0728364714ecbddde84b2297e500c6563b7dabd735",
+  "checkpoint_selection": "第 50 轮 actual raw",
+  "training_started_at": "2026-11-23T10:50:38.573205+00:00",
+  "raw_sha256": "464795fe2ec603fcd662b0682cef22da411bc08d956940f67db46176d889b989",
+  "val_pooled": {
+    "mAP": 0.398014391169573,
+    "AP50": 0.7573592869108803,
+    "AP75": 0.37271087578079976,
+    "APsmall": 0.28415841584158413,
+    "APmedium": 0.3075157506389713,
+    "APlarge": 0.5830183619525495,
+    "AR1": 0.5099948245707963,
+    "AR10": 0.513630117428704,
+    "AR100": 0.513630117428704,
+    "ARsmall": 0.28,
+    "ARmedium": 0.4044329060661383,
+    "ARlarge": 0.6833333333333332
+  },
+  "completed_at": "2026-11-23T12:53:18.260537+00:00"
+}

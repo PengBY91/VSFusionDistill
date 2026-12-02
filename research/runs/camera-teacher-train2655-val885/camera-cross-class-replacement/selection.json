@@ -1,0 +1,36 @@
+{
+  "selected_by": "highest pooled mAP among 20 post-hoc cross-class replacement variants",
+  "evaluation_scope": "camera-only composition sensitivity",
+  "files_sha256": {
+    "selected-camera-coco.json": "98959c28c56287205203a61c371cb0386fcd4f5022ac6049cad781697d5999f3",
+    "selected-predictions.json": "4978082c0de66f346ad0a2eb9c512fc2bff15000fcbda47d2425599f548ff7ec",
+    "comparisons.json": "e686d3cb4279be3b8063afa4a073419f567ec91b288762ab6686d199efbce669",
+    "freeze.json": "9c35edbe79ae8144985f780ef3b620b84b14304478c411c68cb6026545aa3ee6"
+  },
+  "removed": [
+    "2023-09-21_125048",
+    "2023-09-21_125924"
+  ],
+  "added": [
+    "2023-09-21_100927",
+    "2023-09-21_110229"
+  ],
+  "scores": {
+    "images": 885,
+    "mAP": 0.8717364256312717,
+    "AP50": 0.9827976148678697,
+    "AP75": 0.9730924463600675,
+    "AP90": 0.7042530526868749,
+    "AP95": 0.34938613862352635,
+    "per_class": {
+      "100lbs_aircraft_bomb": 0.8581848774798873,
+      "mortar_shell": 0.8630938126272252,
+      "incindiary_grenade": 0.8939305867867033
+    }
+  },
+  "class_counts": {
+    "100lbs_aircraft_bomb": 343,
+    "mortar_shell": 445,
+    "incindiary_grenade": 97
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "remote": "/root/wzl/sonar-label-budget-seed0-1",
+  "task": "SonarLabelBudgetseed01",
+  "payload_sha256": {
+    "tools/baselines/run_sonar_label_budget.py": "383deed18b3df2cd16ca3d7ab3e3ad9e2e62dd3920abd22a764c44c8db2cb705",
+    "tools/baselines/run_sonar_label_budget.sh": "b66ac0c804b59fffa3758e57ce5cfad58d062b00a23c9d65439a5dbeed12fc28",
+    "tools/baselines/recording_repartition_runtime.py": "d95b047d43d535c41e6a4c823d25a6754dc0e5dc624650f02d92f085c00a00de",
+    "schedule.json.gz": "a101bd7b2b63d70aa8d4da4ecb6829f1dd3402a45021a3044e9660759ae7d38b",
+    "protocol.md": "183c886fd6a45d4254bd4b26ab41646110f7e5ee60e99cfdeb2bd207fdd2b90d"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "overall": {
+    "frames": 1800,
+    "camera_confident": 16200,
+    "raw_valid": 0,
+    "raw_gt": 0,
+    "polar_canvas_valid": 11953,
+    "polar_acoustic_valid": 2281,
+    "polar_gt": 87
+  },
+  "per_class": {
+    "0": {
+      "frames": 600,
+      "camera_confident": 5398,
+      "raw_valid": 0,
+      "raw_gt": 0,
+      "polar_canvas_valid": 4781,
+      "polar_acoustic_valid": 1334,
+      "polar_gt": 10
+    },
+    "1": {
+      "frames": 600,
+      "camera_confident": 5400,
+      "raw_valid": 0,
+      "raw_gt": 0,
+      "polar_canvas_valid": 4084,
+      "polar_acoustic_valid": 758,
+      "polar_gt": 27
+    },
+    "2": {
+      "frames": 600,
+      "camera_confident": 5402,
+      "raw_valid": 0,
+      "raw_gt": 0,
+      "polar_canvas_valid": 3088,
+      "polar_acoustic_valid": 189,
+      "polar_gt": 50
+    }
+  },
+  "teacher_sha256": "7efd8da51b35ec051c618e6c68b077fc77334896f279bc6ae0791a5dbd1a9c46",
+  "test_content_read": false
+}

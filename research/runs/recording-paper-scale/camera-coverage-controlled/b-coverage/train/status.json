@@ -1,0 +1,15 @@
+{
+  "status": "training",
+  "mode": "train",
+  "identity": {
+    "manifest_sha256": "75ff5e825ba0323d745f58fa1ce74fab2eea08d383c9504987fa19620963afb6",
+    "source_sha256": "26adf464ebe4e25d333ad2dbf422ea37fd9c6d3050057a1a4178f3a55897bb32",
+    "initialization_sha256": "eaab1cad97fa5f3b404db01e75e7cd7931b6d81a21b4c0fbee7be4eefea11488",
+    "gpu": "NVIDIA GeForce RTX 5060 Ti",
+    "seed": 0,
+    "torch": "2.7.1+cu128",
+    "cuda": "12.8",
+    "test_content_read": false
+  },
+  "completed_epochs": 0
+}

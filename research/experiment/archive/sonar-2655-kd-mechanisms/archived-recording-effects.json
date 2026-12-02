@@ -1,0 +1,806 @@
+{
+  "val/seed-0/c-flip": {
+    "pooled_delta": -0.00840062959597676,
+    "positives": 5,
+    "recordings": 11,
+    "by_scene": {
+      "100lbs_aircraft_bomb|floor|ellipse": {
+        "recordings": 2,
+        "positive": 1,
+        "median_delta": 0.0030993361524030705,
+        "min_delta": -0.04454256859256284,
+        "max_delta": 0.05074124089736898
+      },
+      "100lbs_aircraft_bomb|standard|L_to_R": {
+        "recordings": 3,
+        "positive": 1,
+        "median_delta": -0.031116601526449128,
+        "min_delta": -0.052574248669968626,
+        "max_delta": 0.024564066490640357
+      },
+      "incindiary_grenade|standard|L_to_R": {
+        "recordings": 4,
+        "positive": 2,
+        "median_delta": -0.002304240440140215,
+        "min_delta": -0.02188514390258056,
+        "max_delta": 0.030467893698422288
+      },
+      "mortar_shell|standard|L_to_R": {
+        "recordings": 2,
+        "positive": 1,
+        "median_delta": -0.008923915162741658,
+        "min_delta": -0.11346321240785273,
+        "max_delta": 0.09561538208236942
+      }
+    },
+    "by_recording": {
+      "2023-09-20_171105": {
+        "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+        "images": 81,
+        "delta": 0.024564066490640357
+      },
+      "2023-09-20_172513": {
+        "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+        "images": 80,
+        "delta": -0.031116601526449128
+      },
+      "2023-09-20_172851": {
+        "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+        "images": 80,
+        "delta": -0.052574248669968626
+      },
+      "2023-09-21_101416": {
+        "scene": "mortar_shell|standard|L_to_R",
+        "images": 81,
+        "delta": -0.11346321240785273
+      },
+      "2023-09-21_101622": {
+        "scene": "mortar_shell|standard|L_to_R",
+        "images": 80,
+        "delta": 0.09561538208236942
+      },
+      "2023-09-21_120653": {
+        "scene": "incindiary_grenade|standard|L_to_R",
+        "images": 81,
+        "delta": -0.02188514390258056
+      },
+      "2023-09-21_120912": {
+        "scene": "incindiary_grenade|standard|L_to_R",
+        "images": 81,
+        "delta": -0.005436536599616404
+      },
+      "2023-09-21_121124": {
+        "scene": "incindiary_grenade|standard|L_to_R",
+        "images": 80,
+        "delta": 0.030467893698422288
+      },
+      "2023-09-21_121327": {
+        "scene": "incindiary_grenade|standard|L_to_R",
+        "images": 80,
+        "delta": 0.0008280557193359739
+      },
+      "2023-09-21_155609": {
+        "scene": "100lbs_aircraft_bomb|floor|ellipse",
+        "images": 81,
+        "delta": -0.04454256859256284
+      },
+      "2023-09-21_160146": {
+        "scene": "100lbs_aircraft_bomb|floor|ellipse",
+        "images": 80,
+        "delta": 0.05074124089736898
+      }
+    }
+  },
+  "val/seed-0/f-flip": {
+    "pooled_delta": 0.013028834240077503,
+    "positives": 7,
+    "recordings": 11,
+    "by_scene": {
+      "100lbs_aircraft_bomb|floor|ellipse": {
+        "recordings": 2,
+        "positive": 1,
+        "median_delta": 0.01295999636906639,
+        "min_delta": -0.04084252813920858,
+        "max_delta": 0.06676252087734136
+      },
+      "100lbs_aircraft_bomb|standard|L_to_R": {
+        "recordings": 3,
+        "positive": 2,
+        "median_delta": 0.005112650859033563,
+        "min_delta": -0.026926772522943176,
+        "max_delta": 0.007106909323568278
+      },
+      "incindiary_grenade|standard|L_to_R": {
+        "recordings": 4,
+        "positive": 3,
+        "median_delta": 0.020246365098916336,
+        "min_delta": -0.01585076859418577,
+        "max_delta": 0.04456844712992847
+      },
+      "mortar_shell|standard|L_to_R": {
+        "recordings": 2,
+        "positive": 1,
+        "median_delta": 0.03432293382985857,
+        "min_delta": -0.04334095779513203,
+        "max_delta": 0.11198682545484917
+      }
+    },
+    "by_recording": {
+      "2023-09-20_171105": {
+        "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+        "images": 81,
+        "delta": 0.005112650859033563
+      },
+      "2023-09-20_172513": {
+        "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+        "images": 80,
+        "delta": 0.007106909323568278
+      },
+      "2023-09-20_172851": {
+        "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+        "images": 80,
+        "delta": -0.026926772522943176
+      },
+      "2023-09-21_101416": {
+        "scene": "mortar_shell|standard|L_to_R",
+        "images": 81,
+        "delta": -0.04334095779513203
+      },
+      "2023-09-21_101622": {
+        "scene": "mortar_shell|standard|L_to_R",
+        "images": 80,
+        "delta": 0.11198682545484917
+      },
+      "2023-09-21_120653": {
+        "scene": "incindiary_grenade|standard|L_to_R",
+        "images": 81,
+        "delta": 0.0040898400705124405
+      },
+      "2023-09-21_120912": {
+        "scene": "incindiary_grenade|standard|L_to_R",
+        "images": 81,
+        "delta": 0.03640289012732023
+      },
+      "2023-09-21_121124": {
+        "scene": "incindiary_grenade|standard|L_to_R",
+        "images": 80,
+        "delta": 0.04456844712992847
+      },
+      "2023-09-21_121327": {
+        "scene": "incindiary_grenade|standard|L_to_R",
+        "images": 80,
+        "delta": -0.01585076859418577
+      },
+      "2023-09-21_155609": {
+        "scene": "100lbs_aircraft_bomb|floor|ellipse",
+        "images": 81,
+        "delta": -0.04084252813920858
+      },
+      "2023-09-21_160146": {
+        "scene": "100lbs_aircraft_bomb|floor|ellipse",
+        "images": 80,
+        "delta": 0.06676252087734136
+      }
+    }
+  },
+  "test/seed-0/c-flip": {
+    "pooled_delta": 0.004145082085166729,
+    "positives": 7,
+    "recordings": 13,
+    "by_scene": {
+      "100lbs_aircraft_bomb|floor|flyby": {
+        "recordings": 1,
+        "positive": 0,
+        "median_delta": -0.08885644106306279,
+        "min_delta": -0.08885644106306279,
+        "max_delta": -0.08885644106306279
+      },
+      "100lbs_aircraft_bomb|standard|L_to_R": {
+        "recordings": 4,
+        "positive": 4,
+        "median_delta": 0.055104001414661485,
+        "min_delta": 4.891418911689982e-06,
+        "max_delta": 0.08165389343974416
+      },
+      "incindiary_grenade|standard|L_to_R": {
+        "recordings": 2,
+        "positive": 0,
+        "median_delta": -0.02909529539785316,
+        "min_delta": -0.03286615763261569,
+        "max_delta": -0.02532443316309063
+      },
+      "incindiary_grenade|standard|flyby": {
+        "recordings": 2,
+        "positive": 1,
+        "median_delta": -0.027029598599913968,
+        "min_delta": -0.18439908833179824,
+        "max_delta": 0.1303398911319703
+      },
+      "mortar_shell|standard|L_to_R": {
+        "recordings": 4,
+        "positive": 2,
+        "median_delta": 0.007344682100037331,
+        "min_delta": -0.06465799791781579,
+        "max_delta": 0.06633981093919772
+      }
+    },
+    "by_recording": {
+      "2023-09-20_173615": {
+        "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+        "images": 75,
+        "delta": 4.891418911689982e-06
+      },
+      "2023-09-20_174200": {
+        "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+        "images": 74,
+        "delta": 0.07702620635664792
+      },
+      "2023-09-20_174439": {
+        "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+        "images": 74,
+        "delta": 0.08165389343974416
+      },
+      "2023-09-20_174711": {
+        "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+        "images": 74,
+        "delta": 0.03318179647267505
+      },
+      "2023-09-21_101840": {
+        "scene": "mortar_shell|standard|L_to_R",
+        "images": 75,
+        "delta": 0.06633981093919772
+      },
+      "2023-09-21_102106": {
+        "scene": "mortar_shell|standard|L_to_R",
+        "images": 74,
+        "delta": 0.05416922784135009
+      },
+      "2023-09-21_102500": {
+        "scene": "mortar_shell|standard|L_to_R",
+        "images": 74,
+        "delta": -0.039479863641275426
+      },
+      "2023-09-21_102700": {
+        "scene": "mortar_shell|standard|L_to_R",
+        "images": 74,
+        "delta": -0.06465799791781579
+      },
+      "2023-09-21_125048": {
+        "scene": "incindiary_grenade|standard|flyby",
+        "images": 74,
+        "delta": -0.18439908833179824
+      },
+      "2023-09-21_125236": {
+        "scene": "incindiary_grenade|standard|flyby",
+        "images": 22,
+        "delta": 0.1303398911319703
+      },
+      "2023-09-21_125545": {
+        "scene": "incindiary_grenade|standard|L_to_R",
+        "images": 75,
+        "delta": -0.02532443316309063
+      },
+      "2023-09-21_125924": {
+        "scene": "incindiary_grenade|standard|L_to_R",
+        "images": 74,
+        "delta": -0.03286615763261569
+      },
+      "2023-09-21_162055": {
+        "scene": "100lbs_aircraft_bomb|floor|flyby",
+        "images": 46,
+        "delta": -0.08885644106306279
+      }
+    }
+  },
+  "test/seed-0/f-flip": {
+    "pooled_delta": 0.01509193790890817,
+    "positives": 7,
+    "recordings": 13,
+    "by_scene": {
+      "100lbs_aircraft_bomb|floor|flyby": {
+        "recordings": 1,
+        "positive": 0,
+        "median_delta": -0.18989145602427598,
+        "min_delta": -0.18989145602427598,
+        "max_delta": -0.18989145602427598
+      },
+      "100lbs_aircraft_bomb|standard|L_to_R": {
+        "recordings": 4,
+        "positive": 4,
+        "median_delta": 0.04339406526028072,
+        "min_delta": 0.02979604249959711,
+        "max_delta": 0.08092382441623869
+      },
+      "incindiary_grenade|standard|L_to_R": {
+        "recordings": 2,
+        "positive": 0,
+        "median_delta": -0.024938831707799314,
+        "min_delta": -0.04915262144465893,
+        "max_delta": -0.0007250419709396994
+      },
+      "incindiary_grenade|standard|flyby": {
+        "recordings": 2,
+        "positive": 1,
+        "median_delta": 0.1658928227768332,
+        "min_delta": -0.02980169175149272,
+        "max_delta": 0.36158733730515913
+      },
+      "mortar_shell|standard|L_to_R": {
+        "recordings": 4,
+        "positive": 2,
+        "median_delta": -0.00691492501189947,
+        "min_delta": -0.049222760757660244,
+        "max_delta": 0.049924781204551294
+      }
+    },
+    "by_recording": {
+      "2023-09-20_173615": {
+        "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+        "images": 75,
+        "delta": 0.02979604249959711
+      },
+      "2023-09-20_174200": {
+        "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+        "images": 74,
+        "delta": 0.08092382441623869
+      },
+      "2023-09-20_174439": {
+        "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+        "images": 74,
+        "delta": 0.04990092211046793
+      },
+      "2023-09-20_174711": {
+        "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+        "images": 74,
+        "delta": 0.03688720841009352
+      },
+      "2023-09-21_101840": {
+        "scene": "mortar_shell|standard|L_to_R",
+        "images": 75,
+        "delta": -0.049222760757660244
+      },
+      "2023-09-21_102106": {
+        "scene": "mortar_shell|standard|L_to_R",
+        "images": 74,
+        "delta": 0.006376948189782128
+      },
+      "2023-09-21_102500": {
+        "scene": "mortar_shell|standard|L_to_R",
+        "images": 74,
+        "delta": 0.049924781204551294
+      },
+      "2023-09-21_102700": {
+        "scene": "mortar_shell|standard|L_to_R",
+        "images": 74,
+        "delta": -0.020206798213581068
+      },
+      "2023-09-21_125048": {
+        "scene": "incindiary_grenade|standard|flyby",
+        "images": 74,
+        "delta": -0.02980169175149272
+      },
+      "2023-09-21_125236": {
+        "scene": "incindiary_grenade|standard|flyby",
+        "images": 22,
+        "delta": 0.36158733730515913
+      },
+      "2023-09-21_125545": {
+        "scene": "incindiary_grenade|standard|L_to_R",
+        "images": 75,
+        "delta": -0.0007250419709396994
+      },
+      "2023-09-21_125924": {
+        "scene": "incindiary_grenade|standard|L_to_R",
+        "images": 74,
+        "delta": -0.04915262144465893
+      },
+      "2023-09-21_162055": {
+        "scene": "100lbs_aircraft_bomb|floor|flyby",
+        "images": 46,
+        "delta": -0.18989145602427598
+      }
+    }
+  },
+  "val/seed-1/c-flip": {
+    "pooled_delta": 0.05672644696562712,
+    "positives": 9,
+    "recordings": 11,
+    "by_scene": {
+      "100lbs_aircraft_bomb|floor|ellipse": {
+        "recordings": 2,
+        "positive": 1,
+        "median_delta": 0.02986284527668187,
+        "min_delta": -0.016619173352150463,
+        "max_delta": 0.0763448639055142
+      },
+      "100lbs_aircraft_bomb|standard|L_to_R": {
+        "recordings": 3,
+        "positive": 2,
+        "median_delta": 0.006666310719248392,
+        "min_delta": -0.07502413212930514,
+        "max_delta": 0.0094059928876975
+      },
+      "incindiary_grenade|standard|L_to_R": {
+        "recordings": 4,
+        "positive": 4,
+        "median_delta": 0.04234015792225307,
+        "min_delta": 0.0077407819754752305,
+        "max_delta": 0.05590732199325932
+      },
+      "mortar_shell|standard|L_to_R": {
+        "recordings": 2,
+        "positive": 2,
+        "median_delta": 0.07969479366205207,
+        "min_delta": 0.02834938042461843,
+        "max_delta": 0.1310402068994857
+      }
+    },
+    "by_recording": {
+      "2023-09-20_171105": {
+        "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+        "images": 81,
+        "delta": 0.0094059928876975
+      },
+      "2023-09-20_172513": {
+        "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+        "images": 80,
+        "delta": -0.07502413212930514
+      },
+      "2023-09-20_172851": {
+        "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+        "images": 80,
+        "delta": 0.006666310719248392
+      },
+      "2023-09-21_101416": {
+        "scene": "mortar_shell|standard|L_to_R",
+        "images": 81,
+        "delta": 0.1310402068994857
+      },
+      "2023-09-21_101622": {
+        "scene": "mortar_shell|standard|L_to_R",
+        "images": 80,
+        "delta": 0.02834938042461843
+      },
+      "2023-09-21_120653": {
+        "scene": "incindiary_grenade|standard|L_to_R",
+        "images": 81,
+        "delta": 0.051454212339135774
+      },
+      "2023-09-21_120912": {
+        "scene": "incindiary_grenade|standard|L_to_R",
+        "images": 81,
+        "delta": 0.05590732199325932
+      },
+      "2023-09-21_121124": {
+        "scene": "incindiary_grenade|standard|L_to_R",
+        "images": 80,
+        "delta": 0.0077407819754752305
+      },
+      "2023-09-21_121327": {
+        "scene": "incindiary_grenade|standard|L_to_R",
+        "images": 80,
+        "delta": 0.033226103505370364
+      },
+      "2023-09-21_155609": {
+        "scene": "100lbs_aircraft_bomb|floor|ellipse",
+        "images": 81,
+        "delta": 0.0763448639055142
+      },
+      "2023-09-21_160146": {
+        "scene": "100lbs_aircraft_bomb|floor|ellipse",
+        "images": 80,
+        "delta": -0.016619173352150463
+      }
+    }
+  },
+  "val/seed-1/f-flip": {
+    "pooled_delta": 0.02607120984154765,
+    "positives": 5,
+    "recordings": 11,
+    "by_scene": {
+      "100lbs_aircraft_bomb|floor|ellipse": {
+        "recordings": 2,
+        "positive": 1,
+        "median_delta": -0.0025642376650381604,
+        "min_delta": -0.014403099853337653,
+        "max_delta": 0.009274624523261332
+      },
+      "100lbs_aircraft_bomb|standard|L_to_R": {
+        "recordings": 3,
+        "positive": 1,
+        "median_delta": -0.006474049809642057,
+        "min_delta": -0.03266168325619723,
+        "max_delta": 0.005593548024310224
+      },
+      "incindiary_grenade|standard|L_to_R": {
+        "recordings": 4,
+        "positive": 2,
+        "median_delta": 0.03579299197781938,
+        "min_delta": -0.04130736125221535,
+        "max_delta": 0.09160361840746523
+      },
+      "mortar_shell|standard|L_to_R": {
+        "recordings": 2,
+        "positive": 1,
+        "median_delta": -0.007885392405360736,
+        "min_delta": -0.02212342076655982,
+        "max_delta": 0.006352635955838348
+      }
+    },
+    "by_recording": {
+      "2023-09-20_171105": {
+        "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+        "images": 81,
+        "delta": -0.03266168325619723
+      },
+      "2023-09-20_172513": {
+        "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+        "images": 80,
+        "delta": -0.006474049809642057
+      },
+      "2023-09-20_172851": {
+        "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+        "images": 80,
+        "delta": 0.005593548024310224
+      },
+      "2023-09-21_101416": {
+        "scene": "mortar_shell|standard|L_to_R",
+        "images": 81,
+        "delta": 0.006352635955838348
+      },
+      "2023-09-21_101622": {
+        "scene": "mortar_shell|standard|L_to_R",
+        "images": 80,
+        "delta": -0.02212342076655982
+      },
+      "2023-09-21_120653": {
+        "scene": "incindiary_grenade|standard|L_to_R",
+        "images": 81,
+        "delta": 0.0748528374379861
+      },
+      "2023-09-21_120912": {
+        "scene": "incindiary_grenade|standard|L_to_R",
+        "images": 81,
+        "delta": 0.09160361840746523
+      },
+      "2023-09-21_121124": {
+        "scene": "incindiary_grenade|standard|L_to_R",
+        "images": 80,
+        "delta": -0.04130736125221535
+      },
+      "2023-09-21_121327": {
+        "scene": "incindiary_grenade|standard|L_to_R",
+        "images": 80,
+        "delta": -0.0032668534823473427
+      },
+      "2023-09-21_155609": {
+        "scene": "100lbs_aircraft_bomb|floor|ellipse",
+        "images": 81,
+        "delta": -0.014403099853337653
+      },
+      "2023-09-21_160146": {
+        "scene": "100lbs_aircraft_bomb|floor|ellipse",
+        "images": 80,
+        "delta": 0.009274624523261332
+      }
+    }
+  },
+  "test/seed-1/c-flip": {
+    "pooled_delta": 0.02540499959466469,
+    "positives": 6,
+    "recordings": 13,
+    "by_scene": {
+      "100lbs_aircraft_bomb|floor|flyby": {
+        "recordings": 1,
+        "positive": 1,
+        "median_delta": 0.04151636114377766,
+        "min_delta": 0.04151636114377766,
+        "max_delta": 0.04151636114377766
+      },
+      "100lbs_aircraft_bomb|standard|L_to_R": {
+        "recordings": 4,
+        "positive": 2,
+        "median_delta": 0.0015607217568490706,
+        "min_delta": -0.09201203942824177,
+        "max_delta": 0.040677271429147344
+      },
+      "incindiary_grenade|standard|L_to_R": {
+        "recordings": 2,
+        "positive": 0,
+        "median_delta": -0.02307704504323066,
+        "min_delta": -0.04337652246039514,
+        "max_delta": -0.0027775676260661797
+      },
+      "incindiary_grenade|standard|flyby": {
+        "recordings": 2,
+        "positive": 1,
+        "median_delta": 0.028048446986374542,
+        "min_delta": -0.05383260724262462,
+        "max_delta": 0.1099295012153737
+      },
+      "mortar_shell|standard|L_to_R": {
+        "recordings": 4,
+        "positive": 2,
+        "median_delta": 0.007561530693561247,
+        "min_delta": -0.037784350186322424,
+        "max_delta": 0.06706945827168836
+      }
+    },
+    "by_recording": {
+      "2023-09-20_173615": {
+        "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+        "images": 75,
+        "delta": -0.0062514098345414215
+      },
+      "2023-09-20_174200": {
+        "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+        "images": 74,
+        "delta": 0.009372853348239563
+      },
+      "2023-09-20_174439": {
+        "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+        "images": 74,
+        "delta": 0.040677271429147344
+      },
+      "2023-09-20_174711": {
+        "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+        "images": 74,
+        "delta": -0.09201203942824177
+      },
+      "2023-09-21_101840": {
+        "scene": "mortar_shell|standard|L_to_R",
+        "images": 75,
+        "delta": -0.01429947415557975
+      },
+      "2023-09-21_102106": {
+        "scene": "mortar_shell|standard|L_to_R",
+        "images": 74,
+        "delta": 0.06706945827168836
+      },
+      "2023-09-21_102500": {
+        "scene": "mortar_shell|standard|L_to_R",
+        "images": 74,
+        "delta": 0.029422535542702244
+      },
+      "2023-09-21_102700": {
+        "scene": "mortar_shell|standard|L_to_R",
+        "images": 74,
+        "delta": -0.037784350186322424
+      },
+      "2023-09-21_125048": {
+        "scene": "incindiary_grenade|standard|flyby",
+        "images": 74,
+        "delta": 0.1099295012153737
+      },
+      "2023-09-21_125236": {
+        "scene": "incindiary_grenade|standard|flyby",
+        "images": 22,
+        "delta": -0.05383260724262462
+      },
+      "2023-09-21_125545": {
+        "scene": "incindiary_grenade|standard|L_to_R",
+        "images": 75,
+        "delta": -0.0027775676260661797
+      },
+      "2023-09-21_125924": {
+        "scene": "incindiary_grenade|standard|L_to_R",
+        "images": 74,
+        "delta": -0.04337652246039514
+      },
+      "2023-09-21_162055": {
+        "scene": "100lbs_aircraft_bomb|floor|flyby",
+        "images": 46,
+        "delta": 0.04151636114377766
+      }
+    }
+  },
+  "test/seed-1/f-flip": {
+    "pooled_delta": -0.09307953450441081,
+    "positives": 3,
+    "recordings": 13,
+    "by_scene": {
+      "100lbs_aircraft_bomb|floor|flyby": {
+        "recordings": 1,
+        "positive": 0,
+        "median_delta": -0.027428688424317338,
+        "min_delta": -0.027428688424317338,
+        "max_delta": -0.027428688424317338
+      },
+      "100lbs_aircraft_bomb|standard|L_to_R": {
+        "recordings": 4,
+        "positive": 0,
+        "median_delta": -0.03119139755648137,
+        "min_delta": -0.14018647304889725,
+        "max_delta": -0.0023191333543779447
+      },
+      "incindiary_grenade|standard|L_to_R": {
+        "recordings": 2,
+        "positive": 0,
+        "median_delta": -0.051980973099714944,
+        "min_delta": -0.07025951770478922,
+        "max_delta": -0.03370242849464067
+      },
+      "incindiary_grenade|standard|flyby": {
+        "recordings": 2,
+        "positive": 0,
+        "median_delta": -0.4357373544349026,
+        "min_delta": -0.478167463805204,
+        "max_delta": -0.39330724506460113
+      },
+      "mortar_shell|standard|L_to_R": {
+        "recordings": 4,
+        "positive": 3,
+        "median_delta": 0.013644996970218287,
+        "min_delta": -0.034916225627062425,
+        "max_delta": 0.04380164643044371
+      }
+    },
+    "by_recording": {
+      "2023-09-20_173615": {
+        "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+        "images": 75,
+        "delta": -0.032451288157144265
+      },
+      "2023-09-20_174200": {
+        "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+        "images": 74,
+        "delta": -0.029931506955818477
+      },
+      "2023-09-20_174439": {
+        "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+        "images": 74,
+        "delta": -0.0023191333543779447
+      },
+      "2023-09-20_174711": {
+        "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+        "images": 74,
+        "delta": -0.14018647304889725
+      },
+      "2023-09-21_101840": {
+        "scene": "mortar_shell|standard|L_to_R",
+        "images": 75,
+        "delta": 0.002031059467970442
+      },
+      "2023-09-21_102106": {
+        "scene": "mortar_shell|standard|L_to_R",
+        "images": 74,
+        "delta": -0.034916225627062425
+      },
+      "2023-09-21_102500": {
+        "scene": "mortar_shell|standard|L_to_R",
+        "images": 74,
+        "delta": 0.04380164643044371
+      },
+      "2023-09-21_102700": {
+        "scene": "mortar_shell|standard|L_to_R",
+        "images": 74,
+        "delta": 0.025258934472466132
+      },
+      "2023-09-21_125048": {
+        "scene": "incindiary_grenade|standard|flyby",
+        "images": 74,
+        "delta": -0.39330724506460113
+      },
+      "2023-09-21_125236": {
+        "scene": "incindiary_grenade|standard|flyby",
+        "images": 22,
+        "delta": -0.478167463805204
+      },
+      "2023-09-21_125545": {
+        "scene": "incindiary_grenade|standard|L_to_R",
+        "images": 75,
+        "delta": -0.03370242849464067
+      },
+      "2023-09-21_125924": {
+        "scene": "incindiary_grenade|standard|L_to_R",
+        "images": 74,
+        "delta": -0.07025951770478922
+      },
+      "2023-09-21_162055": {
+        "scene": "100lbs_aircraft_bomb|floor|flyby",
+        "images": 46,
+        "delta": -0.027428688424317338
+      }
+    }
+  }
+}

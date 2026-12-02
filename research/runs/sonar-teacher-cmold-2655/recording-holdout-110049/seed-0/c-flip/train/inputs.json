@@ -1,0 +1,473 @@
+{
+  "evidence": {
+    "name": "c-flip",
+    "gpu": "NVIDIA GeForce RTX 5090 D v2",
+    "counts": {
+      "train": 2601,
+      "val": 885
+    },
+    "steps_per_epoch": 326,
+    "total_updates": 16300,
+    "dataset_sha256": "519c4f985331bb20ea5816f6b4089b46612940b9513c5d8a5c8f4ad49b164002",
+    "source_freeze_sha256": "c4f852cab24ab54ae34f4672154d4d1a6e1f396606824eff6481426ff48ae727",
+    "checkpoint_sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760",
+    "camera_config_sha256": "76345a5f60f367d82c9a6c044686e119e0baf7979bc52bd055e7a1359386aed1",
+    "torch": "2.7.1+cu128",
+    "cuda": "12.8",
+    "precision": "FP32",
+    "seed": 0,
+    "batch": 8,
+    "epochs": 50,
+    "teacher_sha256": "5225be08f4bc024fb0de269705404759d9cd115f4535b02915b97d1b39a2eaff",
+    "camera_data_sha256": "9e64fc7dbe2267065f0476237aab6052180d9de86c8bacab396509ad1c063b7c"
+  },
+  "config": {
+    "dataset_type": "FrameSplitPairedSonarCameraDataset",
+    "data_root": "/mnt/d/pby/uxo-full/paired",
+    "img_scale": [
+      640,
+      640
+    ],
+    "train_pipeline": [
+      {
+        "type": "AOLoadPaired"
+      },
+      {
+        "type": "AOPairedResize",
+        "sonar_size": [
+          640,
+          640
+        ],
+        "keep_ratio": true
+      },
+      {
+        "type": "AOPackPairedInputs"
+      },
+      {
+        "type": "SceneFixedCanvas"
+      }
+    ],
+    "test_pipeline": [
+      {
+        "type": "AOLoadPaired"
+      },
+      {
+        "type": "AOPairedResize",
+        "sonar_size": [
+          640,
+          640
+        ],
+        "keep_ratio": true
+      },
+      {
+        "type": "AOPackPairedInputs"
+      },
+      {
+        "type": "SceneFixedCanvas"
+      }
+    ],
+    "train_dataloader": {
+      "batch_size": 8,
+      "num_workers": 0,
+      "persistent_workers": false,
+      "sampler": {
+        "type": "DefaultSampler",
+        "shuffle": true
+      },
+      "collate_fn": {
+        "type": "pseudo_collate"
+      },
+      "dataset": {
+        "type": "RankKDTrainDataset",
+        "ann_file": "/root/wzl/sonar-110049-holdout/sonar-data/sonar-train-dataset.json",
+        "pipeline": [
+          {
+            "type": "AOLoadPaired"
+          },
+          {
+            "type": "AOPairedResize",
+            "sonar_size": [
+              640,
+              640
+            ],
+            "keep_ratio": true
+          },
+          {
+            "type": "AOPackPairedInputs"
+          },
+          {
+            "type": "SceneFixedCanvas"
+          }
+        ],
+        "serialize_data": false,
+        "camera_dataset": {
+          "ann_file": "/root/wzl/sonar-110049-holdout/camera-teacher/data/camera-train-dataset.json",
+          "pipeline": [
+            {
+              "type": "AOLoadPaired"
+            },
+            {
+              "camera_size": [
+                640,
+                640
+              ],
+              "keep_ratio": true,
+              "type": "AOPairedResize"
+            },
+            {
+              "type": "AOPackPairedInputs"
+            },
+            {
+              "type": "SceneFixedCanvas"
+            }
+          ],
+          "serialize_data": false
+        }
+      }
+    },
+    "test_dataloader": null,
+    "paired_root": "/mnt/d/pby/uxo-full/paired",
+    "split_file": "/mnt/d/pby/uxo-full/repro/frame_split.json",
+    "keep_ratio": true,
+    "known_deviations": {
+      "data": "frozen 6:2:2 acoustic Train2601 Val885",
+      "initialization": "fresh COCO-S backbone/neck; random 3-class head; no UXO resume",
+      "augmentation": false,
+      "geometry": "native sonar PNG, keep_ratio fixed640, right/bottom pad114, BGR0-255",
+      "annotation": "assistant reviewed visible sonar echo boxes, not projected or expert GT",
+      "distillation": "CMOLD variable K, threshold 0.10, T=2, weights 0.5/0.5",
+      "development_history": "old val/test used to define coverage; not untouched blind evaluation",
+      "primary_weights": "epoch50 actual raw",
+      "sonar_mirror": true,
+      "camera_multiview": false,
+      "fusion_teacher": false,
+      "kd_branch": "both",
+      "acoustic_rank_teacher": false,
+      "audit_actual_kd_targets": true
+    },
+    "num_classes": 3,
+    "_yolox_s_ckpt": "https://download.openmmlab.com/mmdetection/v2.0/yolox/yolox_s_8x8_300e_coco/yolox_s_8x8_300e_coco_20211121_095711-4592a793.pth",
+    "_backbone": {
+      "type": "CSPDarknet",
+      "deepen_factor": 0.33,
+      "widen_factor": 0.5,
+      "out_indices": [
+        2,
+        3,
+        4
+      ],
+      "init_cfg": {
+        "type": "Pretrained",
+        "checkpoint": "https://download.openmmlab.com/mmdetection/v2.0/yolox/yolox_s_8x8_300e_coco/yolox_s_8x8_300e_coco_20211121_095711-4592a793.pth",
+        "prefix": "backbone."
+      }
+    },
+    "_neck": {
+      "type": "YOLOXPAFPN",
+      "in_channels": [
+        128,
+        256,
+        512
+      ],
+      "out_channels": 128,
+      "num_csp_blocks": 1,
+      "init_cfg": {
+        "type": "Pretrained",
+        "checkpoint": "https://download.openmmlab.com/mmdetection/v2.0/yolox/yolox_s_8x8_300e_coco/yolox_s_8x8_300e_coco_20211121_095711-4592a793.pth",
+        "prefix": "neck."
+      }
+    },
+    "_head": {
+      "type": "YOLOXHead",
+      "num_classes": 3,
+      "in_channels": 128,
+      "feat_channels": 128
+    },
+    "model": {
+      "type": "TwoStreamYOLOX",
+      "data_preprocessor": {
+        "type": "PairedDataPreprocessor",
+        "pad_size_divisor": 32,
+        "pad_value": 114.0,
+        "mean": null,
+        "std": null,
+        "bgr_to_rgb": false
+      },
+      "sonar_backbone": {
+        "type": "CSPDarknet",
+        "deepen_factor": 0.33,
+        "widen_factor": 0.5,
+        "out_indices": [
+          2,
+          3,
+          4
+        ],
+        "init_cfg": {
+          "type": "Pretrained",
+          "checkpoint": "/root/wzl/sonar_s_baseline_4787/assets/checkpoints/yolox_s_coco.pth",
+          "prefix": "backbone."
+        }
+      },
+      "sonar_neck": {
+        "type": "YOLOXPAFPN",
+        "in_channels": [
+          128,
+          256,
+          512
+        ],
+        "out_channels": 128,
+        "num_csp_blocks": 1,
+        "init_cfg": {
+          "type": "Pretrained",
+          "checkpoint": "/root/wzl/sonar_s_baseline_4787/assets/checkpoints/yolox_s_coco.pth",
+          "prefix": "neck."
+        }
+      },
+      "camera_backbone": null,
+      "camera_neck": null,
+      "camera_head": null,
+      "uncoupled_sonar_head": {
+        "type": "YOLOXHead",
+        "num_classes": 3,
+        "in_channels": 128,
+        "feat_channels": 128
+      },
+      "fused_sonar_head": null,
+      "fusion": {
+        "type": "NoneFusion"
+      },
+      "loss_weights": {
+        "camera": 0.0,
+        "fused_sonar": 0.0,
+        "uncoupled_sonar": 1.0
+      },
+      "train_cfg": {
+        "assigner": {
+          "type": "SimOTAAssigner",
+          "center_radius": 2.5,
+          "candidate_topk": 10
+        }
+      },
+      "test_cfg": {
+        "nms_pre": 1000,
+        "min_bbox_size": 0,
+        "score_thr": 0.01,
+        "nms": {
+          "type": "nms",
+          "iou_threshold": 0.65
+        },
+        "max_per_img": 100
+      }
+    },
+    "max_epochs": 50,
+    "train_cfg": {
+      "type": "EpochBasedTrainLoop",
+      "max_epochs": 50,
+      "val_interval": 10
+    },
+    "val_cfg": null,
+    "test_cfg": null,
+    "test_evaluator": null,
+    "base_lr": 0.00125,
+    "num_last_epochs": 0,
+    "warmup_epochs": 0,
+    "optim_wrapper": {
+      "type": "OptimWrapper",
+      "optimizer": {
+        "type": "SGD",
+        "lr": 0.00125,
+        "momentum": 0.9,
+        "weight_decay": 0.0005,
+        "nesterov": true
+      },
+      "paramwise_cfg": {
+        "norm_decay_mult": 0.0,
+        "bias_decay_mult": 0.0
+      },
+      "clip_grad": {
+        "max_norm": 35,
+        "norm_type": 2,
+        "error_if_nonfinite": true
+      }
+    },
+    "param_scheduler": [],
+    "custom_hooks": [
+      {
+        "type": "EMAHook",
+        "ema_type": "ExpMomentumEMA",
+        "momentum": 0.0001,
+        "update_buffers": true,
+        "priority": 49
+      },
+      {
+        "type": "FiniteCameraLossHook"
+      },
+      {
+        "type": "SceneWeightIdentityHook"
+      },
+      {
+        "type": "RankKDSonarValHook",
+        "data_root": "/root/wzl/sonar-110049-holdout/sonar-data",
+        "val_spec": {
+          "batch_size": 8,
+          "num_workers": 0,
+          "persistent_workers": false,
+          "sampler": {
+            "type": "DefaultSampler",
+            "shuffle": false
+          },
+          "collate_fn": {
+            "type": "pseudo_collate"
+          },
+          "dataset": {
+            "type": "SceneSingleModalDataset",
+            "ann_file": "/root/wzl/sonar-110049-holdout/sonar-data/sonar-val-dataset.json",
+            "pipeline": [
+              {
+                "type": "AOLoadPaired"
+              },
+              {
+                "type": "AOPairedResize",
+                "sonar_size": [
+                  640,
+                  640
+                ],
+                "keep_ratio": true
+              },
+              {
+                "type": "AOPackPairedInputs"
+              },
+              {
+                "type": "SceneFixedCanvas"
+              }
+            ],
+            "serialize_data": false
+          }
+        },
+        "expected_count": 885,
+        "interval": 10
+      },
+      {
+        "type": "SceneStratifiedLearningRateHook",
+        "total_updates": 16300
+      }
+    ],
+    "auto_scale_lr": {
+      "enable": false,
+      "base_batch_size": 8
+    },
+    "default_scope": "mmdet",
+    "custom_imports": {
+      "imports": [
+        "aodet.datasets",
+        "aodet.models",
+        "aodet.engine",
+        "camera_baseline_runtime",
+        "scene_baseline_runtime",
+        "weak_coverage_sonar_runtime",
+        "scene_stratified_camera_runtime",
+        "rank_kd_runtime"
+      ],
+      "allow_failed_imports": false
+    },
+    "default_hooks": {
+      "timer": {
+        "type": "IterTimerHook"
+      },
+      "logger": {
+        "type": "LoggerHook",
+        "interval": 20
+      },
+      "param_scheduler": {
+        "type": "ParamSchedulerHook"
+      },
+      "checkpoint": {
+        "type": "CheckpointHook",
+        "interval": 10,
+        "max_keep_ckpts": 2,
+        "save_last": true
+      },
+      "sampler_seed": {
+        "type": "DistSamplerSeedHook"
+      }
+    },
+    "env_cfg": {
+      "cudnn_benchmark": false,
+      "mp_cfg": {
+        "mp_start_method": "fork",
+        "opencv_num_threads": 0
+      },
+      "dist_cfg": {
+        "backend": "nccl"
+      }
+    },
+    "log_processor": {
+      "type": "LogProcessor",
+      "window_size": 50,
+      "by_epoch": true
+    },
+    "log_level": "INFO",
+    "vis_backends": [
+      {
+        "type": "LocalVisBackend"
+      }
+    ],
+    "visualizer": {
+      "type": "DetLocalVisualizer",
+      "vis_backends": [
+        {
+          "type": "LocalVisBackend"
+        }
+      ],
+      "name": "visualizer"
+    },
+    "teacher_checkpoint": "work_dirs/repro_cmold_teacher/t_camera_s/epoch_200.pth",
+    "_YOLOX_S_COCO": "https://download.openmmlab.com/mmdetection/v2.0/yolox/yolox_s_8x8_300e_coco/yolox_s_8x8_300e_coco_20211121_095711-4592a793.pth",
+    "_backbone_s": {
+      "type": "CSPDarknet",
+      "deepen_factor": 0.33,
+      "widen_factor": 0.5,
+      "out_indices": [
+        2,
+        3,
+        4
+      ]
+    },
+    "_neck_s": {
+      "type": "YOLOXPAFPN",
+      "in_channels": [
+        128,
+        256,
+        512
+      ],
+      "out_channels": 128,
+      "num_csp_blocks": 1
+    },
+    "_head_s": {
+      "type": "YOLOXHead",
+      "num_classes": 3,
+      "in_channels": 128,
+      "feat_channels": 128
+    },
+    "val_dataloader": null,
+    "val_evaluator": null,
+    "randomness": {
+      "seed": 0,
+      "deterministic": false
+    },
+    "load_from": null,
+    "resume": false,
+    "experiment_name": "c-flip"
+  },
+  "protocol_sha256": "a6d9a800cb8de1d556959492cc90f0298e30d3e64b3d3c0679ea11c8d3dc8c75",
+  "implementation": {
+    "evaluate_sonar_recording_holdout.py": "4a2ca87188f82609a96c3275c66bf0b086f82e84821b08af41407abbaf0803e2",
+    "evaluate_sonar_test885.py": "c8f032ed19a8674b12c2970ecbbd95f9edfe143e3a666ba83096abd23bebdb28",
+    "recording_holdout_110049.py": "d9c4c3a1c9a806e7d0cdbedff1cde48a2a395b0b99ba8cc9a45d0973bee1a654",
+    "run_camera_teacher_6_2_2.py": "766ddd5d4b9a1e7e4f6317df455b67e1cb0240299ee1fa42f23d48afbf3ff25e",
+    "run_sonar_2655_kd_mechanisms.py": "79da40be62e3aa62c8c8c65805f69fa418d033ad2fd6d65772a8bae1c3cb0c88",
+    "run_sonar_recording_holdout.py": "06357219eb1899dce925ff47607930e7c3ab5490006ff168f89ce53c42077c17",
+    "run_sonar_teacher_cmold_2655.py": "b0c64f4d2b56da9682123aff06d834c82fe2b588eb8b8674797367a6e13d37d1",
+    "sonar_2655_combinations_runtime.py": "a4a3c7397248b850a7ab73247f61294eb473fa5d82d70b8169c3d1a27f8fb6bb"
+  }
+}

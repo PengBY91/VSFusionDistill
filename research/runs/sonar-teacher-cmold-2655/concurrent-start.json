@@ -1,0 +1,251 @@
+{
+  "t": {
+    "preflight": {
+      "status": "preflight_passed",
+      "name": "sonar-m-teacher-2655",
+      "gpu": "NVIDIA GeForce RTX 5090 D v2",
+      "counts": {
+        "train": 2655,
+        "val": 885
+      },
+      "steps_per_epoch": 332,
+      "total_updates": 16600,
+      "dataset_sha256": "cc9703fefe1cfb3093a9461081324a18684afef2c2b512169a2751870b37b8e7",
+      "source_freeze_sha256": "a5c24647cffc5679ca00970dacd088b1adc254083c95ca84cadd97a30b439476",
+      "checkpoint_sha256": "eaab1cad97fa5f3b404db01e75e7cd7931b6d81a21b4c0fbee7be4eefea11488",
+      "camera_config_sha256": "53801bbfc245c57bac095006ba888b4d6b2ead9119ae0c2e3c4c0e114dfb2566",
+      "torch": "2.7.1+cu128",
+      "cuda": "12.8",
+      "precision": "FP32",
+      "seed": 0,
+      "batch": 8,
+      "epochs": 50,
+      "run_sha256": "2ce7572f58951acee38eea89a6f2f9291b5d6c5a284c23e8445e671010765c56",
+      "updates": 0,
+      "completed_epochs": 0,
+      "checks": {
+        "initialization_strict_match": true,
+        "input_shape": [
+          8,
+          3,
+          640,
+          640
+        ],
+        "coverage": {
+          "train": [
+            [
+              [
+                0
+              ],
+              128,
+              603
+            ],
+            [
+              [
+                0
+              ],
+              128,
+              771
+            ],
+            [
+              [
+                0
+              ],
+              128,
+              780
+            ],
+            [
+              [
+                1
+              ],
+              128,
+              441
+            ],
+            [
+              [
+                2
+              ],
+              128,
+              441
+            ]
+          ],
+          "val": [
+            [
+              [
+                0
+              ],
+              128,
+              603
+            ],
+            [
+              [
+                0
+              ],
+              128,
+              780
+            ],
+            [
+              [
+                1
+              ],
+              128,
+              441
+            ],
+            [
+              [
+                2
+              ],
+              128,
+              441
+            ]
+          ]
+        },
+        "loss": 93.29247283935547,
+        "geometry_max_abs_error": 3.0517578125e-05,
+        "inference_passed": true,
+        "checkpoint_roundtrip": {
+          "raw_field": "ema_state_dict",
+          "ema_field": "state_dict",
+          "verified_against_live_models": true,
+          "raw_equals_ema": false
+        },
+        "formal_training": false,
+        "tail_loss": 92.98541259765625,
+        "peak_cuda_mib": 7252,
+        "reserved_cuda_mib": 7284,
+        "tail_batch": 7
+      }
+    },
+    "train": {
+      "status": "training",
+      "name": "sonar-m-teacher-2655",
+      "gpu": "NVIDIA GeForce RTX 5090 D v2",
+      "counts": {
+        "train": 2655,
+        "val": 885
+      },
+      "steps_per_epoch": 332,
+      "total_updates": 16600,
+      "dataset_sha256": "cc9703fefe1cfb3093a9461081324a18684afef2c2b512169a2751870b37b8e7",
+      "source_freeze_sha256": "a5c24647cffc5679ca00970dacd088b1adc254083c95ca84cadd97a30b439476",
+      "checkpoint_sha256": "eaab1cad97fa5f3b404db01e75e7cd7931b6d81a21b4c0fbee7be4eefea11488",
+      "camera_config_sha256": "53801bbfc245c57bac095006ba888b4d6b2ead9119ae0c2e3c4c0e114dfb2566",
+      "torch": "2.7.1+cu128",
+      "cuda": "12.8",
+      "precision": "FP32",
+      "seed": 0,
+      "batch": 8,
+      "epochs": 50,
+      "run_sha256": "2ce7572f58951acee38eea89a6f2f9291b5d6c5a284c23e8445e671010765c56",
+      "updates": 120,
+      "completed_epochs": 0,
+      "started_at": "2026-11-28T16:15:28.456914+00:00",
+      "current_epoch": 1
+    }
+  },
+  "c": {
+    "preflight": {
+      "status": "preflight_passed",
+      "name": "camera-sonar-cmold-2655",
+      "gpu": "NVIDIA GeForce RTX 5090 D v2",
+      "counts": {
+        "train": 2655,
+        "val": 885
+      },
+      "steps_per_epoch": 332,
+      "total_updates": 16600,
+      "dataset_sha256": "cc9703fefe1cfb3093a9461081324a18684afef2c2b512169a2751870b37b8e7",
+      "source_freeze_sha256": "a5c24647cffc5679ca00970dacd088b1adc254083c95ca84cadd97a30b439476",
+      "checkpoint_sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760",
+      "camera_config_sha256": "53801bbfc245c57bac095006ba888b4d6b2ead9119ae0c2e3c4c0e114dfb2566",
+      "torch": "2.7.1+cu128",
+      "cuda": "12.8",
+      "precision": "FP32",
+      "seed": 0,
+      "batch": 8,
+      "epochs": 50,
+      "teacher_sha256": "4754fc17f04537f3238a56f3132d1668261639e7617bc680eaedd04dbde88bdd",
+      "camera_data_sha256": "f1363952156afda42097aa592ca5330a5d8f7d6ae561e9acc5a18e967635f0a6",
+      "run_sha256": "7cc90f8b1b248aa13ffb1dd0f620e11545e61ebad4000a68436f7c18d7755937",
+      "updates": 0,
+      "completed_epochs": 0,
+      "checks": {
+        "same_a_sampler_order": true,
+        "exact_a_detection_losses": true,
+        "strict_coco_backbone_neck": true,
+        "teacher_parameters_and_bn_unchanged": true,
+        "sonar_only_inference": true,
+        "correct_kl_and_batch_mean": true,
+        "padding_mask_and_cross_position": true,
+        "cmold": {
+          "candidate_counts_with_shift": [
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9
+          ],
+          "checked_zero_matches": true,
+          "initial_batch": {
+            "kd/loss_obj": 0.0,
+            "kd/loss_cls": 0.0,
+            "kd/mean_pairs": 0.0,
+            "kd/active_fraction": 0.0,
+            "kd/teacher_candidates": 9.0,
+            "kd/student_candidates": 0.0
+          },
+          "gradient_norms_with_shift": {
+            "obj": 0.6676072739064693,
+            "cls": 2.4382660761475563
+          }
+        },
+        "peak_cuda_mib": 4700,
+        "reserved_cuda_mib": 4830,
+        "tail_batch": 7
+      }
+    },
+    "train": {
+      "status": "training",
+      "name": "camera-sonar-cmold-2655",
+      "gpu": "NVIDIA GeForce RTX 5090 D v2",
+      "counts": {
+        "train": 2655,
+        "val": 885
+      },
+      "steps_per_epoch": 332,
+      "total_updates": 16600,
+      "dataset_sha256": "cc9703fefe1cfb3093a9461081324a18684afef2c2b512169a2751870b37b8e7",
+      "source_freeze_sha256": "a5c24647cffc5679ca00970dacd088b1adc254083c95ca84cadd97a30b439476",
+      "checkpoint_sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760",
+      "camera_config_sha256": "53801bbfc245c57bac095006ba888b4d6b2ead9119ae0c2e3c4c0e114dfb2566",
+      "torch": "2.7.1+cu128",
+      "cuda": "12.8",
+      "precision": "FP32",
+      "seed": 0,
+      "batch": 8,
+      "epochs": 50,
+      "teacher_sha256": "4754fc17f04537f3238a56f3132d1668261639e7617bc680eaedd04dbde88bdd",
+      "camera_data_sha256": "f1363952156afda42097aa592ca5330a5d8f7d6ae561e9acc5a18e967635f0a6",
+      "run_sha256": "7cc90f8b1b248aa13ffb1dd0f620e11545e61ebad4000a68436f7c18d7755937",
+      "updates": 100,
+      "completed_epochs": 0,
+      "started_at": "2026-11-28T16:15:30.132147+00:00",
+      "current_epoch": 1
+    }
+  },
+  "memory": {
+    "reserved_mib": {
+      "t": 7284,
+      "c": 4830
+    },
+    "free_mib": 23648,
+    "margin_mib": 1536
+  },
+  "processes": [
+    "141574 /usr/bin/python3 -B -u tools/baselines/run_sonar_teacher_cmold_2655.py train --group t --data /root/wzl/sonar-teacher-cmold-2655/data --repo /root/wzl/workflow_baselines/source --camera /root/wzl/camera-teacher-train2655-val885 --plan /root/wzl/sonar-teacher-cmold-2655/protocol.md --checkpoint /root/wzl/camera-coverage/assets/yolox_m_coco_backbone_neck.pth --work-dir /root/wzl/sonar-teacher-cmold-2655/t/train",
+    "141575 /usr/bin/python3 -B -u tools/baselines/run_sonar_teacher_cmold_2655.py train --group c --data /root/wzl/sonar-teacher-cmold-2655/data --repo /root/wzl/workflow_baselines/source --camera /root/wzl/camera-teacher-train2655-val885 --plan /root/wzl/sonar-teacher-cmold-2655/protocol.md --checkpoint /root/wzl/sonar_s_baseline_4787/assets/checkpoints/yolox_s_coco.pth --work-dir /root/wzl/sonar-teacher-cmold-2655/c/train"
+  ]
+}

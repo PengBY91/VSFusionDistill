@@ -1,0 +1,53 @@
+{
+  "status": "completed",
+  "steps": 450,
+  "group": "b",
+  "budget": 1800,
+  "seed": 0,
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "torch": "2.7.1+cu128",
+  "cuda": "12.8",
+  "batch": 8,
+  "total_updates": 450,
+  "schedule_sha256": "a101bd7b2b63d70aa8d4da4ecb6829f1dd3402a45021a3044e9660759ae7d38b",
+  "dataset_sha256": "11c51198662901ea62af9b35cb1284c2b860d57e84f9d83414ed5f6c4ff9e4a9",
+  "teacher_sha256": "51cffed4fd85670567ed5dd2fbd9ad4c8aa15ce72488b24b6f28216b1d986462",
+  "component": "cls",
+  "initialization_sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760",
+  "code_sha256": "96a0bb140ab71d9662953fca3c21c1afc919006ab9a84fa27d74bc6e2cb0c84f",
+  "test_content_read": false,
+  "initial_student_sha256": "3aa662352b75573dc37871a0fdbc2f50e487526398af012b0ae78bfc54036700",
+  "val": {
+    "225": {
+      "mAP": 1.3542593487908495e-07,
+      "AP50": 4.514197829302832e-07,
+      "AP75": 0.0,
+      "APsmall": -1.0,
+      "APmedium": 0.0,
+      "APlarge": 1.8833916870857718e-07,
+      "AR1": 0.0,
+      "AR10": 0.0003225806451612903,
+      "AR100": 0.0003225806451612903,
+      "ARsmall": -1.0,
+      "ARmedium": 0.0,
+      "ARlarge": 0.00045454545454545455
+    },
+    "450": {
+      "mAP": 0.29542904581635027,
+      "AP50": 0.7267719046161794,
+      "AP75": 0.11721293285521488,
+      "APsmall": -1.0,
+      "APmedium": 0.17210087287785417,
+      "APlarge": 0.38417241721351497,
+      "AR1": 0.4146775219222828,
+      "AR10": 0.4491062514253858,
+      "AR100": 0.4491062514253858,
+      "ARsmall": -1.0,
+      "ARmedium": 0.30784145732096285,
+      "ARlarge": 0.5021306403736577
+    }
+  },
+  "completed_epochs": 2,
+  "raw_sha256": "cdc560338c1f23d46d590203752e76c678a0f9833459be3d8dfa7de5967f8215",
+  "checkpoint_sha256": "e8161cd2dedcb668bd35c59f6fc99aae376350d2cc61b3ef4d685937505c8449"
+}

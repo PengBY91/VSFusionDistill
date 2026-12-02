@@ -1,0 +1,1330 @@
+{
+  "2023-09-20_171105": {
+    "role": "val",
+    "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+    "source_group": "20230920-0010",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695229956865171,
+      1695230053249877
+    ],
+    "original_aris_frames": 1406,
+    "reason": "",
+    "original_parent_pairs": 176,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      622,
+      1335
+    ]
+  },
+  "2023-09-20_172513": {
+    "role": "val",
+    "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+    "source_group": "20230920-0010",
+    "source_inferred": false,
+    "original_research_held_out": true,
+    "frame_time_us": [
+      1695230804892315,
+      1695230874285039
+    ],
+    "original_aris_frames": 992,
+    "reason": "",
+    "original_parent_pairs": 4,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      144,
+      884
+    ]
+  },
+  "2023-09-20_172851": {
+    "role": "val",
+    "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+    "source_group": "20230920-0010",
+    "source_inferred": false,
+    "original_research_held_out": true,
+    "frame_time_us": [
+      1695231022871295,
+      1695231100254888
+    ],
+    "original_aris_frames": 1119,
+    "reason": "",
+    "original_parent_pairs": 4,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      253,
+      961
+    ]
+  },
+  "2023-09-20_173615": {
+    "role": "test",
+    "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+    "source_group": "20230920-0010",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695231466938949,
+      1695231535256321
+    ],
+    "original_aris_frames": 984,
+    "reason": "",
+    "original_parent_pairs": 12,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      159,
+      955
+    ]
+  },
+  "2023-09-20_174200": {
+    "role": "test",
+    "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+    "source_group": "20230920-0010",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695231812905496,
+      1695231882294225
+    ],
+    "original_aris_frames": 990,
+    "reason": "",
+    "original_parent_pairs": 116,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      158,
+      901
+    ]
+  },
+  "2023-09-20_174439": {
+    "role": "test",
+    "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+    "source_group": "20230920-0010",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695231970883229,
+      1695232038275125
+    ],
+    "original_aris_frames": 973,
+    "reason": "",
+    "original_parent_pairs": 125,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      188,
+      920
+    ]
+  },
+  "2023-09-20_174711": {
+    "role": "test",
+    "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+    "source_group": "20230920-0010",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695232122883174,
+      1695232188275791
+    ],
+    "original_aris_frames": 927,
+    "reason": "",
+    "original_parent_pairs": 30,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      148,
+      857
+    ]
+  },
+  "2023-09-20_175000": {
+    "role": "train",
+    "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+    "source_group": "20230920-0010",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695232290873794,
+      1695232364257297
+    ],
+    "original_aris_frames": 1065,
+    "reason": "",
+    "original_parent_pairs": 166,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      135,
+      827
+    ]
+  },
+  "2023-09-20_175506": {
+    "role": "train",
+    "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+    "source_group": "20230920-0010",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695232597908758,
+      1695232663295868
+    ],
+    "original_aris_frames": 929,
+    "reason": "",
+    "original_parent_pairs": 120,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      143,
+      875
+    ]
+  },
+  "2023-09-20_175703": {
+    "role": "train",
+    "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+    "source_group": "20230920-0010",
+    "source_inferred": false,
+    "original_research_held_out": true,
+    "frame_time_us": [
+      1695232714975570,
+      1695232779287548
+    ],
+    "original_aris_frames": 917,
+    "reason": "",
+    "original_parent_pairs": 4,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      138,
+      874
+    ]
+  },
+  "2023-09-20_175905": {
+    "role": "train",
+    "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+    "source_group": "20230920-0010",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695232836930560,
+      1695232901248418
+    ],
+    "original_aris_frames": 921,
+    "reason": "",
+    "original_parent_pairs": 155,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      157,
+      723
+    ]
+  },
+  "2023-09-20_180126": {
+    "role": "train",
+    "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+    "source_group": "20230920-0010",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695232977943588,
+      1695233053240598
+    ],
+    "original_aris_frames": 1085,
+    "reason": "",
+    "original_parent_pairs": 100,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      83,
+      822
+    ]
+  },
+  "2023-09-20_180506": {
+    "role": "train",
+    "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+    "source_group": "20230920-0010",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695233197894744,
+      1695233264283450
+    ],
+    "original_aris_frames": 957,
+    "reason": "",
+    "original_parent_pairs": 169,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      116,
+      851
+    ]
+  },
+  "2023-09-20_180722": {
+    "role": "train",
+    "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+    "source_group": "20230920-0010",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695233333929321,
+      1695233399317807
+    ],
+    "original_aris_frames": 927,
+    "reason": "",
+    "original_parent_pairs": 161,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      139,
+      880
+    ]
+  },
+  "2023-09-20_181139": {
+    "role": "train",
+    "scene": "100lbs_aircraft_bomb|standard|L_to_R",
+    "source_group": "20230920-0010",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695233590860610,
+      1695233665245457
+    ],
+    "original_aris_frames": 1062,
+    "reason": "",
+    "original_parent_pairs": 131,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      159,
+      902
+    ]
+  },
+  "2023-09-20_182317": {
+    "role": "train",
+    "scene": "100lbs_aircraft_bomb|standard|flyby",
+    "source_group": "20230920-0010",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695234288871554,
+      1695234337255487
+    ],
+    "original_aris_frames": 713,
+    "reason": "",
+    "original_parent_pairs": 146,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      140,
+      285
+    ]
+  },
+  "2023-09-21_101416": {
+    "role": "val",
+    "scene": "mortar_shell|standard|L_to_R",
+    "source_group": "20230921-0012",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695291257240417,
+      1695291323608048
+    ],
+    "original_aris_frames": 973,
+    "reason": "",
+    "original_parent_pairs": 120,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      106,
+      270
+    ]
+  },
+  "2023-09-21_101622": {
+    "role": "val",
+    "scene": "mortar_shell|standard|L_to_R",
+    "source_group": "20230921-0012",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695291383240393,
+      1695291449606912
+    ],
+    "original_aris_frames": 983,
+    "reason": "",
+    "original_parent_pairs": 146,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      76,
+      221
+    ]
+  },
+  "2023-09-21_101840": {
+    "role": "test",
+    "scene": "mortar_shell|standard|L_to_R",
+    "source_group": "20230921-0012",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695291521222843,
+      1695291591592813
+    ],
+    "original_aris_frames": 1029,
+    "reason": "",
+    "original_parent_pairs": 157,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      125,
+      856
+    ]
+  },
+  "2023-09-21_102106": {
+    "role": "test",
+    "scene": "mortar_shell|standard|L_to_R",
+    "source_group": "20230921-0012",
+    "source_inferred": false,
+    "original_research_held_out": true,
+    "frame_time_us": [
+      1695291667234591,
+      1695291743601349
+    ],
+    "original_aris_frames": 1110,
+    "reason": "",
+    "original_parent_pairs": 4,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      106,
+      793
+    ]
+  },
+  "2023-09-21_102500": {
+    "role": "test",
+    "scene": "mortar_shell|standard|L_to_R",
+    "source_group": "20230921-0012",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695291901245697,
+      1695291973611880
+    ],
+    "original_aris_frames": 1074,
+    "reason": "",
+    "original_parent_pairs": 185,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      182,
+      915
+    ]
+  },
+  "2023-09-21_102700": {
+    "role": "test",
+    "scene": "mortar_shell|standard|L_to_R",
+    "source_group": "20230921-0012",
+    "source_inferred": false,
+    "original_research_held_out": true,
+    "frame_time_us": [
+      1695292022245173,
+      1695292090612162
+    ],
+    "original_aris_frames": 1014,
+    "reason": "",
+    "original_parent_pairs": 4,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      240,
+      824
+    ]
+  },
+  "2023-09-21_102909": {
+    "role": "train",
+    "scene": "mortar_shell|standard|L_to_R",
+    "source_group": "20230921-0012",
+    "source_inferred": false,
+    "original_research_held_out": true,
+    "frame_time_us": [
+      1695292150232342,
+      1695292214599049
+    ],
+    "original_aris_frames": 931,
+    "reason": "",
+    "original_parent_pairs": 4,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      104,
+      800
+    ]
+  },
+  "2023-09-21_103140": {
+    "role": "train",
+    "scene": "mortar_shell|standard|L_to_R",
+    "source_group": "20230921-0012",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695292301233706,
+      1695292367603253
+    ],
+    "original_aris_frames": 981,
+    "reason": "",
+    "original_parent_pairs": 128,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      84,
+      270
+    ]
+  },
+  "2023-09-21_103407": {
+    "role": "train",
+    "scene": "mortar_shell|standard|L_to_R",
+    "source_group": "20230921-0012",
+    "source_inferred": false,
+    "original_research_held_out": true,
+    "frame_time_us": [
+      1695292448183259,
+      1695292513616580
+    ],
+    "original_aris_frames": 946,
+    "reason": "",
+    "original_parent_pairs": 4,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      65,
+      789
+    ]
+  },
+  "2023-09-21_103728": {
+    "role": "train",
+    "scene": "mortar_shell|standard|L_to_R",
+    "source_group": "20230921-0012",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695292649191679,
+      1695292715553707
+    ],
+    "original_aris_frames": 950,
+    "reason": "",
+    "original_parent_pairs": 196,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      114,
+      782
+    ]
+  },
+  "2023-09-21_103927": {
+    "role": "train",
+    "scene": "mortar_shell|standard|L_to_R",
+    "source_group": "20230921-0012",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695292768191231,
+      1695292833564235
+    ],
+    "original_aris_frames": 957,
+    "reason": "",
+    "original_parent_pairs": 176,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      90,
+      853
+    ]
+  },
+  "2023-09-21_104749": {
+    "role": "train",
+    "scene": "mortar_shell|standard|L_to_R",
+    "source_group": "20230921-0012",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695293270202441,
+      1695293334568824
+    ],
+    "original_aris_frames": 950,
+    "reason": "",
+    "original_parent_pairs": 118,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      72,
+      239
+    ]
+  },
+  "2023-09-21_105017": {
+    "role": "train",
+    "scene": "mortar_shell|standard|L_to_R",
+    "source_group": "20230921-0012",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695293418201697,
+      1695293485574497
+    ],
+    "original_aris_frames": 955,
+    "reason": "",
+    "original_parent_pairs": 147,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      80,
+      756
+    ]
+  },
+  "2023-09-21_105230": {
+    "role": "train",
+    "scene": "mortar_shell|standard|L_to_R",
+    "source_group": "20230921-0012",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695293551255493,
+      1695293619610349
+    ],
+    "original_aris_frames": 1003,
+    "reason": "",
+    "original_parent_pairs": 132,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      73,
+      777
+    ]
+  },
+  "2023-09-21_105856": {
+    "role": "train",
+    "scene": "mortar_shell|standard|flyby",
+    "source_group": "20230921-0012",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695293937210085,
+      1695293993577132
+    ],
+    "original_aris_frames": 842,
+    "reason": "",
+    "original_parent_pairs": 20,
+    "parent_pairs": 51,
+    "parent_retained": 51,
+    "parent_removed": 0,
+    "new_pairs": 0,
+    "selected_pairs": 51,
+    "selected_aris_span": [
+      150,
+      355
+    ]
+  },
+  "2023-09-21_110049": {
+    "role": "train",
+    "scene": "mortar_shell|standard|flyby",
+    "source_group": "20230921-0012",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695294050218669,
+      1695294102521817
+    ],
+    "original_aris_frames": 773,
+    "reason": "",
+    "original_parent_pairs": 38,
+    "parent_pairs": 54,
+    "parent_retained": 54,
+    "parent_removed": 0,
+    "new_pairs": 0,
+    "selected_pairs": 54,
+    "selected_aris_span": [
+      135,
+      250
+    ]
+  },
+  "2023-09-21_120653": {
+    "role": "val",
+    "scene": "incindiary_grenade|standard|L_to_R",
+    "source_group": "20230921-0014",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695298014212421,
+      1695298084578303
+    ],
+    "original_aris_frames": 1011,
+    "reason": "",
+    "original_parent_pairs": 68,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      163,
+      751
+    ]
+  },
+  "2023-09-21_120912": {
+    "role": "val",
+    "scene": "incindiary_grenade|standard|L_to_R",
+    "source_group": "20230921-0014",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695298153212107,
+      1695298219511079
+    ],
+    "original_aris_frames": 950,
+    "reason": "",
+    "original_parent_pairs": 59,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      120,
+      802
+    ]
+  },
+  "2023-09-21_121124": {
+    "role": "val",
+    "scene": "incindiary_grenade|standard|L_to_R",
+    "source_group": "20230921-0014",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695298285120878,
+      1695298345553073
+    ],
+    "original_aris_frames": 866,
+    "reason": "",
+    "original_parent_pairs": 164,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      35,
+      731
+    ]
+  },
+  "2023-09-21_121327": {
+    "role": "val",
+    "scene": "incindiary_grenade|standard|L_to_R",
+    "source_group": "20230921-0014",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695298408160672,
+      1695298472599271
+    ],
+    "original_aris_frames": 956,
+    "reason": "",
+    "original_parent_pairs": 178,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      72,
+      810
+    ]
+  },
+  "2023-09-21_121539": {
+    "role": "train",
+    "scene": "incindiary_grenade|standard|L_to_R",
+    "source_group": "20230921-0014",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695298540166155,
+      1695298607540649
+    ],
+    "original_aris_frames": 963,
+    "reason": "",
+    "original_parent_pairs": 111,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      72,
+      761
+    ]
+  },
+  "2023-09-21_121739": {
+    "role": "train",
+    "scene": "incindiary_grenade|standard|L_to_R",
+    "source_group": "20230921-0014",
+    "source_inferred": true,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695298660209074,
+      1695298731574905
+    ],
+    "original_aris_frames": 1035,
+    "reason": "published_pair_mapping_missing",
+    "original_parent_pairs": 12,
+    "parent_pairs": 0,
+    "parent_retained": 0,
+    "parent_removed": 0,
+    "new_pairs": 0,
+    "selected_pairs": 0,
+    "selected_aris_span": []
+  },
+  "2023-09-21_122337": {
+    "role": "train",
+    "scene": "incindiary_grenade|standard|L_to_R",
+    "source_group": "20230921-0014",
+    "source_inferred": false,
+    "original_research_held_out": true,
+    "frame_time_us": [
+      1695299018152354,
+      1695299082586240
+    ],
+    "original_aris_frames": 918,
+    "reason": "",
+    "original_parent_pairs": 4,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      67,
+      758
+    ]
+  },
+  "2023-09-21_122608": {
+    "role": "train",
+    "scene": "incindiary_grenade|standard|L_to_R",
+    "source_group": "20230921-0014",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695299169159321,
+      1695299233593665
+    ],
+    "original_aris_frames": 953,
+    "reason": "",
+    "original_parent_pairs": 144,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      66,
+      822
+    ]
+  },
+  "2023-09-21_122855": {
+    "role": "train",
+    "scene": "incindiary_grenade|standard|L_to_R",
+    "source_group": "20230921-0014",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695299336162731,
+      1695299399529654
+    ],
+    "original_aris_frames": 945,
+    "reason": "",
+    "original_parent_pairs": 141,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      88,
+      864
+    ]
+  },
+  "2023-09-21_123215": {
+    "role": "train",
+    "scene": "incindiary_grenade|standard|L_to_R",
+    "source_group": "20230921-0014",
+    "source_inferred": true,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695299536170448,
+      1695299613539797
+    ],
+    "original_aris_frames": 1119,
+    "reason": "published_pair_mapping_missing",
+    "original_parent_pairs": 105,
+    "parent_pairs": 0,
+    "parent_retained": 0,
+    "parent_removed": 0,
+    "new_pairs": 0,
+    "selected_pairs": 0,
+    "selected_aris_span": []
+  },
+  "2023-09-21_123500": {
+    "role": "train",
+    "scene": "incindiary_grenade|standard|L_to_R",
+    "source_group": "20230921-0014",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695299701148921,
+      1695299764523236
+    ],
+    "original_aris_frames": 941,
+    "reason": "",
+    "original_parent_pairs": 175,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      77,
+      806
+    ]
+  },
+  "2023-09-21_123841": {
+    "role": "train",
+    "scene": "incindiary_grenade|standard|L_to_R",
+    "source_group": "20230921-0014",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695299922139597,
+      1695299988520737
+    ],
+    "original_aris_frames": 973,
+    "reason": "",
+    "original_parent_pairs": 110,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      103,
+      832
+    ]
+  },
+  "2023-09-21_124039": {
+    "role": "train",
+    "scene": "incindiary_grenade|standard|L_to_R",
+    "source_group": "20230921-0014",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695300040158019,
+      1695300102539852
+    ],
+    "original_aris_frames": 918,
+    "reason": "",
+    "original_parent_pairs": 108,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      81,
+      851
+    ]
+  },
+  "2023-09-21_124241": {
+    "role": "train",
+    "scene": "incindiary_grenade|standard|L_to_R",
+    "source_group": "20230921-0014",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695300162163671,
+      1695300224530386
+    ],
+    "original_aris_frames": 895,
+    "reason": "",
+    "original_parent_pairs": 199,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      70,
+      823
+    ]
+  },
+  "2023-09-21_124440": {
+    "role": "train",
+    "scene": "incindiary_grenade|standard|L_to_R",
+    "source_group": "20230921-0014",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695300281164994,
+      1695300345531418
+    ],
+    "original_aris_frames": 926,
+    "reason": "",
+    "original_parent_pairs": 184,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      67,
+      761
+    ]
+  },
+  "2023-09-21_124735": {
+    "role": "train",
+    "scene": "incindiary_grenade|standard|flyby",
+    "source_group": "20230921-0014",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695300456164011,
+      1695300503530710
+    ],
+    "original_aris_frames": 705,
+    "reason": "",
+    "original_parent_pairs": 83,
+    "parent_pairs": 85,
+    "parent_retained": 85,
+    "parent_removed": 0,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      63,
+      225
+    ]
+  },
+  "2023-09-21_124915": {
+    "role": "train",
+    "scene": "incindiary_grenade|standard|flyby",
+    "source_group": "20230921-0014",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695300556135275,
+      1695300603502099
+    ],
+    "original_aris_frames": 703,
+    "reason": "",
+    "original_parent_pairs": 108,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      62,
+      185
+    ]
+  },
+  "2023-09-21_125048": {
+    "role": "test",
+    "scene": "incindiary_grenade|standard|flyby",
+    "source_group": "20230921-0014",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695300649135424,
+      1695300696569840
+    ],
+    "original_aris_frames": 701,
+    "reason": "",
+    "original_parent_pairs": 110,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      239,
+      393
+    ]
+  },
+  "2023-09-21_125236": {
+    "role": "test",
+    "scene": "incindiary_grenade|standard|flyby",
+    "source_group": "20230921-0014",
+    "source_inferred": false,
+    "original_research_held_out": true,
+    "frame_time_us": [
+      1695300757174268,
+      1695300808546136
+    ],
+    "original_aris_frames": 764,
+    "reason": "",
+    "original_parent_pairs": 2,
+    "parent_pairs": 22,
+    "parent_retained": 22,
+    "parent_removed": 0,
+    "new_pairs": 0,
+    "selected_pairs": 22,
+    "selected_aris_span": [
+      276,
+      400
+    ]
+  },
+  "2023-09-21_125545": {
+    "role": "test",
+    "scene": "incindiary_grenade|standard|L_to_R",
+    "source_group": "20230921-0014",
+    "source_inferred": false,
+    "original_research_held_out": true,
+    "frame_time_us": [
+      1695300946145728,
+      1695301012520065
+    ],
+    "original_aris_frames": 986,
+    "reason": "",
+    "original_parent_pairs": 4,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      100,
+      914
+    ]
+  },
+  "2023-09-21_125924": {
+    "role": "test",
+    "scene": "incindiary_grenade|standard|L_to_R",
+    "source_group": "20230921-0014",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695301165137612,
+      1695301229511151
+    ],
+    "original_aris_frames": 937,
+    "reason": "",
+    "original_parent_pairs": 199,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      69,
+      776
+    ]
+  },
+  "2023-09-21_155609": {
+    "role": "val",
+    "scene": "100lbs_aircraft_bomb|floor|ellipse",
+    "source_group": "20230921-0018",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695311770095293,
+      1695311892473863
+    ],
+    "original_aris_frames": 1763,
+    "reason": "",
+    "original_parent_pairs": 57,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      130,
+      1468
+    ]
+  },
+  "2023-09-21_160146": {
+    "role": "val",
+    "scene": "100lbs_aircraft_bomb|floor|ellipse",
+    "source_group": "20230921-0018",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695312107113549,
+      1695312223492654
+    ],
+    "original_aris_frames": 1674,
+    "reason": "",
+    "original_parent_pairs": 69,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      104,
+      1478
+    ]
+  },
+  "2023-09-21_160551": {
+    "role": "train",
+    "scene": "100lbs_aircraft_bomb|floor|ellipse",
+    "source_group": "20230921-0018",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695312352089954,
+      1695312464470572
+    ],
+    "original_aris_frames": 1597,
+    "reason": "",
+    "original_parent_pairs": 155,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      66,
+      1448
+    ]
+  },
+  "2023-09-21_161916": {
+    "role": "train",
+    "scene": "100lbs_aircraft_bomb|floor|flyby",
+    "source_group": "20230921-0018",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695313157115316,
+      1695313206432683
+    ],
+    "original_aris_frames": 733,
+    "reason": "",
+    "original_parent_pairs": 118,
+    "parent_pairs": 110,
+    "parent_retained": 85,
+    "parent_removed": 25,
+    "new_pairs": 0,
+    "selected_pairs": 85,
+    "selected_aris_span": [
+      52,
+      242
+    ]
+  },
+  "2023-09-21_162055": {
+    "role": "test",
+    "scene": "100lbs_aircraft_bomb|floor|flyby",
+    "source_group": "20230921-0018",
+    "source_inferred": false,
+    "original_research_held_out": false,
+    "frame_time_us": [
+      1695313256124012,
+      1695313307440856
+    ],
+    "original_aris_frames": 758,
+    "reason": "",
+    "original_parent_pairs": 25,
+    "parent_pairs": 46,
+    "parent_retained": 46,
+    "parent_removed": 0,
+    "new_pairs": 0,
+    "selected_pairs": 46,
+    "selected_aris_span": [
+      66,
+      274
+    ]
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "overall": {
+    "n": 1800,
+    "letterbox": 0,
+    "normalized": 487,
+    "camera_center_outside_sonar_content": 1800
+  },
+  "class-1": {
+    "n": 600,
+    "letterbox": 0,
+    "normalized": 13,
+    "camera_center_outside_sonar_content": 600
+  },
+  "2023-09-20_175000": {
+    "n": 70,
+    "letterbox": 0,
+    "normalized": 0,
+    "camera_center_outside_sonar_content": 70
+  },
+  "2023-09-20_175506": {
+    "n": 51,
+    "letterbox": 0,
+    "normalized": 0,
+    "camera_center_outside_sonar_content": 51
+  },
+  "2023-09-20_175703": {
+    "n": 2,
+    "letterbox": 0,
+    "normalized": 0,
+    "camera_center_outside_sonar_content": 2
+  },
+  "2023-09-20_175905": {
+    "n": 65,
+    "letterbox": 0,
+    "normalized": 0,
+    "camera_center_outside_sonar_content": 65
+  },
+  "2023-09-20_180126": {
+    "n": 42,
+    "letterbox": 0,
+    "normalized": 0,
+    "camera_center_outside_sonar_content": 42
+  },
+  "2023-09-20_180506": {
+    "n": 71,
+    "letterbox": 0,
+    "normalized": 0,
+    "camera_center_outside_sonar_content": 71
+  },
+  "2023-09-20_180722": {
+    "n": 68,
+    "letterbox": 0,
+    "normalized": 0,
+    "camera_center_outside_sonar_content": 68
+  },
+  "2023-09-20_181139": {
+    "n": 55,
+    "letterbox": 0,
+    "normalized": 5,
+    "camera_center_outside_sonar_content": 55
+  },
+  "2023-09-20_182317": {
+    "n": 61,
+    "letterbox": 0,
+    "normalized": 0,
+    "camera_center_outside_sonar_content": 61
+  },
+  "class-2": {
+    "n": 600,
+    "letterbox": 0,
+    "normalized": 234,
+    "camera_center_outside_sonar_content": 600
+  },
+  "2023-09-21_102909": {
+    "n": 3,
+    "letterbox": 0,
+    "normalized": 2,
+    "camera_center_outside_sonar_content": 3
+  },
+  "2023-09-21_103140": {
+    "n": 80,
+    "letterbox": 0,
+    "normalized": 56,
+    "camera_center_outside_sonar_content": 80
+  },
+  "2023-09-21_103407": {
+    "n": 3,
+    "letterbox": 0,
+    "normalized": 1,
+    "camera_center_outside_sonar_content": 3
+  },
+  "2023-09-21_103728": {
+    "n": 122,
+    "letterbox": 0,
+    "normalized": 33,
+    "camera_center_outside_sonar_content": 122
+  },
+  "2023-09-21_103927": {
+    "n": 109,
+    "letterbox": 0,
+    "normalized": 32,
+    "camera_center_outside_sonar_content": 109
+  },
+  "2023-09-21_104749": {
+    "n": 73,
+    "letterbox": 0,
+    "normalized": 73,
+    "camera_center_outside_sonar_content": 73
+  },
+  "2023-09-21_105017": {
+    "n": 91,
+    "letterbox": 0,
+    "normalized": 37,
+    "camera_center_outside_sonar_content": 91
+  },
+  "2023-09-21_105230": {
+    "n": 82,
+    "letterbox": 0,
+    "normalized": 0,
+    "camera_center_outside_sonar_content": 82
+  },
+  "2023-09-21_105856": {
+    "n": 13,
+    "letterbox": 0,
+    "normalized": 0,
+    "camera_center_outside_sonar_content": 13
+  },
+  "2023-09-21_110049": {
+    "n": 24,
+    "letterbox": 0,
+    "normalized": 0,
+    "camera_center_outside_sonar_content": 24
+  },
+  "class-3": {
+    "n": 600,
+    "letterbox": 0,
+    "normalized": 240,
+    "camera_center_outside_sonar_content": 600
+  },
+  "2023-09-21_121539": {
+    "n": 45,
+    "letterbox": 0,
+    "normalized": 6,
+    "camera_center_outside_sonar_content": 45
+  },
+  "2023-09-21_121739": {
+    "n": 5,
+    "letterbox": 0,
+    "normalized": 1,
+    "camera_center_outside_sonar_content": 5
+  },
+  "2023-09-21_122337": {
+    "n": 2,
+    "letterbox": 0,
+    "normalized": 0,
+    "camera_center_outside_sonar_content": 2
+  },
+  "2023-09-21_122608": {
+    "n": 58,
+    "letterbox": 0,
+    "normalized": 21,
+    "camera_center_outside_sonar_content": 58
+  },
+  "2023-09-21_122855": {
+    "n": 57,
+    "letterbox": 0,
+    "normalized": 30,
+    "camera_center_outside_sonar_content": 57
+  },
+  "2023-09-21_123215": {
+    "n": 43,
+    "letterbox": 0,
+    "normalized": 23,
+    "camera_center_outside_sonar_content": 43
+  },
+  "2023-09-21_123500": {
+    "n": 70,
+    "letterbox": 0,
+    "normalized": 49,
+    "camera_center_outside_sonar_content": 70
+  },
+  "2023-09-21_123841": {
+    "n": 44,
+    "letterbox": 0,
+    "normalized": 28,
+    "camera_center_outside_sonar_content": 44
+  },
+  "2023-09-21_124039": {
+    "n": 44,
+    "letterbox": 0,
+    "normalized": 30,
+    "camera_center_outside_sonar_content": 44
+  },
+  "2023-09-21_124241": {
+    "n": 80,
+    "letterbox": 0,
+    "normalized": 18,
+    "camera_center_outside_sonar_content": 80
+  },
+  "2023-09-21_124440": {
+    "n": 74,
+    "letterbox": 0,
+    "normalized": 17,
+    "camera_center_outside_sonar_content": 74
+  },
+  "2023-09-21_124735": {
+    "n": 34,
+    "letterbox": 0,
+    "normalized": 5,
+    "camera_center_outside_sonar_content": 34
+  },
+  "2023-09-21_124915": {
+    "n": 44,
+    "letterbox": 0,
+    "normalized": 12,
+    "camera_center_outside_sonar_content": 44
+  },
+  "2023-09-21_160551": {
+    "n": 65,
+    "letterbox": 0,
+    "normalized": 1,
+    "camera_center_outside_sonar_content": 65
+  },
+  "2023-09-21_161916": {
+    "n": 50,
+    "letterbox": 0,
+    "normalized": 7,
+    "camera_center_outside_sonar_content": 50
+  }
+}

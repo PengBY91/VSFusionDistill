@@ -1,0 +1,12 @@
+{
+  "status": "completed",
+  "source": "camera-only replacement quota supplement",
+  "raw_sha256": "4754fc17f04537f3238a56f3132d1668261639e7617bc680eaedd04dbde88bdd",
+  "dataset_sha256": "e67846e51973cc90dd9e0ab3afd9a1bdfc5e143c1aebe7ce96422742e3b71ff7",
+  "coco_sha256": "2a50b1a15e254e7b0f7f8b5ddfff098df47a17545e3c56ffbc0ad31e2f251125",
+  "processed_once": 5,
+  "metrics_sha256": "4637690f309a07b60cb87fa04633f49e6985dda924472ddd9bf5e020c9f62db7",
+  "predictions_sha256": "d1d575609797312338d43be5afd9f0fd64297ad0817a730a94de69bde7d06e27",
+  "torch": "2.7.1+cu128",
+  "cuda": "12.8"
+}

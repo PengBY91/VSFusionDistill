@@ -1,0 +1,8 @@
+{
+  "kind": "ema",
+  "epoch": 2,
+  "parent_sha256": "23a39983619dbc00c5748a4814d1e9ff520734816602bce2f194c20fce2db084",
+  "verified_against_live_models": true,
+  "ema_sha256": "186894b780eadc5f7b1e9660b954218049a47af4823337cfd13fb74975331426",
+  "raw_sha256": "6452b47a480b2938183b6bf0b19b0febf01be95ba7925d4132da5e8bf41c8385"
+}

@@ -1,0 +1,14 @@
+{
+  "remote": "/root/wzl/sonar-2655-combinations",
+  "task": "UXOSonar2655Combinations",
+  "payload_sha256": {
+    "scripts/run_sonar_teacher_cmold_2655.py": "45a951d0a34dbef67486e49b6af43ab122e1e5effca841ee572aa8c7d76cb5a8",
+    "scripts/sonar_2655_combinations_runtime.py": "8995bdfd552c967103bfffdc52be136a19e6ab9495e7036ae526ff181e074ccb",
+    "scripts/evaluate_sonar_test885.py": "c8f032ed19a8674b12c2970ecbbd95f9edfe143e3a666ba83096abd23bebdb28",
+    "scripts/train_sonar_2655_fusion_teacher.py": "4ca7b2d05d26e8bcc4adde9d0f4038ed5437545d52cb296188f5b8d77bd73ea0",
+    "scripts/run_sonar_2655_combinations_queue.py": "c9a3bc91de62008e136ed062714a3e2cabc109e3c315083aba177055c806badb",
+    "scripts/evaluate_sonar_2655_pair_fusion.py": "a695311b10594920618969d38b8daa10d6f808f0f649a151452edbdeccea1463",
+    "protocol.md": "7d4ce2a1047d92cb650d2191353f65a0a829404d727c9367e304f6194b76d5ad",
+    "run.sh": "b4fae6dd90295f3838301b70e92792e5d47a819f3fdff6753365db196c75c480"
+  }
+}

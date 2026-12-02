@@ -1,0 +1,167 @@
+{
+  "parent": "DataSet/paired_scene_coverage_compact/recording-repartition/recording-pairs-cap85",
+  "parent_input_sha256": {
+    "recordings.json": "d6761d482b429e5468c20395686c1cf4f8de14b07d509dbf225e90efd1f33c18",
+    "pairs.jsonl": "965862295a6be8ca9442d253539380734c0b42814dec8c5248b9cef201e73707",
+    "train.txt": "f37de5e4f0b80b4a79b405be2ccb160e4e6a9fed1560b779df3ebf77c9a90280",
+    "val.txt": "16707abf30c9e5b14c3db1b13cb250a74a5cbf0e205390191f9b256cbff19b1e",
+    "test.txt": "522f778d5abc314a6eda657efcd7140b05db820e507bc64a6c471eaf0b12878f",
+    "camera_train_coco.json": "0171df8820ac69f026fb6dfb88994e24b3e82b954ba7ee539be97118f59621ba",
+    "sonar_train_coco.json": "1daf0521d1b885fa1862a11fcea14068e75ec37d8b33df6cb6df577e3f35a8fa",
+    "camera_val_coco.json": "b9859c795959df53e2fffa869b15e8ad63a057463f7b688043e4b287894d02b0",
+    "sonar_val_coco.json": "f7548b903296e7e8b69cef3b7c76592221c7a8c781b5739a5d0e279d5a1ceaad",
+    "camera_test_coco.json": "b2a7dce69fe86613e7dc81739ec4122802cbe91e24d5fcf2e19c15c19e839690",
+    "sonar_test_coco.json": "a6336c2c4ba50261b562fa129e758b97dde6eeee6dbc1b4f4bdf88fa662d9cc4",
+    "freeze.json": "f3b6ac715b190641c1d8e1b2eb4140c261bc34a03536a1466715ce2f09faa2ec"
+  },
+  "split_pair_targets": {
+    "train": 2655,
+    "val": 885,
+    "test": 885
+  },
+  "maximum_pairs_per_recording": 85,
+  "roles": {
+    "train": {
+      "pairs": 2655,
+      "recordings": 32,
+      "scenes": {
+        "100lbs_aircraft_bomb|standard|L_to_R": [
+          "2023-09-20_175000",
+          "2023-09-20_175506",
+          "2023-09-20_175703",
+          "2023-09-20_175905",
+          "2023-09-20_180126",
+          "2023-09-20_180506",
+          "2023-09-20_180722",
+          "2023-09-20_181139"
+        ],
+        "100lbs_aircraft_bomb|standard|flyby": [
+          "2023-09-20_182317"
+        ],
+        "mortar_shell|standard|L_to_R": [
+          "2023-09-21_102909",
+          "2023-09-21_103140",
+          "2023-09-21_103407",
+          "2023-09-21_103728",
+          "2023-09-21_103927",
+          "2023-09-21_104749",
+          "2023-09-21_105017",
+          "2023-09-21_105230"
+        ],
+        "mortar_shell|standard|flyby": [
+          "2023-09-21_105856",
+          "2023-09-21_110049"
+        ],
+        "incindiary_grenade|standard|L_to_R": [
+          "2023-09-21_121539",
+          "2023-09-21_122337",
+          "2023-09-21_122608",
+          "2023-09-21_122855",
+          "2023-09-21_123500",
+          "2023-09-21_123841",
+          "2023-09-21_124039",
+          "2023-09-21_124241",
+          "2023-09-21_124440"
+        ],
+        "incindiary_grenade|standard|flyby": [
+          "2023-09-21_124735",
+          "2023-09-21_124915"
+        ],
+        "100lbs_aircraft_bomb|floor|ellipse": [
+          "2023-09-21_160551"
+        ],
+        "100lbs_aircraft_bomb|floor|flyby": [
+          "2023-09-21_161916"
+        ]
+      },
+      "new_pairs": 0,
+      "classes": {
+        "100lbs_aircraft_bomb": 935,
+        "mortar_shell": 785,
+        "incindiary_grenade": 935
+      }
+    },
+    "val": {
+      "pairs": 885,
+      "recordings": 11,
+      "scenes": {
+        "100lbs_aircraft_bomb|standard|L_to_R": [
+          "2023-09-20_171105",
+          "2023-09-20_172513",
+          "2023-09-20_172851"
+        ],
+        "mortar_shell|standard|L_to_R": [
+          "2023-09-21_101416",
+          "2023-09-21_101622"
+        ],
+        "incindiary_grenade|standard|L_to_R": [
+          "2023-09-21_120653",
+          "2023-09-21_120912",
+          "2023-09-21_121124",
+          "2023-09-21_121327"
+        ],
+        "100lbs_aircraft_bomb|floor|ellipse": [
+          "2023-09-21_155609",
+          "2023-09-21_160146"
+        ]
+      },
+      "new_pairs": 0,
+      "classes": {
+        "100lbs_aircraft_bomb": 402,
+        "mortar_shell": 161,
+        "incindiary_grenade": 322
+      }
+    },
+    "test": {
+      "pairs": 885,
+      "recordings": 13,
+      "scenes": {
+        "100lbs_aircraft_bomb|standard|L_to_R": [
+          "2023-09-20_173615",
+          "2023-09-20_174200",
+          "2023-09-20_174439",
+          "2023-09-20_174711"
+        ],
+        "mortar_shell|standard|L_to_R": [
+          "2023-09-21_101840",
+          "2023-09-21_102106",
+          "2023-09-21_102500",
+          "2023-09-21_102700"
+        ],
+        "incindiary_grenade|standard|flyby": [
+          "2023-09-21_125048",
+          "2023-09-21_125236"
+        ],
+        "incindiary_grenade|standard|L_to_R": [
+          "2023-09-21_125545",
+          "2023-09-21_125924"
+        ],
+        "100lbs_aircraft_bomb|floor|flyby": [
+          "2023-09-21_162055"
+        ]
+      },
+      "new_pairs": 0,
+      "classes": {
+        "100lbs_aircraft_bomb": 343,
+        "mortar_shell": 297,
+        "incindiary_grenade": 245
+      }
+    }
+  },
+  "builder_sha256": "ee3c6b330090f0f49c3a16ee05aad326dfce9c8f8aaf4c639015215aa6140b66",
+  "selection": "nearest_to_evenly_spaced_aris_frame_numbers_with_endpoints",
+  "manifest_sha256": {
+    "camera_test_coco.json": "2da914e6f88b3626e2e354fc4fa9bbba698c83e9cb8b881e2aec16e1be720bec",
+    "camera_train_coco.json": "0171df8820ac69f026fb6dfb88994e24b3e82b954ba7ee539be97118f59621ba",
+    "camera_val_coco.json": "58b8bf9c8e5244342785645a16d471e406c532b46a60f4abb88eac45c6b6216c",
+    "pairs.jsonl": "ff592e2fb19ea839ab554793d953123808e06c1df8add1bf2f6622d4181ffd4a",
+    "recordings.csv": "de1febdc9084ef2e6cf7c831084a9d66cf3c131b68213fe6a71456b847d52790",
+    "recordings.json": "02ce059841bf697d919ebb98e7c47155bbe646153bc26986ecf8e8360d248b9f",
+    "sonar_test_coco.json": "52e3c4b49048ca515c3c3b3c49f5a9edd5524d198b264162ea7dcae9024cca97",
+    "sonar_train_coco.json": "1daf0521d1b885fa1862a11fcea14068e75ec37d8b33df6cb6df577e3f35a8fa",
+    "sonar_val_coco.json": "b68d55f6fa29b491f981a2860c93904b2cb6c8b8d4c9348a71896060fe70034d",
+    "test.txt": "402f3a748bee4f7dca40293b7bcfa2264e70b789f9e7433bfe5fc143fad64b5c",
+    "train.txt": "f37de5e4f0b80b4a79b405be2ccb160e4e6a9fed1560b779df3ebf77c9a90280",
+    "val.txt": "17c70dcc17f5b2ae7e290763ca1b68628f01856f4757bfb9996b8cb109ffdbf7"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "source": "Archived actual raw predictions scored again to add AP90 and AP95",
+  "inputs_sha256": {
+    "camera-test-coco.json": "72e5774a341cfbfecd0085c9bedb4732b29df3388e3f0f59231986c5b4aeee17",
+    "predictions.json": "04d275f926ab419daf47bfd6ff96415297b1dadb637e363395ed61c23db8142d",
+    "metrics.json": "4186cfd9f01a6095475dd32487126f9d7b85985c8f85ec44b846ed6a0d0750a6"
+  }
+}

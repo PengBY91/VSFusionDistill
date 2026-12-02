@@ -1,0 +1,15 @@
+{
+  "size": 640,
+  "input_sha256": {
+    "/home/ty/recording-paper-scale/benchmark-c2d7f53106/data/camera-train-dataset.json": "ef41138f9f7370edcaec6a784a70442576ea81a54d3e25c5d858f1385881ff31",
+    "/home/ty/recording-paper-scale/benchmark-c2d7f53106/data/camera-val-dataset.json": "60580e61b480ef2c88b9918895817e0f30af27d0aee13bcd85bac2ed24b23172",
+    "/home/ty/recording-paper-scale/benchmark-c2d7f53106/data/camera-val-coco.json": "168233c10dfa8c8dbba251dff51f74a4a02bdf021203b7871319ccbeed6865b3",
+    "/mnt/d/agent_workspace/\u6c34\u4e0b/\u58f0\u5450\u76ee\u6807\u68c0\u6d4b_workflow/runs/recording-repartition-5890/camera-localization-followup/affine/monitor_val_actual_raw_epoch002/predictions.json": "99ee054841448a8f10cd2ef146f8e58c691840ffbeab27b07530298508b285f9",
+    "/mnt/d/agent_workspace/\u6c34\u4e0b/\u58f0\u5450\u76ee\u6807\u68c0\u6d4b_workflow/runs/recording-repartition-5890/camera-localization-followup/affine/raw.pth": "56de2daf5f8398b4b720f7dc1a3edd2bcb6691e02428b8a914977c31b40271cf"
+  },
+  "config_sha256": "db4ebe83d1da3f6bfed364628832d79227fab7db278bf147e0ed6cbc858b3042",
+  "steps": 450,
+  "seed": 0,
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "trainable_parameters": 3990552
+}

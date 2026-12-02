@@ -1,0 +1,60 @@
+{
+  "device": "cpu",
+  "torch_version": "2.1.2+cpu",
+  "cuda": null,
+  "compiled_cuda_available": false,
+  "raw_sha256": "51cffed4fd85670567ed5dd2fbd9ad4c8aa15ce72488b24b6f28216b1d986462",
+  "config_sha256": "0a6868a57c0f3b5db3a1f6bd24e785187752d31b15fea66d38a134d791d6166a",
+  "sampled_frames_sha256": "cdfddd56f034b5214e5395cd5346eb3b94b8bee8906cac5b6953e81d277100ec",
+  "results": {
+    "640": {
+      "max_bbox_roundtrip_error_px": 0.0,
+      "checked_frames": 144,
+      "max_model_prediction_rescale_error_px": 0.0,
+      "inference_batch_size": 3,
+      "inference_predictions": {
+        "2023-09-21_101416_0112": 1,
+        "2023-09-21_120912_0259": 2,
+        "2023-09-21_155609_0299": 1
+      },
+      "train_forward_batch_size": 3,
+      "train_forward_samples": [
+        "2023-09-20_175000_0137",
+        "2023-09-21_103728_0125",
+        "2023-09-21_124241_0184"
+      ],
+      "finite_train_forward_losses": {
+        "camera/loss_cls": 0.044257037341594696,
+        "camera/loss_bbox": 0.07433488965034485,
+        "camera/loss_obj": 0.0036009312607347965
+      },
+      "elapsed_seconds": 1.408936932013603,
+      "peak_allocated_cuda_bytes": null
+    },
+    "960": {
+      "max_bbox_roundtrip_error_px": 0.0,
+      "checked_frames": 144,
+      "max_model_prediction_rescale_error_px": 0.0,
+      "inference_batch_size": 3,
+      "inference_predictions": {
+        "2023-09-21_101416_0112": 9,
+        "2023-09-21_120912_0259": 12,
+        "2023-09-21_155609_0299": 11
+      },
+      "train_forward_batch_size": 3,
+      "train_forward_samples": [
+        "2023-09-20_175000_0137",
+        "2023-09-21_103728_0125",
+        "2023-09-21_124241_0184"
+      ],
+      "finite_train_forward_losses": {
+        "camera/loss_cls": 0.6522760987281799,
+        "camera/loss_bbox": 1.2370649576187134,
+        "camera/loss_obj": 28.544227600097656
+      },
+      "elapsed_seconds": 3.2403487149858847,
+      "peak_allocated_cuda_bytes": null
+    }
+  },
+  "optimizer_updates": 0
+}

@@ -1,0 +1,90 @@
+{
+  "status": "completed",
+  "mode": "train",
+  "identity": {
+    "manifest_sha256": "ec4b6fd4b0181e6fe5ac017786330529ee9bbb31014f6d12f3637940857c0bea",
+    "source_sha256": "5b0fd2d633bd2e8f319b88118ae56116a3893f42a2f2e607663cb8732895d0e0",
+    "initialization_sha256": "eaab1cad97fa5f3b404db01e75e7cd7931b6d81a21b4c0fbee7be4eefea11488",
+    "gpu": "NVIDIA GeForce RTX 5090 D v2",
+    "seed": 0,
+    "torch": "2.7.1+cu128",
+    "cuda": "12.8",
+    "test_content_read": false
+  },
+  "completed_epochs": 50,
+  "val": {
+    "10": {
+      "pooled": {
+        "mAP": 0.7887145830192035,
+        "AP50": 0.9665703499697864,
+        "AP75": 0.8765409190307696,
+        "APsmall": -1.0,
+        "APmedium": 0.5136645619449163,
+        "APlarge": 0.8003938040827011,
+        "AR1": 0.8075,
+        "AR10": 0.8086666666666668,
+        "AR100": 0.8086666666666668,
+        "ARsmall": -1.0,
+        "ARmedium": 0.5171428571428571,
+        "ARlarge": 0.8214759129759129,
+        "AP90": 0.536418692281788,
+        "AP95": 0.12822595923420568
+      },
+      "per_class": {
+        "100lbs_aircraft_bomb": 0.842024945782386,
+        "mortar_shell": 0.8541825144372232,
+        "incindiary_grenade": 0.6699362888380012
+      }
+    },
+    "20": {
+      "pooled": {
+        "mAP": 0.7669320516499721,
+        "AP50": 0.9546698268450954,
+        "AP75": 0.9107608714037227,
+        "APsmall": -1.0,
+        "APmedium": 0.5816470908673879,
+        "APlarge": 0.7706233058363745,
+        "AR1": 0.7963333333333332,
+        "AR10": 0.7964999999999999,
+        "AR100": 0.7964999999999999,
+        "ARsmall": -1.0,
+        "ARmedium": 0.5957142857142858,
+        "ARlarge": 0.8023881118881118,
+        "AP90": 0.3877567433322249,
+        "AP95": 0.071423840322384
+      },
+      "per_class": {
+        "100lbs_aircraft_bomb": 0.7763228999173228,
+        "mortar_shell": 0.8422651510993706,
+        "incindiary_grenade": 0.6822081039332232
+      }
+    },
+    "50": {
+      "pooled": {
+        "mAP": 0.82657321476115,
+        "AP50": 0.959894297773072,
+        "AP75": 0.9089704407985657,
+        "APsmall": -1.0,
+        "APmedium": 0.609439303260429,
+        "APlarge": 0.8333035753270427,
+        "AR1": 0.8550000000000001,
+        "AR10": 0.8550000000000001,
+        "AR100": 0.8550000000000001,
+        "ARsmall": -1.0,
+        "ARmedium": 0.6171428571428571,
+        "ARlarge": 0.8622439782439779,
+        "AP90": 0.6257277485306414,
+        "AP95": 0.2651258499247852
+      },
+      "per_class": {
+        "100lbs_aircraft_bomb": 0.8604419881343691,
+        "mortar_shell": 0.8982096100000561,
+        "incindiary_grenade": 0.7210680461490244
+      }
+    }
+  },
+  "updates": 11250,
+  "checkpoint_sha256": "231d15c174bc0d20d5f7ccfe7cb3ce6de50c4efa8976cfa8292eaf30b5687c75",
+  "raw_sha256": "fa06895f499a1ce7eb68e2ed5c9d9b4243dd2068c9dcb872a2669bc3d93b43f3",
+  "camera_gate_passed": false
+}

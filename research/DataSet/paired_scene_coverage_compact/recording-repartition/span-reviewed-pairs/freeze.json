@@ -1,0 +1,220 @@
+{
+  "parent": "DataSet/paired_scene_coverage_compact/recording-repartition",
+  "parent_input_sha256": {
+    "freeze.json": "82753b117cbc0b32f34f95d8696467005188fa0b4ddd159fb9c11afd43568599",
+    "verification.json": "218750aa990633411c7ff34002469a28c88ec069e8ecdbcdb97cdb43e5acc07b",
+    "recordings.json": "540bbe56825ee704768b8bf368ffce1148c11520c7a26bcfb8872d17f52d015f",
+    "train.txt": "54809d3db6de00d11acb50a3e52425e0791472df147c3f30c7c5e11c109728f0",
+    "camera_train_coco.json": "ebac8fb41a626325df5c6d54bc91293bd85ce9e61e17ced96ed19d5c58b42531",
+    "sonar_train_coco.json": "e2070930dfcbbe562c78d1eb2826722941a67b9221a74df7f9f38d5ddab92380",
+    "val.txt": "789a186c5b88b70346855a6023a57fed0d7fb8d60d67875f234402c51385e38a",
+    "camera_val_coco.json": "7cb122fcb5a76ba2b6ee3b75bff356874080e4f067bda3b43834eab8f3f597c9",
+    "sonar_val_coco.json": "f95518bac67cc72a453a0d38f14083c5b8f19e37263ef595e59489db4330778e",
+    "test.txt": "0162e71eb4375d69dac28e46e3dd86e48be9a2b2046acdebbed1b03aeb0ac968",
+    "camera_test_coco.json": "eeb1736f9b26c5d88fe94d8501b0d5eaba91b3b8496ee6f35944d5a9671dbe1c",
+    "sonar_test_coco.json": "20a21b05684e9fccc117a627ed9d43ea964650cb4caad4901d370a7ab14420b2"
+  },
+  "retained_from_manifest_sha256": "cffb5de69f226252764750cab545697e1d1b54ae44476b04daae090541434b92",
+  "prior_members_retained": {
+    "train": 2465,
+    "val": 735,
+    "test": 693
+  },
+  "maximum_pairs_per_recording": 110,
+  "roles": {
+    "train": {
+      "pairs": 3027,
+      "recordings": 32,
+      "scenes": {
+        "100lbs_aircraft_bomb|standard|L_to_R": [
+          "2023-09-20_175000",
+          "2023-09-20_175506",
+          "2023-09-20_175703",
+          "2023-09-20_175905",
+          "2023-09-20_180126",
+          "2023-09-20_180506",
+          "2023-09-20_180722",
+          "2023-09-20_181139"
+        ],
+        "100lbs_aircraft_bomb|standard|flyby": [
+          "2023-09-20_182317"
+        ],
+        "mortar_shell|standard|L_to_R": [
+          "2023-09-21_102909",
+          "2023-09-21_103140",
+          "2023-09-21_103407",
+          "2023-09-21_103728",
+          "2023-09-21_103927",
+          "2023-09-21_104749",
+          "2023-09-21_105017",
+          "2023-09-21_105230"
+        ],
+        "mortar_shell|standard|flyby": [
+          "2023-09-21_105856",
+          "2023-09-21_110049"
+        ],
+        "incindiary_grenade|standard|L_to_R": [
+          "2023-09-21_121539",
+          "2023-09-21_122337",
+          "2023-09-21_122608",
+          "2023-09-21_122855",
+          "2023-09-21_123500",
+          "2023-09-21_123841",
+          "2023-09-21_124039",
+          "2023-09-21_124241",
+          "2023-09-21_124440"
+        ],
+        "incindiary_grenade|standard|flyby": [
+          "2023-09-21_124735",
+          "2023-09-21_124915"
+        ],
+        "100lbs_aircraft_bomb|floor|ellipse": [
+          "2023-09-21_160551"
+        ],
+        "100lbs_aircraft_bomb|floor|flyby": [
+          "2023-09-21_161916"
+        ]
+      },
+      "new_pairs": 134,
+      "classes": {
+        "100lbs_aircraft_bomb": 1130,
+        "mortar_shell": 800,
+        "incindiary_grenade": 1097
+      }
+    },
+    "val": {
+      "pairs": 859,
+      "recordings": 11,
+      "scenes": {
+        "100lbs_aircraft_bomb|standard|L_to_R": [
+          "2023-09-20_171105",
+          "2023-09-20_172513",
+          "2023-09-20_172851"
+        ],
+        "mortar_shell|standard|L_to_R": [
+          "2023-09-21_101416",
+          "2023-09-21_101622"
+        ],
+        "incindiary_grenade|standard|L_to_R": [
+          "2023-09-21_120653",
+          "2023-09-21_120912",
+          "2023-09-21_121124",
+          "2023-09-21_121327"
+        ],
+        "100lbs_aircraft_bomb|floor|ellipse": [
+          "2023-09-21_155609",
+          "2023-09-21_160146"
+        ]
+      },
+      "new_pairs": 48,
+      "classes": {
+        "100lbs_aircraft_bomb": 292,
+        "mortar_shell": 220,
+        "incindiary_grenade": 347
+      }
+    },
+    "test": {
+      "pairs": 901,
+      "recordings": 13,
+      "scenes": {
+        "100lbs_aircraft_bomb|standard|L_to_R": [
+          "2023-09-20_173615",
+          "2023-09-20_174200",
+          "2023-09-20_174439",
+          "2023-09-20_174711"
+        ],
+        "mortar_shell|standard|L_to_R": [
+          "2023-09-21_101840",
+          "2023-09-21_102106",
+          "2023-09-21_102500",
+          "2023-09-21_102700"
+        ],
+        "incindiary_grenade|standard|flyby": [
+          "2023-09-21_125048",
+          "2023-09-21_125236"
+        ],
+        "incindiary_grenade|standard|L_to_R": [
+          "2023-09-21_125545",
+          "2023-09-21_125924"
+        ],
+        "100lbs_aircraft_bomb|floor|flyby": [
+          "2023-09-21_162055"
+        ]
+      },
+      "new_pairs": 160,
+      "classes": {
+        "100lbs_aircraft_bomb": 360,
+        "mortar_shell": 273,
+        "incindiary_grenade": 268
+      }
+    }
+  },
+  "builder_sha256": "4228b30710dc0cabf790687ff81ca3f33933bd81dd13fa149e40bfe63430c478",
+  "manifest_sha256": {
+    "camera_test_coco.json": "a925a2ede224082f1aa72bb7fa4a26952197fcedc04a2a084ed37a9b794edde2",
+    "camera_train_coco.json": "d2897809b80aab35561384addcffd79c32d0e7b49a0ae87789112cb66e7f64a5",
+    "camera_val_coco.json": "fb26238db79db932be3c78b911a4f9a41f31a1b0f60b86d6702886cc8d48812e",
+    "pairs.jsonl": "9e346150318695eb69c02bff062ed6b09cfc76c7866f083db9cbb4c10fee0107",
+    "recordings.csv": "f8bf5a5af6d4eab93285f2ffe8ceed9f7a0f83da159d90f709a2d63c9f2b223b",
+    "recordings.json": "9acf4cac54fb796d0a43e7a9f9a54c21cc63acdb53ad2f7b40c2446cdc8b0d1e",
+    "review/candidates.json": "78cfd02b92065ea2d89ae7f08a3b640e1eca55e0c3c78e5834bb17158fd5a971",
+    "review/independent-camera-decodes.json": "b4c337677830571f9c4372113f76a615b15fa617ee2973431fee623c31ae9490",
+    "review/review-decisions.json": "3bd0c52576f05315220f260b91b25736de55e6ffdeddf51c2a506df6d6abaa88",
+    "review/sheets/2023-09-20_172513-1.jpg": "1e96cdbf5b04e99a492b77bb023a75dbfd945a0d20ec126b956ee718aa063da5",
+    "review/sheets/2023-09-20_172513-initial.jpg": "128b3d672a39ae43d7155cd9b6efcda06970dbb927c28d39110a74f34dd2fbd4",
+    "review/sheets/2023-09-20_172851-1.jpg": "3ef9abd39bd582028cf2cef41089e94e7b948f0e637a46e61e4526ab86ab73f2",
+    "review/sheets/2023-09-20_172851-initial.jpg": "888d8faf50c5f45960185bd5f5f0a2ecfe921a1b77c3204982dd9a151a01a4c7",
+    "review/sheets/2023-09-20_173615-1.jpg": "8191e4977acd3d5dda89848de9aaf842f45fd988689f07fa6daa487977cd1651",
+    "review/sheets/2023-09-20_173615-2.jpg": "f32d474a98fe5798a7a368c64f79f517fec4a3380da9ff050b4ca0e190ccc55d",
+    "review/sheets/2023-09-20_173615-initial.jpg": "47f3a4662ce0539ff2c8cfd1a48650ce11d23197d25e2dcba3a69a3cc0dd9f1f",
+    "review/sheets/2023-09-20_174711-1.jpg": "5b28177f682b563299ae64d70f3c73e66589a07d1c50be5c04e12b52b95a039f",
+    "review/sheets/2023-09-20_174711-initial.jpg": "fd9c25b8246a2bb2828980e8bc0acf5cc379c193db0f12834a454fe6e2991ff3",
+    "review/sheets/2023-09-20_175703-1.jpg": "dff971b65332b79dfce1782ad20c81265a6153619d004e843c1306c98ffd0af5",
+    "review/sheets/2023-09-20_175703-2.jpg": "8d171ea9c1f0b40ff996046aff8a65eff9a31741a171e650343c7ff482dafde8",
+    "review/sheets/2023-09-20_175703-initial.jpg": "a282b18859265d06427ebf3f3381ce66c767171fa0679623ed4f591eb501b392",
+    "review/sheets/2023-09-21_102106-1.jpg": "be6d2e8a73e02c171b90b4eef30e8dda24636ff9261016026682419381e934a0",
+    "review/sheets/2023-09-21_102106-initial.jpg": "5683337abddcc5de21eeb791470c14dbb530a21354066bf7fe4a772b1efd37e0",
+    "review/sheets/2023-09-21_102700-1.jpg": "fcfa2791caa17543fc8341c5f1947a793d8cd1de06f8f0002d9dcc6d49e6509d",
+    "review/sheets/2023-09-21_102700-initial.jpg": "c4cf7ca9c8701503ac7993c532369dea827985015d7437dc374630cfdbfaa548",
+    "review/sheets/2023-09-21_102909-1.jpg": "f73ab6a18da0ab9d63fe023f5a41eb4247885d704d9ba1fe4ab3ca59d63e05ca",
+    "review/sheets/2023-09-21_102909-initial.jpg": "d955de2eb0ff7fe49764a61957bceb516d3bbaa86404a9c98b8fd8978ca4f1e0",
+    "review/sheets/2023-09-21_103407-1.jpg": "36069519805238610a327e541dd9f1ebfc3b84c880c21bd2c501d04ec1b3ac2e",
+    "review/sheets/2023-09-21_103407-initial.jpg": "188a634ad97cad4e2ebe8bea608b4b7c94bffc714ed84f1d8e51358dcf2ce507",
+    "review/sheets/2023-09-21_105856-1.jpg": "5e4942721957552d0631da65c727c8146bfbd086362207c72cab3fa1185ec4c9",
+    "review/sheets/2023-09-21_105856-initial.jpg": "9544badf1aa4d4f68c440c8a91cb7a34d40b4609d042b450c70db46d1756b6d5",
+    "review/sheets/2023-09-21_110049-1.jpg": "6e469655f14d1d7102d1221572ce89e6acde0953cc4301897fe44d1ab48eff24",
+    "review/sheets/2023-09-21_110049-initial.jpg": "7f7cb61d0ba2f57367b99cc0d5d052bdfa176dfe4ba6ad6417448e86b7344ce9",
+    "review/sheets/2023-09-21_122337-1.jpg": "7c714f3f4ac3f57c34971c0bd09dab13ce776177728833b5772310cf1faac254",
+    "review/sheets/2023-09-21_122337-initial.jpg": "489ddd47b98ff85d94b47dc9fd529deb193d34fa2f15c046da69db6a207fd5d4",
+    "review/sheets/2023-09-21_125236-1.jpg": "61b3d5b51fc22d242a162e9acf3734954d30c2040c34f03b237b66c60627d913",
+    "review/sheets/2023-09-21_125236-initial.jpg": "f9121c9492c4624e979d9e206934e39c35769e767a91bf29447327c4b9c4baa7",
+    "review/sheets/2023-09-21_125545-1.jpg": "24738f0f2c517ec0b3f5263331a1209b18a2c0cedad68a76ba206c6d899ec3d1",
+    "review/sheets/2023-09-21_125545-initial.jpg": "e6993b0869668266d2318f85ff6feda90a8a7dff53784986aa1c42f60f75cbb3",
+    "review/sheets/2023-09-21_162055-1.jpg": "244b86a900d87b7cb13f7e5b99a287f2945ec86405df866ea0ea4b9882cd182a",
+    "review/sheets/2023-09-21_162055-initial.jpg": "312a3bbbf045d703212faf12fd3bd9fa74e50454b808cc6ff87a3d98beafa205",
+    "review/span-selection.json": "920a0cc203a7b7cb7889ffa805fac94c54b9ba28c4a162db7d8a1e431e1d5cde",
+    "review/span-survey.json": "0851e557f27216a6b229c40dbebb3ca50abad53baecf501f3f84860c1ad4e1ea",
+    "review/span-topup-decisions.json": "b5faf155b7507231e66bbf95e10c3268a0dc5c3f823cd214498c89678eb0438d",
+    "review/spans/2023-09-20_172513.jpg": "d1f619f643e90942caec8dba3b5aa3a2c93481ac06cf395dd14eb1888b190d38",
+    "review/spans/2023-09-20_172851.jpg": "b631e926ff3939bcc6cf02f81d87fb9c840e5c11ffda959609535306ab506bdd",
+    "review/spans/2023-09-20_173615.jpg": "67ded4bed677a6fa8ff7c6be1e76f837b792e6d8762b7b2a6a830d147cad1086",
+    "review/spans/2023-09-20_174711.jpg": "5ca28b49a052ac8daf30108eb0c35532c9ba9778e19b4b05349aecb41a709f13",
+    "review/spans/2023-09-20_175703.jpg": "8a2d16cf3322b22366c284f95ac13532a28149f8f77c275bbe29d8a7aca6291d",
+    "review/spans/2023-09-21_102106.jpg": "b39ac769b22ae1a1ed4399640c2927e1346aa6e76e5748c3add7cc3297da514e",
+    "review/spans/2023-09-21_102700.jpg": "e8e83f0586e1ece1f5caf2cdc2d2205f50b600b3cba650a54620cc7b6a07b35d",
+    "review/spans/2023-09-21_102909.jpg": "82feca22a66e7ac1efb84b62563e3a594fab739f22cd0336087a38213aaf8088",
+    "review/spans/2023-09-21_103407.jpg": "e792b4089757af0cf0df1af6dfb3bcc2b58e7f4a61ac84ef63423b79125329ad",
+    "review/spans/2023-09-21_105856.jpg": "83db2c5b91f39fc1dfe18cba2089a8e6b8b73e018d86568e684a6fd846dd905f",
+    "review/spans/2023-09-21_110049.jpg": "05cee9defe9c16ff4fce3e57a0b8631f092429b0ea60374ff08a33a9f2e4bc35",
+    "review/spans/2023-09-21_122337.jpg": "bb2b0dafc28b3651615b71d8939603352c4e5151620f67d1cff8e95ffeda71e2",
+    "review/spans/2023-09-21_125236.jpg": "67c3283638d492c7ed6438520c14c081980441e9b034c2337600accfbd0e3fab",
+    "review/spans/2023-09-21_125545.jpg": "ce19e0ae75149d184e0a2c77b497efa2dd64dd06cf8522a94755af6b76c9c25b",
+    "review/spans/2023-09-21_162055.jpg": "5085e9e8adacdeaf6965c83f234b35fc6c3ad6a584c546bb1d667d23d3561da4",
+    "sonar_test_coco.json": "ad481a2b70037c1d470960e6d0fc8e227f75df6a52e24266c2e9992a71591213",
+    "sonar_train_coco.json": "30aa9ce5cac2d94a0640a5e73373b509fa857ff9d543c4611c102783fb6258c8",
+    "sonar_val_coco.json": "0da34d38787b748b773261e152c30e862daba18d3739aacfa913362be3a2685c",
+    "test.txt": "bb2ee7c56c47f4c76594673f88092f346055160dcd6d09e6624312f5d11104f0",
+    "train.txt": "b42b75d35bd1a5e134afdbb24aa53f848ef55eaaf2cb3f45d11a1a0c3635c283",
+    "val.txt": "62aa5e60348927cb1e752a97c72ae3feeec2913ef646fa5ded4a50ae97bb0411"
+  }
+}

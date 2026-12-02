@@ -1,0 +1,5321 @@
+{
+  "val_gt_sha256": "168233c10dfa8c8dbba251dff51f74a4a02bdf021203b7871319ccbeed6865b3",
+  "config_sha256": "db4ebe83d1da3f6bfed364628832d79227fab7db278bf147e0ed6cbc858b3042",
+  "raw_sha256": "56de2daf5f8398b4b720f7dc1a3edd2bcb6691e02428b8a914977c31b40271cf",
+  "archived_predictions_sha256": "99ee054841448a8f10cd2ef146f8e58c691840ffbeab27b07530298508b285f9",
+  "frames": [
+    {
+      "sample": "2023-09-21_120653_0340",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9534586668014526,
+        "decoded_correct_label": 0.9534586668014526,
+        "correct_label_score_001": 0.9366016387939453,
+        "after_nms": 0.9353798031806946
+      },
+      "archived": 0.9353859127148696
+    },
+    {
+      "sample": "2023-09-21_120653_0345",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9443241357803345,
+        "decoded_correct_label": 0.9443241357803345,
+        "correct_label_score_001": 0.9443241357803345,
+        "after_nms": 0.9415990114212036
+      },
+      "archived": 0.9416823402819602
+    },
+    {
+      "sample": "2023-09-21_120653_0350",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.925774335861206,
+        "decoded_correct_label": 0.925774335861206,
+        "correct_label_score_001": 0.925774335861206,
+        "after_nms": 0.925774335861206
+      },
+      "archived": 0.9258496876448071
+    },
+    {
+      "sample": "2023-09-21_120653_0354",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9397027492523193,
+        "decoded_correct_label": 0.9397027492523193,
+        "correct_label_score_001": 0.9397027492523193,
+        "after_nms": 0.9380686283111572
+      },
+      "archived": 0.9380676557224216
+    },
+    {
+      "sample": "2023-09-21_120653_0359",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9339833855628967,
+        "decoded_correct_label": 0.9339833855628967,
+        "correct_label_score_001": 0.9339833855628967,
+        "after_nms": 0.9319155812263489
+      },
+      "archived": 0.9318868260962528
+    },
+    {
+      "sample": "2023-09-21_120653_0364",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9341776371002197,
+        "decoded_correct_label": 0.9341776371002197,
+        "correct_label_score_001": 0.9341776371002197,
+        "after_nms": 0.9331681132316589
+      },
+      "archived": 0.9330002707411394
+    },
+    {
+      "sample": "2023-09-21_120653_0373",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.945467472076416,
+        "decoded_correct_label": 0.945467472076416,
+        "correct_label_score_001": 0.945467472076416,
+        "after_nms": 0.9166632890701294
+      },
+      "archived": 0.9168080970933025
+    },
+    {
+      "sample": "2023-09-21_120653_0457",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9426946640014648,
+        "decoded_correct_label": 0.9426946640014648,
+        "correct_label_score_001": 0.9426946640014648,
+        "after_nms": 0.9114813208580017
+      },
+      "archived": 0.9114384352263801
+    },
+    {
+      "sample": "2023-09-21_120653_0462",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9358007311820984,
+        "decoded_correct_label": 0.9358007311820984,
+        "correct_label_score_001": 0.9358007311820984,
+        "after_nms": 0.9124056100845337
+      },
+      "archived": 0.9124248656905216
+    },
+    {
+      "sample": "2023-09-21_120653_0466",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9213502407073975,
+        "decoded_correct_label": 0.9213502407073975,
+        "correct_label_score_001": 0.9213502407073975,
+        "after_nms": 0.9177306890487671
+      },
+      "archived": 0.9176611095516891
+    },
+    {
+      "sample": "2023-09-21_120653_0471",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.922648012638092,
+        "decoded_correct_label": 0.922648012638092,
+        "correct_label_score_001": 0.922648012638092,
+        "after_nms": 0.8994057178497314
+      },
+      "archived": 0.8993861599346724
+    },
+    {
+      "sample": "2023-09-21_120653_0476",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9277667999267578,
+        "decoded_correct_label": 0.9277667999267578,
+        "correct_label_score_001": 0.9277667999267578,
+        "after_nms": 0.9034793376922607
+      },
+      "archived": 0.9036084451847719
+    },
+    {
+      "sample": "2023-09-21_120653_0481",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9456921815872192,
+        "decoded_correct_label": 0.9456921815872192,
+        "correct_label_score_001": 0.9456921815872192,
+        "after_nms": 0.9050173163414001
+      },
+      "archived": 0.9049623393091747
+    },
+    {
+      "sample": "2023-09-21_120653_0486",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9208675026893616,
+        "decoded_correct_label": 0.9208675026893616,
+        "correct_label_score_001": 0.9208675026893616,
+        "after_nms": 0.885960578918457
+      },
+      "archived": 0.8858691853544872
+    },
+    {
+      "sample": "2023-09-21_120653_0490",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9097439050674438,
+        "decoded_correct_label": 0.9097439050674438,
+        "correct_label_score_001": 0.9097439050674438,
+        "after_nms": 0.8711622357368469
+      },
+      "archived": 0.8711867149744184
+    },
+    {
+      "sample": "2023-09-21_120653_0495",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9587801098823547,
+        "decoded_correct_label": 0.9587801098823547,
+        "correct_label_score_001": 0.9587801098823547,
+        "after_nms": 0.9078548550605774
+      },
+      "archived": 0.9078278421951711
+    },
+    {
+      "sample": "2023-09-21_120653_0504",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9742560386657715,
+        "decoded_correct_label": 0.9742560386657715,
+        "correct_label_score_001": 0.9742560386657715,
+        "after_nms": 0.9251835346221924
+      },
+      "archived": 0.9251767967245822
+    },
+    {
+      "sample": "2023-09-21_120653_0508",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9554339051246643,
+        "decoded_correct_label": 0.9554339051246643,
+        "correct_label_score_001": 0.9554339051246643,
+        "after_nms": 0.9054314494132996
+      },
+      "archived": 0.9054838206800008
+    },
+    {
+      "sample": "2023-09-21_120653_0513",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9567186832427979,
+        "decoded_correct_label": 0.9509993195533752,
+        "correct_label_score_001": 0.9503276348114014,
+        "after_nms": 0.8967437744140625
+      },
+      "archived": 0.8968557989312226
+    },
+    {
+      "sample": "2023-09-21_120653_0518",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9557267427444458,
+        "decoded_correct_label": 0.9481228590011597,
+        "correct_label_score_001": 0.9481228590011597,
+        "after_nms": 0.8950745463371277
+      },
+      "archived": 0.8951678259330182
+    },
+    {
+      "sample": "2023-09-21_120653_0523",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9572248458862305,
+        "decoded_correct_label": 0.9572248458862305,
+        "correct_label_score_001": 0.942391037940979,
+        "after_nms": 0.9058947563171387
+      },
+      "archived": 0.9060277639479387
+    },
+    {
+      "sample": "2023-09-21_120653_0528",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9437404870986938,
+        "decoded_correct_label": 0.939378023147583,
+        "correct_label_score_001": 0.939378023147583,
+        "after_nms": 0.8998401165008545
+      },
+      "archived": 0.8999290558679195
+    },
+    {
+      "sample": "2023-09-21_120653_0533",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9536281824111938,
+        "decoded_correct_label": 0.9536281824111938,
+        "correct_label_score_001": 0.9426957964897156,
+        "after_nms": 0.8962205648422241
+      },
+      "archived": 0.8964537388755219
+    },
+    {
+      "sample": "2023-09-21_120653_0538",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9170206189155579,
+        "decoded_correct_label": 0.9170206189155579,
+        "correct_label_score_001": 0.9067599177360535,
+        "after_nms": 0.8657895922660828
+      },
+      "archived": 0.8660869163441149
+    },
+    {
+      "sample": "2023-09-21_120653_0543",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9508621096611023,
+        "decoded_correct_label": 0.9508621096611023,
+        "correct_label_score_001": 0.9355823993682861,
+        "after_nms": 0.9109632968902588
+      },
+      "archived": 0.9110431960663087
+    },
+    {
+      "sample": "2023-09-21_120653_0550",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.968984842300415,
+        "decoded_correct_label": 0.9677842259407043,
+        "correct_label_score_001": 0.9677842259407043,
+        "after_nms": 0.9110869765281677
+      },
+      "archived": 0.9111020262837045
+    },
+    {
+      "sample": "2023-09-21_120653_0555",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9609972834587097,
+        "decoded_correct_label": 0.9520187973976135,
+        "correct_label_score_001": 0.9499726891517639,
+        "after_nms": 0.9264366626739502
+      },
+      "archived": 0.9264867728304955
+    },
+    {
+      "sample": "2023-09-21_120653_0560",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9776920676231384,
+        "decoded_correct_label": 0.971429169178009,
+        "correct_label_score_001": 0.971429169178009,
+        "after_nms": 0.9420774579048157
+      },
+      "archived": 0.9421716181541115
+    },
+    {
+      "sample": "2023-09-21_120653_0564",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9625826478004456,
+        "decoded_correct_label": 0.9547450542449951,
+        "correct_label_score_001": 0.9547450542449951,
+        "after_nms": 0.9268442392349243
+      },
+      "archived": 0.9272436975687742
+    },
+    {
+      "sample": "2023-09-21_120653_0569",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9430589079856873,
+        "decoded_correct_label": 0.9430589079856873,
+        "correct_label_score_001": 0.9430589079856873,
+        "after_nms": 0.8192304968833923
+      },
+      "archived": 0.8193022918630818
+    },
+    {
+      "sample": "2023-09-21_120653_0574",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9112843871116638,
+        "decoded_correct_label": 0.9112843871116638,
+        "correct_label_score_001": 0.9112843871116638,
+        "after_nms": 0.8743507862091064
+      },
+      "archived": 0.8742953281304459
+    },
+    {
+      "sample": "2023-09-21_120653_0578",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.911699652671814,
+        "decoded_correct_label": 0.911699652671814,
+        "correct_label_score_001": 0.911699652671814,
+        "after_nms": 0.8682088851928711
+      },
+      "archived": 0.8682498447384365
+    },
+    {
+      "sample": "2023-09-21_120653_0583",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.8936165571212769,
+        "decoded_correct_label": 0.8936165571212769,
+        "correct_label_score_001": 0.8936165571212769,
+        "after_nms": 0.8577865362167358
+      },
+      "archived": 0.8580793647837764
+    },
+    {
+      "sample": "2023-09-21_120653_0588",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9066681265830994,
+        "decoded_correct_label": 0.9066681265830994,
+        "correct_label_score_001": 0.9066681265830994,
+        "after_nms": 0.8695852160453796
+      },
+      "archived": 0.8698085109383258
+    },
+    {
+      "sample": "2023-09-21_120653_0592",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.900063157081604,
+        "decoded_correct_label": 0.900063157081604,
+        "correct_label_score_001": 0.900063157081604,
+        "after_nms": 0.8730579614639282
+      },
+      "archived": 0.8729703328770907
+    },
+    {
+      "sample": "2023-09-21_120653_0597",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9078747034072876,
+        "decoded_correct_label": 0.9078747034072876,
+        "correct_label_score_001": 0.9078747034072876,
+        "after_nms": 0.8718788027763367
+      },
+      "archived": 0.871897299427238
+    },
+    {
+      "sample": "2023-09-21_120653_0602",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9154775142669678,
+        "decoded_correct_label": 0.9056671857833862,
+        "correct_label_score_001": 0.9056671857833862,
+        "after_nms": 0.8835346698760986
+      },
+      "archived": 0.8836632891108986
+    },
+    {
+      "sample": "2023-09-21_120653_0606",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.8989773392677307,
+        "decoded_correct_label": 0.893174409866333,
+        "correct_label_score_001": 0.893174409866333,
+        "after_nms": 0.8731355667114258
+      },
+      "archived": 0.8731893246469561
+    },
+    {
+      "sample": "2023-09-21_120653_0611",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9109807014465332,
+        "decoded_correct_label": 0.9031854867935181,
+        "correct_label_score_001": 0.9031854867935181,
+        "after_nms": 0.9020044803619385
+      },
+      "archived": 0.9020136266335663
+    },
+    {
+      "sample": "2023-09-21_120653_0616",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9136808514595032,
+        "decoded_correct_label": 0.8893232941627502,
+        "correct_label_score_001": 0.8893232941627502,
+        "after_nms": 0.8893232941627502
+      },
+      "archived": 0.8893672863727519
+    },
+    {
+      "sample": "2023-09-21_120653_0621",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9075669050216675,
+        "decoded_correct_label": 0.9035255312919617,
+        "correct_label_score_001": 0.9035255312919617,
+        "after_nms": 0.9035255312919617
+      },
+      "archived": 0.9036677885056221
+    },
+    {
+      "sample": "2023-09-21_120653_0626",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.8938925266265869,
+        "decoded_correct_label": 0.8813942074775696,
+        "correct_label_score_001": 0.8813942074775696,
+        "after_nms": 0.852880597114563
+      },
+      "archived": 0.8528627518778032
+    },
+    {
+      "sample": "2023-09-21_120653_0631",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9080248475074768,
+        "decoded_correct_label": 0.9080248475074768,
+        "correct_label_score_001": 0.9080248475074768,
+        "after_nms": 0.8627185225486755
+      },
+      "archived": 0.8627329218444695
+    },
+    {
+      "sample": "2023-09-21_120653_0636",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.8902933597564697,
+        "decoded_correct_label": 0.8860703706741333,
+        "correct_label_score_001": 0.8860703706741333,
+        "after_nms": 0.8860703706741333
+      },
+      "archived": 0.8861217243364377
+    },
+    {
+      "sample": "2023-09-21_120653_0641",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.8959752917289734,
+        "decoded_correct_label": 0.8896830677986145,
+        "correct_label_score_001": 0.8896830677986145,
+        "after_nms": 0.8797627091407776
+      },
+      "archived": 0.879805921343238
+    },
+    {
+      "sample": "2023-09-21_120653_0648",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.8922557234764099,
+        "decoded_correct_label": 0.8918699622154236,
+        "correct_label_score_001": 0.8918699622154236,
+        "after_nms": 0.8840853571891785
+      },
+      "archived": 0.8839914276625733
+    },
+    {
+      "sample": "2023-09-21_120653_0653",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.8777573108673096,
+        "decoded_correct_label": 0.8777573108673096,
+        "correct_label_score_001": 0.8777573108673096,
+        "after_nms": 0.8695392608642578
+      },
+      "archived": 0.8696222116236503
+    },
+    {
+      "sample": "2023-09-21_120653_0658",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.8838139772415161,
+        "decoded_correct_label": 0.8838139772415161,
+        "correct_label_score_001": 0.8838139772415161,
+        "after_nms": 0.8838139772415161
+      },
+      "archived": 0.8839061461507055
+    },
+    {
+      "sample": "2023-09-21_120653_0662",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.8919451236724854,
+        "decoded_correct_label": 0.8880308866500854,
+        "correct_label_score_001": 0.8880308866500854,
+        "after_nms": 0.8880308866500854
+      },
+      "archived": 0.8881818552126075
+    },
+    {
+      "sample": "2023-09-21_120653_0667",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.8670262694358826,
+        "decoded_correct_label": 0.8637858629226685,
+        "correct_label_score_001": 0.8637858629226685,
+        "after_nms": 0.8545047044754028
+      },
+      "archived": 0.854532743431937
+    },
+    {
+      "sample": "2023-09-21_120653_0671",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.8868991136550903,
+        "decoded_correct_label": 0.8821898102760315,
+        "correct_label_score_001": 0.8821898102760315,
+        "after_nms": 0.861425518989563
+      },
+      "archived": 0.8615458235345297
+    },
+    {
+      "sample": "2023-09-21_120653_0674",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.8831793069839478,
+        "decoded_correct_label": 0.881458580493927,
+        "correct_label_score_001": 0.881458580493927,
+        "after_nms": 0.881458580493927
+      },
+      "archived": 0.8815266705390666
+    },
+    {
+      "sample": "2023-09-21_120653_0678",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.8908652067184448,
+        "decoded_correct_label": 0.8908652067184448,
+        "correct_label_score_001": 0.8908652067184448,
+        "after_nms": 0.878356397151947
+      },
+      "archived": 0.8785382870243729
+    },
+    {
+      "sample": "2023-09-21_120653_0682",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.8832851052284241,
+        "decoded_correct_label": 0.8832851052284241,
+        "correct_label_score_001": 0.8832851052284241,
+        "after_nms": 0.8485546708106995
+      },
+      "archived": 0.8484599113914653
+    },
+    {
+      "sample": "2023-09-21_120653_0687",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.8515750169754028,
+        "decoded_correct_label": 0.8515750169754028,
+        "correct_label_score_001": 0.8515750169754028,
+        "after_nms": 0.8208609223365784
+      },
+      "archived": 0.8207557983327288
+    },
+    {
+      "sample": "2023-09-21_120653_0692",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.8796173930168152,
+        "decoded_correct_label": 0.8796173930168152,
+        "correct_label_score_001": 0.8796173930168152,
+        "after_nms": 0.8640293478965759
+      },
+      "archived": 0.8640952518511774
+    },
+    {
+      "sample": "2023-09-21_120653_0697",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.8629708290100098,
+        "decoded_correct_label": 0.8629708290100098,
+        "correct_label_score_001": 0.8629708290100098,
+        "after_nms": 0.8352867960929871
+      },
+      "archived": 0.8351430401849848
+    },
+    {
+      "sample": "2023-09-21_120653_0702",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.8873917460441589,
+        "decoded_correct_label": 0.8873917460441589,
+        "correct_label_score_001": 0.8873917460441589,
+        "after_nms": 0.869246244430542
+      },
+      "archived": 0.869076983217399
+    },
+    {
+      "sample": "2023-09-21_120653_0707",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.8804561495780945,
+        "decoded_correct_label": 0.8804561495780945,
+        "correct_label_score_001": 0.8804561495780945,
+        "after_nms": 0.8692085146903992
+      },
+      "archived": 0.8693095958035358
+    },
+    {
+      "sample": "2023-09-21_120653_0714",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.8755490183830261,
+        "decoded_correct_label": 0.8755490183830261,
+        "correct_label_score_001": 0.8755490183830261,
+        "after_nms": 0.8464048504829407
+      },
+      "archived": 0.8464196667144555
+    },
+    {
+      "sample": "2023-09-21_120653_0718",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.8880254626274109,
+        "decoded_correct_label": 0.8880254626274109,
+        "correct_label_score_001": 0.8880254626274109,
+        "after_nms": 0.8635736107826233
+      },
+      "archived": 0.8635271055818065
+    },
+    {
+      "sample": "2023-09-21_120653_0723",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.88072270154953,
+        "decoded_correct_label": 0.88072270154953,
+        "correct_label_score_001": 0.88072270154953,
+        "after_nms": 0.857713520526886
+      },
+      "archived": 0.8576483036644785
+    },
+    {
+      "sample": "2023-09-21_120653_0728",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9019731879234314,
+        "decoded_correct_label": 0.894292414188385,
+        "correct_label_score_001": 0.894292414188385,
+        "after_nms": 0.8774973750114441
+      },
+      "archived": 0.8774086209658607
+    },
+    {
+      "sample": "2023-09-21_120653_0732",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.8902868628501892,
+        "decoded_correct_label": 0.8811010718345642,
+        "correct_label_score_001": 0.8811010718345642,
+        "after_nms": 0.8698602318763733
+      },
+      "archived": 0.8699420355510739
+    },
+    {
+      "sample": "2023-09-21_120653_0737",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9022532105445862,
+        "decoded_correct_label": 0.8978092074394226,
+        "correct_label_score_001": 0.8978092074394226,
+        "after_nms": 0.8856527209281921
+      },
+      "archived": 0.8856489564084142
+    },
+    {
+      "sample": "2023-09-21_120653_0742",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.8882156014442444,
+        "decoded_correct_label": 0.8882156014442444,
+        "correct_label_score_001": 0.8882156014442444,
+        "after_nms": 0.8691954016685486
+      },
+      "archived": 0.86917602689908
+    },
+    {
+      "sample": "2023-09-21_120653_0746",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9101245403289795,
+        "decoded_correct_label": 0.9101245403289795,
+        "correct_label_score_001": 0.8998612761497498,
+        "after_nms": 0.8778168559074402
+      },
+      "archived": 0.8779630387603736
+    },
+    {
+      "sample": "2023-09-21_120653_0751",
+      "recording": "2023-09-21_120653",
+      "stages": {
+        "decoded_any_label": 0.9145290851593018,
+        "decoded_correct_label": 0.9145290851593018,
+        "correct_label_score_001": 0.8997525572776794,
+        "after_nms": 0.8832548260688782
+      },
+      "archived": 0.8832435630509097
+    },
+    {
+      "sample": "2023-09-21_120912_0120",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.911187469959259,
+        "decoded_correct_label": 0.911187469959259,
+        "correct_label_score_001": 0.911187469959259,
+        "after_nms": 0.8792723417282104
+      },
+      "archived": 0.8792287562167985
+    },
+    {
+      "sample": "2023-09-21_120912_0182",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9599975347518921,
+        "decoded_correct_label": 0.9599975347518921,
+        "correct_label_score_001": 0.9161081910133362,
+        "after_nms": 0.915235698223114
+      },
+      "archived": 0.9152831682373442
+    },
+    {
+      "sample": "2023-09-21_120912_0244",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9308319091796875,
+        "decoded_correct_label": 0.9308319091796875,
+        "correct_label_score_001": 0.9308319091796875,
+        "after_nms": 0.9126250743865967
+      },
+      "archived": 0.912530807785796
+    },
+    {
+      "sample": "2023-09-21_120912_0249",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9471896886825562,
+        "decoded_correct_label": 0.9471896886825562,
+        "correct_label_score_001": 0.9471580982208252,
+        "after_nms": 0.9264460206031799
+      },
+      "archived": 0.926366149181501
+    },
+    {
+      "sample": "2023-09-21_120912_0259",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9268634915351868,
+        "decoded_correct_label": 0.9268634915351868,
+        "correct_label_score_001": 0.9268634915351868,
+        "after_nms": 0.9048429131507874
+      },
+      "archived": 0.9047864745035179
+    },
+    {
+      "sample": "2023-09-21_120912_0269",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9463282227516174,
+        "decoded_correct_label": 0.9463127851486206,
+        "correct_label_score_001": 0.9463127851486206,
+        "after_nms": 0.9048556685447693
+      },
+      "archived": 0.9046929310641778
+    },
+    {
+      "sample": "2023-09-21_120912_0274",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9556196331977844,
+        "decoded_correct_label": 0.9556196331977844,
+        "correct_label_score_001": 0.9556196331977844,
+        "after_nms": 0.9311032891273499
+      },
+      "archived": 0.9310401694267116
+    },
+    {
+      "sample": "2023-09-21_120912_0279",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9342078566551208,
+        "decoded_correct_label": 0.9342078566551208,
+        "correct_label_score_001": 0.9342078566551208,
+        "after_nms": 0.9342078566551208
+      },
+      "archived": 0.9342049049488595
+    },
+    {
+      "sample": "2023-09-21_120912_0284",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9443155527114868,
+        "decoded_correct_label": 0.9443155527114868,
+        "correct_label_score_001": 0.9443155527114868,
+        "after_nms": 0.9147661924362183
+      },
+      "archived": 0.9147746693926078
+    },
+    {
+      "sample": "2023-09-21_120912_0292",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.940122663974762,
+        "decoded_correct_label": 0.940122663974762,
+        "correct_label_score_001": 0.940122663974762,
+        "after_nms": 0.917674720287323
+      },
+      "archived": 0.9176515342539873
+    },
+    {
+      "sample": "2023-09-21_120912_0297",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9130962491035461,
+        "decoded_correct_label": 0.9130962491035461,
+        "correct_label_score_001": 0.9130962491035461,
+        "after_nms": 0.8808870315551758
+      },
+      "archived": 0.8809583209623724
+    },
+    {
+      "sample": "2023-09-21_120912_0306",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9100955724716187,
+        "decoded_correct_label": 0.9100955724716187,
+        "correct_label_score_001": 0.9100955724716187,
+        "after_nms": 0.8932272791862488
+      },
+      "archived": 0.8932294966318081
+    },
+    {
+      "sample": "2023-09-21_120912_0321",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9261175990104675,
+        "decoded_correct_label": 0.9261175990104675,
+        "correct_label_score_001": 0.9261175990104675,
+        "after_nms": 0.897729218006134
+      },
+      "archived": 0.8976914159631153
+    },
+    {
+      "sample": "2023-09-21_120912_0326",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9229966402053833,
+        "decoded_correct_label": 0.9229966402053833,
+        "correct_label_score_001": 0.9229966402053833,
+        "after_nms": 0.8944492340087891
+      },
+      "archived": 0.894405204053061
+    },
+    {
+      "sample": "2023-09-21_120912_0331",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9286835193634033,
+        "decoded_correct_label": 0.9286835193634033,
+        "correct_label_score_001": 0.9286835193634033,
+        "after_nms": 0.9023708701133728
+      },
+      "archived": 0.9024631956960363
+    },
+    {
+      "sample": "2023-09-21_120912_0336",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9440894722938538,
+        "decoded_correct_label": 0.9440894722938538,
+        "correct_label_score_001": 0.9440894722938538,
+        "after_nms": 0.9201558828353882
+      },
+      "archived": 0.9202758144751914
+    },
+    {
+      "sample": "2023-09-21_120912_0341",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9090487360954285,
+        "decoded_correct_label": 0.9090487360954285,
+        "correct_label_score_001": 0.9090487360954285,
+        "after_nms": 0.8718222379684448
+      },
+      "archived": 0.87167352199532
+    },
+    {
+      "sample": "2023-09-21_120912_0346",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9023440480232239,
+        "decoded_correct_label": 0.9023440480232239,
+        "correct_label_score_001": 0.9023440480232239,
+        "after_nms": 0.8186467885971069
+      },
+      "archived": 0.8187213659508266
+    },
+    {
+      "sample": "2023-09-21_120912_0351",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9003766179084778,
+        "decoded_correct_label": 0.9003766179084778,
+        "correct_label_score_001": 0.9003766179084778,
+        "after_nms": 0.8818855285644531
+      },
+      "archived": 0.881833109125324
+    },
+    {
+      "sample": "2023-09-21_120912_0356",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9119012355804443,
+        "decoded_correct_label": 0.9119012355804443,
+        "correct_label_score_001": 0.9119012355804443,
+        "after_nms": 0.9119012355804443
+      },
+      "archived": 0.9120616991319167
+    },
+    {
+      "sample": "2023-09-21_120912_0361",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9243118762969971,
+        "decoded_correct_label": 0.9243118762969971,
+        "correct_label_score_001": 0.9243118762969971,
+        "after_nms": 0.9006673693656921
+      },
+      "archived": 0.9006580591884685
+    },
+    {
+      "sample": "2023-09-21_120912_0368",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9307458400726318,
+        "decoded_correct_label": 0.9307458400726318,
+        "correct_label_score_001": 0.9307458400726318,
+        "after_nms": 0.877410888671875
+      },
+      "archived": 0.87735817100342
+    },
+    {
+      "sample": "2023-09-21_120912_0373",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.925952136516571,
+        "decoded_correct_label": 0.9058148264884949,
+        "correct_label_score_001": 0.9058148264884949,
+        "after_nms": 0.8713271617889404
+      },
+      "archived": 0.8713358217947423
+    },
+    {
+      "sample": "2023-09-21_120912_0377",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9215319752693176,
+        "decoded_correct_label": 0.9088388681411743,
+        "correct_label_score_001": 0.9088388681411743,
+        "after_nms": 0.8340153098106384
+      },
+      "archived": 0.8341163397699025
+    },
+    {
+      "sample": "2023-09-21_120912_0382",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9293373227119446,
+        "decoded_correct_label": 0.9148237705230713,
+        "correct_label_score_001": 0.9148237705230713,
+        "after_nms": 0.8106539249420166
+      },
+      "archived": 0.8108382250705118
+    },
+    {
+      "sample": "2023-09-21_120912_0385",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9740123748779297,
+        "decoded_correct_label": 0.9212691187858582,
+        "correct_label_score_001": 0.9212691187858582,
+        "after_nms": 0.8212893009185791
+      },
+      "archived": 0.8212887632952923
+    },
+    {
+      "sample": "2023-09-21_120912_0389",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9467795491218567,
+        "decoded_correct_label": 0.9222932457923889,
+        "correct_label_score_001": 0.9222932457923889,
+        "after_nms": 0.8291916251182556
+      },
+      "archived": 0.829325054610583
+    },
+    {
+      "sample": "2023-09-21_120912_0394",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9422648549079895,
+        "decoded_correct_label": 0.9422648549079895,
+        "correct_label_score_001": 0.9422648549079895,
+        "after_nms": 0.8435911536216736
+      },
+      "archived": 0.8437531805485988
+    },
+    {
+      "sample": "2023-09-21_120912_0399",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9283292293548584,
+        "decoded_correct_label": 0.9237581491470337,
+        "correct_label_score_001": 0.9237581491470337,
+        "after_nms": 0.8471965789794922
+      },
+      "archived": 0.8472834724960925
+    },
+    {
+      "sample": "2023-09-21_120912_0404",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9265493750572205,
+        "decoded_correct_label": 0.9186952114105225,
+        "correct_label_score_001": 0.9114059209823608,
+        "after_nms": 0.8468201756477356
+      },
+      "archived": 0.8467643310271102
+    },
+    {
+      "sample": "2023-09-21_120912_0409",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9419476389884949,
+        "decoded_correct_label": 0.9363649487495422,
+        "correct_label_score_001": 0.9334022402763367,
+        "after_nms": 0.872424304485321
+      },
+      "archived": 0.8724673960412188
+    },
+    {
+      "sample": "2023-09-21_120912_0414",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9665886759757996,
+        "decoded_correct_label": 0.9399458765983582,
+        "correct_label_score_001": 0.9383707642555237,
+        "after_nms": 0.9297340512275696
+      },
+      "archived": 0.9298331386376272
+    },
+    {
+      "sample": "2023-09-21_120912_0430",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9175591468811035,
+        "decoded_correct_label": 0.9175591468811035,
+        "correct_label_score_001": 0.9175591468811035,
+        "after_nms": 0.8009915351867676
+      },
+      "archived": 0.8010377218752028
+    },
+    {
+      "sample": "2023-09-21_120912_0492",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.8798080086708069,
+        "decoded_correct_label": 0.8707416653633118,
+        "correct_label_score_001": 0.8707416653633118,
+        "after_nms": 0.801511287689209
+      },
+      "archived": 0.8016393807765259
+    },
+    {
+      "sample": "2023-09-21_120912_0497",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9380311369895935,
+        "decoded_correct_label": 0.9332065582275391,
+        "correct_label_score_001": 0.9298330545425415,
+        "after_nms": 0.9298330545425415
+      },
+      "archived": 0.929922399272321
+    },
+    {
+      "sample": "2023-09-21_120912_0502",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9130735397338867,
+        "decoded_correct_label": 0.906893253326416,
+        "correct_label_score_001": 0.906893253326416,
+        "after_nms": 0.903151273727417
+      },
+      "archived": 0.9031827766016105
+    },
+    {
+      "sample": "2023-09-21_120912_0507",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9000231623649597,
+        "decoded_correct_label": 0.8931798338890076,
+        "correct_label_score_001": 0.8931798338890076,
+        "after_nms": 0.891252338886261
+      },
+      "archived": 0.8914170798225308
+    },
+    {
+      "sample": "2023-09-21_120912_0512",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9165303111076355,
+        "decoded_correct_label": 0.9075915217399597,
+        "correct_label_score_001": 0.9075915217399597,
+        "after_nms": 0.9072185158729553
+      },
+      "archived": 0.9071885652368566
+    },
+    {
+      "sample": "2023-09-21_120912_0517",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9138405919075012,
+        "decoded_correct_label": 0.9078090190887451,
+        "correct_label_score_001": 0.9078090190887451,
+        "after_nms": 0.9047422409057617
+      },
+      "archived": 0.9047087904559242
+    },
+    {
+      "sample": "2023-09-21_120912_0522",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9130240678787231,
+        "decoded_correct_label": 0.9130240678787231,
+        "correct_label_score_001": 0.9130240678787231,
+        "after_nms": 0.893413782119751
+      },
+      "archived": 0.8934667460283756
+    },
+    {
+      "sample": "2023-09-21_120912_0527",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.8968884348869324,
+        "decoded_correct_label": 0.8957353234291077,
+        "correct_label_score_001": 0.8957353234291077,
+        "after_nms": 0.8934884667396545
+      },
+      "archived": 0.8934611979010275
+    },
+    {
+      "sample": "2023-09-21_120912_0532",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.8916422128677368,
+        "decoded_correct_label": 0.8916422128677368,
+        "correct_label_score_001": 0.8916422128677368,
+        "after_nms": 0.8914443254470825
+      },
+      "archived": 0.8914940765784266
+    },
+    {
+      "sample": "2023-09-21_120912_0537",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.8932363390922546,
+        "decoded_correct_label": 0.8909521102905273,
+        "correct_label_score_001": 0.8909521102905273,
+        "after_nms": 0.8909521102905273
+      },
+      "archived": 0.8910011897909493
+    },
+    {
+      "sample": "2023-09-21_120912_0542",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.893090009689331,
+        "decoded_correct_label": 0.893090009689331,
+        "correct_label_score_001": 0.893090009689331,
+        "after_nms": 0.8899138569831848
+      },
+      "archived": 0.8899094405350769
+    },
+    {
+      "sample": "2023-09-21_120912_0554",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.8683955669403076,
+        "decoded_correct_label": 0.8622162342071533,
+        "correct_label_score_001": 0.8622162342071533,
+        "after_nms": 0.8427618741989136
+      },
+      "archived": 0.8427581510023816
+    },
+    {
+      "sample": "2023-09-21_120912_0678",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9201035499572754,
+        "decoded_correct_label": 0.9201035499572754,
+        "correct_label_score_001": 0.9201035499572754,
+        "after_nms": 0.8856760859489441
+      },
+      "archived": 0.8856660785053302
+    },
+    {
+      "sample": "2023-09-21_120912_0683",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9115326404571533,
+        "decoded_correct_label": 0.9115326404571533,
+        "correct_label_score_001": 0.9115326404571533,
+        "after_nms": 0.8993504047393799
+      },
+      "archived": 0.8994215868037597
+    },
+    {
+      "sample": "2023-09-21_120912_0688",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9257838726043701,
+        "decoded_correct_label": 0.9257838726043701,
+        "correct_label_score_001": 0.9257838726043701,
+        "after_nms": 0.9180382490158081
+      },
+      "archived": 0.9182105310050065
+    },
+    {
+      "sample": "2023-09-21_120912_0693",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9393667578697205,
+        "decoded_correct_label": 0.9393667578697205,
+        "correct_label_score_001": 0.9393667578697205,
+        "after_nms": 0.9250448346138
+      },
+      "archived": 0.9250736560690616
+    },
+    {
+      "sample": "2023-09-21_120912_0698",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.8994144797325134,
+        "decoded_correct_label": 0.8994144797325134,
+        "correct_label_score_001": 0.8994144797325134,
+        "after_nms": 0.8910413980484009
+      },
+      "archived": 0.8910060619993462
+    },
+    {
+      "sample": "2023-09-21_120912_0703",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9015729427337646,
+        "decoded_correct_label": 0.9015729427337646,
+        "correct_label_score_001": 0.9015729427337646,
+        "after_nms": 0.8956397175788879
+      },
+      "archived": 0.8956316275631522
+    },
+    {
+      "sample": "2023-09-21_120912_0708",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.8725074529647827,
+        "decoded_correct_label": 0.8725074529647827,
+        "correct_label_score_001": 0.8725074529647827,
+        "after_nms": 0.8659201860427856
+      },
+      "archived": 0.8659122034892902
+    },
+    {
+      "sample": "2023-09-21_120912_0713",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9266099333763123,
+        "decoded_correct_label": 0.9266099333763123,
+        "correct_label_score_001": 0.9266099333763123,
+        "after_nms": 0.9140517711639404
+      },
+      "archived": 0.9140170365338561
+    },
+    {
+      "sample": "2023-09-21_120912_0718",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9321506023406982,
+        "decoded_correct_label": 0.9321506023406982,
+        "correct_label_score_001": 0.9321506023406982,
+        "after_nms": 0.8998314142227173
+      },
+      "archived": 0.8997748984802328
+    },
+    {
+      "sample": "2023-09-21_120912_0723",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9055095911026001,
+        "decoded_correct_label": 0.9055095911026001,
+        "correct_label_score_001": 0.9055095911026001,
+        "after_nms": 0.8777960538864136
+      },
+      "archived": 0.8777774242286669
+    },
+    {
+      "sample": "2023-09-21_120912_0728",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9452299475669861,
+        "decoded_correct_label": 0.9452299475669861,
+        "correct_label_score_001": 0.9452299475669861,
+        "after_nms": 0.9252968430519104
+      },
+      "archived": 0.9252726079429042
+    },
+    {
+      "sample": "2023-09-21_120912_0733",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9468609690666199,
+        "decoded_correct_label": 0.9468609690666199,
+        "correct_label_score_001": 0.9468609690666199,
+        "after_nms": 0.9424231052398682
+      },
+      "archived": 0.9423425981553102
+    },
+    {
+      "sample": "2023-09-21_120912_0740",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9473605155944824,
+        "decoded_correct_label": 0.9473605155944824,
+        "correct_label_score_001": 0.9473605155944824,
+        "after_nms": 0.9300538301467896
+      },
+      "archived": 0.9300605366020235
+    },
+    {
+      "sample": "2023-09-21_120912_0802",
+      "recording": "2023-09-21_120912",
+      "stages": {
+        "decoded_any_label": 0.9114809632301331,
+        "decoded_correct_label": 0.9114809632301331,
+        "correct_label_score_001": 0.9114809632301331,
+        "after_nms": 0.9011685252189636
+      },
+      "archived": 0.9013081477782275
+    },
+    {
+      "sample": "2023-09-21_121124_0035",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9175488948822021,
+        "decoded_correct_label": 0.9175488948822021,
+        "correct_label_score_001": 0.8901185989379883,
+        "after_nms": 0.8873920440673828
+      },
+      "archived": 0.8873004897764534
+    },
+    {
+      "sample": "2023-09-21_121124_0036",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9059675335884094,
+        "decoded_correct_label": 0.9059675335884094,
+        "correct_label_score_001": 0.8999826312065125,
+        "after_nms": 0.8981720209121704
+      },
+      "archived": 0.8980817901446128
+    },
+    {
+      "sample": "2023-09-21_121124_0038",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9111627340316772,
+        "decoded_correct_label": 0.9111627340316772,
+        "correct_label_score_001": 0.8753655552864075,
+        "after_nms": 0.8712892532348633
+      },
+      "archived": 0.8712635466134994
+    },
+    {
+      "sample": "2023-09-21_121124_0042",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9025745987892151,
+        "decoded_correct_label": 0.9025745987892151,
+        "correct_label_score_001": 0.8718820810317993,
+        "after_nms": 0.8707496523857117
+      },
+      "archived": 0.8706626515388172
+    },
+    {
+      "sample": "2023-09-21_121124_0045",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.8999991416931152,
+        "decoded_correct_label": 0.8999991416931152,
+        "correct_label_score_001": 0.8852359056472778,
+        "after_nms": 0.8752695918083191
+      },
+      "archived": 0.8751966149455631
+    },
+    {
+      "sample": "2023-09-21_121124_0046",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9078795313835144,
+        "decoded_correct_label": 0.9078795313835144,
+        "correct_label_score_001": 0.8646751046180725,
+        "after_nms": 0.8564703464508057
+      },
+      "archived": 0.856468163715024
+    },
+    {
+      "sample": "2023-09-21_121124_0049",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9066503047943115,
+        "decoded_correct_label": 0.9066503047943115,
+        "correct_label_score_001": 0.8586639165878296,
+        "after_nms": 0.8501866459846497
+      },
+      "archived": 0.8500984522164483
+    },
+    {
+      "sample": "2023-09-21_121124_0052",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9023423790931702,
+        "decoded_correct_label": 0.9023423790931702,
+        "correct_label_score_001": 0.8531659245491028,
+        "after_nms": 0.8439393043518066
+      },
+      "archived": 0.8439503005698444
+    },
+    {
+      "sample": "2023-09-21_121124_0056",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9120726585388184,
+        "decoded_correct_label": 0.9120726585388184,
+        "correct_label_score_001": 0.8584896922111511,
+        "after_nms": 0.8506795167922974
+      },
+      "archived": 0.8507078719204143
+    },
+    {
+      "sample": "2023-09-21_121124_0057",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9118399620056152,
+        "decoded_correct_label": 0.9118399620056152,
+        "correct_label_score_001": 0.8548641800880432,
+        "after_nms": 0.8482640981674194
+      },
+      "archived": 0.8482462921097013
+    },
+    {
+      "sample": "2023-09-21_121124_0059",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9131338596343994,
+        "decoded_correct_label": 0.9131338596343994,
+        "correct_label_score_001": 0.8476943969726562,
+        "after_nms": 0.8362544178962708
+      },
+      "archived": 0.8363014668793829
+    },
+    {
+      "sample": "2023-09-21_121124_0063",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9160820841789246,
+        "decoded_correct_label": 0.9160820841789246,
+        "correct_label_score_001": 0.89399254322052,
+        "after_nms": 0.8769018650054932
+      },
+      "archived": 0.8767728904344673
+    },
+    {
+      "sample": "2023-09-21_121124_0066",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9172343015670776,
+        "decoded_correct_label": 0.9172343015670776,
+        "correct_label_score_001": 0.8960058093070984,
+        "after_nms": 0.8878589272499084
+      },
+      "archived": 0.8877888897850899
+    },
+    {
+      "sample": "2023-09-21_121124_0067",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.8952425122261047,
+        "decoded_correct_label": 0.8952425122261047,
+        "correct_label_score_001": 0.8705803155899048,
+        "after_nms": 0.8620201349258423
+      },
+      "archived": 0.8619872204047272
+    },
+    {
+      "sample": "2023-09-21_121124_0070",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9133719801902771,
+        "decoded_correct_label": 0.9133719801902771,
+        "correct_label_score_001": 0.8496682047843933,
+        "after_nms": 0.8455647230148315
+      },
+      "archived": 0.8455013070213544
+    },
+    {
+      "sample": "2023-09-21_121124_0073",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9208747744560242,
+        "decoded_correct_label": 0.9208747744560242,
+        "correct_label_score_001": 0.8664042949676514,
+        "after_nms": 0.8552942276000977
+      },
+      "archived": 0.855239246823914
+    },
+    {
+      "sample": "2023-09-21_121124_0076",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9172857403755188,
+        "decoded_correct_label": 0.9172857403755188,
+        "correct_label_score_001": 0.8659323453903198,
+        "after_nms": 0.8591211438179016
+      },
+      "archived": 0.8590122002970493
+    },
+    {
+      "sample": "2023-09-21_121124_0077",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9135098457336426,
+        "decoded_correct_label": 0.9135098457336426,
+        "correct_label_score_001": 0.8551035523414612,
+        "after_nms": 0.8509570360183716
+      },
+      "archived": 0.8509486578449899
+    },
+    {
+      "sample": "2023-09-21_121124_0080",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9259599447250366,
+        "decoded_correct_label": 0.9259599447250366,
+        "correct_label_score_001": 0.8822407126426697,
+        "after_nms": 0.870531439781189
+      },
+      "archived": 0.8703996873619099
+    },
+    {
+      "sample": "2023-09-21_121124_0084",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9393699169158936,
+        "decoded_correct_label": 0.9393699169158936,
+        "correct_label_score_001": 0.9137070775032043,
+        "after_nms": 0.8831136226654053
+      },
+      "archived": 0.8830902951746924
+    },
+    {
+      "sample": "2023-09-21_121124_0087",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.950851321220398,
+        "decoded_correct_label": 0.950851321220398,
+        "correct_label_score_001": 0.9024327993392944,
+        "after_nms": 0.886584460735321
+      },
+      "archived": 0.886487350783503
+    },
+    {
+      "sample": "2023-09-21_121124_0088",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9468541741371155,
+        "decoded_correct_label": 0.9468541741371155,
+        "correct_label_score_001": 0.8843554258346558,
+        "after_nms": 0.8803598880767822
+      },
+      "archived": 0.8803464755423973
+    },
+    {
+      "sample": "2023-09-21_121124_0091",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9079580903053284,
+        "decoded_correct_label": 0.9079580903053284,
+        "correct_label_score_001": 0.8787347078323364,
+        "after_nms": 0.8787347078323364
+      },
+      "archived": 0.8786982918466758
+    },
+    {
+      "sample": "2023-09-21_121124_0094",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9370614886283875,
+        "decoded_correct_label": 0.9370614886283875,
+        "correct_label_score_001": 0.8985218405723572,
+        "after_nms": 0.8970147371292114
+      },
+      "archived": 0.8968769543082059
+    },
+    {
+      "sample": "2023-09-21_121124_0097",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9401930570602417,
+        "decoded_correct_label": 0.9401930570602417,
+        "correct_label_score_001": 0.908333957195282,
+        "after_nms": 0.9067384004592896
+      },
+      "archived": 0.9067052200680779
+    },
+    {
+      "sample": "2023-09-21_121124_0098",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9383143782615662,
+        "decoded_correct_label": 0.9383143782615662,
+        "correct_label_score_001": 0.9163168668746948,
+        "after_nms": 0.913804829120636
+      },
+      "archived": 0.9138592713911542
+    },
+    {
+      "sample": "2023-09-21_121124_0101",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9345943331718445,
+        "decoded_correct_label": 0.9345943331718445,
+        "correct_label_score_001": 0.8905076384544373,
+        "after_nms": 0.8895448446273804
+      },
+      "archived": 0.889439634868028
+    },
+    {
+      "sample": "2023-09-21_121124_0105",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9433239698410034,
+        "decoded_correct_label": 0.9433239698410034,
+        "correct_label_score_001": 0.9139629006385803,
+        "after_nms": 0.9105706810951233
+      },
+      "archived": 0.9104691869732099
+    },
+    {
+      "sample": "2023-09-21_121124_0108",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9486460089683533,
+        "decoded_correct_label": 0.9486460089683533,
+        "correct_label_score_001": 0.8985427618026733,
+        "after_nms": 0.8985427618026733
+      },
+      "archived": 0.8985011712229761
+    },
+    {
+      "sample": "2023-09-21_121124_0109",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9429028630256653,
+        "decoded_correct_label": 0.9429028630256653,
+        "correct_label_score_001": 0.8993349075317383,
+        "after_nms": 0.8960568904876709
+      },
+      "archived": 0.895988831649141
+    },
+    {
+      "sample": "2023-09-21_121124_0112",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9635615944862366,
+        "decoded_correct_label": 0.9635615944862366,
+        "correct_label_score_001": 0.918545126914978,
+        "after_nms": 0.9147060513496399
+      },
+      "archived": 0.9146969355718247
+    },
+    {
+      "sample": "2023-09-21_121124_0115",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9414505362510681,
+        "decoded_correct_label": 0.9414505362510681,
+        "correct_label_score_001": 0.8973066210746765,
+        "after_nms": 0.8958785533905029
+      },
+      "archived": 0.895871320747303
+    },
+    {
+      "sample": "2023-09-21_121124_0118",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9475474953651428,
+        "decoded_correct_label": 0.9475474953651428,
+        "correct_label_score_001": 0.9112055897712708,
+        "after_nms": 0.907675564289093
+      },
+      "archived": 0.90758035746489
+    },
+    {
+      "sample": "2023-09-21_121124_0119",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9455797076225281,
+        "decoded_correct_label": 0.9455797076225281,
+        "correct_label_score_001": 0.8907400965690613,
+        "after_nms": 0.8886357545852661
+      },
+      "archived": 0.8885284091680515
+    },
+    {
+      "sample": "2023-09-21_121124_0122",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9535983800888062,
+        "decoded_correct_label": 0.9535983800888062,
+        "correct_label_score_001": 0.9061679244041443,
+        "after_nms": 0.905866801738739
+      },
+      "archived": 0.9058644909580457
+    },
+    {
+      "sample": "2023-09-21_121124_0126",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9519153833389282,
+        "decoded_correct_label": 0.9519153833389282,
+        "correct_label_score_001": 0.9033234119415283,
+        "after_nms": 0.9027153849601746
+      },
+      "archived": 0.9027425851960648
+    },
+    {
+      "sample": "2023-09-21_121124_0128",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9599789977073669,
+        "decoded_correct_label": 0.9599789977073669,
+        "correct_label_score_001": 0.9004797339439392,
+        "after_nms": 0.9004797339439392
+      },
+      "archived": 0.9005482907019009
+    },
+    {
+      "sample": "2023-09-21_121124_0129",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9413983225822449,
+        "decoded_correct_label": 0.9413983225822449,
+        "correct_label_score_001": 0.9165285229682922,
+        "after_nms": 0.9159132242202759
+      },
+      "archived": 0.9158741064695312
+    },
+    {
+      "sample": "2023-09-21_121124_0133",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9393501281738281,
+        "decoded_correct_label": 0.9393501281738281,
+        "correct_label_score_001": 0.9096090793609619,
+        "after_nms": 0.9096090793609619
+      },
+      "archived": 0.9097231470468171
+    },
+    {
+      "sample": "2023-09-21_121124_0136",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9478135704994202,
+        "decoded_correct_label": 0.9478135704994202,
+        "correct_label_score_001": 0.902677595615387,
+        "after_nms": 0.9004807472229004
+      },
+      "archived": 0.9006268457285083
+    },
+    {
+      "sample": "2023-09-21_121124_0138",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9422113299369812,
+        "decoded_correct_label": 0.9422113299369812,
+        "correct_label_score_001": 0.9026715755462646,
+        "after_nms": 0.9026715755462646
+      },
+      "archived": 0.902669301789552
+    },
+    {
+      "sample": "2023-09-21_121124_0140",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9384226202964783,
+        "decoded_correct_label": 0.9384226202964783,
+        "correct_label_score_001": 0.9119989275932312,
+        "after_nms": 0.9085274338722229
+      },
+      "archived": 0.9085556027945779
+    },
+    {
+      "sample": "2023-09-21_121124_0141",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9565432667732239,
+        "decoded_correct_label": 0.9565432667732239,
+        "correct_label_score_001": 0.911977231502533,
+        "after_nms": 0.9084240794181824
+      },
+      "archived": 0.9084337118589287
+    },
+    {
+      "sample": "2023-09-21_121124_0143",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9623556733131409,
+        "decoded_correct_label": 0.9623556733131409,
+        "correct_label_score_001": 0.911161482334137,
+        "after_nms": 0.9088200926780701
+      },
+      "archived": 0.9088293275260916
+    },
+    {
+      "sample": "2023-09-21_121124_0147",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9617414474487305,
+        "decoded_correct_label": 0.9617414474487305,
+        "correct_label_score_001": 0.9225112795829773,
+        "after_nms": 0.9196163415908813
+      },
+      "archived": 0.9195988057054691
+    },
+    {
+      "sample": "2023-09-21_121124_0150",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9702744483947754,
+        "decoded_correct_label": 0.9702744483947754,
+        "correct_label_score_001": 0.9274383783340454,
+        "after_nms": 0.9233524203300476
+      },
+      "archived": 0.9232725345403529
+    },
+    {
+      "sample": "2023-09-21_121124_0151",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9501373767852783,
+        "decoded_correct_label": 0.9501373767852783,
+        "correct_label_score_001": 0.9263032078742981,
+        "after_nms": 0.9245376586914062
+      },
+      "archived": 0.9245452950777584
+    },
+    {
+      "sample": "2023-09-21_121124_0154",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9611934423446655,
+        "decoded_correct_label": 0.9611934423446655,
+        "correct_label_score_001": 0.9119282960891724,
+        "after_nms": 0.9119282960891724
+      },
+      "archived": 0.9119090180259943
+    },
+    {
+      "sample": "2023-09-21_121124_0157",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9622780084609985,
+        "decoded_correct_label": 0.9622780084609985,
+        "correct_label_score_001": 0.9371389150619507,
+        "after_nms": 0.9371389150619507
+      },
+      "archived": 0.9371459711189448
+    },
+    {
+      "sample": "2023-09-21_121124_0160",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9722452163696289,
+        "decoded_correct_label": 0.9722452163696289,
+        "correct_label_score_001": 0.9264002442359924,
+        "after_nms": 0.9242668151855469
+      },
+      "archived": 0.924310986939632
+    },
+    {
+      "sample": "2023-09-21_121124_0161",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.96314936876297,
+        "decoded_correct_label": 0.96314936876297,
+        "correct_label_score_001": 0.9460184574127197,
+        "after_nms": 0.9460184574127197
+      },
+      "archived": 0.9460556483537401
+    },
+    {
+      "sample": "2023-09-21_121124_0164",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9626752138137817,
+        "decoded_correct_label": 0.9626752138137817,
+        "correct_label_score_001": 0.9425411224365234,
+        "after_nms": 0.9422256350517273
+      },
+      "archived": 0.9421838845793795
+    },
+    {
+      "sample": "2023-09-21_121124_0168",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9623885154724121,
+        "decoded_correct_label": 0.9623885154724121,
+        "correct_label_score_001": 0.9346494674682617,
+        "after_nms": 0.933869481086731
+      },
+      "archived": 0.9340272816158888
+    },
+    {
+      "sample": "2023-09-21_121124_0171",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9566500186920166,
+        "decoded_correct_label": 0.9566500186920166,
+        "correct_label_score_001": 0.9329352378845215,
+        "after_nms": 0.9159899950027466
+      },
+      "archived": 0.916024887420321
+    },
+    {
+      "sample": "2023-09-21_121124_0172",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9640607237815857,
+        "decoded_correct_label": 0.9640607237815857,
+        "correct_label_score_001": 0.9359361529350281,
+        "after_nms": 0.9191961884498596
+      },
+      "archived": 0.9191739415531904
+    },
+    {
+      "sample": "2023-09-21_121124_0174",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9508176445960999,
+        "decoded_correct_label": 0.9508176445960999,
+        "correct_label_score_001": 0.9396528601646423,
+        "after_nms": 0.9342418313026428
+      },
+      "archived": 0.9342227785606386
+    },
+    {
+      "sample": "2023-09-21_121124_0175",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9459640979766846,
+        "decoded_correct_label": 0.9459640979766846,
+        "correct_label_score_001": 0.9439010620117188,
+        "after_nms": 0.9326072931289673
+      },
+      "archived": 0.9325436750136105
+    },
+    {
+      "sample": "2023-09-21_121124_0178",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9505273103713989,
+        "decoded_correct_label": 0.9505273103713989,
+        "correct_label_score_001": 0.9308598637580872,
+        "after_nms": 0.929775059223175
+      },
+      "archived": 0.9298298461950566
+    },
+    {
+      "sample": "2023-09-21_121124_0182",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9524210095405579,
+        "decoded_correct_label": 0.9524210095405579,
+        "correct_label_score_001": 0.9318526387214661,
+        "after_nms": 0.9308369159698486
+      },
+      "archived": 0.9309272728663059
+    },
+    {
+      "sample": "2023-09-21_121124_0183",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9479455947875977,
+        "decoded_correct_label": 0.9479455947875977,
+        "correct_label_score_001": 0.9395511150360107,
+        "after_nms": 0.934251070022583
+      },
+      "archived": 0.9343019045019717
+    },
+    {
+      "sample": "2023-09-21_121124_0185",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9658263325691223,
+        "decoded_correct_label": 0.9658263325691223,
+        "correct_label_score_001": 0.9475500583648682,
+        "after_nms": 0.9206252098083496
+      },
+      "archived": 0.9207151813931519
+    },
+    {
+      "sample": "2023-09-21_121124_0189",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.95538729429245,
+        "decoded_correct_label": 0.95538729429245,
+        "correct_label_score_001": 0.9279142022132874,
+        "after_nms": 0.9279142022132874
+      },
+      "archived": 0.9279305794874724
+    },
+    {
+      "sample": "2023-09-21_121124_0192",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9539469480514526,
+        "decoded_correct_label": 0.9539469480514526,
+        "correct_label_score_001": 0.9388445019721985,
+        "after_nms": 0.9388445019721985
+      },
+      "archived": 0.9388935749807668
+    },
+    {
+      "sample": "2023-09-21_121124_0193",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9575016498565674,
+        "decoded_correct_label": 0.9575016498565674,
+        "correct_label_score_001": 0.9374418258666992,
+        "after_nms": 0.9374418258666992
+      },
+      "archived": 0.9375524675775594
+    },
+    {
+      "sample": "2023-09-21_121124_0196",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9669515490531921,
+        "decoded_correct_label": 0.9669515490531921,
+        "correct_label_score_001": 0.9397341012954712,
+        "after_nms": 0.9397341012954712
+      },
+      "archived": 0.93981512340141
+    },
+    {
+      "sample": "2023-09-21_121124_0199",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9511651396751404,
+        "decoded_correct_label": 0.9511651396751404,
+        "correct_label_score_001": 0.9336873888969421,
+        "after_nms": 0.9336873888969421
+      },
+      "archived": 0.9337766772371968
+    },
+    {
+      "sample": "2023-09-21_121124_0203",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9496980905532837,
+        "decoded_correct_label": 0.9496980905532837,
+        "correct_label_score_001": 0.9443314075469971,
+        "after_nms": 0.9392076730728149
+      },
+      "archived": 0.9391749690547464
+    },
+    {
+      "sample": "2023-09-21_121124_0204",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9641785621643066,
+        "decoded_correct_label": 0.9641785621643066,
+        "correct_label_score_001": 0.9410932064056396,
+        "after_nms": 0.9358837604522705
+      },
+      "archived": 0.9361014984639588
+    },
+    {
+      "sample": "2023-09-21_121124_0206",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9530370831489563,
+        "decoded_correct_label": 0.9530370831489563,
+        "correct_label_score_001": 0.9345459342002869,
+        "after_nms": 0.9345459342002869
+      },
+      "archived": 0.9345114445698383
+    },
+    {
+      "sample": "2023-09-21_121124_0210",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9449605345726013,
+        "decoded_correct_label": 0.9449605345726013,
+        "correct_label_score_001": 0.9305163025856018,
+        "after_nms": 0.9273048639297485
+      },
+      "archived": 0.927411329875015
+    },
+    {
+      "sample": "2023-09-21_121124_0213",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9628666043281555,
+        "decoded_correct_label": 0.9628666043281555,
+        "correct_label_score_001": 0.9456633925437927,
+        "after_nms": 0.9385817050933838
+      },
+      "archived": 0.9385326177188839
+    },
+    {
+      "sample": "2023-09-21_121124_0214",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9511609077453613,
+        "decoded_correct_label": 0.9511609077453613,
+        "correct_label_score_001": 0.9303423762321472,
+        "after_nms": 0.9244176149368286
+      },
+      "archived": 0.924494643439033
+    },
+    {
+      "sample": "2023-09-21_121124_0217",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9552109837532043,
+        "decoded_correct_label": 0.9552109837532043,
+        "correct_label_score_001": 0.9447717666625977,
+        "after_nms": 0.9269191026687622
+      },
+      "archived": 0.9269149954938516
+    },
+    {
+      "sample": "2023-09-21_121124_0220",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9557411074638367,
+        "decoded_correct_label": 0.9557411074638367,
+        "correct_label_score_001": 0.9550175666809082,
+        "after_nms": 0.9437785744667053
+      },
+      "archived": 0.9437565855074451
+    },
+    {
+      "sample": "2023-09-21_121124_0223",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9475911259651184,
+        "decoded_correct_label": 0.9475911259651184,
+        "correct_label_score_001": 0.9398625493049622,
+        "after_nms": 0.919868528842926
+      },
+      "archived": 0.9198984936249757
+    },
+    {
+      "sample": "2023-09-21_121124_0224",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9589782357215881,
+        "decoded_correct_label": 0.9589782357215881,
+        "correct_label_score_001": 0.951099693775177,
+        "after_nms": 0.9397165179252625
+      },
+      "archived": 0.9396016665177477
+    },
+    {
+      "sample": "2023-09-21_121124_0227",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9581717848777771,
+        "decoded_correct_label": 0.9581717848777771,
+        "correct_label_score_001": 0.9488924741744995,
+        "after_nms": 0.9207810759544373
+      },
+      "archived": 0.9207331368298733
+    },
+    {
+      "sample": "2023-09-21_121124_0231",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9447747468948364,
+        "decoded_correct_label": 0.9447747468948364,
+        "correct_label_score_001": 0.9447747468948364,
+        "after_nms": 0.8945475816726685
+      },
+      "archived": 0.8946102663824029
+    },
+    {
+      "sample": "2023-09-21_121124_0234",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9492061734199524,
+        "decoded_correct_label": 0.9492061734199524,
+        "correct_label_score_001": 0.9432981610298157,
+        "after_nms": 0.896233856678009
+      },
+      "archived": 0.896256936389785
+    },
+    {
+      "sample": "2023-09-21_121124_0235",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9461649060249329,
+        "decoded_correct_label": 0.9461649060249329,
+        "correct_label_score_001": 0.9395878314971924,
+        "after_nms": 0.9181368350982666
+      },
+      "archived": 0.918127445085253
+    },
+    {
+      "sample": "2023-09-21_121124_0238",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9359140396118164,
+        "decoded_correct_label": 0.9359140396118164,
+        "correct_label_score_001": 0.9339703321456909,
+        "after_nms": 0.9103870987892151
+      },
+      "archived": 0.9104101479005497
+    },
+    {
+      "sample": "2023-09-21_121124_0241",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9489670395851135,
+        "decoded_correct_label": 0.9489670395851135,
+        "correct_label_score_001": 0.9489670395851135,
+        "after_nms": 0.9375848174095154
+      },
+      "archived": 0.9375759597246341
+    },
+    {
+      "sample": "2023-09-21_121124_0243",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9355401992797852,
+        "decoded_correct_label": 0.9355401992797852,
+        "correct_label_score_001": 0.9354848265647888,
+        "after_nms": 0.885364294052124
+      },
+      "archived": 0.8854650436652282
+    },
+    {
+      "sample": "2023-09-21_121124_0245",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9555208683013916,
+        "decoded_correct_label": 0.9555208683013916,
+        "correct_label_score_001": 0.9549931287765503,
+        "after_nms": 0.902955949306488
+      },
+      "archived": 0.9031244552212639
+    },
+    {
+      "sample": "2023-09-21_121124_0246",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.944749653339386,
+        "decoded_correct_label": 0.944749653339386,
+        "correct_label_score_001": 0.9403576254844666,
+        "after_nms": 0.8960863947868347
+      },
+      "archived": 0.8961912706961072
+    },
+    {
+      "sample": "2023-09-21_121124_0248",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.947651743888855,
+        "decoded_correct_label": 0.947651743888855,
+        "correct_label_score_001": 0.947651743888855,
+        "after_nms": 0.8974806666374207
+      },
+      "archived": 0.8975189463001951
+    },
+    {
+      "sample": "2023-09-21_121124_0252",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9392955303192139,
+        "decoded_correct_label": 0.9392955303192139,
+        "correct_label_score_001": 0.9392955303192139,
+        "after_nms": 0.8960075974464417
+      },
+      "archived": 0.8959278005107284
+    },
+    {
+      "sample": "2023-09-21_121124_0255",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9363692998886108,
+        "decoded_correct_label": 0.9363692998886108,
+        "correct_label_score_001": 0.9363692998886108,
+        "after_nms": 0.9184616208076477
+      },
+      "archived": 0.9184190826956948
+    },
+    {
+      "sample": "2023-09-21_121124_0257",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9520388841629028,
+        "decoded_correct_label": 0.9520388841629028,
+        "correct_label_score_001": 0.9520388841629028,
+        "after_nms": 0.9113172888755798
+      },
+      "archived": 0.9113289984149666
+    },
+    {
+      "sample": "2023-09-21_121124_0259",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9369937777519226,
+        "decoded_correct_label": 0.9369937777519226,
+        "correct_label_score_001": 0.9369937777519226,
+        "after_nms": 0.9369937777519226
+      },
+      "archived": 0.9368109357161606
+    },
+    {
+      "sample": "2023-09-21_121124_0262",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9422104954719543,
+        "decoded_correct_label": 0.9422104954719543,
+        "correct_label_score_001": 0.9422104954719543,
+        "after_nms": 0.9134880304336548
+      },
+      "archived": 0.9135755375955946
+    },
+    {
+      "sample": "2023-09-21_121124_0266",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9216711521148682,
+        "decoded_correct_label": 0.9216711521148682,
+        "correct_label_score_001": 0.9216711521148682,
+        "after_nms": 0.9033737778663635
+      },
+      "archived": 0.9032612598984187
+    },
+    {
+      "sample": "2023-09-21_121124_0267",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9222496747970581,
+        "decoded_correct_label": 0.9222496747970581,
+        "correct_label_score_001": 0.9222496747970581,
+        "after_nms": 0.8989151120185852
+      },
+      "archived": 0.898952637618567
+    },
+    {
+      "sample": "2023-09-21_121124_0269",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9282019138336182,
+        "decoded_correct_label": 0.9282019138336182,
+        "correct_label_score_001": 0.9282019138336182,
+        "after_nms": 0.9079123139381409
+      },
+      "archived": 0.9079796217367202
+    },
+    {
+      "sample": "2023-09-21_121124_0273",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9273898005485535,
+        "decoded_correct_label": 0.9273898005485535,
+        "correct_label_score_001": 0.9273898005485535,
+        "after_nms": 0.8997952938079834
+      },
+      "archived": 0.8997965636443582
+    },
+    {
+      "sample": "2023-09-21_121124_0276",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9371511340141296,
+        "decoded_correct_label": 0.9371511340141296,
+        "correct_label_score_001": 0.9371511340141296,
+        "after_nms": 0.9131940007209778
+      },
+      "archived": 0.9133110400621534
+    },
+    {
+      "sample": "2023-09-21_121124_0277",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9420427083969116,
+        "decoded_correct_label": 0.9420427083969116,
+        "correct_label_score_001": 0.9420427083969116,
+        "after_nms": 0.9188433885574341
+      },
+      "archived": 0.9188717165069229
+    },
+    {
+      "sample": "2023-09-21_121124_0280",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9327287077903748,
+        "decoded_correct_label": 0.9327287077903748,
+        "correct_label_score_001": 0.9327287077903748,
+        "after_nms": 0.9074921607971191
+      },
+      "archived": 0.9074455666253177
+    },
+    {
+      "sample": "2023-09-21_121124_0283",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9372872114181519,
+        "decoded_correct_label": 0.9372872114181519,
+        "correct_label_score_001": 0.9372872114181519,
+        "after_nms": 0.9119160175323486
+      },
+      "archived": 0.9120268368947402
+    },
+    {
+      "sample": "2023-09-21_121124_0287",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9397467374801636,
+        "decoded_correct_label": 0.9397467374801636,
+        "correct_label_score_001": 0.9397467374801636,
+        "after_nms": 0.9151983261108398
+      },
+      "archived": 0.9152340302267966
+    },
+    {
+      "sample": "2023-09-21_121124_0288",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.921999454498291,
+        "decoded_correct_label": 0.921999454498291,
+        "correct_label_score_001": 0.921999454498291,
+        "after_nms": 0.8953168988227844
+      },
+      "archived": 0.8953766789107788
+    },
+    {
+      "sample": "2023-09-21_121124_0290",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9370762705802917,
+        "decoded_correct_label": 0.9370762705802917,
+        "correct_label_score_001": 0.9370762705802917,
+        "after_nms": 0.9258787631988525
+      },
+      "archived": 0.9259786039235897
+    },
+    {
+      "sample": "2023-09-21_121124_0294",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9385094046592712,
+        "decoded_correct_label": 0.9385094046592712,
+        "correct_label_score_001": 0.9385094046592712,
+        "after_nms": 0.913558304309845
+      },
+      "archived": 0.9136241678621059
+    },
+    {
+      "sample": "2023-09-21_121124_0297",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9293085336685181,
+        "decoded_correct_label": 0.9133133888244629,
+        "correct_label_score_001": 0.9133133888244629,
+        "after_nms": 0.9007847309112549
+      },
+      "archived": 0.9008215049778958
+    },
+    {
+      "sample": "2023-09-21_121124_0298",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9329028129577637,
+        "decoded_correct_label": 0.9329028129577637,
+        "correct_label_score_001": 0.9329028129577637,
+        "after_nms": 0.8927380442619324
+      },
+      "archived": 0.8926752992872015
+    },
+    {
+      "sample": "2023-09-21_121124_0301",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9196707606315613,
+        "decoded_correct_label": 0.9196707606315613,
+        "correct_label_score_001": 0.9196707606315613,
+        "after_nms": 0.902034342288971
+      },
+      "archived": 0.9020461771700229
+    },
+    {
+      "sample": "2023-09-21_121124_0304",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9240807890892029,
+        "decoded_correct_label": 0.9138438105583191,
+        "correct_label_score_001": 0.9138438105583191,
+        "after_nms": 0.893823504447937
+      },
+      "archived": 0.8938084951073193
+    },
+    {
+      "sample": "2023-09-21_121124_0307",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9326438903808594,
+        "decoded_correct_label": 0.9326438903808594,
+        "correct_label_score_001": 0.9326438903808594,
+        "after_nms": 0.9176814556121826
+      },
+      "archived": 0.9176290058662313
+    },
+    {
+      "sample": "2023-09-21_121124_0308",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9214957356452942,
+        "decoded_correct_label": 0.9127052426338196,
+        "correct_label_score_001": 0.9127052426338196,
+        "after_nms": 0.900422990322113
+      },
+      "archived": 0.9004919003118235
+    },
+    {
+      "sample": "2023-09-21_121124_0311",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9348970055580139,
+        "decoded_correct_label": 0.915403425693512,
+        "correct_label_score_001": 0.915403425693512,
+        "after_nms": 0.9112869501113892
+      },
+      "archived": 0.911362196439274
+    },
+    {
+      "sample": "2023-09-21_121124_0318",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9295889139175415,
+        "decoded_correct_label": 0.9295889139175415,
+        "correct_label_score_001": 0.9054752588272095,
+        "after_nms": 0.8822683691978455
+      },
+      "archived": 0.8822404423084095
+    },
+    {
+      "sample": "2023-09-21_121124_0320",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9067493081092834,
+        "decoded_correct_label": 0.9067493081092834,
+        "correct_label_score_001": 0.9067493081092834,
+        "after_nms": 0.898025631904602
+      },
+      "archived": 0.8980195102856714
+    },
+    {
+      "sample": "2023-09-21_121124_0321",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9079071879386902,
+        "decoded_correct_label": 0.9079071879386902,
+        "correct_label_score_001": 0.9079071879386902,
+        "after_nms": 0.7885285019874573
+      },
+      "archived": 0.7885496906309948
+    },
+    {
+      "sample": "2023-09-21_121124_0340",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9426278471946716,
+        "decoded_correct_label": 0.9426278471946716,
+        "correct_label_score_001": 0.9426278471946716,
+        "after_nms": 0.8918520212173462
+      },
+      "archived": 0.8918101224548097
+    },
+    {
+      "sample": "2023-09-21_121124_0359",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9398398995399475,
+        "decoded_correct_label": 0.9398398995399475,
+        "correct_label_score_001": 0.9324474930763245,
+        "after_nms": 0.9150848388671875
+      },
+      "archived": 0.91505029718132
+    },
+    {
+      "sample": "2023-09-21_121124_0379",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9762552976608276,
+        "decoded_correct_label": 0.9762552976608276,
+        "correct_label_score_001": 0.9580352306365967,
+        "after_nms": 0.8361872434616089
+      },
+      "archived": 0.8364004603571492
+    },
+    {
+      "sample": "2023-09-21_121124_0400",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9846364259719849,
+        "decoded_correct_label": 0.9846364259719849,
+        "correct_label_score_001": 0.9846364259719849,
+        "after_nms": 0.9581683874130249
+      },
+      "archived": 0.9584693934617413
+    },
+    {
+      "sample": "2023-09-21_121124_0605",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.8613352179527283,
+        "decoded_correct_label": 0.8613352179527283,
+        "correct_label_score_001": 0.8459938764572144,
+        "after_nms": 0.8168212175369263
+      },
+      "archived": 0.8168821680616806
+    },
+    {
+      "sample": "2023-09-21_121124_0612",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9174334406852722,
+        "decoded_correct_label": 0.9174334406852722,
+        "correct_label_score_001": 0.909328281879425,
+        "after_nms": 0.8961072564125061
+      },
+      "archived": 0.8962089634418022
+    },
+    {
+      "sample": "2023-09-21_121124_0617",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.8851843476295471,
+        "decoded_correct_label": 0.8851843476295471,
+        "correct_label_score_001": 0.8851843476295471,
+        "after_nms": 0.8846666216850281
+      },
+      "archived": 0.884751124754299
+    },
+    {
+      "sample": "2023-09-21_121124_0619",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.8920858502388,
+        "decoded_correct_label": 0.8920858502388,
+        "correct_label_score_001": 0.8920858502388,
+        "after_nms": 0.8914647698402405
+      },
+      "archived": 0.8914159296190026
+    },
+    {
+      "sample": "2023-09-21_121124_0623",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9178531169891357,
+        "decoded_correct_label": 0.9178531169891357,
+        "correct_label_score_001": 0.9178531169891357,
+        "after_nms": 0.8955078125
+      },
+      "archived": 0.8955443923867945
+    },
+    {
+      "sample": "2023-09-21_121124_0626",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.952530562877655,
+        "decoded_correct_label": 0.952530562877655,
+        "correct_label_score_001": 0.952530562877655,
+        "after_nms": 0.9431574940681458
+      },
+      "archived": 0.943181555719327
+    },
+    {
+      "sample": "2023-09-21_121124_0627",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9121958613395691,
+        "decoded_correct_label": 0.9121958613395691,
+        "correct_label_score_001": 0.9121958613395691,
+        "after_nms": 0.9056623578071594
+      },
+      "archived": 0.905633403433795
+    },
+    {
+      "sample": "2023-09-21_121124_0630",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9238616228103638,
+        "decoded_correct_label": 0.9238616228103638,
+        "correct_label_score_001": 0.9238616228103638,
+        "after_nms": 0.9143180251121521
+      },
+      "archived": 0.9143470123987142
+    },
+    {
+      "sample": "2023-09-21_121124_0633",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9348122477531433,
+        "decoded_correct_label": 0.9348122477531433,
+        "correct_label_score_001": 0.9348122477531433,
+        "after_nms": 0.9111400842666626
+      },
+      "archived": 0.9111116860244868
+    },
+    {
+      "sample": "2023-09-21_121124_0637",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9239080548286438,
+        "decoded_correct_label": 0.9239080548286438,
+        "correct_label_score_001": 0.9239080548286438,
+        "after_nms": 0.9074245095252991
+      },
+      "archived": 0.9074048230437749
+    },
+    {
+      "sample": "2023-09-21_121124_0638",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9283261895179749,
+        "decoded_correct_label": 0.9283261895179749,
+        "correct_label_score_001": 0.9250909686088562,
+        "after_nms": 0.9048309922218323
+      },
+      "archived": 0.9048088356809055
+    },
+    {
+      "sample": "2023-09-21_121124_0640",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9035182595252991,
+        "decoded_correct_label": 0.9035182595252991,
+        "correct_label_score_001": 0.9035182595252991,
+        "after_nms": 0.9035182595252991
+      },
+      "archived": 0.9034792426218554
+    },
+    {
+      "sample": "2023-09-21_121124_0644",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9053232073783875,
+        "decoded_correct_label": 0.9053232073783875,
+        "correct_label_score_001": 0.9053232073783875,
+        "after_nms": 0.9035121202468872
+      },
+      "archived": 0.9033622953129449
+    },
+    {
+      "sample": "2023-09-21_121124_0647",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.8892475366592407,
+        "decoded_correct_label": 0.8892475366592407,
+        "correct_label_score_001": 0.8892475366592407,
+        "after_nms": 0.8803087472915649
+      },
+      "archived": 0.8803094375435158
+    },
+    {
+      "sample": "2023-09-21_121124_0648",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9087770581245422,
+        "decoded_correct_label": 0.9087770581245422,
+        "correct_label_score_001": 0.9087770581245422,
+        "after_nms": 0.9048752784729004
+      },
+      "archived": 0.9048514308833473
+    },
+    {
+      "sample": "2023-09-21_121124_0651",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.8963555693626404,
+        "decoded_correct_label": 0.8963555693626404,
+        "correct_label_score_001": 0.8963555693626404,
+        "after_nms": 0.8960594534873962
+      },
+      "archived": 0.8960914026868504
+    },
+    {
+      "sample": "2023-09-21_121124_0654",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9161356687545776,
+        "decoded_correct_label": 0.9161356687545776,
+        "correct_label_score_001": 0.9161356687545776,
+        "after_nms": 0.9161356687545776
+      },
+      "archived": 0.9162910352806567
+    },
+    {
+      "sample": "2023-09-21_121124_0657",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9017922878265381,
+        "decoded_correct_label": 0.9017922878265381,
+        "correct_label_score_001": 0.9017922878265381,
+        "after_nms": 0.9005682468414307
+      },
+      "archived": 0.9005400524010331
+    },
+    {
+      "sample": "2023-09-21_121124_0658",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9040316939353943,
+        "decoded_correct_label": 0.9040316939353943,
+        "correct_label_score_001": 0.9040316939353943,
+        "after_nms": 0.9010704755783081
+      },
+      "archived": 0.9010664287744463
+    },
+    {
+      "sample": "2023-09-21_121124_0661",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9324476718902588,
+        "decoded_correct_label": 0.9324476718902588,
+        "correct_label_score_001": 0.9324476718902588,
+        "after_nms": 0.9101249575614929
+      },
+      "archived": 0.9101492181893587
+    },
+    {
+      "sample": "2023-09-21_121124_0665",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.8957349061965942,
+        "decoded_correct_label": 0.8957349061965942,
+        "correct_label_score_001": 0.8957349061965942,
+        "after_nms": 0.8890527486801147
+      },
+      "archived": 0.8891838826517502
+    },
+    {
+      "sample": "2023-09-21_121124_0668",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9308229684829712,
+        "decoded_correct_label": 0.9308229684829712,
+        "correct_label_score_001": 0.9308229684829712,
+        "after_nms": 0.911187469959259
+      },
+      "archived": 0.9113350191074859
+    },
+    {
+      "sample": "2023-09-21_121124_0669",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9318348169326782,
+        "decoded_correct_label": 0.9318348169326782,
+        "correct_label_score_001": 0.9318348169326782,
+        "after_nms": 0.9077257513999939
+      },
+      "archived": 0.9078531413045615
+    },
+    {
+      "sample": "2023-09-21_121124_0672",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9454433917999268,
+        "decoded_correct_label": 0.9454433917999268,
+        "correct_label_score_001": 0.9454433917999268,
+        "after_nms": 0.9392881989479065
+      },
+      "archived": 0.9393906879822608
+    },
+    {
+      "sample": "2023-09-21_121124_0675",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9409782886505127,
+        "decoded_correct_label": 0.9409782886505127,
+        "correct_label_score_001": 0.9409782886505127,
+        "after_nms": 0.9409782886505127
+      },
+      "archived": 0.940963627789229
+    },
+    {
+      "sample": "2023-09-21_121124_0678",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9363868832588196,
+        "decoded_correct_label": 0.9363868832588196,
+        "correct_label_score_001": 0.9363868832588196,
+        "after_nms": 0.9363868832588196
+      },
+      "archived": 0.9363400337251947
+    },
+    {
+      "sample": "2023-09-21_121124_0679",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9620888829231262,
+        "decoded_correct_label": 0.9620888829231262,
+        "correct_label_score_001": 0.9620888829231262,
+        "after_nms": 0.9332606792449951
+      },
+      "archived": 0.9332147027175545
+    },
+    {
+      "sample": "2023-09-21_121124_0682",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9422110319137573,
+        "decoded_correct_label": 0.9422110319137573,
+        "correct_label_score_001": 0.9422110319137573,
+        "after_nms": 0.9348085522651672
+      },
+      "archived": 0.9347792301535945
+    },
+    {
+      "sample": "2023-09-21_121124_0686",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9141703248023987,
+        "decoded_correct_label": 0.9141703248023987,
+        "correct_label_score_001": 0.9141703248023987,
+        "after_nms": 0.9039269685745239
+      },
+      "archived": 0.9040518330585243
+    },
+    {
+      "sample": "2023-09-21_121124_0689",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9118819832801819,
+        "decoded_correct_label": 0.9118819832801819,
+        "correct_label_score_001": 0.9118819832801819,
+        "after_nms": 0.8929415941238403
+      },
+      "archived": 0.893120316959072
+    },
+    {
+      "sample": "2023-09-21_121124_0690",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.928118884563446,
+        "decoded_correct_label": 0.928118884563446,
+        "correct_label_score_001": 0.928118884563446,
+        "after_nms": 0.9206445813179016
+      },
+      "archived": 0.9207135986266463
+    },
+    {
+      "sample": "2023-09-21_121124_0693",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9143431782722473,
+        "decoded_correct_label": 0.9143431782722473,
+        "correct_label_score_001": 0.9143431782722473,
+        "after_nms": 0.9087311029434204
+      },
+      "archived": 0.9087005829242436
+    },
+    {
+      "sample": "2023-09-21_121124_0696",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.923320472240448,
+        "decoded_correct_label": 0.923320472240448,
+        "correct_label_score_001": 0.923320472240448,
+        "after_nms": 0.915256917476654
+      },
+      "archived": 0.9150787994453079
+    },
+    {
+      "sample": "2023-09-21_121124_0699",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9391909837722778,
+        "decoded_correct_label": 0.9391909837722778,
+        "correct_label_score_001": 0.9391909837722778,
+        "after_nms": 0.9274649024009705
+      },
+      "archived": 0.9275396428907965
+    },
+    {
+      "sample": "2023-09-21_121124_0700",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9589190483093262,
+        "decoded_correct_label": 0.9589190483093262,
+        "correct_label_score_001": 0.9589190483093262,
+        "after_nms": 0.9494436383247375
+      },
+      "archived": 0.9494219756240584
+    },
+    {
+      "sample": "2023-09-21_121124_0703",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9521186351776123,
+        "decoded_correct_label": 0.9521186351776123,
+        "correct_label_score_001": 0.9521186351776123,
+        "after_nms": 0.9465270042419434
+      },
+      "archived": 0.9464942393219222
+    },
+    {
+      "sample": "2023-09-21_121124_0707",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9262605309486389,
+        "decoded_correct_label": 0.9262605309486389,
+        "correct_label_score_001": 0.9262605309486389,
+        "after_nms": 0.9257506132125854
+      },
+      "archived": 0.9257421907541213
+    },
+    {
+      "sample": "2023-09-21_121124_0709",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9401455521583557,
+        "decoded_correct_label": 0.9401455521583557,
+        "correct_label_score_001": 0.9401455521583557,
+        "after_nms": 0.9352651238441467
+      },
+      "archived": 0.9353096014129416
+    },
+    {
+      "sample": "2023-09-21_121124_0710",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9304141402244568,
+        "decoded_correct_label": 0.9304141402244568,
+        "correct_label_score_001": 0.9304141402244568,
+        "after_nms": 0.9296897649765015
+      },
+      "archived": 0.9296360520283093
+    },
+    {
+      "sample": "2023-09-21_121124_0714",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.908666729927063,
+        "decoded_correct_label": 0.908666729927063,
+        "correct_label_score_001": 0.908666729927063,
+        "after_nms": 0.906403124332428
+      },
+      "archived": 0.9064233848940053
+    },
+    {
+      "sample": "2023-09-21_121124_0717",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9249879717826843,
+        "decoded_correct_label": 0.9249879717826843,
+        "correct_label_score_001": 0.9249879717826843,
+        "after_nms": 0.9249879717826843
+      },
+      "archived": 0.9249276767960591
+    },
+    {
+      "sample": "2023-09-21_121124_0720",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9381334185600281,
+        "decoded_correct_label": 0.9381334185600281,
+        "correct_label_score_001": 0.9381334185600281,
+        "after_nms": 0.9300803542137146
+      },
+      "archived": 0.9299927185260438
+    },
+    {
+      "sample": "2023-09-21_121124_0721",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9400970935821533,
+        "decoded_correct_label": 0.9400970935821533,
+        "correct_label_score_001": 0.9400970935821533,
+        "after_nms": 0.9400970935821533
+      },
+      "archived": 0.940003561449203
+    },
+    {
+      "sample": "2023-09-21_121124_0724",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.920839786529541,
+        "decoded_correct_label": 0.920839786529541,
+        "correct_label_score_001": 0.920839786529541,
+        "after_nms": 0.920839786529541
+      },
+      "archived": 0.9208220070868371
+    },
+    {
+      "sample": "2023-09-21_121124_0728",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9270496368408203,
+        "decoded_correct_label": 0.9270496368408203,
+        "correct_label_score_001": 0.9270496368408203,
+        "after_nms": 0.9198430776596069
+      },
+      "archived": 0.9198893395651481
+    },
+    {
+      "sample": "2023-09-21_121124_0730",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9401971697807312,
+        "decoded_correct_label": 0.9401971697807312,
+        "correct_label_score_001": 0.9401971697807312,
+        "after_nms": 0.9287787675857544
+      },
+      "archived": 0.9288820130925204
+    },
+    {
+      "sample": "2023-09-21_121124_0731",
+      "recording": "2023-09-21_121124",
+      "stages": {
+        "decoded_any_label": 0.9298458695411682,
+        "decoded_correct_label": 0.9298458695411682,
+        "correct_label_score_001": 0.9298458695411682,
+        "after_nms": 0.9261038899421692
+      },
+      "archived": 0.9260523696765603
+    },
+    {
+      "sample": "2023-09-21_121327_0072",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.899163007736206,
+        "decoded_correct_label": 0.899163007736206,
+        "correct_label_score_001": 0.8697048425674438,
+        "after_nms": 0.863147497177124
+      },
+      "archived": 0.863151011727158
+    },
+    {
+      "sample": "2023-09-21_121327_0073",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9061370491981506,
+        "decoded_correct_label": 0.9061370491981506,
+        "correct_label_score_001": 0.8880157470703125,
+        "after_nms": 0.8803191781044006
+      },
+      "archived": 0.8802793626635484
+    },
+    {
+      "sample": "2023-09-21_121327_0074",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9024701118469238,
+        "decoded_correct_label": 0.9024701118469238,
+        "correct_label_score_001": 0.8877025842666626,
+        "after_nms": 0.8806453347206116
+      },
+      "archived": 0.8805856955996498
+    },
+    {
+      "sample": "2023-09-21_121327_0075",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9005985260009766,
+        "decoded_correct_label": 0.9005985260009766,
+        "correct_label_score_001": 0.8918125629425049,
+        "after_nms": 0.8841732144355774
+      },
+      "archived": 0.8840804828586528
+    },
+    {
+      "sample": "2023-09-21_121327_0076",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.8960466384887695,
+        "decoded_correct_label": 0.8960466384887695,
+        "correct_label_score_001": 0.8769611716270447,
+        "after_nms": 0.869572639465332
+      },
+      "archived": 0.8695362162405053
+    },
+    {
+      "sample": "2023-09-21_121327_0077",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.8921158313751221,
+        "decoded_correct_label": 0.8921158313751221,
+        "correct_label_score_001": 0.8629156947135925,
+        "after_nms": 0.8532196283340454
+      },
+      "archived": 0.8531117066224991
+    },
+    {
+      "sample": "2023-09-21_121327_0078",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9234986901283264,
+        "decoded_correct_label": 0.9234986901283264,
+        "correct_label_score_001": 0.9139852523803711,
+        "after_nms": 0.8990445733070374
+      },
+      "archived": 0.8990713753499138
+    },
+    {
+      "sample": "2023-09-21_121327_0079",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9104918241500854,
+        "decoded_correct_label": 0.9104918241500854,
+        "correct_label_score_001": 0.8752782344818115,
+        "after_nms": 0.8668349981307983
+      },
+      "archived": 0.8668041817896724
+    },
+    {
+      "sample": "2023-09-21_121327_0080",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.8999280333518982,
+        "decoded_correct_label": 0.8999280333518982,
+        "correct_label_score_001": 0.8556597828865051,
+        "after_nms": 0.8419963717460632
+      },
+      "archived": 0.8419747481976056
+    },
+    {
+      "sample": "2023-09-21_121327_0081",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9164865612983704,
+        "decoded_correct_label": 0.9164865612983704,
+        "correct_label_score_001": 0.8699427843093872,
+        "after_nms": 0.855941653251648
+      },
+      "archived": 0.8558986841787461
+    },
+    {
+      "sample": "2023-09-21_121327_0082",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.8846625685691833,
+        "decoded_correct_label": 0.8846625685691833,
+        "correct_label_score_001": 0.8603882789611816,
+        "after_nms": 0.841028094291687
+      },
+      "archived": 0.8409690193411575
+    },
+    {
+      "sample": "2023-09-21_121327_0083",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.8994072079658508,
+        "decoded_correct_label": 0.8994072079658508,
+        "correct_label_score_001": 0.8850476145744324,
+        "after_nms": 0.8602361083030701
+      },
+      "archived": 0.8602660525240995
+    },
+    {
+      "sample": "2023-09-21_121327_0084",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.8928578495979309,
+        "decoded_correct_label": 0.8928578495979309,
+        "correct_label_score_001": 0.8849553465843201,
+        "after_nms": 0.870305597782135
+      },
+      "archived": 0.870204526505351
+    },
+    {
+      "sample": "2023-09-21_121327_0085",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.8929254412651062,
+        "decoded_correct_label": 0.8929254412651062,
+        "correct_label_score_001": 0.8711183071136475,
+        "after_nms": 0.8513533473014832
+      },
+      "archived": 0.851307872837191
+    },
+    {
+      "sample": "2023-09-21_121327_0086",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9367192983627319,
+        "decoded_correct_label": 0.9367192983627319,
+        "correct_label_score_001": 0.9054242968559265,
+        "after_nms": 0.8895887136459351
+      },
+      "archived": 0.8895197336660565
+    },
+    {
+      "sample": "2023-09-21_121327_0087",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9096565246582031,
+        "decoded_correct_label": 0.9096565246582031,
+        "correct_label_score_001": 0.9071941375732422,
+        "after_nms": 0.8988051414489746
+      },
+      "archived": 0.898761005695591
+    },
+    {
+      "sample": "2023-09-21_121327_0088",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9027994871139526,
+        "decoded_correct_label": 0.9027994871139526,
+        "correct_label_score_001": 0.9003930687904358,
+        "after_nms": 0.8925886154174805
+      },
+      "archived": 0.8925384597522119
+    },
+    {
+      "sample": "2023-09-21_121327_0089",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.8984127044677734,
+        "decoded_correct_label": 0.8984127044677734,
+        "correct_label_score_001": 0.8866609334945679,
+        "after_nms": 0.8747990131378174
+      },
+      "archived": 0.8746957359570912
+    },
+    {
+      "sample": "2023-09-21_121327_0090",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9007196426391602,
+        "decoded_correct_label": 0.9007196426391602,
+        "correct_label_score_001": 0.8711979985237122,
+        "after_nms": 0.8639644384384155
+      },
+      "archived": 0.8639519457119466
+    },
+    {
+      "sample": "2023-09-21_121327_0091",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9055405855178833,
+        "decoded_correct_label": 0.9055405855178833,
+        "correct_label_score_001": 0.8835875988006592,
+        "after_nms": 0.8688531517982483
+      },
+      "archived": 0.8688323633925351
+    },
+    {
+      "sample": "2023-09-21_121327_0092",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9149998426437378,
+        "decoded_correct_label": 0.9149998426437378,
+        "correct_label_score_001": 0.8837805986404419,
+        "after_nms": 0.8784342408180237
+      },
+      "archived": 0.8785250165357728
+    },
+    {
+      "sample": "2023-09-21_121327_0093",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.8917512893676758,
+        "decoded_correct_label": 0.8917512893676758,
+        "correct_label_score_001": 0.8712733387947083,
+        "after_nms": 0.8612354397773743
+      },
+      "archived": 0.8611485482931287
+    },
+    {
+      "sample": "2023-09-21_121327_0094",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9110879898071289,
+        "decoded_correct_label": 0.9110879898071289,
+        "correct_label_score_001": 0.8859933018684387,
+        "after_nms": 0.8789869546890259
+      },
+      "archived": 0.8790118031566686
+    },
+    {
+      "sample": "2023-09-21_121327_0095",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9029714465141296,
+        "decoded_correct_label": 0.9029714465141296,
+        "correct_label_score_001": 0.878616988658905,
+        "after_nms": 0.867189884185791
+      },
+      "archived": 0.8671145329373603
+    },
+    {
+      "sample": "2023-09-21_121327_0096",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9117223024368286,
+        "decoded_correct_label": 0.9117223024368286,
+        "correct_label_score_001": 0.8812494277954102,
+        "after_nms": 0.8720999956130981
+      },
+      "archived": 0.8721032604420181
+    },
+    {
+      "sample": "2023-09-21_121327_0097",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.8988990783691406,
+        "decoded_correct_label": 0.8988990783691406,
+        "correct_label_score_001": 0.8829324841499329,
+        "after_nms": 0.8692947626113892
+      },
+      "archived": 0.8692618692019413
+    },
+    {
+      "sample": "2023-09-21_121327_0098",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9000871181488037,
+        "decoded_correct_label": 0.9000871181488037,
+        "correct_label_score_001": 0.8807698488235474,
+        "after_nms": 0.8686291575431824
+      },
+      "archived": 0.8685616468301
+    },
+    {
+      "sample": "2023-09-21_121327_0099",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.8857009410858154,
+        "decoded_correct_label": 0.8857009410858154,
+        "correct_label_score_001": 0.8588389158248901,
+        "after_nms": 0.8447506427764893
+      },
+      "archived": 0.8446859164985757
+    },
+    {
+      "sample": "2023-09-21_121327_0100",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.8969614505767822,
+        "decoded_correct_label": 0.8969614505767822,
+        "correct_label_score_001": 0.8609220385551453,
+        "after_nms": 0.8467331528663635
+      },
+      "archived": 0.8466908118796458
+    },
+    {
+      "sample": "2023-09-21_121327_0101",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9086043834686279,
+        "decoded_correct_label": 0.9086043834686279,
+        "correct_label_score_001": 0.8644958138465881,
+        "after_nms": 0.8589882850646973
+      },
+      "archived": 0.8590053777408636
+    },
+    {
+      "sample": "2023-09-21_121327_0102",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.8834812641143799,
+        "decoded_correct_label": 0.8834812641143799,
+        "correct_label_score_001": 0.854509711265564,
+        "after_nms": 0.846453070640564
+      },
+      "archived": 0.8463869109319547
+    },
+    {
+      "sample": "2023-09-21_121327_0103",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9100198149681091,
+        "decoded_correct_label": 0.9100198149681091,
+        "correct_label_score_001": 0.8808690905570984,
+        "after_nms": 0.8727424740791321
+      },
+      "archived": 0.8726706246205225
+    },
+    {
+      "sample": "2023-09-21_121327_0104",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.8975762128829956,
+        "decoded_correct_label": 0.8975762128829956,
+        "correct_label_score_001": 0.8522644639015198,
+        "after_nms": 0.8473334908485413
+      },
+      "archived": 0.8472949511938112
+    },
+    {
+      "sample": "2023-09-21_121327_0105",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9051147699356079,
+        "decoded_correct_label": 0.9051147699356079,
+        "correct_label_score_001": 0.8706185817718506,
+        "after_nms": 0.8637745976448059
+      },
+      "archived": 0.8637256628302286
+    },
+    {
+      "sample": "2023-09-21_121327_0106",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9013093709945679,
+        "decoded_correct_label": 0.9013093709945679,
+        "correct_label_score_001": 0.8707996606826782,
+        "after_nms": 0.8623231053352356
+      },
+      "archived": 0.8622962562386762
+    },
+    {
+      "sample": "2023-09-21_121327_0107",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9010196328163147,
+        "decoded_correct_label": 0.9010196328163147,
+        "correct_label_score_001": 0.87298184633255,
+        "after_nms": 0.8635734915733337
+      },
+      "archived": 0.8634952119054388
+    },
+    {
+      "sample": "2023-09-21_121327_0108",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9005600810050964,
+        "decoded_correct_label": 0.9005600810050964,
+        "correct_label_score_001": 0.8734114766120911,
+        "after_nms": 0.8666775226593018
+      },
+      "archived": 0.8666206965997333
+    },
+    {
+      "sample": "2023-09-21_121327_0109",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.8995079398155212,
+        "decoded_correct_label": 0.8995079398155212,
+        "correct_label_score_001": 0.8683949708938599,
+        "after_nms": 0.864126980304718
+      },
+      "archived": 0.8640962260913564
+    },
+    {
+      "sample": "2023-09-21_121327_0110",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.8880110383033752,
+        "decoded_correct_label": 0.8880110383033752,
+        "correct_label_score_001": 0.8536568284034729,
+        "after_nms": 0.8440852761268616
+      },
+      "archived": 0.844025902867178
+    },
+    {
+      "sample": "2023-09-21_121327_0111",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9130172729492188,
+        "decoded_correct_label": 0.9130172729492188,
+        "correct_label_score_001": 0.886694073677063,
+        "after_nms": 0.872582197189331
+      },
+      "archived": 0.8724726303951545
+    },
+    {
+      "sample": "2023-09-21_121327_0112",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9152716398239136,
+        "decoded_correct_label": 0.9152716398239136,
+        "correct_label_score_001": 0.8726803064346313,
+        "after_nms": 0.8619791865348816
+      },
+      "archived": 0.8618982757836394
+    },
+    {
+      "sample": "2023-09-21_121327_0113",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9052753448486328,
+        "decoded_correct_label": 0.9052753448486328,
+        "correct_label_score_001": 0.8650388121604919,
+        "after_nms": 0.858092188835144
+      },
+      "archived": 0.8580121158901546
+    },
+    {
+      "sample": "2023-09-21_121327_0114",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.8933923244476318,
+        "decoded_correct_label": 0.8933923244476318,
+        "correct_label_score_001": 0.8532045483589172,
+        "after_nms": 0.8419333696365356
+      },
+      "archived": 0.8418426050305993
+    },
+    {
+      "sample": "2023-09-21_121327_0115",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9255407452583313,
+        "decoded_correct_label": 0.9255407452583313,
+        "correct_label_score_001": 0.8973225355148315,
+        "after_nms": 0.8878041505813599
+      },
+      "archived": 0.8877708576215906
+    },
+    {
+      "sample": "2023-09-21_121327_0116",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9040884971618652,
+        "decoded_correct_label": 0.9040884971618652,
+        "correct_label_score_001": 0.8709611892700195,
+        "after_nms": 0.8547109961509705
+      },
+      "archived": 0.8547463103401073
+    },
+    {
+      "sample": "2023-09-21_121327_0117",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9196163415908813,
+        "decoded_correct_label": 0.9196163415908813,
+        "correct_label_score_001": 0.9074558019638062,
+        "after_nms": 0.9007430076599121
+      },
+      "archived": 0.9008046786929643
+    },
+    {
+      "sample": "2023-09-21_121327_0118",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9034695029258728,
+        "decoded_correct_label": 0.9034695029258728,
+        "correct_label_score_001": 0.8657207489013672,
+        "after_nms": 0.8550883531570435
+      },
+      "archived": 0.8550739418523878
+    },
+    {
+      "sample": "2023-09-21_121327_0119",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.8972578048706055,
+        "decoded_correct_label": 0.8972578048706055,
+        "correct_label_score_001": 0.8603811264038086,
+        "after_nms": 0.8490703701972961
+      },
+      "archived": 0.8489876918048593
+    },
+    {
+      "sample": "2023-09-21_121327_0120",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.90456223487854,
+        "decoded_correct_label": 0.90456223487854,
+        "correct_label_score_001": 0.8653528094291687,
+        "after_nms": 0.8511367440223694
+      },
+      "archived": 0.8511280642747063
+    },
+    {
+      "sample": "2023-09-21_121327_0121",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.8943822383880615,
+        "decoded_correct_label": 0.8943822383880615,
+        "correct_label_score_001": 0.8540260195732117,
+        "after_nms": 0.8532277345657349
+      },
+      "archived": 0.8532496157257408
+    },
+    {
+      "sample": "2023-09-21_121327_0122",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.8974085450172424,
+        "decoded_correct_label": 0.8974085450172424,
+        "correct_label_score_001": 0.8583269715309143,
+        "after_nms": 0.8483538031578064
+      },
+      "archived": 0.8483083227832033
+    },
+    {
+      "sample": "2023-09-21_121327_0123",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.8850446939468384,
+        "decoded_correct_label": 0.8850446939468384,
+        "correct_label_score_001": 0.8505921363830566,
+        "after_nms": 0.8354063034057617
+      },
+      "archived": 0.8353856676062027
+    },
+    {
+      "sample": "2023-09-21_121327_0124",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.8958644270896912,
+        "decoded_correct_label": 0.8958644270896912,
+        "correct_label_score_001": 0.8558186888694763,
+        "after_nms": 0.8466988205909729
+      },
+      "archived": 0.8466612626649684
+    },
+    {
+      "sample": "2023-09-21_121327_0125",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9188761711120605,
+        "decoded_correct_label": 0.9188761711120605,
+        "correct_label_score_001": 0.8762385249137878,
+        "after_nms": 0.8606759309768677
+      },
+      "archived": 0.8606319661864271
+    },
+    {
+      "sample": "2023-09-21_121327_0126",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.90174400806427,
+        "decoded_correct_label": 0.90174400806427,
+        "correct_label_score_001": 0.8680129647254944,
+        "after_nms": 0.8488340973854065
+      },
+      "archived": 0.8487682060656511
+    },
+    {
+      "sample": "2023-09-21_121327_0127",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.8989676237106323,
+        "decoded_correct_label": 0.8989676237106323,
+        "correct_label_score_001": 0.8575142025947571,
+        "after_nms": 0.8484159111976624
+      },
+      "archived": 0.8483485172767223
+    },
+    {
+      "sample": "2023-09-21_121327_0128",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.8946444988250732,
+        "decoded_correct_label": 0.8946444988250732,
+        "correct_label_score_001": 0.8586562275886536,
+        "after_nms": 0.8463431000709534
+      },
+      "archived": 0.846328047953801
+    },
+    {
+      "sample": "2023-09-21_121327_0129",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9013385772705078,
+        "decoded_correct_label": 0.9013385772705078,
+        "correct_label_score_001": 0.8699275255203247,
+        "after_nms": 0.8689882159233093
+      },
+      "archived": 0.8689823104429256
+    },
+    {
+      "sample": "2023-09-21_121327_0130",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9046762585639954,
+        "decoded_correct_label": 0.9046762585639954,
+        "correct_label_score_001": 0.8673839569091797,
+        "after_nms": 0.8667382001876831
+      },
+      "archived": 0.866720366150128
+    },
+    {
+      "sample": "2023-09-21_121327_0131",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.8987812399864197,
+        "decoded_correct_label": 0.8987812399864197,
+        "correct_label_score_001": 0.8551032543182373,
+        "after_nms": 0.8533499240875244
+      },
+      "archived": 0.8533434215458049
+    },
+    {
+      "sample": "2023-09-21_121327_0132",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.8941999077796936,
+        "decoded_correct_label": 0.8941999077796936,
+        "correct_label_score_001": 0.8607010245323181,
+        "after_nms": 0.84515780210495
+      },
+      "archived": 0.8450975170947541
+    },
+    {
+      "sample": "2023-09-21_121327_0133",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9026156067848206,
+        "decoded_correct_label": 0.9026156067848206,
+        "correct_label_score_001": 0.8659937381744385,
+        "after_nms": 0.8594791889190674
+      },
+      "archived": 0.8595310573252967
+    },
+    {
+      "sample": "2023-09-21_121327_0134",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9134247899055481,
+        "decoded_correct_label": 0.9134247899055481,
+        "correct_label_score_001": 0.8709167242050171,
+        "after_nms": 0.8560634255409241
+      },
+      "archived": 0.8559867264610899
+    },
+    {
+      "sample": "2023-09-21_121327_0135",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.919791579246521,
+        "decoded_correct_label": 0.919791579246521,
+        "correct_label_score_001": 0.8770545125007629,
+        "after_nms": 0.8763452172279358
+      },
+      "archived": 0.8764124064209196
+    },
+    {
+      "sample": "2023-09-21_121327_0136",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.916441798210144,
+        "decoded_correct_label": 0.916441798210144,
+        "correct_label_score_001": 0.8624710440635681,
+        "after_nms": 0.8624710440635681
+      },
+      "archived": 0.8624889718948202
+    },
+    {
+      "sample": "2023-09-21_121327_0137",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9199873208999634,
+        "decoded_correct_label": 0.9199873208999634,
+        "correct_label_score_001": 0.8684062957763672,
+        "after_nms": 0.8684062957763672
+      },
+      "archived": 0.8684417663336079
+    },
+    {
+      "sample": "2023-09-21_121327_0138",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9260708689689636,
+        "decoded_correct_label": 0.9260708689689636,
+        "correct_label_score_001": 0.8752621412277222,
+        "after_nms": 0.8752621412277222
+      },
+      "archived": 0.8752986661916008
+    },
+    {
+      "sample": "2023-09-21_121327_0139",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.933321475982666,
+        "decoded_correct_label": 0.933321475982666,
+        "correct_label_score_001": 0.8859267234802246,
+        "after_nms": 0.8859267234802246
+      },
+      "archived": 0.885935732716987
+    },
+    {
+      "sample": "2023-09-21_121327_0140",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9244316220283508,
+        "decoded_correct_label": 0.9244316220283508,
+        "correct_label_score_001": 0.8746238946914673,
+        "after_nms": 0.8730937242507935
+      },
+      "archived": 0.873095342626839
+    },
+    {
+      "sample": "2023-09-21_121327_0141",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9160933494567871,
+        "decoded_correct_label": 0.9160933494567871,
+        "correct_label_score_001": 0.8634442687034607,
+        "after_nms": 0.8529385924339294
+      },
+      "archived": 0.852891718518908
+    },
+    {
+      "sample": "2023-09-21_121327_0142",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.915313720703125,
+        "decoded_correct_label": 0.915313720703125,
+        "correct_label_score_001": 0.8646751046180725,
+        "after_nms": 0.8515310287475586
+      },
+      "archived": 0.851473912658532
+    },
+    {
+      "sample": "2023-09-21_121327_0143",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.92867112159729,
+        "decoded_correct_label": 0.92867112159729,
+        "correct_label_score_001": 0.8822054266929626,
+        "after_nms": 0.8718364238739014
+      },
+      "archived": 0.8718360214022296
+    },
+    {
+      "sample": "2023-09-21_121327_0144",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.942389965057373,
+        "decoded_correct_label": 0.942389965057373,
+        "correct_label_score_001": 0.8834323883056641,
+        "after_nms": 0.881741464138031
+      },
+      "archived": 0.8817905307333773
+    },
+    {
+      "sample": "2023-09-21_121327_0145",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9369807839393616,
+        "decoded_correct_label": 0.9369807839393616,
+        "correct_label_score_001": 0.8845712542533875,
+        "after_nms": 0.882246732711792
+      },
+      "archived": 0.8822803028933328
+    },
+    {
+      "sample": "2023-09-21_121327_0146",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9288837909698486,
+        "decoded_correct_label": 0.9288837909698486,
+        "correct_label_score_001": 0.9014209508895874,
+        "after_nms": 0.8988791704177856
+      },
+      "archived": 0.8988878952971546
+    },
+    {
+      "sample": "2023-09-21_121327_0147",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9315313100814819,
+        "decoded_correct_label": 0.9315313100814819,
+        "correct_label_score_001": 0.9028083682060242,
+        "after_nms": 0.8951084017753601
+      },
+      "archived": 0.8951605706162624
+    },
+    {
+      "sample": "2023-09-21_121327_0148",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9285706281661987,
+        "decoded_correct_label": 0.9285706281661987,
+        "correct_label_score_001": 0.9027816653251648,
+        "after_nms": 0.8899730443954468
+      },
+      "archived": 0.8899263031917147
+    },
+    {
+      "sample": "2023-09-21_121327_0149",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9229207634925842,
+        "decoded_correct_label": 0.9229207634925842,
+        "correct_label_score_001": 0.8873929381370544,
+        "after_nms": 0.874509871006012
+      },
+      "archived": 0.8744451807454404
+    },
+    {
+      "sample": "2023-09-21_121327_0150",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9238010048866272,
+        "decoded_correct_label": 0.9238010048866272,
+        "correct_label_score_001": 0.8958959579467773,
+        "after_nms": 0.8907046914100647
+      },
+      "archived": 0.8907181551557675
+    },
+    {
+      "sample": "2023-09-21_121327_0151",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9206352233886719,
+        "decoded_correct_label": 0.9206352233886719,
+        "correct_label_score_001": 0.8924052715301514,
+        "after_nms": 0.8759425282478333
+      },
+      "archived": 0.8758945641036606
+    },
+    {
+      "sample": "2023-09-21_121327_0152",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.923110842704773,
+        "decoded_correct_label": 0.923110842704773,
+        "correct_label_score_001": 0.896734356880188,
+        "after_nms": 0.896734356880188
+      },
+      "archived": 0.8967469864835226
+    },
+    {
+      "sample": "2023-09-21_121327_0153",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9295907020568848,
+        "decoded_correct_label": 0.9295907020568848,
+        "correct_label_score_001": 0.9015610218048096,
+        "after_nms": 0.8909647464752197
+      },
+      "archived": 0.8910050706236223
+    },
+    {
+      "sample": "2023-09-21_121327_0154",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9291631579399109,
+        "decoded_correct_label": 0.9291631579399109,
+        "correct_label_score_001": 0.9028507471084595,
+        "after_nms": 0.9028507471084595
+      },
+      "archived": 0.9029430762003899
+    },
+    {
+      "sample": "2023-09-21_121327_0155",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9196255207061768,
+        "decoded_correct_label": 0.9196255207061768,
+        "correct_label_score_001": 0.9016023278236389,
+        "after_nms": 0.8924464583396912
+      },
+      "archived": 0.8924820796977977
+    },
+    {
+      "sample": "2023-09-21_121327_0156",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9120116829872131,
+        "decoded_correct_label": 0.9120116829872131,
+        "correct_label_score_001": 0.8932831287384033,
+        "after_nms": 0.8791313767433167
+      },
+      "archived": 0.8791010980853695
+    },
+    {
+      "sample": "2023-09-21_121327_0157",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9097062349319458,
+        "decoded_correct_label": 0.9097062349319458,
+        "correct_label_score_001": 0.8897300958633423,
+        "after_nms": 0.8823253512382507
+      },
+      "archived": 0.882436206436729
+    },
+    {
+      "sample": "2023-09-21_121327_0158",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9251023530960083,
+        "decoded_correct_label": 0.9251023530960083,
+        "correct_label_score_001": 0.9009870290756226,
+        "after_nms": 0.8908442258834839
+      },
+      "archived": 0.8909728904000346
+    },
+    {
+      "sample": "2023-09-21_121327_0159",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9304003119468689,
+        "decoded_correct_label": 0.9304003119468689,
+        "correct_label_score_001": 0.9010442495346069,
+        "after_nms": 0.8918871283531189
+      },
+      "archived": 0.8919276936908913
+    },
+    {
+      "sample": "2023-09-21_121327_0160",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.939396321773529,
+        "decoded_correct_label": 0.939396321773529,
+        "correct_label_score_001": 0.9135549068450928,
+        "after_nms": 0.9046453833580017
+      },
+      "archived": 0.904758896926891
+    },
+    {
+      "sample": "2023-09-21_121327_0161",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9378755688667297,
+        "decoded_correct_label": 0.9378755688667297,
+        "correct_label_score_001": 0.9120522737503052,
+        "after_nms": 0.9064099788665771
+      },
+      "archived": 0.9064423574134055
+    },
+    {
+      "sample": "2023-09-21_121327_0162",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9370284080505371,
+        "decoded_correct_label": 0.9370284080505371,
+        "correct_label_score_001": 0.9136121273040771,
+        "after_nms": 0.9075835943222046
+      },
+      "archived": 0.9075432818624491
+    },
+    {
+      "sample": "2023-09-21_121327_0163",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9245738983154297,
+        "decoded_correct_label": 0.9245738983154297,
+        "correct_label_score_001": 0.8922731280326843,
+        "after_nms": 0.8864825367927551
+      },
+      "archived": 0.8865002720159201
+    },
+    {
+      "sample": "2023-09-21_121327_0165",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9346686005592346,
+        "decoded_correct_label": 0.9346686005592346,
+        "correct_label_score_001": 0.9018126130104065,
+        "after_nms": 0.883224368095398
+      },
+      "archived": 0.883086695793887
+    },
+    {
+      "sample": "2023-09-21_121327_0167",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9315462708473206,
+        "decoded_correct_label": 0.9315462708473206,
+        "correct_label_score_001": 0.8891881704330444,
+        "after_nms": 0.8814665079116821
+      },
+      "archived": 0.881581766420136
+    },
+    {
+      "sample": "2023-09-21_121327_0168",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9282174110412598,
+        "decoded_correct_label": 0.9282174110412598,
+        "correct_label_score_001": 0.8900603652000427,
+        "after_nms": 0.8825233578681946
+      },
+      "archived": 0.8826442890579731
+    },
+    {
+      "sample": "2023-09-21_121327_0170",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9285889863967896,
+        "decoded_correct_label": 0.9285889863967896,
+        "correct_label_score_001": 0.8949503302574158,
+        "after_nms": 0.8864164352416992
+      },
+      "archived": 0.8864579686237567
+    },
+    {
+      "sample": "2023-09-21_121327_0172",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9273322224617004,
+        "decoded_correct_label": 0.9273322224617004,
+        "correct_label_score_001": 0.8955796360969543,
+        "after_nms": 0.8905940055847168
+      },
+      "archived": 0.8905317983132538
+    },
+    {
+      "sample": "2023-09-21_121327_0174",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9336674809455872,
+        "decoded_correct_label": 0.9336674809455872,
+        "correct_label_score_001": 0.8967830538749695,
+        "after_nms": 0.8889064788818359
+      },
+      "archived": 0.8888212618725896
+    },
+    {
+      "sample": "2023-09-21_121327_0176",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9471291303634644,
+        "decoded_correct_label": 0.9471291303634644,
+        "correct_label_score_001": 0.8968215584754944,
+        "after_nms": 0.8839124441146851
+      },
+      "archived": 0.8838880238236859
+    },
+    {
+      "sample": "2023-09-21_121327_0177",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9417102932929993,
+        "decoded_correct_label": 0.9417102932929993,
+        "correct_label_score_001": 0.8982618451118469,
+        "after_nms": 0.8982618451118469
+      },
+      "archived": 0.8982197353097442
+    },
+    {
+      "sample": "2023-09-21_121327_0180",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9570768475532532,
+        "decoded_correct_label": 0.9570768475532532,
+        "correct_label_score_001": 0.9094431400299072,
+        "after_nms": 0.9094431400299072
+      },
+      "archived": 0.9094161074924594
+    },
+    {
+      "sample": "2023-09-21_121327_0181",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.950566291809082,
+        "decoded_correct_label": 0.950566291809082,
+        "correct_label_score_001": 0.9052644968032837,
+        "after_nms": 0.9052644968032837
+      },
+      "archived": 0.905201587915905
+    },
+    {
+      "sample": "2023-09-21_121327_0183",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9426455497741699,
+        "decoded_correct_label": 0.9426455497741699,
+        "correct_label_score_001": 0.899172842502594,
+        "after_nms": 0.89236980676651
+      },
+      "archived": 0.8923723630970958
+    },
+    {
+      "sample": "2023-09-21_121327_0185",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9350615739822388,
+        "decoded_correct_label": 0.9350615739822388,
+        "correct_label_score_001": 0.8912961483001709,
+        "after_nms": 0.8844680786132812
+      },
+      "archived": 0.8845838304117292
+    },
+    {
+      "sample": "2023-09-21_121327_0187",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9346750378608704,
+        "decoded_correct_label": 0.9346750378608704,
+        "correct_label_score_001": 0.8994670510292053,
+        "after_nms": 0.8994670510292053
+      },
+      "archived": 0.8994414670690911
+    },
+    {
+      "sample": "2023-09-21_121327_0188",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.941601037979126,
+        "decoded_correct_label": 0.941601037979126,
+        "correct_label_score_001": 0.9141843318939209,
+        "after_nms": 0.9012376666069031
+      },
+      "archived": 0.9013469859433016
+    },
+    {
+      "sample": "2023-09-21_121327_0191",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9355392456054688,
+        "decoded_correct_label": 0.9355392456054688,
+        "correct_label_score_001": 0.9174731969833374,
+        "after_nms": 0.9174731969833374
+      },
+      "archived": 0.9174723002740394
+    },
+    {
+      "sample": "2023-09-21_121327_0192",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9438250064849854,
+        "decoded_correct_label": 0.9438250064849854,
+        "correct_label_score_001": 0.9204265475273132,
+        "after_nms": 0.907062292098999
+      },
+      "archived": 0.9069763303686921
+    },
+    {
+      "sample": "2023-09-21_121327_0194",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9330869317054749,
+        "decoded_correct_label": 0.9330869317054749,
+        "correct_label_score_001": 0.9104928374290466,
+        "after_nms": 0.9104928374290466
+      },
+      "archived": 0.9104190252823857
+    },
+    {
+      "sample": "2023-09-21_121327_0196",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9453817009925842,
+        "decoded_correct_label": 0.9453817009925842,
+        "correct_label_score_001": 0.9311643242835999,
+        "after_nms": 0.9196452498435974
+      },
+      "archived": 0.9196101609986616
+    },
+    {
+      "sample": "2023-09-21_121327_0198",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9473788142204285,
+        "decoded_correct_label": 0.9473788142204285,
+        "correct_label_score_001": 0.9375453591346741,
+        "after_nms": 0.9305693507194519
+      },
+      "archived": 0.9306031670773766
+    },
+    {
+      "sample": "2023-09-21_121327_0199",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9398627281188965,
+        "decoded_correct_label": 0.9398627281188965,
+        "correct_label_score_001": 0.9282481670379639,
+        "after_nms": 0.90535968542099
+      },
+      "archived": 0.905401334120185
+    },
+    {
+      "sample": "2023-09-21_121327_0202",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9379032254219055,
+        "decoded_correct_label": 0.9379032254219055,
+        "correct_label_score_001": 0.9162166714668274,
+        "after_nms": 0.8869593143463135
+      },
+      "archived": 0.8869618135826798
+    },
+    {
+      "sample": "2023-09-21_121327_0203",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9414145946502686,
+        "decoded_correct_label": 0.9414145946502686,
+        "correct_label_score_001": 0.9186264276504517,
+        "after_nms": 0.9067385792732239
+      },
+      "archived": 0.9067347165027083
+    },
+    {
+      "sample": "2023-09-21_121327_0205",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9344819188117981,
+        "decoded_correct_label": 0.9344819188117981,
+        "correct_label_score_001": 0.9192159175872803,
+        "after_nms": 0.9027433395385742
+      },
+      "archived": 0.9026777240272412
+    },
+    {
+      "sample": "2023-09-21_121327_0206",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9345456957817078,
+        "decoded_correct_label": 0.9345456957817078,
+        "correct_label_score_001": 0.9212440252304077,
+        "after_nms": 0.9019248485565186
+      },
+      "archived": 0.9018862582109279
+    },
+    {
+      "sample": "2023-09-21_121327_0209",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9586718678474426,
+        "decoded_correct_label": 0.9586718678474426,
+        "correct_label_score_001": 0.9457247257232666,
+        "after_nms": 0.9165292978286743
+      },
+      "archived": 0.9165323259653824
+    },
+    {
+      "sample": "2023-09-21_121327_0228",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9546093940734863,
+        "decoded_correct_label": 0.9546093940734863,
+        "correct_label_score_001": 0.9410892128944397,
+        "after_nms": 0.9219052195549011
+      },
+      "archived": 0.9219534985480229
+    },
+    {
+      "sample": "2023-09-21_121327_0229",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9605982899665833,
+        "decoded_correct_label": 0.9605982899665833,
+        "correct_label_score_001": 0.9502158164978027,
+        "after_nms": 0.9381266832351685
+      },
+      "archived": 0.9381514651741217
+    },
+    {
+      "sample": "2023-09-21_121327_0231",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9463823437690735,
+        "decoded_correct_label": 0.9463823437690735,
+        "correct_label_score_001": 0.9391455054283142,
+        "after_nms": 0.9309354424476624
+      },
+      "archived": 0.9309972240810319
+    },
+    {
+      "sample": "2023-09-21_121327_0233",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9331672191619873,
+        "decoded_correct_label": 0.9331672191619873,
+        "correct_label_score_001": 0.9321677088737488,
+        "after_nms": 0.9314482808113098
+      },
+      "archived": 0.9313968864317189
+    },
+    {
+      "sample": "2023-09-21_121327_0234",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9281785488128662,
+        "decoded_correct_label": 0.9281785488128662,
+        "correct_label_score_001": 0.9269812107086182,
+        "after_nms": 0.9269812107086182
+      },
+      "archived": 0.92704178409055
+    },
+    {
+      "sample": "2023-09-21_121327_0237",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9437047839164734,
+        "decoded_correct_label": 0.9437047839164734,
+        "correct_label_score_001": 0.9367219805717468,
+        "after_nms": 0.9356196522712708
+      },
+      "archived": 0.9356346400784813
+    },
+    {
+      "sample": "2023-09-21_121327_0239",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9278913736343384,
+        "decoded_correct_label": 0.9278913736343384,
+        "correct_label_score_001": 0.9278913736343384,
+        "after_nms": 0.9278913736343384
+      },
+      "archived": 0.9279399697614787
+    },
+    {
+      "sample": "2023-09-21_121327_0263",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9453816413879395,
+        "decoded_correct_label": 0.9453816413879395,
+        "correct_label_score_001": 0.9453816413879395,
+        "after_nms": 0.912792444229126
+      },
+      "archived": 0.91280916552199
+    },
+    {
+      "sample": "2023-09-21_121327_0292",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9456548094749451,
+        "decoded_correct_label": 0.9456548094749451,
+        "correct_label_score_001": 0.9456548094749451,
+        "after_nms": 0.9456548094749451
+      },
+      "archived": 0.9456541809398199
+    },
+    {
+      "sample": "2023-09-21_121327_0321",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.928580641746521,
+        "decoded_correct_label": 0.928580641746521,
+        "correct_label_score_001": 0.928580641746521,
+        "after_nms": 0.9057226777076721
+      },
+      "archived": 0.905667645354513
+    },
+    {
+      "sample": "2023-09-21_121327_0348",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9429316520690918,
+        "decoded_correct_label": 0.9429316520690918,
+        "correct_label_score_001": 0.9429316520690918,
+        "after_nms": 0.9187023043632507
+      },
+      "archived": 0.9187151778346144
+    },
+    {
+      "sample": "2023-09-21_121327_0377",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.91404128074646,
+        "decoded_correct_label": 0.91404128074646,
+        "correct_label_score_001": 0.91404128074646,
+        "after_nms": 0.8896939158439636
+      },
+      "archived": 0.8897643091762673
+    },
+    {
+      "sample": "2023-09-21_121327_0404",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9456185698509216,
+        "decoded_correct_label": 0.900022566318512,
+        "correct_label_score_001": 0.900022566318512,
+        "after_nms": 0.8176885843276978
+      },
+      "archived": 0.8177717225333501
+    },
+    {
+      "sample": "2023-09-21_121327_0725",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.902675449848175,
+        "decoded_correct_label": 0.902675449848175,
+        "correct_label_score_001": 0.8918642401695251,
+        "after_nms": 0.8701614141464233
+      },
+      "archived": 0.87021766865981
+    },
+    {
+      "sample": "2023-09-21_121327_0727",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9352324604988098,
+        "decoded_correct_label": 0.9352324604988098,
+        "correct_label_score_001": 0.9352324604988098,
+        "after_nms": 0.9161428213119507
+      },
+      "archived": 0.9160896803408655
+    },
+    {
+      "sample": "2023-09-21_121327_0728",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.932101309299469,
+        "decoded_correct_label": 0.932101309299469,
+        "correct_label_score_001": 0.932101309299469,
+        "after_nms": 0.9120213389396667
+      },
+      "archived": 0.9120227754296928
+    },
+    {
+      "sample": "2023-09-21_121327_0730",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9152946472167969,
+        "decoded_correct_label": 0.9152946472167969,
+        "correct_label_score_001": 0.9152946472167969,
+        "after_nms": 0.886543869972229
+      },
+      "archived": 0.8866222605783348
+    },
+    {
+      "sample": "2023-09-21_121327_0732",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9349095225334167,
+        "decoded_correct_label": 0.9349095225334167,
+        "correct_label_score_001": 0.9349095225334167,
+        "after_nms": 0.9227374196052551
+      },
+      "archived": 0.9226992006421598
+    },
+    {
+      "sample": "2023-09-21_121327_0734",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.946087658405304,
+        "decoded_correct_label": 0.946087658405304,
+        "correct_label_score_001": 0.946087658405304,
+        "after_nms": 0.929747998714447
+      },
+      "archived": 0.9297634784766099
+    },
+    {
+      "sample": "2023-09-21_121327_0736",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9321126937866211,
+        "decoded_correct_label": 0.9321126937866211,
+        "correct_label_score_001": 0.9321126937866211,
+        "after_nms": 0.9193427562713623
+      },
+      "archived": 0.9193858312142122
+    },
+    {
+      "sample": "2023-09-21_121327_0738",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9119999408721924,
+        "decoded_correct_label": 0.9119999408721924,
+        "correct_label_score_001": 0.9119999408721924,
+        "after_nms": 0.899154007434845
+      },
+      "archived": 0.8992170848027368
+    },
+    {
+      "sample": "2023-09-21_121327_0740",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9468503594398499,
+        "decoded_correct_label": 0.9468503594398499,
+        "correct_label_score_001": 0.9468503594398499,
+        "after_nms": 0.9296451210975647
+      },
+      "archived": 0.9296401764765951
+    },
+    {
+      "sample": "2023-09-21_121327_0741",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9373651742935181,
+        "decoded_correct_label": 0.9373651742935181,
+        "correct_label_score_001": 0.9373651742935181,
+        "after_nms": 0.9259469509124756
+      },
+      "archived": 0.9259074526291037
+    },
+    {
+      "sample": "2023-09-21_121327_0743",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9562175273895264,
+        "decoded_correct_label": 0.9562175273895264,
+        "correct_label_score_001": 0.9562175273895264,
+        "after_nms": 0.9313384294509888
+      },
+      "archived": 0.9313039737357669
+    },
+    {
+      "sample": "2023-09-21_121327_0745",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9335106015205383,
+        "decoded_correct_label": 0.9335106015205383,
+        "correct_label_score_001": 0.9335106015205383,
+        "after_nms": 0.9174877405166626
+      },
+      "archived": 0.9175087912098578
+    },
+    {
+      "sample": "2023-09-21_121327_0747",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9330286979675293,
+        "decoded_correct_label": 0.9330286979675293,
+        "correct_label_score_001": 0.9330286979675293,
+        "after_nms": 0.9173980355262756
+      },
+      "archived": 0.9174844405033019
+    },
+    {
+      "sample": "2023-09-21_121327_0749",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9147436022758484,
+        "decoded_correct_label": 0.9147436022758484,
+        "correct_label_score_001": 0.9147436022758484,
+        "after_nms": 0.9021255970001221
+      },
+      "archived": 0.9021462048523176
+    },
+    {
+      "sample": "2023-09-21_121327_0751",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9395994544029236,
+        "decoded_correct_label": 0.9395994544029236,
+        "correct_label_score_001": 0.9395994544029236,
+        "after_nms": 0.926114022731781
+      },
+      "archived": 0.9260894015855358
+    },
+    {
+      "sample": "2023-09-21_121327_0752",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9358434677124023,
+        "decoded_correct_label": 0.9358434677124023,
+        "correct_label_score_001": 0.9358434677124023,
+        "after_nms": 0.9184485077857971
+      },
+      "archived": 0.9184848582915841
+    },
+    {
+      "sample": "2023-09-21_121327_0754",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9257467985153198,
+        "decoded_correct_label": 0.9257467985153198,
+        "correct_label_score_001": 0.9257467985153198,
+        "after_nms": 0.9124222993850708
+      },
+      "archived": 0.9123653587875095
+    },
+    {
+      "sample": "2023-09-21_121327_0756",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9356427192687988,
+        "decoded_correct_label": 0.9356427192687988,
+        "correct_label_score_001": 0.9356427192687988,
+        "after_nms": 0.926110029220581
+      },
+      "archived": 0.9261352201023899
+    },
+    {
+      "sample": "2023-09-21_121327_0758",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9155357480049133,
+        "decoded_correct_label": 0.9155357480049133,
+        "correct_label_score_001": 0.9155357480049133,
+        "after_nms": 0.9051713347434998
+      },
+      "archived": 0.9052189252517879
+    },
+    {
+      "sample": "2023-09-21_121327_0759",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9303989410400391,
+        "decoded_correct_label": 0.9303989410400391,
+        "correct_label_score_001": 0.9303989410400391,
+        "after_nms": 0.9202497601509094
+      },
+      "archived": 0.9202036399736121
+    },
+    {
+      "sample": "2023-09-21_121327_0762",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9031022787094116,
+        "decoded_correct_label": 0.9031022787094116,
+        "correct_label_score_001": 0.9031022787094116,
+        "after_nms": 0.8957337141036987
+      },
+      "archived": 0.8958830166434312
+    },
+    {
+      "sample": "2023-09-21_121327_0763",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9061257243156433,
+        "decoded_correct_label": 0.9061257243156433,
+        "correct_label_score_001": 0.9061257243156433,
+        "after_nms": 0.9061257243156433
+      },
+      "archived": 0.9062041618477585
+    },
+    {
+      "sample": "2023-09-21_121327_0765",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.887800931930542,
+        "decoded_correct_label": 0.887800931930542,
+        "correct_label_score_001": 0.887800931930542,
+        "after_nms": 0.8816249370574951
+      },
+      "archived": 0.8816448012243413
+    },
+    {
+      "sample": "2023-09-21_121327_0767",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9150190353393555,
+        "decoded_correct_label": 0.9150190353393555,
+        "correct_label_score_001": 0.9150190353393555,
+        "after_nms": 0.905860424041748
+      },
+      "archived": 0.9059368026778942
+    },
+    {
+      "sample": "2023-09-21_121327_0769",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9255375266075134,
+        "decoded_correct_label": 0.9255375266075134,
+        "correct_label_score_001": 0.9255375266075134,
+        "after_nms": 0.9230616092681885
+      },
+      "archived": 0.9230507086358007
+    },
+    {
+      "sample": "2023-09-21_121327_0770",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9406070113182068,
+        "decoded_correct_label": 0.9406070113182068,
+        "correct_label_score_001": 0.9406070113182068,
+        "after_nms": 0.9379446506500244
+      },
+      "archived": 0.9379776287440442
+    },
+    {
+      "sample": "2023-09-21_121327_0773",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9449229836463928,
+        "decoded_correct_label": 0.9449229836463928,
+        "correct_label_score_001": 0.9449229836463928,
+        "after_nms": 0.9259718060493469
+      },
+      "archived": 0.925837622624594
+    },
+    {
+      "sample": "2023-09-21_121327_0774",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9174535274505615,
+        "decoded_correct_label": 0.9174535274505615,
+        "correct_label_score_001": 0.9174535274505615,
+        "after_nms": 0.907333493232727
+      },
+      "archived": 0.9072186760717289
+    },
+    {
+      "sample": "2023-09-21_121327_0776",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9536649584770203,
+        "decoded_correct_label": 0.9536649584770203,
+        "correct_label_score_001": 0.9536649584770203,
+        "after_nms": 0.9501034617424011
+      },
+      "archived": 0.9500209681581784
+    },
+    {
+      "sample": "2023-09-21_121327_0777",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9555529356002808,
+        "decoded_correct_label": 0.9555529356002808,
+        "correct_label_score_001": 0.9555529356002808,
+        "after_nms": 0.9432290196418762
+      },
+      "archived": 0.9431384978675375
+    },
+    {
+      "sample": "2023-09-21_121327_0780",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9298930168151855,
+        "decoded_correct_label": 0.9298930168151855,
+        "correct_label_score_001": 0.9298930168151855,
+        "after_nms": 0.9239155650138855
+      },
+      "archived": 0.9238857813792576
+    },
+    {
+      "sample": "2023-09-21_121327_0781",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.93461674451828,
+        "decoded_correct_label": 0.93461674451828,
+        "correct_label_score_001": 0.93461674451828,
+        "after_nms": 0.9342713356018066
+      },
+      "archived": 0.934203910785247
+    },
+    {
+      "sample": "2023-09-21_121327_0784",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9628940224647522,
+        "decoded_correct_label": 0.9628940224647522,
+        "correct_label_score_001": 0.9628940224647522,
+        "after_nms": 0.9589231014251709
+      },
+      "archived": 0.9588585697823527
+    },
+    {
+      "sample": "2023-09-21_121327_0785",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9704988598823547,
+        "decoded_correct_label": 0.9704988598823547,
+        "correct_label_score_001": 0.9704988598823547,
+        "after_nms": 0.9575951099395752
+      },
+      "archived": 0.9574993716750428
+    },
+    {
+      "sample": "2023-09-21_121327_0787",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9424505829811096,
+        "decoded_correct_label": 0.9424505829811096,
+        "correct_label_score_001": 0.9424505829811096,
+        "after_nms": 0.934655487537384
+      },
+      "archived": 0.9346309594776472
+    },
+    {
+      "sample": "2023-09-21_121327_0788",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9299852252006531,
+        "decoded_correct_label": 0.9299852252006531,
+        "correct_label_score_001": 0.9299852252006531,
+        "after_nms": 0.9169451594352722
+      },
+      "archived": 0.9170661444336176
+    },
+    {
+      "sample": "2023-09-21_121327_0791",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9458315372467041,
+        "decoded_correct_label": 0.9458315372467041,
+        "correct_label_score_001": 0.9458315372467041,
+        "after_nms": 0.9369670748710632
+      },
+      "archived": 0.9369992905509396
+    },
+    {
+      "sample": "2023-09-21_121327_0792",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9605395793914795,
+        "decoded_correct_label": 0.9605395793914795,
+        "correct_label_score_001": 0.9605395793914795,
+        "after_nms": 0.9512128829956055
+      },
+      "archived": 0.951134548676753
+    },
+    {
+      "sample": "2023-09-21_121327_0795",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9479038119316101,
+        "decoded_correct_label": 0.9479038119316101,
+        "correct_label_score_001": 0.9479038119316101,
+        "after_nms": 0.9448344111442566
+      },
+      "archived": 0.9448303335113302
+    },
+    {
+      "sample": "2023-09-21_121327_0796",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.944166362285614,
+        "decoded_correct_label": 0.944166362285614,
+        "correct_label_score_001": 0.944166362285614,
+        "after_nms": 0.944166362285614
+      },
+      "archived": 0.9441894943281233
+    },
+    {
+      "sample": "2023-09-21_121327_0798",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9470359683036804,
+        "decoded_correct_label": 0.9470359683036804,
+        "correct_label_score_001": 0.9470359683036804,
+        "after_nms": 0.9470359683036804
+      },
+      "archived": 0.9469922425125318
+    },
+    {
+      "sample": "2023-09-21_121327_0799",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9624941945075989,
+        "decoded_correct_label": 0.9624941945075989,
+        "correct_label_score_001": 0.9624941945075989,
+        "after_nms": 0.9536010026931763
+      },
+      "archived": 0.9537334650157653
+    },
+    {
+      "sample": "2023-09-21_121327_0802",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9497601389884949,
+        "decoded_correct_label": 0.9497601389884949,
+        "correct_label_score_001": 0.9497601389884949,
+        "after_nms": 0.9416756629943848
+      },
+      "archived": 0.9416070893048804
+    },
+    {
+      "sample": "2023-09-21_121327_0803",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9375638365745544,
+        "decoded_correct_label": 0.9375638365745544,
+        "correct_label_score_001": 0.9375638365745544,
+        "after_nms": 0.9332872033119202
+      },
+      "archived": 0.9332405028748547
+    },
+    {
+      "sample": "2023-09-21_121327_0805",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9314114451408386,
+        "decoded_correct_label": 0.9314114451408386,
+        "correct_label_score_001": 0.9314114451408386,
+        "after_nms": 0.9237061738967896
+      },
+      "archived": 0.9235383145549645
+    },
+    {
+      "sample": "2023-09-21_121327_0806",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.950291097164154,
+        "decoded_correct_label": 0.950291097164154,
+        "correct_label_score_001": 0.950291097164154,
+        "after_nms": 0.9431782960891724
+      },
+      "archived": 0.9430837941603042
+    },
+    {
+      "sample": "2023-09-21_121327_0809",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9383438229560852,
+        "decoded_correct_label": 0.9383438229560852,
+        "correct_label_score_001": 0.9383438229560852,
+        "after_nms": 0.9348580241203308
+      },
+      "archived": 0.9347802939381272
+    },
+    {
+      "sample": "2023-09-21_121327_0810",
+      "recording": "2023-09-21_121327",
+      "stages": {
+        "decoded_any_label": 0.9381229877471924,
+        "decoded_correct_label": 0.9381229877471924,
+        "correct_label_score_001": 0.9381229877471924,
+        "after_nms": 0.9351747632026672
+      },
+      "archived": 0.935018748398016
+    }
+  ],
+  "counts": {
+    "0.8": {
+      "decoded_any_label": 469,
+      "decoded_correct_label": 469,
+      "correct_label_score_001": 469,
+      "after_nms": 468,
+      "archived": 468
+    },
+    "0.85": {
+      "decoded_any_label": 469,
+      "decoded_correct_label": 469,
+      "correct_label_score_001": 466,
+      "after_nms": 429,
+      "archived": 429
+    },
+    "0.9": {
+      "decoded_any_label": 401,
+      "decoded_correct_label": 397,
+      "correct_label_score_001": 310,
+      "after_nms": 230,
+      "archived": 230
+    },
+    "0.95": {
+      "decoded_any_label": 73,
+      "decoded_correct_label": 70,
+      "correct_label_score_001": 27,
+      "after_nms": 6,
+      "archived": 6
+    }
+  },
+  "max_after_nms_iou_difference": 0.00039945833384991136,
+  "per_recording": {
+    "2023-09-21_120653": {
+      "0.8": {
+        "decoded_any_label": 68,
+        "decoded_correct_label": 68,
+        "correct_label_score_001": 68,
+        "after_nms": 68,
+        "archived": 68
+      },
+      "0.85": {
+        "decoded_any_label": 68,
+        "decoded_correct_label": 68,
+        "correct_label_score_001": 68,
+        "after_nms": 63,
+        "archived": 63
+      },
+      "0.9": {
+        "decoded_any_label": 44,
+        "decoded_correct_label": 41,
+        "correct_label_score_001": 39,
+        "after_nms": 23,
+        "archived": 23
+      },
+      "0.95": {
+        "decoded_any_label": 13,
+        "decoded_correct_label": 12,
+        "correct_label_score_001": 7,
+        "after_nms": 0,
+        "archived": 0
+      }
+    },
+    "2023-09-21_120912": {
+      "0.8": {
+        "decoded_any_label": 59,
+        "decoded_correct_label": 59,
+        "correct_label_score_001": 59,
+        "after_nms": 59,
+        "archived": 59
+      },
+      "0.85": {
+        "decoded_any_label": 59,
+        "decoded_correct_label": 59,
+        "correct_label_score_001": 59,
+        "after_nms": 48,
+        "archived": 48
+      },
+      "0.9": {
+        "decoded_any_label": 51,
+        "decoded_correct_label": 50,
+        "correct_label_score_001": 50,
+        "after_nms": 25,
+        "archived": 25
+      },
+      "0.95": {
+        "decoded_any_label": 4,
+        "decoded_correct_label": 2,
+        "correct_label_score_001": 1,
+        "after_nms": 0,
+        "archived": 0
+      }
+    },
+    "2023-09-21_121124": {
+      "0.8": {
+        "decoded_any_label": 164,
+        "decoded_correct_label": 164,
+        "correct_label_score_001": 164,
+        "after_nms": 163,
+        "archived": 163
+      },
+      "0.85": {
+        "decoded_any_label": 164,
+        "decoded_correct_label": 164,
+        "correct_label_score_001": 161,
+        "after_nms": 157,
+        "archived": 157
+      },
+      "0.9": {
+        "decoded_any_label": 156,
+        "decoded_correct_label": 156,
+        "correct_label_score_001": 131,
+        "after_nms": 110,
+        "archived": 110
+      },
+      "0.95": {
+        "decoded_any_label": 43,
+        "decoded_correct_label": 43,
+        "correct_label_score_001": 10,
+        "after_nms": 1,
+        "archived": 1
+      }
+    },
+    "2023-09-21_121327": {
+      "0.8": {
+        "decoded_any_label": 178,
+        "decoded_correct_label": 178,
+        "correct_label_score_001": 178,
+        "after_nms": 178,
+        "archived": 178
+      },
+      "0.85": {
+        "decoded_any_label": 178,
+        "decoded_correct_label": 178,
+        "correct_label_score_001": 178,
+        "after_nms": 161,
+        "archived": 161
+      },
+      "0.9": {
+        "decoded_any_label": 150,
+        "decoded_correct_label": 150,
+        "correct_label_score_001": 90,
+        "after_nms": 72,
+        "archived": 72
+      },
+      "0.95": {
+        "decoded_any_label": 13,
+        "decoded_correct_label": 13,
+        "correct_label_score_001": 9,
+        "after_nms": 5,
+        "archived": 5
+      }
+    }
+  },
+  "device": "CPU"
+}

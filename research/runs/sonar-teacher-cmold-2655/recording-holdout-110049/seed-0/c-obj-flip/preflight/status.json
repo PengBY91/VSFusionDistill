@@ -1,0 +1,152 @@
+{
+  "status": "preflight_passed",
+  "name": "c-obj-flip",
+  "gpu": "NVIDIA GeForce RTX 5090 D v2",
+  "counts": {
+    "train": 2601,
+    "val": 885
+  },
+  "steps_per_epoch": 326,
+  "total_updates": 16300,
+  "dataset_sha256": "519c4f985331bb20ea5816f6b4089b46612940b9513c5d8a5c8f4ad49b164002",
+  "source_freeze_sha256": "c4f852cab24ab54ae34f4672154d4d1a6e1f396606824eff6481426ff48ae727",
+  "checkpoint_sha256": "4592a793b95f18f62fd73fbb6cfe61dd445f71a8e072366e114e7134d4492760",
+  "camera_config_sha256": "76345a5f60f367d82c9a6c044686e119e0baf7979bc52bd055e7a1359386aed1",
+  "torch": "2.7.1+cu128",
+  "cuda": "12.8",
+  "precision": "FP32",
+  "seed": 0,
+  "batch": 8,
+  "epochs": 50,
+  "teacher_sha256": "5225be08f4bc024fb0de269705404759d9cd115f4535b02915b97d1b39a2eaff",
+  "camera_data_sha256": "9e64fc7dbe2267065f0476237aab6052180d9de86c8bacab396509ad1c063b7c",
+  "run_sha256": "a62c8f645939a8aef5dde79aae2a8d4deb08072828d5adb1b2ae12fdbb4b1982",
+  "updates": 0,
+  "completed_epochs": 0,
+  "checks": {
+    "initialization_strict_match": true,
+    "input_shape": [
+      8,
+      3,
+      640,
+      640
+    ],
+    "coverage": {
+      "train": [
+        [
+          [
+            0
+          ],
+          128,
+          603
+        ],
+        [
+          [
+            0
+          ],
+          128,
+          771
+        ],
+        [
+          [
+            0
+          ],
+          128,
+          780
+        ],
+        [
+          [
+            1
+          ],
+          128,
+          441
+        ],
+        [
+          [
+            2
+          ],
+          128,
+          441
+        ]
+      ],
+      "val": [
+        [
+          [
+            0
+          ],
+          128,
+          603
+        ],
+        [
+          [
+            0
+          ],
+          128,
+          780
+        ],
+        [
+          [
+            1
+          ],
+          128,
+          441
+        ],
+        [
+          [
+            2
+          ],
+          128,
+          441
+        ]
+      ]
+    },
+    "loss": 95.00311279296875,
+    "geometry_max_abs_error": 3.0517578125e-05,
+    "inference_passed": true,
+    "checkpoint_roundtrip": {
+      "raw_field": "ema_state_dict",
+      "ema_field": "state_dict",
+      "verified_against_live_models": true,
+      "raw_equals_ema": false
+    },
+    "formal_training": false,
+    "first_epoch_sampler_sha256": "3b0b196de4e277a249f33051381f8b52bfc76122bfdb8657eeeecfa5bd6ac190",
+    "full_mirrors": 3,
+    "full_loss": 94.9671401977539,
+    "full_hard_losses": {
+      "uncoupled_sonar/loss_cls": 0.8434193134307861,
+      "uncoupled_sonar/loss_bbox": 4.783487796783447,
+      "uncoupled_sonar/loss_obj": 89.2523193359375
+    },
+    "full_kd_losses": {
+      "kd/loss_obj": 0.08791248500347137
+    },
+    "full_kd_diagnostics": {
+      "kd/mean_pairs": 9.0,
+      "kd/active_fraction": 1.0,
+      "kd/teacher_candidates": 9.0,
+      "kd/student_candidates": 1910.0,
+      "kd/diagnostic_cls": 2.1901540756225586
+    },
+    "tail_mirrors": 1,
+    "tail_loss": 95.67960357666016,
+    "tail_hard_losses": {
+      "uncoupled_sonar/loss_cls": 1.1296072006225586,
+      "uncoupled_sonar/loss_bbox": 4.738615036010742,
+      "uncoupled_sonar/loss_obj": 89.72881317138672
+    },
+    "tail_kd_losses": {
+      "kd/loss_obj": 0.0825619027018547
+    },
+    "tail_kd_diagnostics": {
+      "kd/mean_pairs": 9.0,
+      "kd/active_fraction": 1.0,
+      "kd/teacher_candidates": 9.0,
+      "kd/student_candidates": 2440.0,
+      "kd/diagnostic_cls": 2.2983829975128174
+    },
+    "peak_cuda_mib": 4026,
+    "reserved_cuda_mib": 4134,
+    "tail_batch": 1
+  }
+}

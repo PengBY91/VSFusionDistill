@@ -1,0 +1,34 @@
+{
+  "scope": "highest camera mAP among 120 post-hoc replacement variants",
+  "images": 885,
+  "inputs_sha256": {
+    "selected-camera-coco.json": "ae445d24264b19cfd8dc48877fd38157eaeae2141bb46d810f3bb839b4f8d572",
+    "selected-predictions.json": "da113ed8667ff209575cf7aaa2fc788ac97caec542bcbd2fcee777e6413f6332"
+  },
+  "pooled": {
+    "mAP": 0.9208845553513967,
+    "AP50": 0.9999939220441382,
+    "AP75": 0.9879502240889523,
+    "AR1": 0.9430153353772343,
+    "AR10": 0.9430153353772343,
+    "AR100": 0.9430153353772343
+  },
+  "per_class": {
+    "100lbs_aircraft_bomb": {
+      "images": 268,
+      "AP": 0.9486218568231035,
+      "AR100": 0.966044776119403
+    },
+    "mortar_shell": {
+      "images": 542,
+      "AP": 0.858578721065127,
+      "AR100": 0.8896678966789668
+    },
+    "incindiary_grenade": {
+      "images": 75,
+      "AP": 0.9554530881659595,
+      "AR100": 0.9733333333333333
+    }
+  },
+  "per_class_ar_max_dets": 100
+}

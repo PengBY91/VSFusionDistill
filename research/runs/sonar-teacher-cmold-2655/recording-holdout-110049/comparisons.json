@@ -1,0 +1,3363 @@
+{
+  "recording": "2023-09-21_110049",
+  "count": 54,
+  "seeds": {
+    "0": {
+      "groups": {
+        "c-flip": {
+          "holdout": {
+            "recording": "2023-09-21_110049",
+            "key": "seed-0/c-flip",
+            "weights_sha256": {
+              "raw_epoch_50.pth": "b89f0ac8e2966349f1b512ac839b092ba47ed33c5c974fba77182085f6010d42",
+              "epoch_50.pth": "38cf26f4504b2839d0c30f46fc64f32473b3fe69079e6e5c83f16bf74991a2c2",
+              "resolved_config.py": "a9a7be65ba4a880d6a32d30e30001a74c3571619c3a9708e273b0e5de04ecdcd"
+            },
+            "dataset_sha256": "4d397e68a89a8a7a605105d07a34e9d10eaf0040af2703ef657842ccf36d550a",
+            "gt_sha256": "bde6d6bcdff7d43758faae0def996ef3a069027523b7a963942fec4943c8b511",
+            "predictions_sha256": "563921ebda7e976a756abca0c86cd1f75e8ed25aa34f120f70d11a6a56468b7f",
+            "pooled": {
+              "mAP": 0.3525750162701007,
+              "AP50": 0.9349101576824351,
+              "AP75": 0.18912432640887025,
+              "APsmall": -1.0,
+              "APmedium": 0.3525750162701007,
+              "APlarge": -1.0,
+              "AR1": 0.4481481481481481,
+              "AR10": 0.4481481481481481,
+              "AR100": 0.4481481481481481,
+              "ARsmall": -1.0,
+              "ARmedium": 0.4481481481481481,
+              "ARlarge": -1.0,
+              "AP90": 0.028877887788778877,
+              "AP95": 0.0
+            },
+            "candidates": {
+              "images": 54,
+              "best75": 17,
+              "top75": 16,
+              "best90": 4,
+              "below_top75": 1,
+              "rows": [
+                {
+                  "sample": "2023-09-21_110049_0135",
+                  "image_id": 1497,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.6831834789243484,
+                  "top1_iou": 0.6831834789243484,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0139",
+                  "image_id": 1498,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.9123864955590103,
+                  "top1_iou": 0.9123864955590103,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0143",
+                  "image_id": 1499,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.7666462338692016,
+                  "top1_iou": 0.7666462338692016,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0147",
+                  "image_id": 1500,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.727019259885296,
+                  "top1_iou": 0.727019259885296,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0151",
+                  "image_id": 1501,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.789792331999239,
+                  "top1_iou": 0.789792331999239,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0156",
+                  "image_id": 1502,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7971868156208716,
+                  "top1_iou": 0.7971868156208716,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0160",
+                  "image_id": 1503,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7940517177332994,
+                  "top1_iou": 0.771138791794451,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0164",
+                  "image_id": 1504,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.6620460121682559,
+                  "top1_iou": 0.7091055300954637,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0168",
+                  "image_id": 1505,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.7433008324955138,
+                  "top1_iou": 0.7433008324955138,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0172",
+                  "image_id": 1506,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.6491252561782157,
+                  "top1_iou": 0.6491252561782157,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0176",
+                  "image_id": 1507,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.8260164936994638,
+                  "top1_iou": 0.8260164936994638,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0180",
+                  "image_id": 1508,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.826545599284278,
+                  "top1_iou": 0.826545599284278,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0184",
+                  "image_id": 1509,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.6662078086616388,
+                  "top1_iou": 0.6662078086616388,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0188",
+                  "image_id": 1510,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.7627829780263751,
+                  "top1_iou": 0.7627829780263751,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0192",
+                  "image_id": 1511,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.7065202888804057,
+                  "top1_iou": 0.7065202888804057,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0197",
+                  "image_id": 1512,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.6424221460351529,
+                  "top1_iou": 0.6424221460351529,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0198",
+                  "image_id": 1513,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.6444253274770286,
+                  "top1_iou": 0.6444253274770286,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0199",
+                  "image_id": 1514,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.6979991484251323,
+                  "top1_iou": 0.6979991484251323,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0200",
+                  "image_id": 1515,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.671536859612258,
+                  "top1_iou": 0.671536859612258,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0201",
+                  "image_id": 1516,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.6968729907700061,
+                  "top1_iou": 0.6968729907700061,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0202",
+                  "image_id": 1517,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.6780768529059433,
+                  "top1_iou": 0.6780768529059433,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0203",
+                  "image_id": 1518,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.6738299724058939,
+                  "top1_iou": 0.6738299724058939,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0204",
+                  "image_id": 1519,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.5918707772922646,
+                  "top1_iou": 0.5918707772922646,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0205",
+                  "image_id": 1520,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.520952032561739,
+                  "top1_iou": 0.520952032561739,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0206",
+                  "image_id": 1521,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.5916989724780486,
+                  "top1_iou": 0.5916989724780486,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0207",
+                  "image_id": 1522,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.5930268507790903,
+                  "top1_iou": 0.5930268507790903,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0208",
+                  "image_id": 1523,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.5855869482041016,
+                  "top1_iou": 0.5855869482041016,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0209",
+                  "image_id": 1524,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.5509525748721985,
+                  "top1_iou": 0.5509525748721985,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0210",
+                  "image_id": 1525,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.5265983238219587,
+                  "top1_iou": 0.5265983238219587,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0211",
+                  "image_id": 1526,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.5231618811179192,
+                  "top1_iou": 0.5231618811179192,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0212",
+                  "image_id": 1527,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.4420303647986894,
+                  "top1_iou": 0.4420303647986894,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0213",
+                  "image_id": 1528,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.5727036867516399,
+                  "top1_iou": 0.5727036867516399,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0214",
+                  "image_id": 1529,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.5962587536005151,
+                  "top1_iou": 0.5962587536005151,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0215",
+                  "image_id": 1530,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.6752557922279826,
+                  "top1_iou": 0.6752557922279826,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0216",
+                  "image_id": 1531,
+                  "n_candidates": 3,
+                  "best_same_class_iou": 0.4575345191191045,
+                  "top1_iou": 0.4575345191191045,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0217",
+                  "image_id": 1532,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.647320292467979,
+                  "top1_iou": 0.647320292467979,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0221",
+                  "image_id": 1533,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.6600022982633472,
+                  "top1_iou": 0.6600022982633472,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0222",
+                  "image_id": 1534,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.6888903930983094,
+                  "top1_iou": 0.6888903930983094,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0223",
+                  "image_id": 1535,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.7501663185625673,
+                  "top1_iou": 0.7501663185625673,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0224",
+                  "image_id": 1536,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.7446974213743068,
+                  "top1_iou": 0.7446974213743068,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0225",
+                  "image_id": 1537,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.6394773522050932,
+                  "top1_iou": 0.6394773522050932,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0238",
+                  "image_id": 1538,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.9039091959704845,
+                  "top1_iou": 0.9039091959704845,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0239",
+                  "image_id": 1539,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.9172369246248449,
+                  "top1_iou": 0.9172369246248449,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0240",
+                  "image_id": 1540,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.8480988556199724,
+                  "top1_iou": 0.8480988556199724,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0241",
+                  "image_id": 1541,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.7417215550868245,
+                  "top1_iou": 0.7417215550868245,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0242",
+                  "image_id": 1542,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.6820343582429419,
+                  "top1_iou": 0.6820343582429419,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0243",
+                  "image_id": 1543,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.7295947730895942,
+                  "top1_iou": 0.7295947730895942,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0244",
+                  "image_id": 1544,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.8991499534877945,
+                  "top1_iou": 0.8991499534877945,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0245",
+                  "image_id": 1545,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.9089530917095561,
+                  "top1_iou": 0.9089530917095561,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0246",
+                  "image_id": 1546,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.6947603052617843,
+                  "top1_iou": 0.6947603052617843,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0247",
+                  "image_id": 1547,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.8630229712323784,
+                  "top1_iou": 0.8630229712323784,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0248",
+                  "image_id": 1548,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.7458621899392793,
+                  "top1_iou": 0.7458621899392793,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0249",
+                  "image_id": 1549,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.8716141479219376,
+                  "top1_iou": 0.8716141479219376,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0250",
+                  "image_id": 1550,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.7834367499266699,
+                  "top1_iou": 0.7834367499266699,
+                  "top1_same_class": true
+                }
+              ]
+            }
+          },
+          "val885": {
+            "mAP": 0.6449092461615941,
+            "AP50": 0.9745210400437329,
+            "AP75": 0.777799011584632,
+            "APsmall": -1.0,
+            "APmedium": 0.49409966827186647,
+            "APlarge": 0.7034929702222933,
+            "AR1": 0.6971019642985898,
+            "AR10": 0.6990090953101986,
+            "AR100": 0.6990090953101986,
+            "ARsmall": -1.0,
+            "ARmedium": 0.5951165607863806,
+            "ARlarge": 0.7451696163970796
+          },
+          "val_mortar": {
+            "pooled": {
+              "mAP": 0.6677362309932167,
+              "AP50": 0.999455002205027,
+              "AP75": 0.8582660893180691,
+              "APsmall": -1.0,
+              "APmedium": 0.5776298716007511,
+              "APlarge": 0.6891084001452057,
+              "AR1": 0.6906832298136646,
+              "AR10": 0.6906832298136646,
+              "AR100": 0.6906832298136646,
+              "ARsmall": -1.0,
+              "ARmedium": 0.6275862068965516,
+              "ARlarge": 0.7045454545454546
+            },
+            "by_recording": {
+              "2023-09-21_101416": {
+                "mAP": 0.6412118053830371,
+                "AP50": 1.0,
+                "AP75": 0.7656840622761022,
+                "APsmall": -1.0,
+                "APmedium": -1.0,
+                "APlarge": 0.6427819654908344,
+                "AR1": 0.6604938271604938,
+                "AR10": 0.6604938271604938,
+                "AR100": 0.6604938271604938,
+                "ARsmall": -1.0,
+                "ARmedium": -1.0,
+                "ARlarge": 0.6604938271604938
+              },
+              "2023-09-21_101622": {
+                "mAP": 0.6997321071139545,
+                "AP50": 1.0,
+                "AP75": 0.9530561729642351,
+                "APsmall": -1.0,
+                "APmedium": 0.5972326822518913,
+                "APlarge": 0.7568149460303769,
+                "AR1": 0.72125,
+                "AR10": 0.72125,
+                "AR100": 0.72125,
+                "ARsmall": -1.0,
+                "ARmedium": 0.6275862068965516,
+                "ARlarge": 0.7745098039215687
+              }
+            },
+            "candidates": {
+              "images": 161,
+              "best75": 144,
+              "top75": 143,
+              "best90": 4,
+              "below_top75": 1
+            }
+          }
+        },
+        "c-obj-flip": {
+          "holdout": {
+            "recording": "2023-09-21_110049",
+            "key": "seed-0/c-obj-flip",
+            "weights_sha256": {
+              "raw_epoch_50.pth": "d2020bbab527d66282e6b00dcedc17d257a03f4409c9e27f32e8c33d2e976dd5",
+              "epoch_50.pth": "a6150d0ea4fd739691b85ecb5c543ace64a92d1cbf10f9849be459897210037a",
+              "resolved_config.py": "4abf060041291288093756a7c4156b40d36ed7022d0fbaa71a674340162361e9"
+            },
+            "dataset_sha256": "4d397e68a89a8a7a605105d07a34e9d10eaf0040af2703ef657842ccf36d550a",
+            "gt_sha256": "bde6d6bcdff7d43758faae0def996ef3a069027523b7a963942fec4943c8b511",
+            "predictions_sha256": "f3902960752fd7139bccbd0ded6a81c6b04a212cde6f581bfcc92586ecd3f812",
+            "pooled": {
+              "mAP": 0.39144644036169995,
+              "AP50": 0.8733852088407869,
+              "AP75": 0.29117175868530243,
+              "APsmall": -1.0,
+              "APmedium": 0.3922577742931367,
+              "APlarge": -1.0,
+              "AR1": 0.49259259259259264,
+              "AR10": 0.55,
+              "AR100": 0.55,
+              "ARsmall": -1.0,
+              "ARmedium": 0.55,
+              "ARlarge": -1.0,
+              "AP90": 0.03184372491303184,
+              "AP95": 0.0049504950495049506
+            },
+            "candidates": {
+              "images": 54,
+              "best75": 29,
+              "top75": 20,
+              "best90": 4,
+              "below_top75": 9,
+              "rows": [
+                {
+                  "sample": "2023-09-21_110049_0135",
+                  "image_id": 1497,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.6985549147852327,
+                  "top1_iou": 0.6914707354181121,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0139",
+                  "image_id": 1498,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.8229555010168573,
+                  "top1_iou": 0.8068142917610504,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0143",
+                  "image_id": 1499,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7621411459653324,
+                  "top1_iou": 0.7360938547512521,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0147",
+                  "image_id": 1500,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7200827219669294,
+                  "top1_iou": 0.7200827219669294,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0151",
+                  "image_id": 1501,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.8036809391203269,
+                  "top1_iou": 0.7581549093996913,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0156",
+                  "image_id": 1502,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.0,
+                  "top1_iou": 0.7836279366914123,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0160",
+                  "image_id": 1503,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.8044542258474374,
+                  "top1_iou": 0.8216248744493347,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0164",
+                  "image_id": 1504,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.6407979983241501,
+                  "top1_iou": 0.6486212986256282,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0168",
+                  "image_id": 1505,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.721122056146071,
+                  "top1_iou": 0.7172032908283729,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0172",
+                  "image_id": 1506,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.0,
+                  "top1_iou": 0.7196111936457352,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0176",
+                  "image_id": 1507,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.8309389569715142,
+                  "top1_iou": 0.8089423866792337,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0180",
+                  "image_id": 1508,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7392691336926108,
+                  "top1_iou": 0.7395793366348142,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0184",
+                  "image_id": 1509,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7450980993008971,
+                  "top1_iou": 0.7450980993008971,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0188",
+                  "image_id": 1510,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.8607809559580615,
+                  "top1_iou": 0.8607809559580615,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0192",
+                  "image_id": 1511,
+                  "n_candidates": 3,
+                  "best_same_class_iou": 0.781733254903947,
+                  "top1_iou": 0.781733254903947,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0197",
+                  "image_id": 1512,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.8959702546002377,
+                  "top1_iou": 0.8959702546002377,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0198",
+                  "image_id": 1513,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.886151638260344,
+                  "top1_iou": 0.6552934261143817,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0199",
+                  "image_id": 1514,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7243677742570407,
+                  "top1_iou": 0.7243677742570407,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0200",
+                  "image_id": 1515,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.6586536225378791,
+                  "top1_iou": 0.6586536225378791,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0201",
+                  "image_id": 1516,
+                  "n_candidates": 3,
+                  "best_same_class_iou": 0.7452421623723963,
+                  "top1_iou": 0.676519898496117,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0202",
+                  "image_id": 1517,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7877973251862781,
+                  "top1_iou": 0.7877973251862781,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0203",
+                  "image_id": 1518,
+                  "n_candidates": 3,
+                  "best_same_class_iou": 0.7927254989863081,
+                  "top1_iou": 0.7927254989863081,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0204",
+                  "image_id": 1519,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7833800413483141,
+                  "top1_iou": 0.7833800413483141,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0205",
+                  "image_id": 1520,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.45550601682898456,
+                  "top1_iou": 0.45550601682898456,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0206",
+                  "image_id": 1521,
+                  "n_candidates": 3,
+                  "best_same_class_iou": 0.864186360365817,
+                  "top1_iou": 0.864186360365817,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0207",
+                  "image_id": 1522,
+                  "n_candidates": 3,
+                  "best_same_class_iou": 0.8206017006181148,
+                  "top1_iou": 0.6153531270672075,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0208",
+                  "image_id": 1523,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7115846366659145,
+                  "top1_iou": 0.5208838929907832,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0209",
+                  "image_id": 1524,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.8197946615573493,
+                  "top1_iou": 0.8197946615573493,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0210",
+                  "image_id": 1525,
+                  "n_candidates": 3,
+                  "best_same_class_iou": 0.7282302790178639,
+                  "top1_iou": 0.45898151882348415,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0211",
+                  "image_id": 1526,
+                  "n_candidates": 3,
+                  "best_same_class_iou": 0.73366549046131,
+                  "top1_iou": 0.5126718449074599,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0212",
+                  "image_id": 1527,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.890484415626082,
+                  "top1_iou": 0.5305933539975854,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0213",
+                  "image_id": 1528,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.5801271410578118,
+                  "top1_iou": 0.5801271410578118,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0214",
+                  "image_id": 1529,
+                  "n_candidates": 4,
+                  "best_same_class_iou": 0.8016336190848727,
+                  "top1_iou": 0.7116254331917415,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0215",
+                  "image_id": 1530,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.6124013601190552,
+                  "top1_iou": 0.6124013601190552,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0216",
+                  "image_id": 1531,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.5937920729299709,
+                  "top1_iou": 0.5937920729299709,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0217",
+                  "image_id": 1532,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.5873544692062991,
+                  "top1_iou": 0.5873544692062991,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0221",
+                  "image_id": 1533,
+                  "n_candidates": 4,
+                  "best_same_class_iou": 0.5452100965433584,
+                  "top1_iou": 0.5452100965433584,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0222",
+                  "image_id": 1534,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.5093861428650839,
+                  "top1_iou": 0.5093861428650839,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0223",
+                  "image_id": 1535,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7207298214718528,
+                  "top1_iou": 0.7207298214718528,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0224",
+                  "image_id": 1536,
+                  "n_candidates": 4,
+                  "best_same_class_iou": 0.6818772209095797,
+                  "top1_iou": 0.6818772209095797,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0225",
+                  "image_id": 1537,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.5687365147502812,
+                  "top1_iou": 0.5687365147502812,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0238",
+                  "image_id": 1538,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.9613126315274738,
+                  "top1_iou": 0.9613126315274738,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0239",
+                  "image_id": 1539,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.8808740640639426,
+                  "top1_iou": 0.8808740640639426,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0240",
+                  "image_id": 1540,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7997979911116734,
+                  "top1_iou": 0.7997979911116734,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0241",
+                  "image_id": 1541,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.8499607023325612,
+                  "top1_iou": 0.8499607023325612,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0242",
+                  "image_id": 1542,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7087811776667755,
+                  "top1_iou": 0.7087811776667755,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0243",
+                  "image_id": 1543,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.9017137457874879,
+                  "top1_iou": 0.9017137457874879,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0244",
+                  "image_id": 1544,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.9280099089292625,
+                  "top1_iou": 0.9280099089292625,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0245",
+                  "image_id": 1545,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.8022363407687996,
+                  "top1_iou": 0.8022363407687996,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0246",
+                  "image_id": 1546,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7603275141285899,
+                  "top1_iou": 0.7603275141285899,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0247",
+                  "image_id": 1547,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.8632795922601951,
+                  "top1_iou": 0.8632795922601951,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0248",
+                  "image_id": 1548,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.869345772350222,
+                  "top1_iou": 0.869345772350222,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0249",
+                  "image_id": 1549,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.8945394837185147,
+                  "top1_iou": 0.8945394837185147,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0250",
+                  "image_id": 1550,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.9041479402299021,
+                  "top1_iou": 0.9041479402299021,
+                  "top1_same_class": true
+                }
+              ]
+            }
+          },
+          "val885": {
+            "mAP": 0.6153536923866696,
+            "AP50": 0.9799517053514774,
+            "AP75": 0.6975152400977065,
+            "APsmall": -1.0,
+            "APmedium": 0.4787785721136275,
+            "APlarge": 0.6850006363924359,
+            "AR1": 0.6846306768435257,
+            "AR10": 0.6862061328965937,
+            "AR100": 0.6862061328965937,
+            "ARsmall": -1.0,
+            "ARmedium": 0.5547393372233166,
+            "ARlarge": 0.7396590472196009
+          },
+          "val_mortar": {
+            "pooled": {
+              "mAP": 0.5620894330132481,
+              "AP50": 0.987891249573413,
+              "AP75": 0.6160345339698357,
+              "APsmall": -1.0,
+              "APmedium": 0.456848522822718,
+              "APlarge": 0.6399523862015971,
+              "AR1": 0.6546583850931676,
+              "AR10": 0.6546583850931676,
+              "AR100": 0.6546583850931676,
+              "ARsmall": -1.0,
+              "ARmedium": 0.5275862068965517,
+              "ARlarge": 0.6825757575757575
+            },
+            "by_recording": {
+              "2023-09-21_101416": {
+                "mAP": 0.5454706139352422,
+                "AP50": 0.9954117362955808,
+                "AP75": 0.5648394107703455,
+                "APsmall": -1.0,
+                "APmedium": -1.0,
+                "APlarge": 0.5870430394545996,
+                "AR1": 0.6469135802469135,
+                "AR10": 0.6469135802469135,
+                "AR100": 0.6469135802469135,
+                "ARsmall": -1.0,
+                "ARmedium": -1.0,
+                "ARlarge": 0.6469135802469135
+              },
+              "2023-09-21_101622": {
+                "mAP": 0.6068566056511301,
+                "AP50": 1.0,
+                "AP75": 0.7285609957716573,
+                "APsmall": -1.0,
+                "APmedium": 0.49136416621957757,
+                "APlarge": 0.7262459311592049,
+                "AR1": 0.6625,
+                "AR10": 0.6625,
+                "AR100": 0.6625,
+                "ARsmall": -1.0,
+                "ARmedium": 0.5275862068965517,
+                "ARlarge": 0.7392156862745097
+              }
+            },
+            "candidates": {
+              "images": 161,
+              "best75": 127,
+              "top75": 111,
+              "best90": 8,
+              "below_top75": 16
+            }
+          }
+        },
+        "a-flip": {
+          "holdout": {
+            "recording": "2023-09-21_110049",
+            "key": "seed-0/a-flip",
+            "weights_sha256": {
+              "raw_epoch_50.pth": "92be55b3aa2dfd2065018118dd99b45d1b4ec935c60c589f3e8ddc0a8490c91c",
+              "epoch_50.pth": "16dffef46de7b57a6a18abdc5766e32f35bfbd0f900e7979faf83108d7c43d21",
+              "resolved_config.py": "07609f7609ee5c200246e1bfe53d78b11f97f7b833c206178378de514d73d5e5"
+            },
+            "dataset_sha256": "4d397e68a89a8a7a605105d07a34e9d10eaf0040af2703ef657842ccf36d550a",
+            "gt_sha256": "bde6d6bcdff7d43758faae0def996ef3a069027523b7a963942fec4943c8b511",
+            "predictions_sha256": "ee526a23c022b6b522df9f51db8fa8cbd59e55b50b42d6f2a2fc05fbde824b8f",
+            "pooled": {
+              "mAP": 0.3184504951860805,
+              "AP50": 0.8926123381568927,
+              "AP75": 0.21019435276861018,
+              "APsmall": -1.0,
+              "APmedium": 0.3184857524298959,
+              "APlarge": -1.0,
+              "AR1": 0.4222222222222222,
+              "AR10": 0.4296296296296297,
+              "AR100": 0.4296296296296297,
+              "ARsmall": -1.0,
+              "ARmedium": 0.4296296296296297,
+              "ARlarge": -1.0,
+              "AP90": 0.0015530964861192001,
+              "AP95": 0.0
+            },
+            "candidates": {
+              "images": 54,
+              "best75": 22,
+              "top75": 17,
+              "best90": 2,
+              "below_top75": 5,
+              "rows": [
+                {
+                  "sample": "2023-09-21_110049_0135",
+                  "image_id": 1497,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.860941753154017,
+                  "top1_iou": 0.860941753154017,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0139",
+                  "image_id": 1498,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.813082047784365,
+                  "top1_iou": 0.813082047784365,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0143",
+                  "image_id": 1499,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7628034864297621,
+                  "top1_iou": 0.7628034864297621,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0147",
+                  "image_id": 1500,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.8002585391237578,
+                  "top1_iou": 0.8002585391237578,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0151",
+                  "image_id": 1501,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7663976256381154,
+                  "top1_iou": 0.7663976256381154,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0156",
+                  "image_id": 1502,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.0,
+                  "top1_iou": 0.7598118212147406,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0160",
+                  "image_id": 1503,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.0,
+                  "top1_iou": 0.7787397679112742,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0164",
+                  "image_id": 1504,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7627289744939861,
+                  "top1_iou": 0.7375054813830945,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0168",
+                  "image_id": 1505,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7416443640057666,
+                  "top1_iou": 0.7088116146463813,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0172",
+                  "image_id": 1506,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.65935732896199,
+                  "top1_iou": 0.6547249015268957,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0176",
+                  "image_id": 1507,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7988310312215662,
+                  "top1_iou": 0.7779819916031689,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0180",
+                  "image_id": 1508,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7834053453434199,
+                  "top1_iou": 0.7834053453434199,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0184",
+                  "image_id": 1509,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.650709125187447,
+                  "top1_iou": 0.650709125187447,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0188",
+                  "image_id": 1510,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.8923252542815341,
+                  "top1_iou": 0.8923252542815341,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0192",
+                  "image_id": 1511,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7572712269735833,
+                  "top1_iou": 0.7572712269735833,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0197",
+                  "image_id": 1512,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.8397939640638777,
+                  "top1_iou": 0.8397939640638777,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0198",
+                  "image_id": 1513,
+                  "n_candidates": 3,
+                  "best_same_class_iou": 0.8014408920502878,
+                  "top1_iou": 0.6305666710881465,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0199",
+                  "image_id": 1514,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.792489349376351,
+                  "top1_iou": 0.792489349376351,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0200",
+                  "image_id": 1515,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.7018584765652458,
+                  "top1_iou": 0.7018584765652458,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0201",
+                  "image_id": 1516,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.6982607594548834,
+                  "top1_iou": 0.6982607594548834,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0202",
+                  "image_id": 1517,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.789670722749409,
+                  "top1_iou": 0.789670722749409,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0203",
+                  "image_id": 1518,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7032410623388962,
+                  "top1_iou": 0.7032410623388962,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0204",
+                  "image_id": 1519,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.6648752552125241,
+                  "top1_iou": 0.6648752552125241,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0205",
+                  "image_id": 1520,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.4940392919165915,
+                  "top1_iou": 0.4940392919165915,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0206",
+                  "image_id": 1521,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.5653097765457734,
+                  "top1_iou": 0.5653097765457734,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0207",
+                  "image_id": 1522,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.5494009164439236,
+                  "top1_iou": 0.5494009164439236,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0208",
+                  "image_id": 1523,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.5505253590564498,
+                  "top1_iou": 0.5505253590564498,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0209",
+                  "image_id": 1524,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.5234321375813407,
+                  "top1_iou": 0.5234321375813407,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0210",
+                  "image_id": 1525,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.4533725480732839,
+                  "top1_iou": 0.4533725480732839,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0211",
+                  "image_id": 1526,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.5238492490603311,
+                  "top1_iou": 0.5238492490603311,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0212",
+                  "image_id": 1527,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.517295295131811,
+                  "top1_iou": 0.517295295131811,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0213",
+                  "image_id": 1528,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.6079084301532459,
+                  "top1_iou": 0.6079084301532459,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0214",
+                  "image_id": 1529,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.789492214290501,
+                  "top1_iou": 0.789492214290501,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0215",
+                  "image_id": 1530,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.5766193788572668,
+                  "top1_iou": 0.5766193788572668,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0216",
+                  "image_id": 1531,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.5668789194901547,
+                  "top1_iou": 0.5668789194901547,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0217",
+                  "image_id": 1532,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.6031629966063276,
+                  "top1_iou": 0.6031629966063276,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0221",
+                  "image_id": 1533,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.5744210762491732,
+                  "top1_iou": 0.5744210762491732,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0222",
+                  "image_id": 1534,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.6084329950033974,
+                  "top1_iou": 0.6084329950033974,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0223",
+                  "image_id": 1535,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.5884972350918886,
+                  "top1_iou": 0.5884972350918886,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0224",
+                  "image_id": 1536,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.5646058740654131,
+                  "top1_iou": 0.5646058740654131,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0225",
+                  "image_id": 1537,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.5377688110456568,
+                  "top1_iou": 0.5377688110456568,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0238",
+                  "image_id": 1538,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.9037716989367606,
+                  "top1_iou": 0.953459084695492,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0239",
+                  "image_id": 1539,
+                  "n_candidates": 3,
+                  "best_same_class_iou": 0.752859090359946,
+                  "top1_iou": 0.752859090359946,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0240",
+                  "image_id": 1540,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7667346487941978,
+                  "top1_iou": 0.7667346487941978,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0241",
+                  "image_id": 1541,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.8995127608301643,
+                  "top1_iou": 0.8936629660722264,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0242",
+                  "image_id": 1542,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.5640734776284114,
+                  "top1_iou": 0.5640734776284114,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0243",
+                  "image_id": 1543,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.5957021069521321,
+                  "top1_iou": 0.5957021069521321,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0244",
+                  "image_id": 1544,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.8916471369459532,
+                  "top1_iou": 0.8916471369459532,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0245",
+                  "image_id": 1545,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.8380049531079796,
+                  "top1_iou": 0.8380049531079796,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0246",
+                  "image_id": 1546,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7097276046832559,
+                  "top1_iou": 0.7097276046832559,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0247",
+                  "image_id": 1547,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.6788310200323799,
+                  "top1_iou": 0.6788310200323799,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0248",
+                  "image_id": 1548,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.6822209265220535,
+                  "top1_iou": 0.6822209265220535,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0249",
+                  "image_id": 1549,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.9287987144804093,
+                  "top1_iou": 0.9287987144804093,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0250",
+                  "image_id": 1550,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.7484823010714068,
+                  "top1_iou": 0.7484823010714068,
+                  "top1_same_class": true
+                }
+              ]
+            }
+          },
+          "val885": {
+            "mAP": 0.6538117457127328,
+            "AP50": 0.9565768975555947,
+            "AP75": 0.7915391852391523,
+            "APsmall": -1.0,
+            "APmedium": 0.5314883164312434,
+            "APlarge": 0.7108180954968918,
+            "AR1": 0.7122565227691771,
+            "AR10": 0.713831978822245,
+            "AR100": 0.713831978822245,
+            "ARsmall": -1.0,
+            "ARmedium": 0.593411610767424,
+            "ARlarge": 0.7676260786705151
+          },
+          "val_mortar": {
+            "pooled": {
+              "mAP": 0.6653617590113822,
+              "AP50": 0.9764946685232151,
+              "AP75": 0.8518469684266752,
+              "APsmall": -1.0,
+              "APmedium": 0.6068063328071938,
+              "APlarge": 0.6758671871397517,
+              "AR1": 0.7136645962732919,
+              "AR10": 0.7136645962732919,
+              "AR100": 0.7136645962732919,
+              "ARsmall": -1.0,
+              "ARmedium": 0.6482758620689655,
+              "ARlarge": 0.728030303030303
+            },
+            "by_recording": {
+              "2023-09-21_101416": {
+                "mAP": 0.690935828163631,
+                "AP50": 1.0,
+                "AP75": 0.8439753864554548,
+                "APsmall": -1.0,
+                "APmedium": -1.0,
+                "APlarge": 0.690935828163631,
+                "AR1": 0.725925925925926,
+                "AR10": 0.725925925925926,
+                "AR100": 0.725925925925926,
+                "ARsmall": -1.0,
+                "ARmedium": -1.0,
+                "ARlarge": 0.725925925925926
+              },
+              "2023-09-21_101622": {
+                "mAP": 0.6742720025046313,
+                "AP50": 1.0,
+                "AP75": 0.8931695980053119,
+                "APsmall": -1.0,
+                "APmedium": 0.6068063328071938,
+                "APlarge": 0.7066941129728352,
+                "AR1": 0.70125,
+                "AR10": 0.70125,
+                "AR100": 0.70125,
+                "ARsmall": -1.0,
+                "ARmedium": 0.6482758620689655,
+                "ARlarge": 0.7313725490196078
+              }
+            },
+            "candidates": {
+              "images": 161,
+              "best75": 145,
+              "top75": 145,
+              "best90": 20,
+              "below_top75": 0
+            }
+          }
+        }
+      },
+      "deltas_vs_a": {
+        "c-flip": {
+          "mAP": 0.0341245210840202,
+          "AP50": 0.04229781952554246,
+          "AP75": -0.021070026359739924,
+          "AP90": 0.027324791302659676,
+          "AP95": 0.0,
+          "best75": -5,
+          "gained_best75": [
+            "2023-09-21_110049_0156",
+            "2023-09-21_110049_0160",
+            "2023-09-21_110049_0223",
+            "2023-09-21_110049_0247",
+            "2023-09-21_110049_0250"
+          ],
+          "lost_best75": [
+            "2023-09-21_110049_0135",
+            "2023-09-21_110049_0147",
+            "2023-09-21_110049_0164",
+            "2023-09-21_110049_0192",
+            "2023-09-21_110049_0197",
+            "2023-09-21_110049_0198",
+            "2023-09-21_110049_0199",
+            "2023-09-21_110049_0202",
+            "2023-09-21_110049_0214",
+            "2023-09-21_110049_0241"
+          ]
+        },
+        "c-obj-flip": {
+          "mAP": 0.07299594517561947,
+          "AP50": -0.019227129316105818,
+          "AP75": 0.08097740591669225,
+          "AP90": 0.03029062842691264,
+          "AP95": 0.0049504950495049506,
+          "best75": 7,
+          "gained_best75": [
+            "2023-09-21_110049_0160",
+            "2023-09-21_110049_0203",
+            "2023-09-21_110049_0204",
+            "2023-09-21_110049_0206",
+            "2023-09-21_110049_0207",
+            "2023-09-21_110049_0209",
+            "2023-09-21_110049_0212",
+            "2023-09-21_110049_0243",
+            "2023-09-21_110049_0246",
+            "2023-09-21_110049_0247",
+            "2023-09-21_110049_0248",
+            "2023-09-21_110049_0250"
+          ],
+          "lost_best75": [
+            "2023-09-21_110049_0135",
+            "2023-09-21_110049_0147",
+            "2023-09-21_110049_0164",
+            "2023-09-21_110049_0180",
+            "2023-09-21_110049_0199"
+          ]
+        }
+      }
+    },
+    "1": {
+      "groups": {
+        "c-flip": {
+          "holdout": {
+            "recording": "2023-09-21_110049",
+            "key": "seed-1/c-flip",
+            "weights_sha256": {
+              "raw_epoch_50.pth": "2a5222b57e8177eb2a809bbd9cef17fb171d69ee7cd639fb28d173527cac1086",
+              "epoch_50.pth": "9fc2916d053a68fcfa9241b614638e89fd55eb4fb7e6f63a33fa72e45f81667d",
+              "resolved_config.py": "3b1efcf130bfb336ef46bc4a3a6a0191f94cecfa2c316f8157735deefff5c068"
+            },
+            "dataset_sha256": "4d397e68a89a8a7a605105d07a34e9d10eaf0040af2703ef657842ccf36d550a",
+            "gt_sha256": "bde6d6bcdff7d43758faae0def996ef3a069027523b7a963942fec4943c8b511",
+            "predictions_sha256": "30e98ba3072503e424c01747a2e8dfd4c494553e9984f9cd981cb9ddec892e0b",
+            "pooled": {
+              "mAP": 0.4141289497824967,
+              "AP50": 0.9308024884730332,
+              "AP75": 0.2983846808516986,
+              "APsmall": -1.0,
+              "APmedium": 0.4141289497824967,
+              "APlarge": -1.0,
+              "AR1": 0.46111111111111114,
+              "AR10": 0.5222222222222223,
+              "AR100": 0.5222222222222223,
+              "ARsmall": -1.0,
+              "ARmedium": 0.5222222222222223,
+              "ARlarge": -1.0,
+              "AP90": 0.0018420446695832373,
+              "AP95": 0.0
+            },
+            "candidates": {
+              "images": 54,
+              "best75": 30,
+              "top75": 17,
+              "best90": 2,
+              "below_top75": 13,
+              "rows": [
+                {
+                  "sample": "2023-09-21_110049_0135",
+                  "image_id": 1497,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.805896223381232,
+                  "top1_iou": 0.805896223381232,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0139",
+                  "image_id": 1498,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.8240272866546562,
+                  "top1_iou": 0.8240272866546562,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0143",
+                  "image_id": 1499,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7831738181212982,
+                  "top1_iou": 0.7831738181212982,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0147",
+                  "image_id": 1500,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7666603232770508,
+                  "top1_iou": 0.7666603232770508,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0151",
+                  "image_id": 1501,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.8258014279170784,
+                  "top1_iou": 0.8324824129928238,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0156",
+                  "image_id": 1502,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.0,
+                  "top1_iou": 0.8268690976480186,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0160",
+                  "image_id": 1503,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.0,
+                  "top1_iou": 0.8264092817171681,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0164",
+                  "image_id": 1504,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7635239390896514,
+                  "top1_iou": 0.7635239390896514,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0168",
+                  "image_id": 1505,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7472436046188207,
+                  "top1_iou": 0.7472436046188207,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0172",
+                  "image_id": 1506,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7418999052347875,
+                  "top1_iou": 0.7418999052347875,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0176",
+                  "image_id": 1507,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.8662925865702911,
+                  "top1_iou": 0.8332220187998393,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0180",
+                  "image_id": 1508,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7821329168142492,
+                  "top1_iou": 0.8040713562163386,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0184",
+                  "image_id": 1509,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7922596561366386,
+                  "top1_iou": 0.7922596561366386,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0188",
+                  "image_id": 1510,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.738858955092687,
+                  "top1_iou": 0.738858955092687,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0192",
+                  "image_id": 1511,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.8551045383679062,
+                  "top1_iou": 0.8551045383679062,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0197",
+                  "image_id": 1512,
+                  "n_candidates": 3,
+                  "best_same_class_iou": 0.6972190206581135,
+                  "top1_iou": 0.6972190206581135,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0198",
+                  "image_id": 1513,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.8310742853247488,
+                  "top1_iou": 0.8310742853247488,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0199",
+                  "image_id": 1514,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7756108060032906,
+                  "top1_iou": 0.6922197725598734,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0200",
+                  "image_id": 1515,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.6462831129316139,
+                  "top1_iou": 0.6462831129316139,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0201",
+                  "image_id": 1516,
+                  "n_candidates": 4,
+                  "best_same_class_iou": 0.7365122439255056,
+                  "top1_iou": 0.6574251428612597,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0202",
+                  "image_id": 1517,
+                  "n_candidates": 4,
+                  "best_same_class_iou": 0.7629667683940003,
+                  "top1_iou": 0.6997932684930008,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0203",
+                  "image_id": 1518,
+                  "n_candidates": 3,
+                  "best_same_class_iou": 0.7073078864591189,
+                  "top1_iou": 0.7073078864591189,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0204",
+                  "image_id": 1519,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.8206027811859056,
+                  "top1_iou": 0.8206027811859056,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0205",
+                  "image_id": 1520,
+                  "n_candidates": 4,
+                  "best_same_class_iou": 0.6605018075750589,
+                  "top1_iou": 0.6605018075750589,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0206",
+                  "image_id": 1521,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.57546522017864,
+                  "top1_iou": 0.57546522017864,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0207",
+                  "image_id": 1522,
+                  "n_candidates": 3,
+                  "best_same_class_iou": 0.6177899348094777,
+                  "top1_iou": 0.5770060269453777,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0208",
+                  "image_id": 1523,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.5287971817269315,
+                  "top1_iou": 0.5110175969758225,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0209",
+                  "image_id": 1524,
+                  "n_candidates": 4,
+                  "best_same_class_iou": 0.7706840143229947,
+                  "top1_iou": 0.7033513980830447,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0210",
+                  "image_id": 1525,
+                  "n_candidates": 4,
+                  "best_same_class_iou": 0.7563363852803187,
+                  "top1_iou": 0.40233286119835815,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0211",
+                  "image_id": 1526,
+                  "n_candidates": 5,
+                  "best_same_class_iou": 0.7580860924616628,
+                  "top1_iou": 0.5994236192607639,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0212",
+                  "image_id": 1527,
+                  "n_candidates": 5,
+                  "best_same_class_iou": 0.7911455358120052,
+                  "top1_iou": 0.3160903649213263,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0213",
+                  "image_id": 1528,
+                  "n_candidates": 5,
+                  "best_same_class_iou": 0.8898329850801474,
+                  "top1_iou": 0.587687417259252,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0214",
+                  "image_id": 1529,
+                  "n_candidates": 3,
+                  "best_same_class_iou": 0.7620456166304279,
+                  "top1_iou": 0.7150834646999596,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0215",
+                  "image_id": 1530,
+                  "n_candidates": 3,
+                  "best_same_class_iou": 0.9032466083549596,
+                  "top1_iou": 0.9032466083549596,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0216",
+                  "image_id": 1531,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7961164007238924,
+                  "top1_iou": 0.632532345944473,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0217",
+                  "image_id": 1532,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.5570100920038018,
+                  "top1_iou": 0.5570100920038018,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0221",
+                  "image_id": 1533,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7063191223322656,
+                  "top1_iou": 0.7063191223322656,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0222",
+                  "image_id": 1534,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.5855388433388289,
+                  "top1_iou": 0.5855388433388289,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0223",
+                  "image_id": 1535,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.901928819007082,
+                  "top1_iou": 0.901928819007082,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0224",
+                  "image_id": 1536,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7067371653878319,
+                  "top1_iou": 0.7067371653878319,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0225",
+                  "image_id": 1537,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.5468692090449043,
+                  "top1_iou": 0.5468692090449043,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0238",
+                  "image_id": 1538,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7881775312579947,
+                  "top1_iou": 0.8526428518461641,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0239",
+                  "image_id": 1539,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7267289306996232,
+                  "top1_iou": 0.5538283820836617,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0240",
+                  "image_id": 1540,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.7517130565524229,
+                  "top1_iou": 0.7517130565524229,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0241",
+                  "image_id": 1541,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.7469243037375108,
+                  "top1_iou": 0.7469243037375108,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0242",
+                  "image_id": 1542,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.6532964736362137,
+                  "top1_iou": 0.5746814833999423,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0243",
+                  "image_id": 1543,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.534097246101433,
+                  "top1_iou": 0.534097246101433,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0244",
+                  "image_id": 1544,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.7988137245085498,
+                  "top1_iou": 0.7988137245085498,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0245",
+                  "image_id": 1545,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.8448715542964665,
+                  "top1_iou": 0.8448715542964665,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0246",
+                  "image_id": 1546,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.724523562558149,
+                  "top1_iou": 0.724523562558149,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0247",
+                  "image_id": 1547,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.8383779593101375,
+                  "top1_iou": 0.8383779593101375,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0248",
+                  "image_id": 1548,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.7813741516235377,
+                  "top1_iou": 0.7813741516235377,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0249",
+                  "image_id": 1549,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.8256386356309144,
+                  "top1_iou": 0.8256386356309144,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0250",
+                  "image_id": 1550,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.7461902983368056,
+                  "top1_iou": 0.7461902983368056,
+                  "top1_same_class": true
+                }
+              ]
+            }
+          },
+          "val885": {
+            "mAP": 0.6042631866619945,
+            "AP50": 0.9314466505142771,
+            "AP75": 0.7152092667130079,
+            "APsmall": -1.0,
+            "APmedium": 0.47720823195795375,
+            "APlarge": 0.6551575801262918,
+            "AR1": 0.6778802674000597,
+            "AR10": 0.6799115190095073,
+            "AR100": 0.6799115190095073,
+            "ARsmall": -1.0,
+            "ARmedium": 0.5708756777417139,
+            "ARlarge": 0.7225868225139761
+          },
+          "val_mortar": {
+            "pooled": {
+              "mAP": 0.6302092281365606,
+              "AP50": 0.9598153743352791,
+              "AP75": 0.8060651942939415,
+              "APsmall": -1.0,
+              "APmedium": 0.562874555312674,
+              "APlarge": 0.6479615887550348,
+              "AR1": 0.7180124223602483,
+              "AR10": 0.7180124223602483,
+              "AR100": 0.7180124223602483,
+              "ARsmall": -1.0,
+              "ARmedium": 0.6344827586206897,
+              "ARlarge": 0.7363636363636364
+            },
+            "by_recording": {
+              "2023-09-21_101416": {
+                "mAP": 0.6541468567629395,
+                "AP50": 1.0,
+                "AP75": 0.8153476819479833,
+                "APsmall": -1.0,
+                "APmedium": -1.0,
+                "APlarge": 0.654351291969491,
+                "AR1": 0.7271604938271605,
+                "AR10": 0.7271604938271605,
+                "AR100": 0.7271604938271605,
+                "ARsmall": -1.0,
+                "ARmedium": -1.0,
+                "ARlarge": 0.7271604938271605
+              },
+              "2023-09-21_101622": {
+                "mAP": 0.6786547729923095,
+                "AP50": 1.0,
+                "AP75": 0.9250919019795718,
+                "APsmall": -1.0,
+                "APmedium": 0.611020629370336,
+                "APlarge": 0.7218799864080273,
+                "AR1": 0.70875,
+                "AR10": 0.70875,
+                "AR100": 0.70875,
+                "ARsmall": -1.0,
+                "ARmedium": 0.6344827586206897,
+                "ARlarge": 0.7509803921568627
+              }
+            },
+            "candidates": {
+              "images": 161,
+              "best75": 148,
+              "top75": 148,
+              "best90": 22,
+              "below_top75": 0
+            }
+          }
+        },
+        "c-obj-flip": {
+          "holdout": {
+            "recording": "2023-09-21_110049",
+            "key": "seed-1/c-obj-flip",
+            "weights_sha256": {
+              "raw_epoch_50.pth": "bf0a1b31dd84f35baf841f43e70b025cd7c49bd3207d303fc8abe994e7785635",
+              "epoch_50.pth": "af25fddb36f1f9140e8a447e0855e9de3c3a2e98d2925b892215fe2b19704850",
+              "resolved_config.py": "c9784891a3cb6c9719fa3befe2acb219330bf48397ca741fd7d356ecda5f9935"
+            },
+            "dataset_sha256": "4d397e68a89a8a7a605105d07a34e9d10eaf0040af2703ef657842ccf36d550a",
+            "gt_sha256": "bde6d6bcdff7d43758faae0def996ef3a069027523b7a963942fec4943c8b511",
+            "predictions_sha256": "0fb1764ef058dd95753200b7eea57bf5473f53d166c5acdd6f7b5ecf8ba4a990",
+            "pooled": {
+              "mAP": 0.31782593840614265,
+              "AP50": 0.9215246043835154,
+              "AP75": 0.14350161472757025,
+              "APsmall": -1.0,
+              "APmedium": 0.31782593840614265,
+              "APlarge": -1.0,
+              "AR1": 0.41481481481481486,
+              "AR10": 0.4203703703703704,
+              "AR100": 0.4203703703703704,
+              "ARsmall": -1.0,
+              "ARmedium": 0.4203703703703704,
+              "ARlarge": -1.0,
+              "AP90": 0.0069709098569431405,
+              "AP95": 0.0
+            },
+            "candidates": {
+              "images": 54,
+              "best75": 19,
+              "top75": 14,
+              "best90": 4,
+              "below_top75": 5,
+              "rows": [
+                {
+                  "sample": "2023-09-21_110049_0135",
+                  "image_id": 1497,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7301375110907454,
+                  "top1_iou": 0.7301375110907454,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0139",
+                  "image_id": 1498,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.8666110176064397,
+                  "top1_iou": 0.8666110176064397,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0143",
+                  "image_id": 1499,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.7454385297657916,
+                  "top1_iou": 0.7454385297657916,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0147",
+                  "image_id": 1500,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.7428996576202472,
+                  "top1_iou": 0.7428996576202472,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0151",
+                  "image_id": 1501,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7726390362662706,
+                  "top1_iou": 0.7766099401746756,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0156",
+                  "image_id": 1502,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.0,
+                  "top1_iou": 0.740441567469782,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0160",
+                  "image_id": 1503,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.0,
+                  "top1_iou": 0.7943620593134901,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0164",
+                  "image_id": 1504,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.7347990285961692,
+                  "top1_iou": 0.7347990285961692,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0168",
+                  "image_id": 1505,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.6863719367620139,
+                  "top1_iou": 0.6863719367620139,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0172",
+                  "image_id": 1506,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.6307225276098073,
+                  "top1_iou": 0.6307225276098073,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0176",
+                  "image_id": 1507,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7576582123181206,
+                  "top1_iou": 0.7576582123181206,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0180",
+                  "image_id": 1508,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7606247851851241,
+                  "top1_iou": 0.7606247851851241,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0184",
+                  "image_id": 1509,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.6983073040002297,
+                  "top1_iou": 0.6983073040002297,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0188",
+                  "image_id": 1510,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7604200712604696,
+                  "top1_iou": 0.7604200712604696,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0192",
+                  "image_id": 1511,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.7509598963882631,
+                  "top1_iou": 0.7509598963882631,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0197",
+                  "image_id": 1512,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.5497146212045348,
+                  "top1_iou": 0.5497146212045348,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0198",
+                  "image_id": 1513,
+                  "n_candidates": 3,
+                  "best_same_class_iou": 0.6004697802265627,
+                  "top1_iou": 0.6004697802265627,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0199",
+                  "image_id": 1514,
+                  "n_candidates": 3,
+                  "best_same_class_iou": 0.6178156065191595,
+                  "top1_iou": 0.6178156065191595,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0200",
+                  "image_id": 1515,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.6264331562472976,
+                  "top1_iou": 0.6264331562472976,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0201",
+                  "image_id": 1516,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.621188078824718,
+                  "top1_iou": 0.621188078824718,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0202",
+                  "image_id": 1517,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.722590508755575,
+                  "top1_iou": 0.722590508755575,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0203",
+                  "image_id": 1518,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.696831173792865,
+                  "top1_iou": 0.696831173792865,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0204",
+                  "image_id": 1519,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.6866271374677738,
+                  "top1_iou": 0.6136570104188722,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0205",
+                  "image_id": 1520,
+                  "n_candidates": 3,
+                  "best_same_class_iou": 0.50073059467593,
+                  "top1_iou": 0.50073059467593,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0206",
+                  "image_id": 1521,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.6364406765019356,
+                  "top1_iou": 0.6364406765019356,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0207",
+                  "image_id": 1522,
+                  "n_candidates": 3,
+                  "best_same_class_iou": 0.6352667445701884,
+                  "top1_iou": 0.5698419886999754,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0208",
+                  "image_id": 1523,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.5273100182742327,
+                  "top1_iou": 0.5063812378184287,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0209",
+                  "image_id": 1524,
+                  "n_candidates": 3,
+                  "best_same_class_iou": 0.5733703608721152,
+                  "top1_iou": 0.5733703608721152,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0210",
+                  "image_id": 1525,
+                  "n_candidates": 3,
+                  "best_same_class_iou": 0.5055835552708643,
+                  "top1_iou": 0.4620921158450904,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0211",
+                  "image_id": 1526,
+                  "n_candidates": 3,
+                  "best_same_class_iou": 0.5689810885506026,
+                  "top1_iou": 0.5133755742509704,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0212",
+                  "image_id": 1527,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.45282705653104444,
+                  "top1_iou": 0.45282705653104444,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0213",
+                  "image_id": 1528,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.6144630936704784,
+                  "top1_iou": 0.566353866906106,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0214",
+                  "image_id": 1529,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.6449671544219174,
+                  "top1_iou": 0.4783689171889907,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0215",
+                  "image_id": 1530,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.6059623257100117,
+                  "top1_iou": 0.5959713542055207,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0216",
+                  "image_id": 1531,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.5052589562636286,
+                  "top1_iou": 0.5052589562636286,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0217",
+                  "image_id": 1532,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.5727393784773464,
+                  "top1_iou": 0.5727393784773464,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0221",
+                  "image_id": 1533,
+                  "n_candidates": 3,
+                  "best_same_class_iou": 0.5488455119649006,
+                  "top1_iou": 0.5488455119649006,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0222",
+                  "image_id": 1534,
+                  "n_candidates": 3,
+                  "best_same_class_iou": 0.5387877084162969,
+                  "top1_iou": 0.5387877084162969,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0223",
+                  "image_id": 1535,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.6002437112995453,
+                  "top1_iou": 0.6002437112995453,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0224",
+                  "image_id": 1536,
+                  "n_candidates": 3,
+                  "best_same_class_iou": 0.5639805275737491,
+                  "top1_iou": 0.5639805275737491,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0225",
+                  "image_id": 1537,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.5629234693859685,
+                  "top1_iou": 0.5629234693859685,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0238",
+                  "image_id": 1538,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.9259384985835023,
+                  "top1_iou": 0.9259384985835023,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0239",
+                  "image_id": 1539,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7761299315825548,
+                  "top1_iou": 0.7761299315825548,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0240",
+                  "image_id": 1540,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7860646601482719,
+                  "top1_iou": 0.7729003542088004,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0241",
+                  "image_id": 1541,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.8825584014766565,
+                  "top1_iou": 0.8825584014766565,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0242",
+                  "image_id": 1542,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.8793639438432513,
+                  "top1_iou": 0.9277194586376942,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0243",
+                  "image_id": 1543,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.8395481829954342,
+                  "top1_iou": 0.8395481829954342,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0244",
+                  "image_id": 1544,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.911818455813138,
+                  "top1_iou": 0.911818455813138,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0245",
+                  "image_id": 1545,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.8182697155447909,
+                  "top1_iou": 0.8182697155447909,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0246",
+                  "image_id": 1546,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.8130773563798398,
+                  "top1_iou": 0.8130773563798398,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0247",
+                  "image_id": 1547,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.8452250733185006,
+                  "top1_iou": 0.7969861960760871,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0248",
+                  "image_id": 1548,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.9380062706662954,
+                  "top1_iou": 0.9380062706662954,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0249",
+                  "image_id": 1549,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.9311495781636964,
+                  "top1_iou": 0.9277539310673293,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0250",
+                  "image_id": 1550,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7689101011771176,
+                  "top1_iou": 0.7689101011771176,
+                  "top1_same_class": true
+                }
+              ]
+            }
+          },
+          "val885": {
+            "mAP": 0.6213125469922192,
+            "AP50": 0.9760914987682886,
+            "AP75": 0.7226309540542345,
+            "APsmall": -1.0,
+            "APmedium": 0.535283022658935,
+            "APlarge": 0.6643087910144162,
+            "AR1": 0.6818742725296911,
+            "AR10": 0.6841959972394756,
+            "AR100": 0.6841959972394756,
+            "ARsmall": -1.0,
+            "ARmedium": 0.6319808552414595,
+            "ARlarge": 0.7214360137525317
+          },
+          "val_mortar": {
+            "pooled": {
+              "mAP": 0.5903596917960345,
+              "AP50": 0.9995754854988603,
+              "AP75": 0.683394534062555,
+              "APsmall": -1.0,
+              "APmedium": 0.6702587649006355,
+              "APlarge": 0.5801717368456389,
+              "AR1": 0.6434782608695653,
+              "AR10": 0.6434782608695653,
+              "AR100": 0.6434782608695653,
+              "ARsmall": -1.0,
+              "ARmedium": 0.7379310344827587,
+              "ARlarge": 0.6227272727272728
+            },
+            "by_recording": {
+              "2023-09-21_101416": {
+                "mAP": 0.5047923401149137,
+                "AP50": 1.0,
+                "AP75": 0.37941101802487937,
+                "APsmall": -1.0,
+                "APmedium": -1.0,
+                "APlarge": 0.5276440451696215,
+                "AR1": 0.5740740740740741,
+                "AR10": 0.5740740740740741,
+                "AR100": 0.5740740740740741,
+                "ARsmall": -1.0,
+                "ARmedium": -1.0,
+                "ARlarge": 0.5740740740740741
+              },
+              "2023-09-21_101622": {
+                "mAP": 0.6793505629660428,
+                "AP50": 1.0,
+                "AP75": 1.0,
+                "APsmall": -1.0,
+                "APmedium": 0.6996927278934789,
+                "APlarge": 0.6805562450359591,
+                "AR1": 0.71375,
+                "AR10": 0.71375,
+                "AR100": 0.71375,
+                "ARsmall": -1.0,
+                "ARmedium": 0.7379310344827587,
+                "ARlarge": 0.7
+              }
+            },
+            "candidates": {
+              "images": 161,
+              "best75": 129,
+              "top75": 129,
+              "best90": 2,
+              "below_top75": 0
+            }
+          }
+        },
+        "a-flip": {
+          "holdout": {
+            "recording": "2023-09-21_110049",
+            "key": "seed-1/a-flip",
+            "weights_sha256": {
+              "raw_epoch_50.pth": "1204aeba4f6d8d46b169ead1676d7a9ea0bd0c6807b4feb3583c31b2a9f98ea2",
+              "epoch_50.pth": "30e4fe57f87e568277646fe16a122216cca8cba999fb62174a7b3f969951cc8a",
+              "resolved_config.py": "a6206951fc50357143add0825a12de4ae021b919e5790992a35fe02af7e06cc0"
+            },
+            "dataset_sha256": "4d397e68a89a8a7a605105d07a34e9d10eaf0040af2703ef657842ccf36d550a",
+            "gt_sha256": "bde6d6bcdff7d43758faae0def996ef3a069027523b7a963942fec4943c8b511",
+            "predictions_sha256": "8a017a0bece999fd203d1e3fd01dd1b4c7bb02aaffbefd02713c77c2e38cbded",
+            "pooled": {
+              "mAP": 0.25789611466149476,
+              "AP50": 0.7809196367046439,
+              "AP75": 0.18616949414239667,
+              "APsmall": -1.0,
+              "APmedium": 0.25789611466149476,
+              "APlarge": -1.0,
+              "AR1": 0.3518518518518518,
+              "AR10": 0.41296296296296287,
+              "AR100": 0.41296296296296287,
+              "ARsmall": -1.0,
+              "ARmedium": 0.41296296296296287,
+              "ARlarge": -1.0,
+              "AP90": 0.0009900990099009901,
+              "AP95": 0.0
+            },
+            "candidates": {
+              "images": 54,
+              "best75": 23,
+              "top75": 15,
+              "best90": 1,
+              "below_top75": 8,
+              "rows": [
+                {
+                  "sample": "2023-09-21_110049_0135",
+                  "image_id": 1497,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.8220312887550637,
+                  "top1_iou": 0.8220312887550637,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0139",
+                  "image_id": 1498,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7916095710907767,
+                  "top1_iou": 0.7916095710907767,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0143",
+                  "image_id": 1499,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.710976218243558,
+                  "top1_iou": 0.6924366316748463,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0147",
+                  "image_id": 1500,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7091631820092983,
+                  "top1_iou": 0.6080943327269078,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0151",
+                  "image_id": 1501,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7626898589028032,
+                  "top1_iou": 0.7222958144479233,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0156",
+                  "image_id": 1502,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.0,
+                  "top1_iou": 0.7858247272336661,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0160",
+                  "image_id": 1503,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.0,
+                  "top1_iou": 0.8286898196530278,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0164",
+                  "image_id": 1504,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.6835359710783979,
+                  "top1_iou": 0.6536766933667042,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0168",
+                  "image_id": 1505,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.0,
+                  "top1_iou": 0.7171888639011837,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0172",
+                  "image_id": 1506,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7254871879967437,
+                  "top1_iou": 0.706375757202671,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0176",
+                  "image_id": 1507,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.8095478855997004,
+                  "top1_iou": 0.7831303302441714,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0180",
+                  "image_id": 1508,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7917376748386409,
+                  "top1_iou": 0.7917376748386409,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0184",
+                  "image_id": 1509,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.8175819726945291,
+                  "top1_iou": 0.8175819726945291,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0188",
+                  "image_id": 1510,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.858579267322822,
+                  "top1_iou": 0.858579267322822,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0192",
+                  "image_id": 1511,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.6564937703705015,
+                  "top1_iou": 0.6564937703705015,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0197",
+                  "image_id": 1512,
+                  "n_candidates": 3,
+                  "best_same_class_iou": 0.8426530885461601,
+                  "top1_iou": 0.5011321303473885,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0198",
+                  "image_id": 1513,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.637255648607458,
+                  "top1_iou": 0.637255648607458,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0199",
+                  "image_id": 1514,
+                  "n_candidates": 3,
+                  "best_same_class_iou": 0.8390093525794948,
+                  "top1_iou": 0.6861348483382671,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0200",
+                  "image_id": 1515,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.6429038416472983,
+                  "top1_iou": 0.6429038416472983,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0201",
+                  "image_id": 1516,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.6089182563476718,
+                  "top1_iou": 0.6089182563476718,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0202",
+                  "image_id": 1517,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.8328110607665088,
+                  "top1_iou": 0.6352226284851884,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0203",
+                  "image_id": 1518,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.6600301966657053,
+                  "top1_iou": 0.6600301966657053,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0204",
+                  "image_id": 1519,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.8838889219234637,
+                  "top1_iou": 0.6215111801935185,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0205",
+                  "image_id": 1520,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.46082460539761766,
+                  "top1_iou": 0.46082460539761766,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0206",
+                  "image_id": 1521,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.5021370812321099,
+                  "top1_iou": 0.5021370812321099,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0207",
+                  "image_id": 1522,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.544577666742384,
+                  "top1_iou": 0.544577666742384,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0208",
+                  "image_id": 1523,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.5320742103057073,
+                  "top1_iou": 0.5320742103057073,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0209",
+                  "image_id": 1524,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.5041212960461859,
+                  "top1_iou": 0.5041212960461859,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0210",
+                  "image_id": 1525,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.5221300073176581,
+                  "top1_iou": 0.5221300073176581,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0211",
+                  "image_id": 1526,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.515415455077217,
+                  "top1_iou": 0.515415455077217,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0212",
+                  "image_id": 1527,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.4900409503174561,
+                  "top1_iou": 0.4900409503174561,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0213",
+                  "image_id": 1528,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.6039968077984995,
+                  "top1_iou": 0.6039968077984995,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0214",
+                  "image_id": 1529,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7613132593366576,
+                  "top1_iou": 0.7506931594331422,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0215",
+                  "image_id": 1530,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.5544592713558516,
+                  "top1_iou": 0.5544592713558516,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0216",
+                  "image_id": 1531,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.5683093458567615,
+                  "top1_iou": 0.5683093458567615,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0217",
+                  "image_id": 1532,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.47253513809246345,
+                  "top1_iou": 0.47253513809246345,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0221",
+                  "image_id": 1533,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.4518180292138005,
+                  "top1_iou": 0.4518180292138005,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0222",
+                  "image_id": 1534,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.5500482302726528,
+                  "top1_iou": 0.5500482302726528,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0223",
+                  "image_id": 1535,
+                  "n_candidates": 3,
+                  "best_same_class_iou": 0.7921471586402137,
+                  "top1_iou": 0.4976686257087328,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0224",
+                  "image_id": 1536,
+                  "n_candidates": 3,
+                  "best_same_class_iou": 0.7895709867331466,
+                  "top1_iou": 0.5233504926449729,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0225",
+                  "image_id": 1537,
+                  "n_candidates": 3,
+                  "best_same_class_iou": 0.7332973563825675,
+                  "top1_iou": 0.5038817889652979,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0238",
+                  "image_id": 1538,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.0,
+                  "top1_iou": 0.893795807585104,
+                  "top1_same_class": false
+                },
+                {
+                  "sample": "2023-09-21_110049_0239",
+                  "image_id": 1539,
+                  "n_candidates": 3,
+                  "best_same_class_iou": 0.866739102677573,
+                  "top1_iou": 0.866739102677573,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0240",
+                  "image_id": 1540,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.8827747159536407,
+                  "top1_iou": 0.8827747159536407,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0241",
+                  "image_id": 1541,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.7996096319522268,
+                  "top1_iou": 0.7996096319522268,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0242",
+                  "image_id": 1542,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.5046696414166162,
+                  "top1_iou": 0.5046696414166162,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0243",
+                  "image_id": 1543,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.5707370990679986,
+                  "top1_iou": 0.5707370990679986,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0244",
+                  "image_id": 1544,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.8444994790800048,
+                  "top1_iou": 0.8444994790800048,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0245",
+                  "image_id": 1545,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.7921592554071823,
+                  "top1_iou": 0.7921592554071823,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0246",
+                  "image_id": 1546,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.7589131564029474,
+                  "top1_iou": 0.7589131564029474,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0247",
+                  "image_id": 1547,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.7377973375061105,
+                  "top1_iou": 0.7377973375061105,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0248",
+                  "image_id": 1548,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.8527218954510308,
+                  "top1_iou": 0.8527218954510308,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0249",
+                  "image_id": 1549,
+                  "n_candidates": 2,
+                  "best_same_class_iou": 0.8210434071028516,
+                  "top1_iou": 0.8210434071028516,
+                  "top1_same_class": true
+                },
+                {
+                  "sample": "2023-09-21_110049_0250",
+                  "image_id": 1550,
+                  "n_candidates": 1,
+                  "best_same_class_iou": 0.9016450525229839,
+                  "top1_iou": 0.9016450525229839,
+                  "top1_same_class": true
+                }
+              ]
+            }
+          },
+          "val885": {
+            "mAP": 0.6081121133860797,
+            "AP50": 0.9332195214529596,
+            "AP75": 0.666702202279974,
+            "APsmall": -1.0,
+            "APmedium": 0.45848452880340196,
+            "APlarge": 0.6764811186305394,
+            "AR1": 0.6805110060463727,
+            "AR10": 0.683247324454333,
+            "AR100": 0.683247324454333,
+            "ARsmall": -1.0,
+            "ARmedium": 0.5340185498562062,
+            "ARlarge": 0.7413454983269225
+          },
+          "val_mortar": {
+            "pooled": {
+              "mAP": 0.6040871048907362,
+              "AP50": 0.929249213596281,
+              "AP75": 0.6465047813451112,
+              "APsmall": -1.0,
+              "APmedium": 0.4281975615247234,
+              "APlarge": 0.6540512648719414,
+              "AR1": 0.6844720496894411,
+              "AR10": 0.6844720496894411,
+              "AR100": 0.6844720496894411,
+              "ARsmall": -1.0,
+              "ARmedium": 0.4862068965517241,
+              "ARlarge": 0.728030303030303
+            },
+            "by_recording": {
+              "2023-09-21_101416": {
+                "mAP": 0.6790291917668776,
+                "AP50": 0.9945282644142703,
+                "AP75": 0.789897384482133,
+                "APsmall": -1.0,
+                "APmedium": -1.0,
+                "APlarge": 0.6813920946821885,
+                "AR1": 0.6962962962962963,
+                "AR10": 0.6962962962962963,
+                "AR100": 0.6962962962962963,
+                "ARsmall": -1.0,
+                "ARmedium": -1.0,
+                "ARlarge": 0.6962962962962963
+              },
+              "2023-09-21_101622": {
+                "mAP": 0.6071084365562402,
+                "AP50": 1.0,
+                "AP75": 0.5679696005891024,
+                "APsmall": -1.0,
+                "APmedium": 0.4472927824378988,
+                "APlarge": 0.7322768525131738,
+                "AR1": 0.6725,
+                "AR10": 0.6725,
+                "AR100": 0.6725,
+                "ARsmall": -1.0,
+                "ARmedium": 0.4862068965517241,
+                "ARlarge": 0.7784313725490196
+              }
+            },
+            "candidates": {
+              "images": 161,
+              "best75": 125,
+              "top75": 117,
+              "best90": 16,
+              "below_top75": 8
+            }
+          }
+        }
+      },
+      "deltas_vs_a": {
+        "c-flip": {
+          "mAP": 0.15623283512100195,
+          "AP50": 0.14988285176838922,
+          "AP75": 0.11221518670930195,
+          "AP90": 0.0008519456596822472,
+          "AP95": 0.0,
+          "best75": 7,
+          "gained_best75": [
+            "2023-09-21_110049_0143",
+            "2023-09-21_110049_0147",
+            "2023-09-21_110049_0164",
+            "2023-09-21_110049_0192",
+            "2023-09-21_110049_0198",
+            "2023-09-21_110049_0209",
+            "2023-09-21_110049_0210",
+            "2023-09-21_110049_0211",
+            "2023-09-21_110049_0212",
+            "2023-09-21_110049_0213",
+            "2023-09-21_110049_0215",
+            "2023-09-21_110049_0216",
+            "2023-09-21_110049_0238",
+            "2023-09-21_110049_0247"
+          ],
+          "lost_best75": [
+            "2023-09-21_110049_0188",
+            "2023-09-21_110049_0197",
+            "2023-09-21_110049_0224",
+            "2023-09-21_110049_0239",
+            "2023-09-21_110049_0241",
+            "2023-09-21_110049_0246",
+            "2023-09-21_110049_0250"
+          ]
+        },
+        "c-obj-flip": {
+          "mAP": 0.05992982374464789,
+          "AP50": 0.14060496767887143,
+          "AP75": -0.042667879414826415,
+          "AP90": 0.00598081084704215,
+          "AP95": 0.0,
+          "best75": -4,
+          "gained_best75": [
+            "2023-09-21_110049_0192",
+            "2023-09-21_110049_0238",
+            "2023-09-21_110049_0242",
+            "2023-09-21_110049_0243",
+            "2023-09-21_110049_0247"
+          ],
+          "lost_best75": [
+            "2023-09-21_110049_0135",
+            "2023-09-21_110049_0184",
+            "2023-09-21_110049_0197",
+            "2023-09-21_110049_0199",
+            "2023-09-21_110049_0202",
+            "2023-09-21_110049_0204",
+            "2023-09-21_110049_0214",
+            "2023-09-21_110049_0223",
+            "2023-09-21_110049_0224"
+          ]
+        }
+      }
+    }
+  },
+  "transfer_supported": false,
+  "protocol_sha256": "a6d9a800cb8de1d556959492cc90f0298e30d3e64b3d3c0679ea11c8d3dc8c75"
+}

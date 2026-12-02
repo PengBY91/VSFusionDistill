@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "variant": "l1",
+  "initial_raw_sha256": "51cffed4fd85670567ed5dd2fbd9ad4c8aa15ce72488b24b6f28216b1d986462",
+  "dataset_sha256": "11c51198662901ea62af9b35cb1284c2b860d57e84f9d83414ed5f6c4ff9e4a9",
+  "val_gt_sha256": "168233c10dfa8c8dbba251dff51f74a4a02bdf021203b7871319ccbeed6865b3",
+  "epochs": 2,
+  "steps": 968,
+  "lr": 0.000125,
+  "seed": 0,
+  "test_content_read": false,
+  "config_sha256": "48441eb1ead0048d1181d9e517dd588c14b86f0b293e007db300c28a069e9cb9",
+  "source_sha256": "9c927b1c414b259958717edf541683913335472d9e9ea30e906c375be358fff4",
+  "strict_start_weights": true,
+  "sampler_sha256": [
+    "9d8f3c9b6e559ea3d0c4e68075ebf98ec5cef4518ffa731c6fc421574ada38a7",
+    "8aefc38bef11d6c83a2b40b9607f3fab95e6ab41124075b19e27583f3e7122e4"
+  ],
+  "first_batch_camera_loss_l1": 0.013626345433294773,
+  "checkpoint_sha256": "7d9729677d0d77c4a05f9116784037b26c75c7df6871553e633f846d8c2652d4",
+  "raw_sha256": "31c9a4e5997116877f1c87fd12ac2e0d58c32c98079133327970095fab42f4e2"
+}

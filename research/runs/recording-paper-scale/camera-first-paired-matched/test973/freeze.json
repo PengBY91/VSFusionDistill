@@ -1,0 +1,21 @@
+{
+  "experiment": "camera_first_paired_matched",
+  "evaluation": "test973",
+  "epoch": 50,
+  "updates": 11250,
+  "seed": 0,
+  "gpu": "NVIDIA GeForce RTX 5090 D v2",
+  "raw_sha256": "8573163916314b2c0212ff8ba17f50af2e91b8cdab5603303d93758c010ab730",
+  "config_sha256": "4365c0850ed589b6eb616ab446ad625b5bbc9ed78144c5c1a24826d58ef33871",
+  "training_manifest_sha256": "beb8ba3deea947478084a8442727cbdb5a5d8369448a28503dd609bcdf7f0d9b",
+  "test_release_freeze_sha256": "82753b117cbc0b32f34f95d8696467005188fa0b4ddd159fb9c11afd43568599",
+  "test_paired_identity_sha256": "0162e71eb4375d69dac28e46e3dd86e48be9a2b2046acdebbed1b03aeb0ac968",
+  "test_release_camera_coco_sha256": "eeb1736f9b26c5d88fe94d8501b0d5eaba91b3b8496ee6f35944d5a9671dbe1c",
+  "test_package_sha256": "8925ab11ce417f17ac76f0c58a8544f0036cf6fb2611fd16dfd75b66d2d753a2",
+  "test_images": 973,
+  "test_recordings": 13,
+  "score_threshold": 0.01,
+  "nms_iou": 0.65,
+  "max_dets": 100,
+  "purpose": "same-acquisition recording holdout on the existing workflow Test973"
+}
