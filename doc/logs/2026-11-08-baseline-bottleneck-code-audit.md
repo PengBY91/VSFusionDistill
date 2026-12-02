@@ -201,4 +201,6 @@ PYTHONPATH=. .venv-gpu/bin/python tools/test.py configs/f2/<arm>_yoloxs.py \
 
 ### 6.2 未做
 
+> 补记（同日）：融合侧三条配置已写，并修了一个使 A-ign 两臂无法训练的检测器解包 bug（对已出读数无影响），见 `2026-11-08-fusion-arms-and-b2-jitter-gap.md`。下文为当时状态，原文保留。
+
 融合侧（F-ign：B2 双头换 `AOYOLOXHead` + ignore；F-bearing：换 `BearingAxialFusion`）尚未写配置。dense 平台没有 B2 对照臂，融合侧需要"对照 + 处理"两条 run，待 KD 侧出数后再定。

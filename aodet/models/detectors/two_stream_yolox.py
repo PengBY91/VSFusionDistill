@@ -245,7 +245,12 @@ class TwoStreamYOLOX(BaseDetector):
 
     @staticmethod
     def _det_loss(head, outs, samples) -> dict:
-        gts, metas, ignores = unpack_gt_instances(samples)
+        # mmdet returns (gt_instances, gt_instances_ignore, img_metas).
+        # Until 2026-11-08 this unpacked as (gts, metas, ignores), handing
+        # the ignore list to the head as metas and vice versa; plain
+        # YOLOXHead reads only len(metas) and never the ignores, so earlier
+        # runs are unaffected, but AOYOLOXHead needs the real ignores.
+        gts, ignores, metas = unpack_gt_instances(samples)
         return head.loss_by_feat(*outs, gts, metas, ignores)
 
     def loss(self, batch_inputs: Dict[str, torch.Tensor],

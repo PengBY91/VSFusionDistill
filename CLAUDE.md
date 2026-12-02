@@ -129,3 +129,10 @@ push 目标一律 `git push origin main`。本机凭据是 `blockingsyslunat` �
    （评测帧 81% 在我方训练集内）、§12 的干净考场四行（本机零产物，且两边评测器未打通，排序不可用）。
 6. **val 录音数是 37 条**（`repro/frame_split.json` 的 `recordings.shared=37`），不是 28；
    val 830 帧与 train 3,322 帧来自同一份 37 条录音清单。
+
+## 所属主题与回写
+
+本仓库属于"水下声光"主题，主题助理是 Hermes profile `underwater-vision`。主题协作规则见 `~/underwater-wiki/underwater-vision/AGENTS.md`，部门当前主线见同目录 `now.md`。
+
+- 实验数据和结论照旧按本仓库规则入账 `doc/experiments.md`。
+- 当结论会影响部门主线或计划时（实验方向调整、阶段性结果、需要用户或指导人裁定的问题），另在 `~/underwater-wiki/underwater-vision/log.md` 顶部追加一条摘要，末尾加 `【待助理汇总｜来源：WSL Claude Code】`。不改 wiki 的 `now.md` 和项目主页。
