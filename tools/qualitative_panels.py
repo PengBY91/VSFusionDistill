@@ -207,7 +207,7 @@ def main():
 
     # C: fused head top >= 0.5 but not a correct hit.  One wrong-class (IoU>=0.5)
     # and one localisation miss / false positive (best IoU<0.5).
-    wrong, fp = None, None
+    wrong, fp, fp_dist = None, None, -1.0
     for i in ids:
         if not gts.get(i):
             continue
@@ -217,12 +217,13 @@ def main():
         best_cls = max(((iou(f["bbox"], g["bbox"]), g) for g in gts[i]), default=(0.0, None), key=lambda z: z[0])
         if best_cls[0] >= 0.5 and f["category_id"] != best_cls[1]["category_id"] and wrong is None:
             wrong = i
-        cam_top = top_det(dets("d0", "cam", i))
-        cam_score = cam_top["score"] if cam_top else 0.0
-        if best_cls[0] < 0.05 and cam_score < 0.5 and fp is None:
-            fp = i
-        if wrong and fp:
-            break
+        if best_cls[0] < 0.05:
+            g = best_cls[1]
+            fx, fy = f["bbox"][0] + f["bbox"][2] / 2, f["bbox"][1] + f["bbox"][3] / 2
+            gx, gy = g["bbox"][0] + g["bbox"][2] / 2, g["bbox"][1] + g["bbox"][3] / 2
+            dist = ((fx - gx) ** 2 + (fy - gy) ** 2) ** 0.5
+            if dist > fp_dist:
+                fp, fp_dist = i, dist
     for i, tag in ((wrong, "C-class"), (fp, "C-fp")):
         if i is not None:
             cases.append(dict(tag=tag, level="d0", image_id=i, recording=meta[i]["recording"]))
