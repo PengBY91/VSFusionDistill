@@ -652,3 +652,30 @@ def test_qdrop_rejects_bad_args(bad):
     with pytest.raises(ValueError):
         CrossAttnFusion([16], [16], embed_dim=16, num_heads=2,
                         sonar_query_dropout=bad)
+
+
+def test_cross_attn_norm_out_contract_and_gradients():
+    """norm_out=True preserves exact D-inf equivalence while restoring
+    camera-branch gradients without touching the optimiser recipe."""
+    from aodet.models.fusion import CrossAttnFusion
+    torch.manual_seed(0)
+    f = CrossAttnFusion([16, 16], [16, 16], embed_dim=16, num_heads=2,
+                        layer_scale_init=1.0, norm_out=True)
+    cam = [torch.randn(2, 16, 8, 8, requires_grad=True),
+           torch.randn(2, 16, 4, 4, requires_grad=True)]
+    son = [torch.randn(2, 16, 8, 8, requires_grad=True),
+           torch.randn(2, 16, 4, 4, requires_grad=True)]
+
+    out_none = f(None, son)
+    out_masked = f(cam, son, camera_valid=torch.tensor([False, False]))
+    for a, b in zip(out_none, out_masked):
+        torch.testing.assert_close(a, b)
+
+    out_valid = f(cam, son, camera_valid=torch.tensor([True, True]))
+    assert (out_valid[0] - out_none[0]).abs().max().item() > 0.1
+    loss = sum(o.square().mean() for o in out_valid)
+    loss.backward()
+    assert cam[0].grad.norm().item() > 1e-3
+    assert f.attn[0].in_proj_weight.grad.norm().item() > 1e-3
+    assert f.cam_proj[0].weight.grad.norm().item() > 1e-3
+

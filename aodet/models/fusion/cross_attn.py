@@ -70,6 +70,7 @@ class CrossAttnFusion(nn.Module):
         layer_scale_init: float = 0.0,
         pos_embed: bool = True,
         sonar_query_dropout: Optional[dict] = None,
+        norm_out: bool = False,
     ):
         super().__init__()
         self.sq_drop = None
@@ -96,6 +97,9 @@ class CrossAttnFusion(nn.Module):
                                   batch_first=True)
             for _ in cam_channels
         ])
+        self.norm_out = (nn.ModuleList(
+            [nn.LayerNorm(embed_dim) for _ in cam_channels])
+            if norm_out else None)
         self.gamma = nn.ParameterList([
             nn.Parameter(torch.full((embed_dim,), float(layer_scale_init)))
             for _ in cam_channels])
@@ -125,6 +129,8 @@ class CrossAttnFusion(nn.Module):
                 qn = qn + sine_pe_2d(h, w, e, q.device, qn.dtype)
                 kn = kn + sine_pe_2d(hc, wc, e, q.device, kn.dtype)
             att, _ = self.attn[i](qn, kn, kv_tok, need_weights=False)
+            if self.norm_out is not None:
+                att = self.norm_out[i](att)
             att = att * self.gamma[i]
             if camera_valid is not None:
                 att = att * camera_valid.to(att.dtype)[:, None, None]
