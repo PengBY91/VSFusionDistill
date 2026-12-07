@@ -50,7 +50,9 @@ def main():
         speed = json.load(open(sp))
     rows = []
     for arm, (label, model, inp) in ARMS.items():
-        p = os.path.join(args.dir, f"eval_{arm}.json")
+        p = os.path.join(args.dir, f"eval_{arm}_blob.json")
+        if not os.path.exists(p):
+            p = os.path.join(args.dir, f"eval_{arm}.json")
         if not os.path.exists(p):
             continue
         d = json.load(open(p))
