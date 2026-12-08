@@ -1,0 +1,90 @@
+# 水下检测与声光融合统一流程配置（外置参数清单）
+# 换目标/换水池/切融合模式时，仅需修改本文件，无需改训练与评测脚本代码。
+
+project:
+  name: underwater_ao_detection
+  seed: 0
+  device: "0"                       # GPU 编号（如 "0"）或 "cpu"
+  python_bin: /root/pby/code/VSFusionDistill/.venv-gpu/bin/python
+  work_dir: work_dirs/pipeline_run
+
+# 1. 目标类别清单（换目标时直接替换此表，顺序即标签 ID 顺序）
+classes:
+  - id: 0
+    name: 100lbs_aircraft_bomb
+    label_zh: 100磅航空炸弹
+  - id: 1
+    name: incindiary_grenade
+    label_zh: 20磅燃烧弹
+  - id: 2
+    name: mortar_shell
+    label_zh: 15cm迫击炮弹
+
+# 2. 数据根目录与按段切分约定
+data:
+  root: /root/pby/code/VSFusionDistill/data/paired/uxo_full
+  format: paired_coco               # paired_coco（声光配对）| yolo_single（纯光学单模态）
+  split_by: recording               # 强制按段/录音切分，禁止同段拆进训练和验证
+  train_split: train
+  val_split: val
+  sealed_test_split: test           # 封存测试集，默认禁止在训练与调参阶段读取
+  out_external_dir: /root/pby/data/external_prepared
+  degradation_levels: [d0, d2, d4, dinf]
+  train_deg_probs:
+    d0: 0.35
+    d1: 0.00
+    d2: 0.20
+    d3: 0.00
+    d4: 0.20
+    dinf: 0.25
+
+# 3. 模态与融合模式开关
+modality:
+  use_sonar: true                   # false=纯光学单模；true=声光双流/融合
+  fusion_mode: echo_gated_bearing   # none | decision_frame | temporal_track | cross_attn | echo_gated_bearing
+  two_stream_config: configs/f2/e12_frozen_echo_gated_bearing_yoloxs.py
+  single_optical_weights: yolo11l.pt
+  checkpoint: work_dirs/e12_frozen_echo_gated_bearing_yoloxs_seed0/epoch_65.pth
+
+# 4. 检测与确认消抖阈值
+thresholds:
+  conf: 0.30                        # 统一推理置信度阈值
+  nms_iou: 0.65                     # NMS 交并比阈值
+  eval_iou: 0.50                    # 评测命中 IoU 门槛
+  min_confirm_frames: 3             # 输出端连续确认帧数（滤除单/双帧背景假框）
+  ema_alpha: 0.45                   # 输出框中心因果平滑系数（压低框抖动）
+  bg_fp_rate_max: 0.10              # 空背景帧假框率上限（12-17 第一版硬门）
+
+# 5. 跟踪器参数（ByteTrack 底座）
+tracker:
+  type: bytetrack                   # bytetrack | botsort
+  track_high_thresh: 0.30           # 一阶段高分匹配阈值（与 thresholds.conf 对齐）
+  track_low_thresh: 0.10            # 二阶段低分找回阈值
+  new_track_thresh: 0.30            # 新建轨迹阈值
+  track_buffer: 30                  # 丢失缓冲帧数
+  match_thresh: 0.80                # 关联代价阈值
+  fuse_score: true
+  frame_rate: 12
+
+# 6. 相机健康度门限与时序切换参数（仅 temporal_track / 实机融合使用）
+health_gate:
+  cam_health_good_thresh: 0.48      # 光学无参考健康度门槛（低于此值权重倒向声呐）
+  health_ema_alpha: 0.30            # 健康度指数滑动平滑系数
+  switch_confirm_frames: 4          # 轨迹级迟滞切源连续确认帧数（防闪切抖动）
+  max_predict_frames: 6             # 双路同丢短时预测续跟上限帧数（须显式标「预测」）
+  reassoc_max_gap_frames: 24        # 断链后空间重连最大间隔帧数
+
+# 7. 训练与推理运行时参数
+train:
+  epochs: 65
+  batch_size: 8
+  imgsz: 640
+  patience: 20
+  val_interval: 10
+
+infer:
+  source: ""                        # 视频文件、图片目录或摄像头索引（如 0）
+  overlay: true                     # 是否开启实时叠框显示
+  max_frames: 0                     # 0=不限帧数
+  log_jsonl: ""                     # 逐帧检测日志输出路径
+  summary_json: ""                  # 推理汇总指标输出路径
