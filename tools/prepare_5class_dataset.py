@@ -82,6 +82,17 @@ def _segment_key(row: dict) -> str:
     return (row.get("recording") or "").strip()
 
 
+def is_pure_bg_segment(seg_id: str, seg_type: str = "") -> bool:
+    """Pure-background threshold segments (BK-*) must not enter training."""
+    s_up = seg_id.upper()
+    t_low = seg_type.strip().lower()
+    if s_up.startswith("BK-"):
+        return True
+    if t_low in ("pure_bg", "pure_background", "纯背景段"):
+        return True
+    return False
+
+
 def is_eval_only_2m_segment(seg_id: str, seg_type: str = "") -> bool:
     """2.0 m segments (T*-ON-2000-*) are reserved for detection eval by default."""
     s_up = seg_id.upper()
@@ -94,9 +105,9 @@ def is_eval_only_2m_segment(seg_id: str, seg_type: str = "") -> bool:
 
 
 def _segment_class_group(seg_id: str) -> str:
-    """Group key for stratified segment split (e.g. T1..T5 or BG)."""
+    """Group key for stratified segment split (e.g. T1..T5, MULTI, BG)."""
     head = seg_id.upper().split("-")[0]
-    if head in ("T1", "T2", "T3", "T4", "T5", "BG"):
+    if head in ("T1", "T2", "T3", "T4", "T5", "MULTI", "BG", "BK"):
         return head
     return "OTHER"
 
@@ -104,15 +115,18 @@ def _segment_class_group(seg_id: str) -> str:
 def recording_level_split(
     rows: list[dict],
     seed: int = 0,
-    ratios=(0.8, 0.2, 0.0),
+    ratios=(0.7, 0.2, 0.1),
     lock_2m_eval: bool = True,
+    lock_bk_eval: bool = True,
 ) -> dict[str, str]:
     """Assign each segment to train / val / test with zero cross-split leakage.
 
     - ``*-2000-*`` ("检测专用") segments are locked to ``test`` by default so
       they never enter training.
-    - Remaining segments are split per class group (T1..T5, BG) so every class
-      keeps at least 1 segment in val when >=2 trainable segments exist.
+    - ``BK-*`` ("纯背景段") segments are locked to ``val`` by default so they
+      serve threshold calibration & background FP gating without entering train.
+    - Remaining segments are split per class group (T1..T5, MULTI, BG) so every
+      class keeps at least 1 segment in val when >=2 trainable segments exist.
     """
     seg_types: dict[str, str] = {}
     for r in rows:
@@ -124,8 +138,11 @@ def recording_level_split(
     mapping: dict[str, str] = {}
     trainable_by_grp: dict[str, list[str]] = defaultdict(list)
     for seg in sorted(seg_types):
-        if lock_2m_eval and is_eval_only_2m_segment(seg, seg_types[seg]):
+        st = seg_types[seg]
+        if lock_2m_eval and is_eval_only_2m_segment(seg, st):
             mapping[seg] = "test"
+        elif lock_bk_eval and is_pure_bg_segment(seg, st):
+            mapping[seg] = "val"
         else:
             trainable_by_grp[_segment_class_group(seg)].append(seg)
 
@@ -162,23 +179,27 @@ def recording_level_split(
     return mapping
 
 
-def audit_split(rows: list[dict], allow_2m_in_train: bool = False) -> dict:
+def audit_split(
+    rows: list[dict],
+    allow_2m_in_train: bool = False,
+    allow_bk_in_train: bool = False,
+) -> dict:
     seg_splits = defaultdict(set)
     split_frames = Counter()
     eval_2m_in_train = []
+    bk_in_train = []
     for r in rows:
         seg = _segment_key(r)
+        st = (r.get("segment_type") or "").strip()
         sp = r.get("split", "").strip()
         if sp not in ("train", "val", "test"):
             raise SystemExit(f"Invalid split {sp!r} for sample {r.get('sample_id')}")
         seg_splits[seg].add(sp)
         split_frames[sp] += 1
-        if (
-            not allow_2m_in_train
-            and sp == "train"
-            and is_eval_only_2m_segment(seg, (r.get("segment_type") or "").strip())
-        ):
+        if not allow_2m_in_train and sp == "train" and is_eval_only_2m_segment(seg, st):
             eval_2m_in_train.append(seg)
+        if not allow_bk_in_train and sp == "train" and is_pure_bg_segment(seg, st):
+            bk_in_train.append(seg)
     leaked = {seg: sorted(sps) for seg, sps in seg_splits.items() if len(sps) > 1}
     if leaked:
         raise SystemExit(f"Segment leakage detected across splits: {leaked}")
@@ -186,6 +207,10 @@ def audit_split(rows: list[dict], allow_2m_in_train: bool = False) -> dict:
         raise SystemExit(
             f"2.0 m eval-only segments placed in train (pass --allow-2m-in-train to override): "
             f"{sorted(set(eval_2m_in_train))}"
+        )
+    if bk_in_train:
+        raise SystemExit(
+            f"Pure-background segments (BK-*) placed in train: {sorted(set(bk_in_train))}"
         )
     segs_per_split = dict(Counter(next(iter(sps)) for sps in seg_splits.values()))
     return {
@@ -198,8 +223,13 @@ def audit_split(rows: list[dict], allow_2m_in_train: bool = False) -> dict:
     }
 
 
-def make_dummy_paired(dst_dir: str, n_recs: int = 5, frames_per_rec: int = 4) -> None:
-    """Create a tiny synthetic 5-class paired dataset for offline smoke testing."""
+def make_dummy_paired(dst_dir: str, frames_per_seg: int = 3) -> None:
+    """Create a synthetic 5-class paired dataset covering:
+    - 5 classes x 3 trainable segments (R1 0.75/1.0m + S1 60s WRAP)
+    - 5 classes x 1 eval-only 2.0m segment (T*-ON-2000-01, locked to sealed test)
+    - 2 multi-target-in-frame segments (MULTI-ON-1000-01 / 02)
+    - 4 pure-background segments (BK-ON/OFF/BUBBLE/WALL-01, locked out of train)
+    """
     os.makedirs(os.path.join(dst_dir, "images/camera"), exist_ok=True)
     os.makedirs(os.path.join(dst_dir, "images/sonar"), exist_ok=True)
     cats = [{"id": c["id"], "name": c["name"]} for c in COMPETITION_5_CLASSES]
@@ -211,43 +241,56 @@ def make_dummy_paired(dst_dir: str, n_recs: int = 5, frames_per_rec: int = 4) ->
     ann_id_c = 1
     ann_id_s = 1
     img_id = 1
-    for r_idx in range(n_recs):
-        rec = f"2026-12-14_rec{r_idx:02d}"
-        for f_idx in range(frames_per_rec):
-            sid = f"{rec}_{f_idx:04d}"
+
+    seg_specs = []
+    for cid in range(1, 6):
+        seg_specs.append((f"T{cid}-ON-0750-01", "正式", [cid]))
+        seg_specs.append((f"T{cid}-ON-1000-01", "正式", [cid]))
+        seg_specs.append((f"T{cid}-ON-WRAP-01", "补充", [cid]))
+        seg_specs.append((f"T{cid}-ON-2000-01", "检测专用", [cid]))
+    seg_specs.append(("MULTI-ON-1000-01", "多目标同框", [1, 2, 3]))
+    seg_specs.append(("MULTI-ON-1500-01", "多目标同框", [3, 4, 5]))
+    for bk in ("BK-ON-01", "BK-OFF-01", "BK-BUBBLE-01", "BK-WALL-01"):
+        seg_specs.append((bk, "纯背景段", []))
+
+    for seg_id, seg_type, cids in seg_specs:
+        for f_idx in range(frames_per_seg):
+            sid = f"{seg_id}_{f_idx:04d}"
             W_c, H_c = 640, 360
             W_s, H_s = 864, 432
-            c_img = rng.integers(20, 80, size=(H_c, W_c, 3), dtype=np.uint8)
-            s_img = rng.integers(10, 40, size=(H_s, W_s), dtype=np.uint8)
-            cid = ((r_idx * frames_per_rec + f_idx) % 5) + 1
-            x, y, w, h = 120 + 40 * cid, 80, 90, 90
-            cv2.rectangle(c_img, (x, y), (x + w, y + h), (40 * cid, 180, 220), -1)
+            c_img = rng.integers(20, 70, size=(H_c, W_c, 3), dtype=np.uint8)
+            s_img = rng.integers(10, 35, size=(H_s, W_s), dtype=np.uint8)
+            for k, cid in enumerate(cids):
+                x, y, w, h = 60 + 100 * ((cid - 1 + k) % 5), 70 + 35 * k, 80, 80
+                cv2.rectangle(c_img, (x, y), (x + w, y + h), (40 * cid, 180, 220), -1)
+                cam["annotations"].append({
+                    "id": ann_id_c, "image_id": img_id, "category_id": cid,
+                    "bbox": [x, y, w, h], "area": w * h, "iscrowd": 0,
+                })
+                ann_id_c += 1
+                has_echo = (f_idx != frames_per_seg - 1)
+                if has_echo:
+                    sx, sy, sw, sh = 100 + 120 * ((cid - 1 + k) % 5), 140, 56, 44
+                    cv2.rectangle(s_img, (sx, sy), (sx + sw, sy + sh), 220, -1)
+                    son["annotations"].append({
+                        "id": ann_id_s, "image_id": img_id, "category_id": cid,
+                        "bbox": [sx, sy, sw, sh], "area": sw * sh, "iscrowd": 0,
+                        "source": "blob",
+                    })
+                    ann_id_s += 1
             cv2.imwrite(os.path.join(dst_dir, "images/camera", sid + ".jpg"), c_img)
             cam["images"].append({"id": img_id, "file_name": sid + ".jpg",
                                   "width": W_c, "height": H_c})
-            cam["annotations"].append({
-                "id": ann_id_c, "image_id": img_id, "category_id": cid,
-                "bbox": [x, y, w, h], "area": w * h, "iscrowd": 0,
-            })
-            ann_id_c += 1
-
-            # Leave 1 frame per recording without sonar echo to test all vs blob split
-            has_echo = (f_idx != frames_per_rec - 1)
-            if has_echo:
-                sx, sy, sw, sh = 180 + 80 * cid, 140, 60, 48
-                cv2.rectangle(s_img, (sx, sy), (sx + sw, sy + sh), 220, -1)
-                son["annotations"].append({
-                    "id": ann_id_s, "image_id": img_id, "category_id": cid,
-                    "bbox": [sx, sy, sw, sh], "area": sw * sh, "iscrowd": 0,
-                    "source": "blob",
-                })
-                ann_id_s += 1
             cv2.imwrite(os.path.join(dst_dir, "images/sonar", sid + ".png"), s_img)
             son["images"].append({"id": img_id, "file_name": sid + ".png",
                                   "width": W_s, "height": H_s})
             meta_rows.append({
-                "sample_id": sid, "recording": rec,
-                "camera_image_id": img_id, "sonar_image_id": img_id,
+                "sample_id": sid,
+                "segment_id": seg_id,
+                "recording": seg_id,
+                "segment_type": seg_type,
+                "camera_image_id": img_id,
+                "sonar_image_id": img_id,
             })
             img_id += 1
 
@@ -256,8 +299,13 @@ def make_dummy_paired(dst_dir: str, n_recs: int = 5, frames_per_rec: int = 4) ->
     with open(os.path.join(dst_dir, "sonar.json"), "w") as f:
         json.dump(son, f, indent=2)
     with open(os.path.join(dst_dir, "frame_meta.csv"), "w", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=["sample_id", "recording",
-                                          "camera_image_id", "sonar_image_id"])
+        w = csv.DictWriter(
+            f,
+            fieldnames=[
+                "sample_id", "segment_id", "recording", "segment_type",
+                "camera_image_id", "sonar_image_id",
+            ],
+        )
         w.writeheader()
         w.writerows(meta_rows)
 

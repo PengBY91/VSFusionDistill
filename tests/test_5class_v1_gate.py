@@ -23,28 +23,42 @@ def test_segment_split_locks_2m_eval_only_and_zero_leakage():
                 "recording": seg2m,
                 "segment_type": "检测专用",
             })
-    for bg in ("BG-ON-0000-01", "BG-OFF-0000-01"):
+    for bg in ("BK-ON-01", "BK-OFF-01", "BK-BUBBLE-01", "BK-WALL-01"):
         for k in range(2):
-            rows.append({"sample_id": f"{bg}_{k}", "segment_id": bg, "recording": bg})
+            rows.append({
+                "sample_id": f"{bg}_{k}",
+                "segment_id": bg,
+                "recording": bg,
+                "segment_type": "纯背景段",
+            })
 
-    seg_map = recording_level_split(rows, seed=0, lock_2m_eval=True)
+    seg_map = recording_level_split(rows, seed=0, lock_2m_eval=True, lock_bk_eval=True)
     for t in range(1, 6):
         assert seg_map[f"T{t}-ON-2000-01"] == "test"
+    for bg in ("BK-ON-01", "BK-OFF-01", "BK-BUBBLE-01", "BK-WALL-01"):
+        assert seg_map[bg] == "val"
     for r in rows:
         r["split"] = seg_map[r["segment_id"]]
 
-    audit = audit_split(rows, allow_2m_in_train=False)
-    assert audit["segments_per_split"]["test"] == 5
-    assert audit["segments_per_split"]["val"] >= 6
-    assert audit["segments_per_split"]["train"] >= 15
+    audit = audit_split(rows, allow_2m_in_train=False, allow_bk_in_train=False)
+    assert audit["segments_per_split"]["test"] >= 5
+    assert audit["segments_per_split"]["val"] >= 9
+    assert audit["segments_per_split"]["train"] >= 10
 
-    # Explicitly verify placing a 2.0m segment into train fails hard
+    # Explicitly verify placing a 2.0m segment or BK-* segment into train fails hard
     bad_rows = [dict(r) for r in rows]
     for r in bad_rows:
         if r["segment_id"] == "T5-ON-2000-01":
             r["split"] = "train"
     with pytest.raises(SystemExit):
         audit_split(bad_rows, allow_2m_in_train=False)
+
+    bad_bk = [dict(r) for r in rows]
+    for r in bad_bk:
+        if r["segment_id"] == "BK-ON-01":
+            r["split"] = "train"
+    with pytest.raises(SystemExit):
+        audit_split(bad_bk, allow_bk_in_train=False)
 
 
 def test_v1_gate_pass_and_failure_modes():
