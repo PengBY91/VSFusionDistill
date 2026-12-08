@@ -24,16 +24,18 @@ from .none_fusion import NoneFusion
 from .concat import ConcatFusion
 from .cross_attn import CrossAttnFusion
 from .bearing_attn import BearingAxialFusion
+from .echo_gated_bearing_attn import EchoGatedBearingFusion
 
 _FUSION_TYPES = {
     "NoneFusion": NoneFusion,
     "ConcatFusion": ConcatFusion,
     "CrossAttnFusion": CrossAttnFusion,
     "BearingAxialFusion": BearingAxialFusion,
+    "EchoGatedBearingFusion": EchoGatedBearingFusion,
 }
 
 __all__ = ["NoneFusion", "ConcatFusion", "CrossAttnFusion",
-           "BearingAxialFusion", "build_fusion"]
+           "BearingAxialFusion", "EchoGatedBearingFusion", "build_fusion"]
 
 
 def build_fusion(cfg: dict = None):

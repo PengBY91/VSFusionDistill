@@ -29,6 +29,7 @@ from __future__ import annotations
 
 from typing import Dict, List, Optional
 
+import inspect
 import torch
 import torch.nn as nn
 from mmdet.structures import DetDataSample, SampleList
@@ -119,6 +120,7 @@ class TwoStreamYOLOX(BaseDetector):
         fusion: Optional[dict] = None,
         loss_weights: Optional[dict] = None,
         fusion_detach_sonar: bool = False,
+        pretrained_branches: Optional[dict] = None,
         distillation: Optional[dict] = None,
         cmold: Optional[dict] = None,
         train_cfg: Optional[dict] = None,
@@ -168,6 +170,13 @@ class TwoStreamYOLOX(BaseDetector):
         if loss_weights:
             self.loss_weights.update(loss_weights)
         self.fusion_detach_sonar = fusion_detach_sonar
+        self.pretrained_branches_cfg = dict(pretrained_branches) if pretrained_branches else None
+        self._frozen_module_names: List[str] = []
+        self._fusion_accepts_sonar_obj = (
+            "sonar_obj" in inspect.signature(self.fusion.forward).parameters
+        )
+        if self.pretrained_branches_cfg:
+            self._configure_frozen_branches(self.pretrained_branches_cfg)
 
         self.distillation_cfg = distillation
         self.teacher = None
@@ -185,6 +194,76 @@ class TwoStreamYOLOX(BaseDetector):
         self.cmold_teacher = None
         if cmold:
             self._init_cmold_teacher(cmold)
+
+    def _configure_frozen_branches(self, cfg: dict) -> None:
+        names: List[str] = []
+        if cfg.get("freeze_sonar_backbone", False):
+            names.extend(["sonar_backbone", "sonar_neck"])
+        if cfg.get("freeze_camera_backbone", False):
+            names.extend(["camera_backbone", "camera_neck"])
+        if cfg.get("freeze_uncoupled_sonar_head", False):
+            names.append("uncoupled_sonar_head")
+        if cfg.get("freeze_camera_head", False):
+            names.append("camera_head")
+        if cfg.get("freeze_fused_sonar_head", False):
+            names.append("fused_sonar_head")
+        self._frozen_module_names = [
+            n for n in names if getattr(self, n, None) is not None
+        ]
+        for n in self._frozen_module_names:
+            mod = getattr(self, n)
+            for p in mod.parameters():
+                p.requires_grad = False
+            mod.eval()
+
+    def _load_branch_submodules(self, ckpt_path: str, prefixes: List[str]) -> None:
+        from aodet.torch_load_compat import trusted_torch_load
+        with trusted_torch_load():
+            raw = torch.load(ckpt_path, map_location="cpu")
+        sd = raw.get("state_dict", raw)
+        for prefix in prefixes:
+            mod = getattr(self, prefix, None)
+            if mod is None:
+                continue
+            p_dot = f"{prefix}."
+            sub = {k[len(p_dot):]: v for k, v in sd.items() if k.startswith(p_dot)}
+            if not sub:
+                raise RuntimeError(
+                    f"pretrained_branches: prefix {prefix!r} missing in {ckpt_path}"
+                )
+            mod.load_state_dict(sub, strict=True)
+
+    def init_weights(self) -> None:
+        super().init_weights()
+        cfg = self.pretrained_branches_cfg
+        if not cfg:
+            return
+        if cfg.get("sonar_ckpt"):
+            s_prefixes = ["sonar_backbone", "sonar_neck"]
+            if self.uncoupled_sonar_head is not None:
+                s_prefixes.append("uncoupled_sonar_head")
+            self._load_branch_submodules(cfg["sonar_ckpt"], s_prefixes)
+        if cfg.get("camera_ckpt"):
+            c_prefixes = ["camera_backbone", "camera_neck"]
+            if self.camera_head is not None:
+                c_prefixes.append("camera_head")
+            self._load_branch_submodules(cfg["camera_ckpt"], c_prefixes)
+        if cfg.get("init_fused_head_from_sonar", False) and (
+            self.fused_sonar_head is not None and self.uncoupled_sonar_head is not None
+        ):
+            self.fused_sonar_head.load_state_dict(
+                self.uncoupled_sonar_head.state_dict(), strict=True
+            )
+        self._configure_frozen_branches(cfg)
+
+    def train(self, mode: bool = True):
+        super().train(mode)
+        if mode and self._frozen_module_names:
+            for n in self._frozen_module_names:
+                mod = getattr(self, n, None)
+                if mod is not None:
+                    mod.eval()
+        return self
 
     # -- teacher -----------------------------------------------------------
     def _init_teacher(self, cfg: dict) -> None:
@@ -238,9 +317,13 @@ class TwoStreamYOLOX(BaseDetector):
                             "uncoupled_sonar_head"),
     }
 
-    def _fuse(self, cam_feats, son_feats, camera_valid=None):
+    def _fuse(self, cam_feats, son_feats, camera_valid=None, sonar_obj=None):
         if self.fusion_detach_sonar:
             son_feats = [f.detach() for f in son_feats]
+        if self._fusion_accepts_sonar_obj:
+            return self.fusion(
+                cam_feats, son_feats, camera_valid=camera_valid, sonar_obj=sonar_obj
+            )
         return self.fusion(cam_feats, son_feats, camera_valid=camera_valid)
 
     @staticmethod
@@ -262,30 +345,63 @@ class TwoStreamYOLOX(BaseDetector):
 
         # camera-only (Bcam): skip the dead sonar forward when no sonar
         # head is configured (E11 B-class amendment 4)
-        son_feats = (self.extract_sonar_feat(son_imgs)
-                     if self.uncoupled_sonar_head is not None
-                     or self.fused_sonar_head is not None else None)
-        cam_feats = (self.extract_camera_feat(cam_imgs)
-                     if cam_imgs is not None else None)
+        need_son = (
+            self.uncoupled_sonar_head is not None
+            or self.fused_sonar_head is not None
+        )
+        if need_son:
+            if "sonar_backbone" in self._frozen_module_names and "sonar_neck" in self._frozen_module_names:
+                with torch.no_grad():
+                    son_feats = self.extract_sonar_feat(son_imgs)
+            else:
+                son_feats = self.extract_sonar_feat(son_imgs)
+        else:
+            son_feats = None
+
+        if cam_imgs is not None:
+            if "camera_backbone" in self._frozen_module_names and "camera_neck" in self._frozen_module_names:
+                with torch.no_grad():
+                    cam_feats = self.extract_camera_feat(cam_imgs)
+            else:
+                cam_feats = self.extract_camera_feat(cam_imgs)
+        else:
+            cam_feats = None
 
         # every head runs exactly once; detection and KD share these
         # outputs (review 2026-10-31 §1.6)
         outs: Dict[str, tuple] = {}
         if self.camera_head is not None and cam_feats is not None:
-            # at a whole-batch D∞ drop the camera head has nothing to
-            # regress on; at D∞-zero its GT is empty (honest negatives)
-            outs["camera"] = self.camera_head(cam_feats)
+            if "camera_head" in self._frozen_module_names:
+                if self.loss_weights.get("camera", 1.0) > 0:
+                    with torch.no_grad():
+                        outs["camera"] = self.camera_head(cam_feats)
+            else:
+                outs["camera"] = self.camera_head(cam_feats)
+
+        sonar_obj_probs = None
         if self.uncoupled_sonar_head is not None:
-            outs["sonar_uncoupled"] = self.uncoupled_sonar_head(son_feats)
+            if "uncoupled_sonar_head" in self._frozen_module_names:
+                with torch.no_grad():
+                    u_out = self.uncoupled_sonar_head(son_feats)
+                sonar_obj_probs = [o.sigmoid() for o in u_out[2]]
+                if self.loss_weights.get("uncoupled_sonar", 1.0) > 0:
+                    outs["sonar_uncoupled"] = u_out
+            else:
+                u_out = self.uncoupled_sonar_head(son_feats)
+                outs["sonar_uncoupled"] = u_out
+                sonar_obj_probs = [o.sigmoid().detach() for o in u_out[2]]
+
         if self.fused_sonar_head is not None:
             outs["sonar"] = self.fused_sonar_head(
-                self._fuse(cam_feats, son_feats, cam_valid))
+                self._fuse(cam_feats, son_feats, cam_valid, sonar_obj=sonar_obj_probs))
 
         for name, o in outs.items():
             side, wkey, attr = self._BRANCHES[name]
+            w = self.loss_weights.get(wkey, 1.0)
+            if w <= 0 or attr in self._frozen_module_names:
+                continue
             head_losses = self._det_loss(getattr(self, attr), o,
                                          _unpack(batch_data_samples, side))
-            w = self.loss_weights.get(wkey, 1.0)
             for k, v in head_losses.items():
                 losses[f"{wkey}/{k}"] = v * w
 
@@ -469,12 +585,18 @@ class TwoStreamYOLOX(BaseDetector):
             else:
                 out["camera"] = self._branch_predict(
                     self.camera_head, cam_feats, cam_samples, rescale)
+        sonar_obj_probs = None
         if self.uncoupled_sonar_head is not None:
+            if self._fusion_accepts_sonar_obj:
+                u_raw = self.uncoupled_sonar_head(son_feats)
+                sonar_obj_probs = [o.sigmoid() for o in u_raw[2]]
             out["sonar_uncoupled"] = self._branch_predict(
                 self.uncoupled_sonar_head, son_feats,
                 _unpack(batch_data_samples, "sonar"), rescale)
         if self.fused_sonar_head is not None:
-            fused = self._fuse(cam_feats, son_feats, cam_valid)
+            fused = self._fuse(
+                cam_feats, son_feats, cam_valid, sonar_obj=sonar_obj_probs
+            )
             out["sonar"] = self._branch_predict(
                 self.fused_sonar_head, fused,
                 _unpack(batch_data_samples, "sonar"), rescale)
