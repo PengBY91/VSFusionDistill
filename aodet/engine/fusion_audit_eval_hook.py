@@ -100,15 +100,25 @@ class FusionAuditEvalHook(Hook):
 
     def after_train_iter(self, runner, batch_idx: int, data_batch=None, outputs=None):
         if isinstance(data_batch, dict):
-            ds_dict = data_batch.get("data_samples")
-            if isinstance(ds_dict, dict):
-                son_samples = ds_dict.get("sonar") or []
-                for ds in son_samples:
+            son_samples = data_batch.get("data_samples_sonar")
+            if son_samples is None:
+                ds_dict = data_batch.get("data_samples")
+                if isinstance(ds_dict, dict):
+                    son_samples = ds_dict.get("sonar")
+            cv_list = data_batch.get("camera_valid")
+            if son_samples:
+                for idx, ds in enumerate(son_samples):
+                    if ds is None:
+                        continue
                     meta = getattr(ds, "metainfo", {}) or {}
                     lv = str(meta.get("deg_level", "unknown"))
                     self._deg_counts[lv] += 1
                     self._total_samples += 1
-                    if not bool(meta.get("camera_valid", True)):
+                    if cv_list is not None and idx < len(cv_list):
+                        is_valid = bool(cv_list[idx])
+                    else:
+                        is_valid = bool(meta.get("camera_valid", lv != "dinf"))
+                    if not is_valid:
                         self._cam_invalid_samples += 1
 
         model = self._unwrap_model(runner)
