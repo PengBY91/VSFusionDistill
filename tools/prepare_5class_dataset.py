@@ -75,53 +75,126 @@ def validate_categories(coco_dict: dict, side: str) -> None:
         raise SystemExit(f"[{side}] missing competition categories: {missing}")
 
 
-def recording_level_split(rows: list[dict], seed: int = 0,
-                          ratios=(0.6, 0.2, 0.2)) -> dict[str, str]:
-    """Assign each recording to train / val / test with zero cross-split leakage."""
-    recs = sorted({r["recording"] for r in rows})
-    if len(recs) < 3:
-        raise SystemExit(
-            f"Need at least 3 recordings for train/val/test split, got {len(recs)}"
-        )
-    rng = random.Random(seed)
-    recs_shuf = list(recs)
-    rng.shuffle(recs_shuf)
-    n = len(recs_shuf)
-    n_test = max(1, int(round(n * ratios[2])))
-    n_val = max(1, int(round(n * ratios[1])))
-    if n_test + n_val >= n:
-        n_test = 1
-        n_val = 1
-    n_train = n - n_val - n_test
-    mapping = {}
-    for i, rec in enumerate(recs_shuf):
-        if i < n_train:
-            mapping[rec] = "train"
-        elif i < n_train + n_val:
-            mapping[rec] = "val"
+def _segment_key(row: dict) -> str:
+    seg = (row.get("segment_id") or "").strip()
+    if seg:
+        return seg
+    return (row.get("recording") or "").strip()
+
+
+def is_eval_only_2m_segment(seg_id: str, seg_type: str = "") -> bool:
+    """2.0 m segments (T*-ON-2000-*) are reserved for detection eval by default."""
+    s_up = seg_id.upper()
+    t_low = seg_type.strip().lower()
+    if "-2000-" in s_up or s_up.endswith("-2000"):
+        return True
+    if t_low in ("eval_2m", "detect_eval_only", "检测专用"):
+        return True
+    return False
+
+
+def _segment_class_group(seg_id: str) -> str:
+    """Group key for stratified segment split (e.g. T1..T5 or BG)."""
+    head = seg_id.upper().split("-")[0]
+    if head in ("T1", "T2", "T3", "T4", "T5", "BG"):
+        return head
+    return "OTHER"
+
+
+def recording_level_split(
+    rows: list[dict],
+    seed: int = 0,
+    ratios=(0.8, 0.2, 0.0),
+    lock_2m_eval: bool = True,
+) -> dict[str, str]:
+    """Assign each segment to train / val / test with zero cross-split leakage.
+
+    - ``*-2000-*`` ("检测专用") segments are locked to ``test`` by default so
+      they never enter training.
+    - Remaining segments are split per class group (T1..T5, BG) so every class
+      keeps at least 1 segment in val when >=2 trainable segments exist.
+    """
+    seg_types: dict[str, str] = {}
+    for r in rows:
+        seg = _segment_key(r)
+        if not seg:
+            raise SystemExit(f"Missing segment_id/recording for sample {r.get('sample_id')}")
+        seg_types.setdefault(seg, (r.get("segment_type") or "").strip())
+
+    mapping: dict[str, str] = {}
+    trainable_by_grp: dict[str, list[str]] = defaultdict(list)
+    for seg in sorted(seg_types):
+        if lock_2m_eval and is_eval_only_2m_segment(seg, seg_types[seg]):
+            mapping[seg] = "test"
         else:
-            mapping[rec] = "test"
+            trainable_by_grp[_segment_class_group(seg)].append(seg)
+
+    total_trainable = sum(len(v) for v in trainable_by_grp.values())
+    if total_trainable < 2:
+        raise SystemExit(
+            f"Need at least 2 trainable segments for train/val split, got {total_trainable}"
+        )
+
+    rng = random.Random(seed)
+    val_ratio = ratios[1] / max(1e-9, ratios[0] + ratios[1] + ratios[2])
+    test_ratio = ratios[2] / max(1e-9, ratios[0] + ratios[1] + ratios[2])
+
+    for grp in sorted(trainable_by_grp):
+        segs = list(trainable_by_grp[grp])
+        rng.shuffle(segs)
+        n = len(segs)
+        if n == 1:
+            mapping[segs[0]] = "train"
+            continue
+        n_val = max(1, int(round(n * val_ratio)))
+        n_test = int(round(n * test_ratio)) if test_ratio > 0 else 0
+        if n_val + n_test >= n:
+            n_val = 1
+            n_test = 0 if n == 2 else min(n_test, n - 2)
+        n_train = n - n_val - n_test
+        for i, seg in enumerate(segs):
+            if i < n_train:
+                mapping[seg] = "train"
+            elif i < n_train + n_val:
+                mapping[seg] = "val"
+            else:
+                mapping[seg] = "test"
     return mapping
 
 
-def audit_split(rows: list[dict]) -> dict:
-    rec_splits = defaultdict(set)
-    split_counts = Counter()
+def audit_split(rows: list[dict], allow_2m_in_train: bool = False) -> dict:
+    seg_splits = defaultdict(set)
+    split_frames = Counter()
+    eval_2m_in_train = []
     for r in rows:
+        seg = _segment_key(r)
         sp = r.get("split", "").strip()
         if sp not in ("train", "val", "test"):
             raise SystemExit(f"Invalid split {sp!r} for sample {r.get('sample_id')}")
-        rec_splits[r["recording"]].add(sp)
-        split_counts[sp] += 1
-    leaked = {rec: sorted(sps) for rec, sps in rec_splits.items() if len(sps) > 1}
+        seg_splits[seg].add(sp)
+        split_frames[sp] += 1
+        if (
+            not allow_2m_in_train
+            and sp == "train"
+            and is_eval_only_2m_segment(seg, (r.get("segment_type") or "").strip())
+        ):
+            eval_2m_in_train.append(seg)
+    leaked = {seg: sorted(sps) for seg, sps in seg_splits.items() if len(sps) > 1}
     if leaked:
-        raise SystemExit(f"Recording leakage detected across splits: {leaked}")
+        raise SystemExit(f"Segment leakage detected across splits: {leaked}")
+    if eval_2m_in_train:
+        raise SystemExit(
+            f"2.0 m eval-only segments placed in train (pass --allow-2m-in-train to override): "
+            f"{sorted(set(eval_2m_in_train))}"
+        )
+    segs_per_split = dict(Counter(next(iter(sps)) for sps in seg_splits.values()))
     return {
-        "n_recordings": len(rec_splits),
-        "frames_per_split": dict(split_counts),
-        "recordings_per_split": dict(Counter(
-            next(iter(sps)) for sps in rec_splits.values()
-        )),
+        "n_segments": len(seg_splits),
+        "n_recordings": len(seg_splits),
+        "segments_per_split": segs_per_split,
+        "recordings_per_split": segs_per_split,
+        "valid_frames_per_split": dict(split_frames),
+        "frames_per_split": dict(split_frames),
     }
 
 
@@ -207,6 +280,9 @@ def main():
     ap.add_argument("--sonar-transpose", action="store_true",
                     help="transpose sonar (use only for UXO-style (range,beam) "
                          "matrices; omit for pool SV1213A fan images)")
+    ap.add_argument("--allow-2m-in-train", action="store_true",
+                    help="explicitly allow T*-ON-2000-* segments in train "
+                         "(disabled by default per 12-14 eval-only rule)")
     args = ap.parse_args()
 
     paired_dir = args.paired
@@ -225,18 +301,34 @@ def main():
     rows = list(csv.DictReader(open(meta_path)))
     need_split = args.resplit or any(not r.get("split", "").strip() for r in rows)
     if need_split:
-        rec_map = recording_level_split(rows, seed=args.seed)
+        seg_map = recording_level_split(
+            rows,
+            seed=args.seed,
+            lock_2m_eval=not args.allow_2m_in_train,
+        )
         for r in rows:
-            r["split"] = rec_map[r["recording"]]
+            r["split"] = seg_map[_segment_key(r)]
         fieldnames = list(rows[0].keys())
+        if "split" not in fieldnames:
+            fieldnames.append("split")
         with open(meta_path, "w", newline="") as f:
             w = csv.DictWriter(f, fieldnames=fieldnames)
             w.writeheader()
             w.writerows(rows)
         with open(os.path.join(paired_dir, "split_manifest.json"), "w") as f:
-            json.dump({"seed": args.seed, "recordings": rec_map}, f, indent=2)
+            json.dump(
+                {
+                    "seed": args.seed,
+                    "lock_2m_eval": not args.allow_2m_in_train,
+                    "segments": seg_map,
+                    "recordings": seg_map,
+                },
+                f,
+                indent=2,
+                ensure_ascii=False,
+            )
 
-    audit = audit_split(rows)
+    audit = audit_split(rows, allow_2m_in_train=args.allow_2m_in_train)
     print("Split audit OK:", json.dumps(audit, ensure_ascii=False))
 
     export_script = os.path.join(os.path.dirname(os.path.abspath(__file__)),
