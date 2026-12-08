@@ -123,6 +123,7 @@ class EchoGatedBearingFusion(nn.Module):
                 for sc in sonar_channels
             ]
         )
+        self._last_gate_stats = None
 
     def _column_band_bias(self, level: int, ws: int, wc: int, device, dtype) -> Tensor:
         xs = (torch.arange(ws, device=device, dtype=torch.float32) + 0.5) / float(ws)
@@ -171,6 +172,8 @@ class EchoGatedBearingFusion(nn.Module):
             return [sf for sf in son_feats]
 
         out: List[Tensor] = []
+        gate_frame_max = None
+        gate_means = []
         for i, (cf, sf) in enumerate(zip(cam_feats, son_feats)):
             b, sc, hs, ws = sf.shape
             kv = self.cam_proj[i](cf)                                 # (B, E, Hc, Wc)
@@ -199,10 +202,29 @@ class EchoGatedBearingFusion(nn.Module):
 
             sobj_i = sonar_obj[i] if (sonar_obj is not None and i < len(sonar_obj)) else None
             echo_gate = self._compute_echo_gate(i, sf, sobj_i)
+            with torch.no_grad():
+                fmax = echo_gate.amax(dim=(1, 2, 3))
+                gate_frame_max = fmax if gate_frame_max is None else torch.maximum(gate_frame_max, fmax)
+                gate_means.append(float(echo_gate.mean().item()))
             delta_map = delta_map * echo_gate
 
             if camera_valid is not None:
                 delta_map = delta_map * camera_valid.to(delta_map.dtype)[:, None, None, None]
 
             out.append(sf + delta_map)
+
+        with torch.no_grad():
+            if gate_frame_max is not None:
+                active_mask = gate_frame_max >= 0.10
+                if camera_valid is not None:
+                    active_with_cam = active_mask & camera_valid.to(dtype=torch.bool, device=active_mask.device)
+                else:
+                    active_with_cam = active_mask
+                self._last_gate_stats = {
+                    "batch_size": int(gate_frame_max.numel()),
+                    "active_frames": int(active_mask.sum().item()),
+                    "active_with_cam_frames": int(active_with_cam.sum().item()),
+                    "mean_gate": float(sum(gate_means) / max(1, len(gate_means))),
+                    "max_gate_sum": float(gate_frame_max.sum().item()),
+                }
         return out

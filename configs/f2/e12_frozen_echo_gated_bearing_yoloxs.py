@@ -74,13 +74,13 @@ test_dataloader = dict(
     )
 )
 
-max_epochs = 65
+max_epochs = 150
 base_lr = 1e-3
 
 train_cfg = dict(
     type="EpochBasedTrainLoop",
     max_epochs=max_epochs,
-    val_interval=10,
+    val_interval=30,
 )
 
 optim_wrapper = dict(
@@ -109,8 +109,8 @@ param_scheduler = [
         type="CosineAnnealingLR",
         eta_min=base_lr * 0.05,
         begin=5,
-        T_max=max_epochs - 10,
-        end=max_epochs - 10,
+        T_max=max_epochs - 15,
+        end=max_epochs - 15,
         by_epoch=True,
         convert_to_iter_based=True,
     ),
@@ -118,7 +118,7 @@ param_scheduler = [
         type="ConstantLR",
         by_epoch=True,
         factor=1.0,
-        begin=max_epochs - 10,
+        begin=max_epochs - 15,
         end=max_epochs,
     ),
 ]
@@ -128,16 +128,25 @@ custom_hooks = [
         type="EMAHook",
         ema_type="ExpMomentumEMA",
         momentum=0.002,
-        update_buffers=True,
+        update_buffers=False,
         priority=49,
+    ),
+    dict(
+        type="FusionAuditEvalHook",
+        eval_interval=30,
+        config_path="configs/f2/e12_frozen_echo_gated_bearing_yoloxs.py",
+        csv_paths=[
+            "/root/.dsh/bot/workspace/水下声光/03-感知/门控融合头-种子0实测-2026-12-08/阶段读数-每30轮-D0与Dinf.csv",
+        ],
+        levels=["d0", "dinf"],
     ),
 ]
 
 default_hooks = dict(
     checkpoint=dict(
         type="CheckpointHook",
-        interval=10,
-        max_keep_ckpts=3,
+        interval=30,
+        max_keep_ckpts=6,
         save_last=True,
     ),
 )
